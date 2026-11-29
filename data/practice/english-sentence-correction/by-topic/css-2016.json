@@ -1,0 +1,113 @@
+{
+ "id": "english-sentence-correction-css-2016",
+ "name": "Sentence Correction: CSS 2016",
+ "title": "Sentence Correction: CSS 2016",
+ "subtitle": "8 items",
+ "bank": "english-sentence-correction",
+ "questions": [
+  {
+   "id": 1,
+   "srcId": "sc-css-2016-01",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "We were staying at my sister’s cape’s code vacation home.",
+   "answer": "We were staying at my sister’s Cape Cod vacation home.",
+   "explanation": "Cape Cod is a place name, not a possessive. The paper’s “cape’s code” is a word-choice/apostrophe error for the Massachusetts peninsula Cape Cod.\nSource: CSS 2016.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 2,
+   "srcId": "sc-css-2016-02",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "She recommended me that I take a few days off from work.",
+   "answer": "She recommended that I take a few days off from work.",
+   "explanation": "Recommend is not followed by an indirect object pronoun. The correct pattern is recommend that + clause (or recommend + -ing / recommend something to someone).\nSource: CSS 2016.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 3,
+   "srcId": "sc-css-2016-03",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "I tried to explain him the problem, but he had difficulty understanding me.",
+   "answer": "I tried to explain the problem to him, but he had difficulty understanding me.",
+   "explanation": "Explain does not take an indirect object before the direct object. Use explain something to someone.\nSource: CSS 2016.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 4,
+   "srcId": "sc-css-2016-04",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "I’ll do the grocery shopping for you grandma, Lucy said.",
+   "answer": "“I’ll do the grocery shopping for you, Grandma,” Lucy said.",
+   "explanation": "This is direct speech, so it needs quotation marks. A comma is also required before the vocative Grandma, and another comma (or a period) before the reporting clause.\nSource: CSS 2016.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 5,
+   "srcId": "sc-css-2016-05",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "We took a tent, a cooler, and a sleeping bag.",
+   "answer": "We took a tent, a cooler, and a sleeping bag.",
+   "explanation": "No grammatical or punctuation error. The list is correctly coordinated, and the Oxford comma is acceptable. In a “correct only five” set, this sentence can be left unchanged.\nSource: CSS 2016.",
+   "caveat": "",
+   "alreadyCorrect": true
+  },
+  {
+   "id": 6,
+   "srcId": "sc-css-2016-06",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "I don’t know why you didn’t go. If I were you, I should have gone.",
+   "answer": "I don’t know why you didn’t go. If I had been you, I would have gone.",
+   "explanation": "The second sentence refers to a past, unfulfilled action, so it needs a past unreal conditional: If I had been you, I would have gone. (If I were you, I would go is used for present/future advice.) “Should have gone” is not the standard form here.\nSource: CSS 2016.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 7,
+   "srcId": "sc-css-2016-07",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "Kevin says he stopped to travel internationally because of his family.",
+   "answer": "Kevin says he stopped travelling internationally because of his family.",
+   "explanation": "Stop + infinitive means “pause in order to do something.” Stop + gerund means “give up a habit.” The intended meaning is that he gave up international travel, so stopped travelling (US: traveling) is required.\nSource: CSS 2016.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 8,
+   "srcId": "sc-css-2016-08",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "Don’t run! Mr. Salman shouted.",
+   "answer": "“Don’t run!” Mr. Salman shouted.",
+   "explanation": "The imperative is direct speech and must be enclosed in quotation marks.\nSource: CSS 2016.",
+   "caveat": "",
+   "alreadyCorrect": false
+  }
+ ]
+}

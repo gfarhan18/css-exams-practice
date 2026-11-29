@@ -1,0 +1,113 @@
+{
+ "id": "english-sentence-correction-css-2024",
+ "name": "Sentence Correction: CSS 2024",
+ "title": "Sentence Correction: CSS 2024",
+ "subtitle": "8 items",
+ "bank": "english-sentence-correction",
+ "questions": [
+  {
+   "id": 65,
+   "srcId": "sc-css-2024-01",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "Chewing slowly, the pepperoni pizza tasted delicious",
+   "answer": "Chewing slowly, I found the pepperoni pizza delicious.",
+   "explanation": "This is a dangling modifier: chewing slowly appears to modify the pizza. The chewer must be the grammatical subject, or the sentence should be recast (The pepperoni pizza tasted delicious as I chewed it slowly.). A full stop is also missing at the end of the printed sentence.\nSource: CSS 2024.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 66,
+   "srcId": "sc-css-2024-02",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "Kicking and screaming, the exasperated father dragged his toddler out of the grocery store.",
+   "answer": "Kicking and screaming, the toddler was dragged out of the grocery store by his exasperated father.",
+   "explanation": "Kicking and screaming grammatically modifies the exasperated father, which is the wrong person. The participial phrase must be attached to the toddler (or the sentence recast: The exasperated father dragged his kicking and screaming toddler…).\nSource: CSS 2024.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 67,
+   "srcId": "sc-css-2024-03",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "A young girl in the corner, holding a red balloon.",
+   "answer": "A young girl in the corner was holding a red balloon.",
+   "explanation": "This is a sentence fragment: it has no finite verb. Add was holding (or There was a young girl in the corner, holding a red balloon).\nSource: CSS 2024.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 68,
+   "srcId": "sc-css-2024-04",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "Whom do you like more?",
+   "answer": "Whom do you like more?",
+   "explanation": "The sentence is already correct. Whom is the object of like. In a “correct only five” set this item can be left unchanged. (Who do you like more? is informal but is not required.)\nSource: CSS 2024.",
+   "caveat": "",
+   "alreadyCorrect": true
+  },
+  {
+   "id": 69,
+   "srcId": "sc-css-2024-05",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "He ordered a meal from the restaurant that was high in protein.",
+   "answer": "He ordered a meal that was high in protein from the restaurant.",
+   "explanation": "The relative clause that was high in protein is misplaced and appears to modify the restaurant rather than the meal.\nSource: CSS 2024.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 70,
+   "srcId": "sc-css-2024-06",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "My favorite pizza topping is mushrooms they are really tasty I also like pizza with olives.",
+   "answer": "My favourite pizza topping is mushrooms; they are really tasty. I also like pizza with olives.",
+   "explanation": "This is a run-on (two or three independent clauses jammed together). Use a semicolon or a full stop after mushrooms, and a full stop after tasty.\nSource: CSS 2024.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 71,
+   "srcId": "sc-css-2024-07",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "The group asked to hear the report that Shirley and me prepared.",
+   "answer": "The group asked to hear the report that Shirley and I prepared.",
+   "explanation": "Shirley and I is the subject of prepared, so the nominative I is required, not me. (Test: I prepared, not me prepared.)\nSource: CSS 2024.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 72,
+   "srcId": "sc-css-2024-08",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "I managed finishing the painting.",
+   "answer": "I managed to finish the painting.",
+   "explanation": "Manage takes a to-infinitive, not a gerund: managed to finish, not managed finishing. (Finish can itself take a gerund in other patterns, but not after manage.)\nSource: CSS 2024.",
+   "caveat": "",
+   "alreadyCorrect": false
+  }
+ ]
+}

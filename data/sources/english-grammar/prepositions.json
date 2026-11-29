@@ -1,0 +1,2542 @@
+{
+  "papersScanned": {
+    "CSS English (Precis & Composition)": {
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "source": "https://cssaspirants.pk/css-past-papers/english-precis-and-composition/",
+      "localPdfs": "/workspace/css-mcqs-vercel/papers/english-precis-and-composition/YYYY.pdf",
+      "notes": "cssaspirants.pk publishes 2016–2026 only. CSS 2026 is a scanned image PDF; Q.4–Q.5 were read from the rendered page. CSS 2016–2023 PDFs on that site generally omit Part-I vocabulary MCQs and start at Part II; Part II is complete. No CSS Precis paper in this range sets a change-of-voice question."
+    },
+    "PMS English (Precis, Comprehension & Translation)": {
+      "years": [
+        2019,
+        2020,
+        2022,
+        2023,
+        2024
+      ],
+      "source": "PPSC past papers already fetched earlier (2019, 2020, 2022, 2023, 2024; no 2021 paper on the PPSC site).",
+      "localPdfs": "/workspace/pms-papers/pdfs/pms-english-precis-YYYY.pdf",
+      "notes": "All five papers were read from the scanned pages. They contain voice, prepositions and narration, but no sentence-correction set and no punctuation paragraph."
+    }
+  },
+  "gaps": [
+    "CSS Precis papers before 2016 are not published on cssaspirants.pk, so they are not included (same gap as the existing Pair of Words bank).",
+    "PMS 2021 English Precis is not on the PPSC site (already established when those papers were fetched).",
+    "CSS Part-I MCQs (synonyms/antonyms) in 2016–2023 are missing from the cssaspirants.pk PDFs; the 2024–2026 Part-I papers that are included are vocabulary only and contain no preposition, voice or sentence-correction MCQs.",
+    "CSS 2016 and CSS 2018 set a dialogue/narration rewrite, not a change-of-voice question; those narration items are not in voices.json.",
+    "CSS 2017 Q.4(b) items (v)–(viii) are mixed tense/vocabulary/agreement MCQs, not prepositions, and were left out of prepositions.json.",
+    "No PMS paper in 2019, 2020, 2022, 2023 or 2024 sets sentence correction or a punctuation paragraph.",
+    "PMS 2022 and PMS 2023 print the same seven voice sentences; they are stored once with sources [\"PMS 2022\", \"PMS 2023\"]."
+  ],
+  "sourceNote": "Every item was read from an actual CSS or PMS past-paper PDF or scanned page. Answers were checked against standard formal English; they are practice keys, not official FPSC/PPSC keys.",
+  "title": "Prepositions — CSS and PMS English Precis past papers",
+  "description": "Every preposition fill-in-the-blank or preposition MCQ from CSS Precis 2017–2026 and PMS English Precis 2019, 2020, 2022, 2023 and 2024. CSS 2016 has no preposition exercise. Fill-in-the-blank items have been given three plausible distractors so they work as four-option MCQs, as requested. Original printed options were kept for CSS 2017 (i–iv), CSS 2018 and PMS 2024.",
+  "itemCount": 124,
+  "originalFormatCounts": {
+    "mcq": 20,
+    "fill-in-blank": 104
+  },
+  "items": [
+    {
+      "id": "prep-css-2017-01",
+      "exam": "CSS",
+      "year": 2017,
+      "sentence": "I cannot buy this car ____ this price.",
+      "options": [
+        "for",
+        "in",
+        "at",
+        "on"
+      ],
+      "answerIndex": 2,
+      "answer": "at",
+      "completed": "I cannot buy this car at this price.",
+      "explanation": "The idiom is at this price (or at that price). For/in/on this price are not standard.",
+      "originalFormat": "mcq",
+      "sources": [
+        "CSS 2017"
+      ]
+    },
+    {
+      "id": "prep-css-2017-02",
+      "exam": "CSS",
+      "year": 2017,
+      "sentence": "Send these books ____ my home address.",
+      "options": [
+        "on",
+        "at",
+        "in",
+        "to"
+      ],
+      "answerIndex": 3,
+      "answer": "to",
+      "completed": "Send these books to my home address.",
+      "explanation": "Send takes to for the destination: send something to an address. On my address is a common exam trap (see also CSS 2020).",
+      "originalFormat": "mcq",
+      "sources": [
+        "CSS 2017"
+      ]
+    },
+    {
+      "id": "prep-css-2017-03",
+      "exam": "CSS",
+      "year": 2017,
+      "sentence": "Monkeys live ____ trees.",
+      "options": [
+        "in",
+        "at",
+        "upon",
+        "on"
+      ],
+      "answerIndex": 0,
+      "answer": "in",
+      "completed": "Monkeys live in trees.",
+      "explanation": "The standard habitat phrase is live in trees (in the branches/canopy). Live on trees is sometimes heard but is less idiomatic in this sense.",
+      "originalFormat": "mcq",
+      "sources": [
+        "CSS 2017"
+      ],
+      "caveat": "A minority of keys choose on. Live in trees is the better standard-English choice."
+    },
+    {
+      "id": "prep-css-2017-04",
+      "exam": "CSS",
+      "year": 2017,
+      "sentence": "I said it ____ his face.",
+      "options": [
+        "at",
+        "on",
+        "to",
+        "upon"
+      ],
+      "answerIndex": 2,
+      "answer": "to",
+      "completed": "I said it to his face.",
+      "explanation": "The idiom is say something to someone’s face (openly, in their presence). On his face would describe a location on the surface of the face.",
+      "originalFormat": "mcq",
+      "sources": [
+        "CSS 2017"
+      ]
+    },
+    {
+      "id": "prep-css-2018-01",
+      "exam": "CSS",
+      "year": 2018,
+      "sentence": "____ a Ford he has a Fiat car.",
+      "options": [
+        "in",
+        "before",
+        "besides",
+        "despite"
+      ],
+      "answerIndex": 2,
+      "answer": "besides",
+      "completed": "Besides a Ford he has a Fiat car.",
+      "explanation": "Besides means “in addition to”: Besides a Ford he has a Fiat car. Despite would require a contrast that the sentence does not contain.",
+      "originalFormat": "mcq",
+      "sources": [
+        "CSS 2018"
+      ]
+    },
+    {
+      "id": "prep-css-2018-02",
+      "exam": "CSS",
+      "year": 2018,
+      "sentence": "I saw him felling a big tree ____ a hatchet.",
+      "options": [
+        "with",
+        "through",
+        "by",
+        "at"
+      ],
+      "answerIndex": 0,
+      "answer": "with",
+      "completed": "I saw him felling a big tree with a hatchet.",
+      "explanation": "With introduces the instrument used to do the action: felling a tree with a hatchet. By would mark an agent, not a tool.",
+      "originalFormat": "mcq",
+      "sources": [
+        "CSS 2018"
+      ]
+    },
+    {
+      "id": "prep-css-2018-03",
+      "exam": "CSS",
+      "year": 2018,
+      "sentence": "I must start ____ dawn to reach the station in time.",
+      "options": [
+        "on",
+        "at",
+        "by",
+        "after"
+      ],
+      "answerIndex": 1,
+      "answer": "at",
+      "completed": "I must start at dawn to reach the station in time.",
+      "explanation": "Clock-like points of the day take at: at dawn, at noon, at midnight. By dawn would mean “no later than dawn.”",
+      "originalFormat": "mcq",
+      "sources": [
+        "CSS 2018"
+      ]
+    },
+    {
+      "id": "prep-css-2018-04",
+      "exam": "CSS",
+      "year": 2018,
+      "sentence": "I have known him ____ a long time.",
+      "options": [
+        "since",
+        "from",
+        "for",
+        "over"
+      ],
+      "answerIndex": 2,
+      "answer": "for",
+      "completed": "I have known him for a long time.",
+      "explanation": "The present perfect with a duration (a long time) takes for. Since is used with a starting point (since 2010, since Monday).",
+      "originalFormat": "mcq",
+      "sources": [
+        "CSS 2018"
+      ]
+    },
+    {
+      "id": "prep-css-2018-05",
+      "exam": "CSS",
+      "year": 2018,
+      "sentence": "“Will you walk ____ my parlour?”",
+      "options": [
+        "in",
+        "to",
+        "by",
+        "into"
+      ],
+      "answerIndex": 3,
+      "answer": "into",
+      "completed": "“Will you walk into my parlour?”",
+      "explanation": "This is the opening of the nursery rhyme / poem: “Will you walk into my parlour?” said the Spider to the Fly. Walk into means enter.",
+      "originalFormat": "mcq",
+      "sources": [
+        "CSS 2018"
+      ]
+    },
+    {
+      "id": "prep-css-2018-06",
+      "exam": "CSS",
+      "year": 2018,
+      "sentence": "The public are cautioned ____ pickpockets.",
+      "options": [
+        "against",
+        "about",
+        "of",
+        "for"
+      ],
+      "answerIndex": 0,
+      "answer": "against",
+      "completed": "The public are cautioned against pickpockets.",
+      "explanation": "The official notice idiom is cautioned against (a danger or a person). Cautioned about is weaker and less idiomatic here.",
+      "originalFormat": "mcq",
+      "sources": [
+        "CSS 2018"
+      ]
+    },
+    {
+      "id": "prep-css-2019-01",
+      "exam": "CSS",
+      "year": 2019,
+      "sentence": "What time do we arrive ____ our destination?",
+      "options": [
+        "at",
+        "in",
+        "to",
+        "on"
+      ],
+      "answerIndex": 0,
+      "answer": "at",
+      "completed": "What time do we arrive at our destination?",
+      "explanation": "Arrive takes at for a point-like destination (arrive at the station / at our destination) and in for a city or country. Arrive to is not standard.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2019"
+      ]
+    },
+    {
+      "id": "prep-css-2019-02",
+      "exam": "CSS",
+      "year": 2019,
+      "sentence": "We are flying ____ some rough weather; please fasten your seat belts.",
+      "options": [
+        "through",
+        "over",
+        "on",
+        "by"
+      ],
+      "answerIndex": 0,
+      "answer": "through",
+      "completed": "We are flying through some rough weather; please fasten your seat belts.",
+      "explanation": "Fly through weather means pass through it while airborne. Over would describe altitude above something, not travel inside a weather system.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2019"
+      ]
+    },
+    {
+      "id": "prep-css-2019-03",
+      "exam": "CSS",
+      "year": 2019,
+      "sentence": "It is warming up; ____ noon we should be able to go swimming.",
+      "options": [
+        "by",
+        "at",
+        "in",
+        "on"
+      ],
+      "answerIndex": 0,
+      "answer": "by",
+      "completed": "It is warming up; by noon we should be able to go swimming.",
+      "explanation": "By noon means “no later than noon.” At noon would pin the action to that exact time, which does not fit should be able to (a deadline reading).",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2019"
+      ]
+    },
+    {
+      "id": "prep-css-2019-04",
+      "exam": "CSS",
+      "year": 2019,
+      "sentence": "My parents are not responsible ____ my actions.",
+      "options": [
+        "for",
+        "of",
+        "to",
+        "about"
+      ],
+      "answerIndex": 0,
+      "answer": "for",
+      "completed": "My parents are not responsible for my actions.",
+      "explanation": "The adjective responsible takes for when it means “accountable for an action.” Responsible to names a person or authority one answers to.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2019"
+      ]
+    },
+    {
+      "id": "prep-css-2019-05",
+      "exam": "CSS",
+      "year": 2019,
+      "sentence": "This pan is ____ cooking omelettes.",
+      "options": [
+        "for",
+        "to",
+        "in",
+        "with"
+      ],
+      "answerIndex": 0,
+      "answer": "for",
+      "completed": "This pan is for cooking omelettes.",
+      "explanation": "For + gerund expresses purpose: a pan for cooking omelettes. To cooking is ungrammatical.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2019"
+      ]
+    },
+    {
+      "id": "prep-css-2019-06",
+      "exam": "CSS",
+      "year": 2019,
+      "sentence": "____ poor attendance, this course is being cancelled.",
+      "options": [
+        "Owing to",
+        "Instead of",
+        "In spite of",
+        "Apart from"
+      ],
+      "answerIndex": 0,
+      "answer": "Owing to",
+      "completed": "Owing to poor attendance, this course is being cancelled.",
+      "explanation": "The blank needs a causal prepositional. Owing to (or Due to / Because of) poor attendance explains the cancellation. In spite of would reverse the logic.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2019"
+      ],
+      "caveat": "Due to and Because of are also acceptable. Options avoid those equivalents so there is only one correct choice."
+    },
+    {
+      "id": "prep-css-2019-07",
+      "exam": "CSS",
+      "year": 2019,
+      "sentence": "The police took the men in ____ questioning.",
+      "options": [
+        "for",
+        "to",
+        "at",
+        "on"
+      ],
+      "answerIndex": 0,
+      "answer": "for",
+      "completed": "The police took the men in for questioning.",
+      "explanation": "The idiom is take someone in for questioning (purpose). To questioning is not the standard police-English phrase.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2019"
+      ]
+    },
+    {
+      "id": "prep-css-2019-08",
+      "exam": "CSS",
+      "year": 2019,
+      "sentence": "The woman you gave the book ____ is my aunt.",
+      "options": [
+        "to",
+        "for",
+        "at",
+        "with"
+      ],
+      "answerIndex": 0,
+      "answer": "to",
+      "completed": "The woman you gave the book to is my aunt.",
+      "explanation": "Give takes to for the recipient: the woman you gave the book to. (A formal alternative is the woman to whom you gave the book.)",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2019"
+      ]
+    },
+    {
+      "id": "prep-css-2020-01",
+      "exam": "CSS",
+      "year": 2020,
+      "sentence": "I was annoyed ____ him.",
+      "options": [
+        "with",
+        "on",
+        "from",
+        "of"
+      ],
+      "answerIndex": 0,
+      "answer": "with",
+      "completed": "I was annoyed with him.",
+      "explanation": "Annoyed with is the usual preposition before a person. Annoyed at is also used (especially in British English, and more often before a thing or a situation) but is left out of the options so that with is the unique correct choice.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2020"
+      ]
+    },
+    {
+      "id": "prep-css-2020-02",
+      "exam": "CSS",
+      "year": 2020,
+      "sentence": "This train is bound ____ Gujrat.",
+      "options": [
+        "for",
+        "to",
+        "towards",
+        "at"
+      ],
+      "answerIndex": 0,
+      "answer": "for",
+      "completed": "This train is bound for Gujrat.",
+      "explanation": "A vehicle bound for a place is heading there as its destination. Bound to would mean “certain to” or would need a verb (bound to arrive).",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2020"
+      ]
+    },
+    {
+      "id": "prep-css-2020-03",
+      "exam": "CSS",
+      "year": 2020,
+      "sentence": "The pistol went ____ by accident.",
+      "options": [
+        "off",
+        "out",
+        "down",
+        "over"
+      ],
+      "answerIndex": 0,
+      "answer": "off",
+      "completed": "The pistol went off by accident.",
+      "explanation": "Go off is the phrasal verb for a gun or alarm firing or sounding. Went out would mean the flame or light died.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2020"
+      ]
+    },
+    {
+      "id": "prep-css-2020-04",
+      "exam": "CSS",
+      "year": 2020,
+      "sentence": "He kept ____ asking silly questions.",
+      "options": [
+        "on",
+        "up",
+        "at",
+        "with"
+      ],
+      "answerIndex": 0,
+      "answer": "on",
+      "completed": "He kept on asking silly questions.",
+      "explanation": "Keep on + gerund means “continue doing.” Keep up would need a noun (keep up the questions) or with.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2020"
+      ]
+    },
+    {
+      "id": "prep-css-2020-05",
+      "exam": "CSS",
+      "year": 2020,
+      "sentence": "He was knocked ____ by the bus.",
+      "options": [
+        "down",
+        "out",
+        "off",
+        "in"
+      ],
+      "answerIndex": 0,
+      "answer": "down",
+      "completed": "He was knocked down by the bus.",
+      "explanation": "Knocked down (or knocked over) is the idiom for being struck and felled by a vehicle. Knocked out means rendered unconscious, which is possible but is not the standard “hit by a bus” phrase in this exam item. Over is omitted from the options so down is unique.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2020"
+      ]
+    },
+    {
+      "id": "prep-css-2020-06",
+      "exam": "CSS",
+      "year": 2020,
+      "sentence": "Do not meddle ____ my affairs.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "into"
+      ],
+      "answerIndex": 0,
+      "answer": "in",
+      "completed": "Do not meddle in my affairs.",
+      "explanation": "Meddle in is used with affairs, business or matters (interfere in). Meddle with is used with objects (tamper with) and is omitted from the options.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2020"
+      ]
+    },
+    {
+      "id": "prep-css-2020-07",
+      "exam": "CSS",
+      "year": 2020,
+      "sentence": "The meeting was put ____ by the Chairman.",
+      "options": [
+        "off",
+        "down",
+        "on",
+        "away"
+      ],
+      "answerIndex": 0,
+      "answer": "off",
+      "completed": "The meeting was put off by the Chairman.",
+      "explanation": "Put off means postpone. Put on would mean stage or arrange, which does not fit a chairman cancelling or delaying a meeting in the usual exam reading.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2020"
+      ]
+    },
+    {
+      "id": "prep-css-2020-08",
+      "exam": "CSS",
+      "year": 2020,
+      "sentence": "He rounded ____ his speech with a quote from Ghalib.",
+      "options": [
+        "off",
+        "up",
+        "out",
+        "on"
+      ],
+      "answerIndex": 0,
+      "answer": "off",
+      "completed": "He rounded off his speech with a quote from Ghalib.",
+      "explanation": "Round off means bring something to a satisfying close. Round up means gather together.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2020"
+      ]
+    },
+    {
+      "id": "prep-css-2021-01",
+      "exam": "CSS",
+      "year": 2021,
+      "sentence": "The knavish wolf was able ____ convince the pig to let him ____ his home.",
+      "options": [
+        "to / into",
+        "of / in",
+        "for / to",
+        "in / inside"
+      ],
+      "answerIndex": 0,
+      "answer": "to / into",
+      "completed": "The knavish wolf was able to convince the pig to let him into his home.",
+      "explanation": "Able takes a to-infinitive (able to convince). Let someone into a place is the idiom for allowing entry.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2021"
+      ]
+    },
+    {
+      "id": "prep-css-2021-02",
+      "exam": "CSS",
+      "year": 2021,
+      "sentence": "I looked this word ____ in the dictionary, but I still don't understand it.",
+      "options": [
+        "up",
+        "for",
+        "over",
+        "through"
+      ],
+      "answerIndex": 0,
+      "answer": "up",
+      "completed": "I looked this word up in the dictionary, but I still don't understand it.",
+      "explanation": "Look a word up (or look up a word) in a dictionary is the phrasal verb for searching for a definition.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2021"
+      ]
+    },
+    {
+      "id": "prep-css-2021-03",
+      "exam": "CSS",
+      "year": 2021,
+      "sentence": "I need to learn these verbs ____ heart ____ tomorrow.",
+      "options": [
+        "by / by",
+        "by / on",
+        "in / by",
+        "at / before"
+      ],
+      "answerIndex": 0,
+      "answer": "by / by",
+      "completed": "I need to learn these verbs by heart by tomorrow.",
+      "explanation": "Learn by heart is the idiom for memorising. The deadline uses by tomorrow (no later than tomorrow). By / before would also be possible; before is omitted from the options so that by / by is unique.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2021"
+      ]
+    },
+    {
+      "id": "prep-css-2021-04",
+      "exam": "CSS",
+      "year": 2021,
+      "sentence": "The morgue is redolent ____ the odor of deceased individuals.",
+      "options": [
+        "of",
+        "with",
+        "by",
+        "from"
+      ],
+      "answerIndex": 0,
+      "answer": "of",
+      "completed": "The morgue is redolent of the odor of deceased individuals.",
+      "explanation": "Redolent of means “smelling of” or “strongly suggestive of.” Redolent with is a rarer variant and is omitted so that of is the unique textbook answer.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2021"
+      ]
+    },
+    {
+      "id": "prep-css-2021-05",
+      "exam": "CSS",
+      "year": 2021,
+      "sentence": "He is cogitating ____ some means of revenge.",
+      "options": [
+        "on",
+        "for",
+        "in",
+        "at"
+      ],
+      "answerIndex": 0,
+      "answer": "on",
+      "completed": "He is cogitating on some means of revenge.",
+      "explanation": "Cogitate on (or upon) means think deeply about. Upon is omitted from the options so that on is unique.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2021"
+      ]
+    },
+    {
+      "id": "prep-css-2021-06",
+      "exam": "CSS",
+      "year": 2021,
+      "sentence": "He was reticent ____ do anything about the problem.",
+      "options": [
+        "to",
+        "of",
+        "for",
+        "in"
+      ],
+      "answerIndex": 0,
+      "answer": "to",
+      "completed": "He was reticent to do anything about the problem.",
+      "explanation": "The blank sits immediately before the infinitive do, so to is the only grammatical fit (reticent to do). Traditional style prefers reluctant to or reticent about doing, but the paper’s wording forces to.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2021"
+      ]
+    },
+    {
+      "id": "prep-css-2021-07",
+      "exam": "CSS",
+      "year": 2021,
+      "sentence": "His body is impervious ____ moisture.",
+      "options": [
+        "to",
+        "of",
+        "from",
+        "against"
+      ],
+      "answerIndex": 0,
+      "answer": "to",
+      "completed": "His body is impervious to moisture.",
+      "explanation": "Impervious to means not allowing something to pass through, or not affected by it.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2021"
+      ]
+    },
+    {
+      "id": "prep-css-2021-08",
+      "exam": "CSS",
+      "year": 2021,
+      "sentence": "Ahmad applied ____ the bank for a loan.",
+      "options": [
+        "to",
+        "at",
+        "in",
+        "for"
+      ],
+      "answerIndex": 0,
+      "answer": "to",
+      "completed": "Ahmad applied to the bank for a loan.",
+      "explanation": "Apply to an institution for something: applied to the bank for a loan. (For is already used later in the sentence.)",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2021"
+      ]
+    },
+    {
+      "id": "prep-css-2022-01",
+      "exam": "CSS",
+      "year": 2022,
+      "sentence": "Despite regular practice he never seems to win ____ tennis.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "for"
+      ],
+      "answerIndex": 0,
+      "answer": "at",
+      "completed": "Despite regular practice he never seems to win at tennis.",
+      "explanation": "You win at a game or sport (win at tennis, win at chess). Win in can appear with a competition (win in a tournament) but at tennis is the idiom here.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2022"
+      ]
+    },
+    {
+      "id": "prep-css-2022-02",
+      "exam": "CSS",
+      "year": 2022,
+      "sentence": "____ luck, we should be in Islamabad by 5 p.m.",
+      "options": [
+        "With",
+        "By",
+        "For",
+        "In"
+      ],
+      "answerIndex": 0,
+      "answer": "With",
+      "completed": "With luck, we should be in Islamabad by 5 p.m.",
+      "explanation": "With luck is the fixed phrase meaning “if we are fortunate.” By luck is not the usual opening formula.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2022"
+      ]
+    },
+    {
+      "id": "prep-css-2022-03",
+      "exam": "CSS",
+      "year": 2022,
+      "sentence": "He went ____ his own accord: nobody forced him to go.",
+      "options": [
+        "of",
+        "on",
+        "by",
+        "at"
+      ],
+      "answerIndex": 0,
+      "answer": "of",
+      "completed": "He went of his own accord: nobody forced him to go.",
+      "explanation": "The idiom is of one’s own accord (voluntarily). On his own accord is a common error.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2022"
+      ]
+    },
+    {
+      "id": "prep-css-2022-04",
+      "exam": "CSS",
+      "year": 2022,
+      "sentence": "My husband brought me some flowers today. He must be ____ something!",
+      "options": [
+        "up to",
+        "down for",
+        "out of",
+        "into"
+      ],
+      "answerIndex": 0,
+      "answer": "up to",
+      "completed": "My husband brought me some flowers today. He must be up to something!",
+      "explanation": "Be up to something means be secretly planning or scheming — the usual humorous reading when unexpected flowers arrive. Be after something is a possible alternative and is omitted from the options.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2022"
+      ]
+    },
+    {
+      "id": "prep-css-2022-05",
+      "exam": "CSS",
+      "year": 2022,
+      "sentence": "My younger son tripped ____ the cat and fell downstairs.",
+      "options": [
+        "over",
+        "on",
+        "at",
+        "with"
+      ],
+      "answerIndex": 0,
+      "answer": "over",
+      "completed": "My younger son tripped over the cat and fell downstairs.",
+      "explanation": "Trip over an obstacle is the idiom for catching one’s foot on it and stumbling.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2022"
+      ]
+    },
+    {
+      "id": "prep-css-2022-06",
+      "exam": "CSS",
+      "year": 2022,
+      "sentence": "You look really ____ the weather. Are you ill?",
+      "options": [
+        "under",
+        "beyond",
+        "below",
+        "against"
+      ],
+      "answerIndex": 0,
+      "answer": "under",
+      "completed": "You look really under the weather. Are you ill?",
+      "explanation": "Under the weather means slightly ill. This is a fixed idiom.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2022"
+      ]
+    },
+    {
+      "id": "prep-css-2022-07",
+      "exam": "CSS",
+      "year": 2022,
+      "sentence": "The car went ____ the brow of the hill and was soon out of sight.",
+      "options": [
+        "over",
+        "across",
+        "along",
+        "into"
+      ],
+      "answerIndex": 0,
+      "answer": "over",
+      "completed": "The car went over the brow of the hill and was soon out of sight.",
+      "explanation": "The brow of a hill is its crest; a car goes over the brow and disappears down the other side.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2022"
+      ]
+    },
+    {
+      "id": "prep-css-2022-08",
+      "exam": "CSS",
+      "year": 2022,
+      "sentence": "He told that his career was ____ ruins because of pandemic.",
+      "options": [
+        "in",
+        "to",
+        "on",
+        "at"
+      ],
+      "answerIndex": 0,
+      "answer": "in",
+      "completed": "He told that his career was in ruins because of pandemic.",
+      "explanation": "The idiom is in ruins. The paper’s told that and missing article before pandemic are left as printed; only the preposition blank is filled.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2022"
+      ]
+    },
+    {
+      "id": "prep-css-2023-01",
+      "exam": "CSS",
+      "year": 2023,
+      "sentence": "The neighbours came ____ my house to see what’s going on in the house.",
+      "options": [
+        "to",
+        "at",
+        "on",
+        "towards"
+      ],
+      "answerIndex": 0,
+      "answer": "to",
+      "completed": "The neighbours came to my house to see what’s going on in the house.",
+      "explanation": "Come to a house is the usual verb + preposition for arriving there. Come into my house would stress entering, and is omitted so that to is unique.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2023"
+      ]
+    },
+    {
+      "id": "prep-css-2023-02",
+      "exam": "CSS",
+      "year": 2023,
+      "sentence": "She sat ____ the shade of the tree.",
+      "options": [
+        "in",
+        "under",
+        "at",
+        "by"
+      ],
+      "answerIndex": 0,
+      "answer": "in",
+      "completed": "She sat in the shade of the tree.",
+      "explanation": "The idiom is in the shade (inside the shaded area). Under the shade is a common error (under the tree is fine; in the shade is the phrase).",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2023"
+      ]
+    },
+    {
+      "id": "prep-css-2023-03",
+      "exam": "CSS",
+      "year": 2023,
+      "sentence": "The moon does not shine ____ its own light.",
+      "options": [
+        "by",
+        "with",
+        "from",
+        "of"
+      ],
+      "answerIndex": 0,
+      "answer": "by",
+      "completed": "The moon does not shine by its own light.",
+      "explanation": "Shine by its own light means “by means of light that it itself produces.” (The scientific point of the sentence is that moonlight is reflected.)",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2023"
+      ]
+    },
+    {
+      "id": "prep-css-2023-04",
+      "exam": "CSS",
+      "year": 2023,
+      "sentence": "The burglar jumped ____ the compound wall.",
+      "options": [
+        "over",
+        "across",
+        "on",
+        "above"
+      ],
+      "answerIndex": 0,
+      "answer": "over",
+      "completed": "The burglar jumped over the compound wall.",
+      "explanation": "Jump over a wall is the idiom for clearing it as an obstacle. Across would describe a surface journey, not a leap.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2023"
+      ]
+    },
+    {
+      "id": "prep-css-2023-05",
+      "exam": "CSS",
+      "year": 2023,
+      "sentence": "She entered ____ an agreement with them.",
+      "options": [
+        "into",
+        "in",
+        "to",
+        "on"
+      ],
+      "answerIndex": 0,
+      "answer": "into",
+      "completed": "She entered into an agreement with them.",
+      "explanation": "Enter into an agreement / a contract / negotiations is the formal idiom. Enter an agreement (no preposition) also exists, but the blank requires into.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2023"
+      ]
+    },
+    {
+      "id": "prep-css-2023-06",
+      "exam": "CSS",
+      "year": 2023,
+      "sentence": "I have been working hard ____ arithmetic.",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "for"
+      ],
+      "answerIndex": 0,
+      "answer": "at",
+      "completed": "I have been working hard at arithmetic.",
+      "explanation": "Work hard at a subject is the usual school-English idiom (work hard at arithmetic / at maths). Work on is used more for a task or project and is a possible alternative; it is omitted from the options.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2023"
+      ]
+    },
+    {
+      "id": "prep-css-2023-07",
+      "exam": "CSS",
+      "year": 2023,
+      "sentence": "He got ____ his bicycle.",
+      "options": [
+        "off",
+        "down",
+        "from",
+        "out of"
+      ],
+      "answerIndex": 0,
+      "answer": "off",
+      "completed": "He got off his bicycle.",
+      "explanation": "Get off a bicycle is the idiom for dismounting. Get on a bicycle (mounting) would also be grammatical, and is omitted so that the conventional exam answer off is unique.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2023"
+      ],
+      "caveat": "Get on his bicycle is equally grammatical if the meaning is “mounted.” Exam keys almost always expect off."
+    },
+    {
+      "id": "prep-css-2023-08",
+      "exam": "CSS",
+      "year": 2023,
+      "sentence": "It cannot be done ____ offence.",
+      "options": [
+        "without",
+        "with",
+        "for",
+        "from"
+      ],
+      "answerIndex": 0,
+      "answer": "without",
+      "completed": "It cannot be done without offence.",
+      "explanation": "Without offence means “without causing offence”: the action inevitably gives offence, so it cannot be done without offence. With offence would not yield a standard idiom.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2023"
+      ]
+    },
+    {
+      "id": "prep-css-2024-01",
+      "exam": "CSS",
+      "year": 2024,
+      "sentence": "His research is characterized ____ a deep understanding of genetic mutations.",
+      "options": [
+        "by",
+        "with",
+        "from",
+        "in"
+      ],
+      "answerIndex": 0,
+      "answer": "by",
+      "completed": "His research is characterized by a deep understanding of genetic mutations.",
+      "explanation": "Be characterized by names the distinctive feature. Characterized with is not standard in this academic sense.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2024"
+      ]
+    },
+    {
+      "id": "prep-css-2024-02",
+      "exam": "CSS",
+      "year": 2024,
+      "sentence": "The solution is contingent ____ various factors.",
+      "options": [
+        "on",
+        "to",
+        "with",
+        "for"
+      ],
+      "answerIndex": 0,
+      "answer": "on",
+      "completed": "The solution is contingent on various factors.",
+      "explanation": "Contingent on (or upon) means “dependent on.” Upon is omitted so that on is unique.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2024"
+      ]
+    },
+    {
+      "id": "prep-css-2024-03",
+      "exam": "CSS",
+      "year": 2024,
+      "sentence": "The experiment is predicated ____ the assumption of uniform conditions.",
+      "options": [
+        "on",
+        "by",
+        "to",
+        "for"
+      ],
+      "answerIndex": 0,
+      "answer": "on",
+      "completed": "The experiment is predicated on the assumption of uniform conditions.",
+      "explanation": "Predicated on (or upon) means “based on the assumption of.”",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2024"
+      ]
+    },
+    {
+      "id": "prep-css-2024-04",
+      "exam": "CSS",
+      "year": 2024,
+      "sentence": "The project is commensurate ____ the skills of the research team.",
+      "options": [
+        "with",
+        "to",
+        "of",
+        "for"
+      ],
+      "answerIndex": 0,
+      "answer": "with",
+      "completed": "The project is commensurate with the skills of the research team.",
+      "explanation": "Commensurate with means “in proportion to / matching.” Commensurate to is a less common variant and is omitted.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2024"
+      ]
+    },
+    {
+      "id": "prep-css-2024-05",
+      "exam": "CSS",
+      "year": 2024,
+      "sentence": "The methodology is impervious ____ external influences.",
+      "options": [
+        "to",
+        "of",
+        "from",
+        "against"
+      ],
+      "answerIndex": 0,
+      "answer": "to",
+      "completed": "The methodology is impervious to external influences.",
+      "explanation": "Impervious to means “not affected by.” The same pattern appears in CSS 2021.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2024"
+      ]
+    },
+    {
+      "id": "prep-css-2024-06",
+      "exam": "CSS",
+      "year": 2024,
+      "sentence": "The discussion oscillated ____ two main points.",
+      "options": [
+        "between",
+        "among",
+        "along",
+        "through"
+      ],
+      "answerIndex": 0,
+      "answer": "between",
+      "completed": "The discussion oscillated between two main points.",
+      "explanation": "Oscillate between is used with two poles or alternatives. Among would require more than two.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2024"
+      ]
+    },
+    {
+      "id": "prep-css-2024-07",
+      "exam": "CSS",
+      "year": 2024,
+      "sentence": "His proposal hinges ____ securing adequate funding.",
+      "options": [
+        "on",
+        "to",
+        "with",
+        "for"
+      ],
+      "answerIndex": 0,
+      "answer": "on",
+      "completed": "His proposal hinges on securing adequate funding.",
+      "explanation": "Hinge on (or upon) means “depend entirely on.”",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2024"
+      ]
+    },
+    {
+      "id": "prep-css-2024-08",
+      "exam": "CSS",
+      "year": 2024,
+      "sentence": "The model is contingent ____ accurate data inputs.",
+      "options": [
+        "on",
+        "to",
+        "with",
+        "at"
+      ],
+      "answerIndex": 0,
+      "answer": "on",
+      "completed": "The model is contingent on accurate data inputs.",
+      "explanation": "The same adjective as item (ii): contingent on (dependent on) accurate data inputs.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2024"
+      ]
+    },
+    {
+      "id": "prep-css-2025-01",
+      "exam": "CSS",
+      "year": 2025,
+      "sentence": "The massive landslide tumbled ____ the valley below, blocking the river and causing widespread flooding that destroyed crops and habitats.",
+      "options": [
+        "into",
+        "across",
+        "along",
+        "beside"
+      ],
+      "answerIndex": 0,
+      "answer": "into",
+      "completed": "The massive landslide tumbled into the valley below, blocking the river and causing widespread flooding that destroyed crops and habitats.",
+      "explanation": "Tumble into the valley below is the natural direction of a landslide falling from above into the space beneath. Across would describe a lateral spread, not a fall.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2025"
+      ]
+    },
+    {
+      "id": "prep-css-2025-02",
+      "exam": "CSS",
+      "year": 2025,
+      "sentence": "The controversy surrounding arranged marriages raged ____ the Pakistani community, with some arguing that it was a vital part of their cultural heritage, while others saw it as a form of oppression.",
+      "options": [
+        "within",
+        "under",
+        "beside",
+        "beyond"
+      ],
+      "answerIndex": 0,
+      "answer": "within",
+      "completed": "The controversy surrounding arranged marriages raged within the Pakistani community, with some arguing that it was a vital part of their cultural heritage, while others saw it as a form of oppression.",
+      "explanation": "Raged within the community locates the dispute inside that group. Through and across are also possible “spread” readings and are omitted so that within is unique.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2025"
+      ]
+    },
+    {
+      "id": "prep-css-2025-03",
+      "exam": "CSS",
+      "year": 2025,
+      "sentence": "As she read the poem, the subtle symbolism and metaphors whispered ____ the surface of the words, awakening a depth of emotion within her.",
+      "options": [
+        "beneath",
+        "above",
+        "across",
+        "after"
+      ],
+      "answerIndex": 0,
+      "answer": "beneath",
+      "completed": "As she read the poem, the subtle symbolism and metaphors whispered beneath the surface of the words, awakening a depth of emotion within her.",
+      "explanation": "Beneath the surface is the idiomatic place for a hidden meaning. Below is a close synonym and is omitted.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2025"
+      ]
+    },
+    {
+      "id": "prep-css-2025-04",
+      "exam": "CSS",
+      "year": 2025,
+      "sentence": "The concept of Tawhid, or the oneness of God, lies ____ the very fabric of Islamic theology, weaving together the intricate threads of faith, reason, and spirituality.",
+      "options": [
+        "within",
+        "beside",
+        "above",
+        "against"
+      ],
+      "answerIndex": 0,
+      "answer": "within",
+      "completed": "The concept of Tawhid, or the oneness of God, lies within the very fabric of Islamic theology, weaving together the intricate threads of faith, reason, and spirituality.",
+      "explanation": "Lies within the very fabric means it is woven into the structure itself. In is a close alternative and is omitted.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2025"
+      ]
+    },
+    {
+      "id": "prep-css-2025-05",
+      "exam": "CSS",
+      "year": 2025,
+      "sentence": "As social media scrolled endlessly ____ her daily life, her attention span shriveled, leaving her with a perpetual sense of distraction.",
+      "options": [
+        "through",
+        "under",
+        "beside",
+        "after"
+      ],
+      "answerIndex": 0,
+      "answer": "through",
+      "completed": "As social media scrolled endlessly through her daily life, her attention span shriveled, leaving her with a perpetual sense of distraction.",
+      "explanation": "Scroll through is the established collocation with social media and, figuratively, with a life that is being skimmed.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2025"
+      ]
+    },
+    {
+      "id": "prep-css-2025-06",
+      "exam": "CSS",
+      "year": 2025,
+      "sentence": "Power consolidated ____ the ruling elite, silencing dissent.",
+      "options": [
+        "within",
+        "beside",
+        "against",
+        "beyond"
+      ],
+      "answerIndex": 0,
+      "answer": "within",
+      "completed": "Power consolidated within the ruling elite, silencing dissent.",
+      "explanation": "Power consolidated within the ruling elite means it gathered in that group’s hands. Among is a close alternative and is omitted.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2025"
+      ]
+    },
+    {
+      "id": "prep-css-2025-07",
+      "exam": "CSS",
+      "year": 2025,
+      "sentence": "Her online persona leaned ____ perfection, hiding flaws.",
+      "options": [
+        "towards",
+        "across",
+        "beside",
+        "after"
+      ],
+      "answerIndex": 0,
+      "answer": "towards",
+      "completed": "Her online persona leaned towards perfection, hiding flaws.",
+      "explanation": "Lean towards / toward means “tend in the direction of.” Toward (US spelling) is omitted so that towards is unique.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2025"
+      ]
+    },
+    {
+      "id": "prep-css-2025-08",
+      "exam": "CSS",
+      "year": 2025,
+      "sentence": "Themes of love, loss, and longing wove ____ Ghalib's verses, creating a rich tapestry of emotion.",
+      "options": [
+        "through",
+        "beside",
+        "above",
+        "after"
+      ],
+      "answerIndex": 0,
+      "answer": "through",
+      "completed": "Themes of love, loss, and longing wove through Ghalib's verses, creating a rich tapestry of emotion.",
+      "explanation": "Wove through the verses is the natural textile metaphor (threads running through a tapestry). Into is a possible alternative and is omitted.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2025"
+      ]
+    },
+    {
+      "id": "prep-css-2026-01",
+      "exam": "CSS",
+      "year": 2026,
+      "sentence": "Nobody is certain ____ the future but some are convinced ____ the past.",
+      "options": [
+        "about / of",
+        "for / in",
+        "in / for",
+        "to / at"
+      ],
+      "answerIndex": 0,
+      "answer": "about / of",
+      "completed": "Nobody is certain about the future but some are convinced of the past.",
+      "explanation": "Certain about (or of) the future, and convinced of the past, are the standard adjective + preposition patterns. About / of is the most natural pairing; of / of would also be possible and is omitted so the item has one best answer.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2026"
+      ]
+    },
+    {
+      "id": "prep-css-2026-02",
+      "exam": "CSS",
+      "year": 2026,
+      "sentence": "He was familiar ____ the author but not knowledgeable in depth ____ him.",
+      "options": [
+        "with / about",
+        "to / of",
+        "of / with",
+        "in / for"
+      ],
+      "answerIndex": 0,
+      "answer": "with / about",
+      "completed": "He was familiar with the author but not knowledgeable in depth about him.",
+      "explanation": "Familiar with a person or work, and knowledgeable about someone, are the usual combinations. The word order “knowledgeable in depth ____ him” leaves about as the preposition before him.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2026"
+      ]
+    },
+    {
+      "id": "prep-css-2026-03",
+      "exam": "CSS",
+      "year": 2026,
+      "sentence": "After weighing ____ all the options we decided to plump ____ the first design.",
+      "options": [
+        "up / for",
+        "on / at",
+        "out / to",
+        "in / on"
+      ],
+      "answerIndex": 0,
+      "answer": "up / for",
+      "completed": "After weighing up all the options we decided to plump for the first design.",
+      "explanation": "Weigh up is the phrasal verb for considering options carefully. Plump for is the phrasal verb for choosing one option (often after some hesitation).",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2026"
+      ]
+    },
+    {
+      "id": "prep-css-2026-04",
+      "exam": "CSS",
+      "year": 2026,
+      "sentence": "The accused declared that he had no credible motive ____ revenge and denied ____ the charges.",
+      "options": [
+        "for / —",
+        "for / of",
+        "of / to",
+        "to / against"
+      ],
+      "answerIndex": 0,
+      "answer": "for / —",
+      "completed": "The accused declared that he had no credible motive for revenge and denied the charges.",
+      "explanation": "Motive for revenge is the standard noun + preposition. Deny is a transitive verb and takes a direct object with no preposition: denied the charges. The second blank is therefore empty (shown as —). Denied of / to the charges is not standard English.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2026"
+      ],
+      "caveat": "The paper prints two blanks, but only the first needs a preposition. The correct completion leaves the second blank empty."
+    },
+    {
+      "id": "prep-css-2026-05",
+      "exam": "CSS",
+      "year": 2026,
+      "sentence": "The party’s withdrawal ____ the elections was widely seen as an obstacle ____ the success of the peace plan.",
+      "options": [
+        "from / to",
+        "of / for",
+        "in / of",
+        "at / on"
+      ],
+      "answerIndex": 0,
+      "answer": "from / to",
+      "completed": "The party’s withdrawal from the elections was widely seen as an obstacle to the success of the peace plan.",
+      "explanation": "Withdrawal from an event, and an obstacle to a result, are the standard patterns.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2026"
+      ]
+    },
+    {
+      "id": "prep-css-2026-06",
+      "exam": "CSS",
+      "year": 2026,
+      "sentence": "They agreed to cooperate ____ police ____ these matters.",
+      "options": [
+        "with / on",
+        "to / in",
+        "for / about",
+        "at / for"
+      ],
+      "answerIndex": 0,
+      "answer": "with / on",
+      "completed": "They agreed to cooperate with police on these matters.",
+      "explanation": "Cooperate with a person or body, and cooperate on (or in) a set of matters, are the usual patterns. In is omitted from the second slot so that on is unique.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2026"
+      ]
+    },
+    {
+      "id": "prep-css-2026-07",
+      "exam": "CSS",
+      "year": 2026,
+      "sentence": "I don’t advise ____ anyone, I just listen ____ their complaints.",
+      "options": [
+        "— / to",
+        "to / of",
+        "for / about",
+        "on / for"
+      ],
+      "answerIndex": 0,
+      "answer": "— / to",
+      "completed": "I don’t advise anyone, I just listen to their complaints.",
+      "explanation": "Advise is transitive: I don’t advise anyone (no preposition). Listen takes to: listen to their complaints. Advise to anyone is a common error.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2026"
+      ],
+      "caveat": "As in 2026 (iv), the first blank needs no preposition. The dash option marks an empty slot."
+    },
+    {
+      "id": "prep-css-2026-08",
+      "exam": "CSS",
+      "year": 2026,
+      "sentence": "The landscape ____ the Pampas is in places similar ____ the Dutch landscape.",
+      "options": [
+        "of / to",
+        "in / with",
+        "on / as",
+        "at / like"
+      ],
+      "answerIndex": 0,
+      "answer": "of / to",
+      "completed": "The landscape of the Pampas is in places similar to the Dutch landscape.",
+      "explanation": "The landscape of a region, and similar to something, are the standard patterns. Similar with / as / like are not the formal adjective + preposition.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "CSS 2026"
+      ]
+    },
+    {
+      "id": "prep-pms-2019-01",
+      "exam": "PMS",
+      "year": 2019,
+      "sentence": "He has got a nice house to live ____.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "with"
+      ],
+      "answerIndex": 0,
+      "answer": "in",
+      "completed": "He has got a nice house to live in.",
+      "explanation": "Live in a house is the standard pattern. The relative infinitive to live in is required because live is intransitive and needs in to attach to house.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2019"
+      ]
+    },
+    {
+      "id": "prep-pms-2019-02",
+      "exam": "PMS",
+      "year": 2019,
+      "sentence": "The boy was struggling to translate a passage from English ____ Urdu.",
+      "options": [
+        "into",
+        "in",
+        "to",
+        "towards"
+      ],
+      "answerIndex": 0,
+      "answer": "into",
+      "completed": "The boy was struggling to translate a passage from English into Urdu.",
+      "explanation": "Translate from language A into language B is the idiom. Translate in / to Urdu is not the standard pair with from.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2019"
+      ]
+    },
+    {
+      "id": "prep-pms-2019-03",
+      "exam": "PMS",
+      "year": 2019,
+      "sentence": "The technician has been working in the factory ____ last five years.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "during"
+      ],
+      "answerIndex": 0,
+      "answer": "for",
+      "completed": "The technician has been working in the factory for last five years.",
+      "explanation": "The present perfect continuous with a duration (last five years) takes for. Since would need a starting point (since 2019), not a period.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2019"
+      ],
+      "caveat": "The paper omits the before last five years; the item fills only the preposition blank."
+    },
+    {
+      "id": "prep-pms-2019-04",
+      "exam": "PMS",
+      "year": 2019,
+      "sentence": "We shall go to the park or the beach, depending ____ weather.",
+      "options": [
+        "on",
+        "of",
+        "for",
+        "about"
+      ],
+      "answerIndex": 0,
+      "answer": "on",
+      "completed": "We shall go to the park or the beach, depending on weather.",
+      "explanation": "Depend / depending on is the fixed verb + preposition. Upon is a formal alternative and is omitted.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2019"
+      ],
+      "caveat": "The paper has no article before weather."
+    },
+    {
+      "id": "prep-pms-2019-05",
+      "exam": "PMS",
+      "year": 2019,
+      "sentence": "The term paper is due ____ 3 p.m. on the 5th of June 2019.",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "by"
+      ],
+      "answerIndex": 0,
+      "answer": "at",
+      "completed": "The term paper is due at 3 p.m. on the 5th of June 2019.",
+      "explanation": "Clock times take at: due at 3 p.m. By 3 p.m. would mean “no later than,” which is a possible reading; it is omitted so that the point-time answer at is unique.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2019"
+      ]
+    },
+    {
+      "id": "prep-pms-2019-06",
+      "exam": "PMS",
+      "year": 2019,
+      "sentence": "He prefers to travel ____ train.",
+      "options": [
+        "by",
+        "on",
+        "with",
+        "in"
+      ],
+      "answerIndex": 0,
+      "answer": "by",
+      "completed": "He prefers to travel by train.",
+      "explanation": "Travel by train / bus / air / sea names the means of transport. On a train is used when the person is physically aboard a particular service, which is not the meaning here.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2019"
+      ]
+    },
+    {
+      "id": "prep-pms-2019-07",
+      "exam": "PMS",
+      "year": 2019,
+      "sentence": "The students were advised not to write ____ green ink.",
+      "options": [
+        "in",
+        "with",
+        "by",
+        "on"
+      ],
+      "answerIndex": 0,
+      "answer": "in",
+      "completed": "The students were advised not to write in green ink.",
+      "explanation": "Write in ink / in pencil / in green ink names the medium. With a pen would name the instrument.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2019"
+      ]
+    },
+    {
+      "id": "prep-pms-2019-08",
+      "exam": "PMS",
+      "year": 2019,
+      "sentence": "I wake up ____ 6 a.m. every morning.",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "by"
+      ],
+      "answerIndex": 0,
+      "answer": "at",
+      "completed": "I wake up at 6 a.m. every morning.",
+      "explanation": "Clock times take at: at 6 a.m.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2019"
+      ]
+    },
+    {
+      "id": "prep-pms-2019-09",
+      "exam": "PMS",
+      "year": 2019,
+      "sentence": "His father died ____ cancer.",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "by"
+      ],
+      "answerIndex": 0,
+      "answer": "of",
+      "completed": "His father died of cancer.",
+      "explanation": "Die of a disease is the usual pattern (died of cancer). Die from is often used with an external cause (died from injuries) and is omitted here so that of is unique.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2019"
+      ]
+    },
+    {
+      "id": "prep-pms-2019-10",
+      "exam": "PMS",
+      "year": 2019,
+      "sentence": "He worked hard. Now he is very good ____ English.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "with"
+      ],
+      "answerIndex": 0,
+      "answer": "at",
+      "completed": "He worked hard. Now he is very good at English.",
+      "explanation": "Good at a subject or activity is the standard adjective + preposition. Good in English is a common error.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2019"
+      ]
+    },
+    {
+      "id": "prep-pms-2020-01",
+      "exam": "PMS",
+      "year": 2020,
+      "sentence": "He is indifferent ____ his own interest.",
+      "options": [
+        "to",
+        "of",
+        "for",
+        "with"
+      ],
+      "answerIndex": 0,
+      "answer": "to",
+      "completed": "He is indifferent to his own interest.",
+      "explanation": "Indifferent to means “not caring about.” Indifferent of is not standard.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "prep-pms-2020-02",
+      "exam": "PMS",
+      "year": 2020,
+      "sentence": "He supplies the poor ____ clothing.",
+      "options": [
+        "with",
+        "of",
+        "for",
+        "in"
+      ],
+      "answerIndex": 0,
+      "answer": "with",
+      "completed": "He supplies the poor with clothing.",
+      "explanation": "Supply someone with something is the usual pattern (also supply something to someone).",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "prep-pms-2020-03",
+      "exam": "PMS",
+      "year": 2020,
+      "sentence": "There is no exception ____ this rule.",
+      "options": [
+        "to",
+        "of",
+        "for",
+        "in"
+      ],
+      "answerIndex": 0,
+      "answer": "to",
+      "completed": "There is no exception to this rule.",
+      "explanation": "Exception to a rule is the idiom. Exception of appears in the different phrase with the exception of.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "prep-pms-2020-04",
+      "exam": "PMS",
+      "year": 2020,
+      "sentence": "I am not envious ____ his success.",
+      "options": [
+        "of",
+        "at",
+        "for",
+        "with"
+      ],
+      "answerIndex": 0,
+      "answer": "of",
+      "completed": "I am not envious of his success.",
+      "explanation": "Envious of (and jealous of) take of for the thing envied.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "prep-pms-2020-05",
+      "exam": "PMS",
+      "year": 2020,
+      "sentence": "He inquired ____ the servant if his master was at home.",
+      "options": [
+        "of",
+        "from",
+        "to",
+        "at"
+      ],
+      "answerIndex": 0,
+      "answer": "of",
+      "completed": "He inquired of the servant if his master was at home.",
+      "explanation": "Inquire of a person means ask that person. Inquire from is a common non-standard substitute in subcontinental English.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "prep-pms-2020-06",
+      "exam": "PMS",
+      "year": 2020,
+      "sentence": "He promised not to do anything repugnant ____ the wishes of his parents.",
+      "options": [
+        "to",
+        "with",
+        "of",
+        "against"
+      ],
+      "answerIndex": 0,
+      "answer": "to",
+      "completed": "He promised not to do anything repugnant to the wishes of his parents.",
+      "explanation": "Repugnant to means “contrary to / offensive to.”",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "prep-pms-2020-07",
+      "exam": "PMS",
+      "year": 2020,
+      "sentence": "He is capable as a leader, but intolerant ____ opposition.",
+      "options": [
+        "of",
+        "to",
+        "with",
+        "against"
+      ],
+      "answerIndex": 0,
+      "answer": "of",
+      "completed": "He is capable as a leader, but intolerant of opposition.",
+      "explanation": "Intolerant of is the standard adjective + preposition. Intolerant to is used in a medical sense (intolerant to a drug) and is omitted.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "prep-pms-2020-08",
+      "exam": "PMS",
+      "year": 2020,
+      "sentence": "He was born ____ humble parents.",
+      "options": [
+        "of",
+        "from",
+        "by",
+        "with"
+      ],
+      "answerIndex": 0,
+      "answer": "of",
+      "completed": "He was born of humble parents.",
+      "explanation": "Born of humble parents is the established formal idiom (parentage). Born to humble parents is also used and is omitted so that of is unique.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "prep-pms-2020-09",
+      "exam": "PMS",
+      "year": 2020,
+      "sentence": "The climate of Karachi does not agree ____ him.",
+      "options": [
+        "with",
+        "to",
+        "for",
+        "on"
+      ],
+      "answerIndex": 0,
+      "answer": "with",
+      "completed": "The climate of Karachi does not agree with him.",
+      "explanation": "Agree with a person is used for food, climate or conditions that suit someone’s health. Agree to a proposal is a different pattern.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "prep-pms-2020-10",
+      "exam": "PMS",
+      "year": 2020,
+      "sentence": "He scoffed ____ the idea of revolution.",
+      "options": [
+        "at",
+        "on",
+        "about",
+        "for"
+      ],
+      "answerIndex": 0,
+      "answer": "at",
+      "completed": "He scoffed at the idea of revolution.",
+      "explanation": "Scoff at means mock or dismiss with contempt.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "prep-pms-2022-01",
+      "exam": "PMS",
+      "year": 2022,
+      "sentence": "Huma is afraid ____ spiders.",
+      "options": [
+        "of",
+        "from",
+        "with",
+        "at"
+      ],
+      "answerIndex": 0,
+      "answer": "of",
+      "completed": "Huma is afraid of spiders.",
+      "explanation": "Afraid of is the standard adjective + preposition. Afraid from is a common error.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2022"
+      ]
+    },
+    {
+      "id": "prep-pms-2022-02",
+      "exam": "PMS",
+      "year": 2022,
+      "sentence": "How are you getting ____ at college?",
+      "options": [
+        "on",
+        "in",
+        "up",
+        "off"
+      ],
+      "answerIndex": 0,
+      "answer": "on",
+      "completed": "How are you getting on at college?",
+      "explanation": "Get on (or get along) means “progress / manage.” How are you getting on at college? is a fixed enquiry. Along is omitted so that on is unique.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2022"
+      ]
+    },
+    {
+      "id": "prep-pms-2022-03",
+      "exam": "PMS",
+      "year": 2022,
+      "sentence": "He took the criticism ____ heart.",
+      "options": [
+        "to",
+        "in",
+        "at",
+        "on"
+      ],
+      "answerIndex": 0,
+      "answer": "to",
+      "completed": "He took the criticism to heart.",
+      "explanation": "Take something to heart means be deeply affected or upset by it.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2022"
+      ]
+    },
+    {
+      "id": "prep-pms-2022-04",
+      "exam": "PMS",
+      "year": 2022,
+      "sentence": "He sat ____ the camp fire.",
+      "options": [
+        "by",
+        "at",
+        "on",
+        "over"
+      ],
+      "answerIndex": 0,
+      "answer": "by",
+      "completed": "He sat by the camp fire.",
+      "explanation": "Sit by the camp fire is the usual place phrase (beside the fire). Around is also possible and is omitted. At the fire is less natural.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2022"
+      ]
+    },
+    {
+      "id": "prep-pms-2022-05",
+      "exam": "PMS",
+      "year": 2022,
+      "sentence": "His bike skidded ____ the tree.",
+      "options": [
+        "into",
+        "over",
+        "on",
+        "across"
+      ],
+      "answerIndex": 0,
+      "answer": "into",
+      "completed": "His bike skidded into the tree.",
+      "explanation": "Skid into an object describes a sliding collision. Against is a possible alternative and is omitted.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2022"
+      ]
+    },
+    {
+      "id": "prep-pms-2022-06",
+      "exam": "PMS",
+      "year": 2022,
+      "sentence": "It was kind ____ you to help.",
+      "options": [
+        "of",
+        "for",
+        "to",
+        "by"
+      ],
+      "answerIndex": 0,
+      "answer": "of",
+      "completed": "It was kind of you to help.",
+      "explanation": "It is kind / good / generous of someone to do something is the standard pattern. Kind to someone is a different construction (behaviour towards a person).",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2022"
+      ]
+    },
+    {
+      "id": "prep-pms-2022-07",
+      "exam": "PMS",
+      "year": 2022,
+      "sentence": "His company is greatly sought ____.",
+      "options": [
+        "after",
+        "for",
+        "out",
+        "on"
+      ],
+      "answerIndex": 0,
+      "answer": "after",
+      "completed": "His company is greatly sought after.",
+      "explanation": "Sought after means “in great demand.” Sought out would mean actively looked for, and would not usually take greatly in this attributive/predicative pattern.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2022"
+      ]
+    },
+    {
+      "id": "prep-pms-2022-08",
+      "exam": "PMS",
+      "year": 2022,
+      "sentence": "Few persons in the world die ____ over work.",
+      "options": [
+        "from",
+        "of",
+        "by",
+        "with"
+      ],
+      "answerIndex": 0,
+      "answer": "from",
+      "completed": "Few persons in the world die from over work.",
+      "explanation": "Die from is the usual choice with an external or circumstantial cause such as overwork. The paper prints over work as two words after the blank.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2022"
+      ]
+    },
+    {
+      "id": "prep-pms-2022-09",
+      "exam": "PMS",
+      "year": 2022,
+      "sentence": "Will you entrust me ____ that money?",
+      "options": [
+        "with",
+        "to",
+        "for",
+        "of"
+      ],
+      "answerIndex": 0,
+      "answer": "with",
+      "completed": "Will you entrust me with that money?",
+      "explanation": "Entrust someone with something, or entrust something to someone, are the two patterns. The word order here (entrust me ____ that money) requires with.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2022"
+      ],
+      "caveat": "The paper has no question mark; one is supplied only in the completed quiz sentence for readability, and the preposition itself is unchanged."
+    },
+    {
+      "id": "prep-pms-2022-10",
+      "exam": "PMS",
+      "year": 2022,
+      "sentence": "A junior cashier has absconded ____ ten thousand rupees.",
+      "options": [
+        "with",
+        "of",
+        "for",
+        "by"
+      ],
+      "answerIndex": 0,
+      "answer": "with",
+      "completed": "A junior cashier has absconded with ten thousand rupees.",
+      "explanation": "Abscond with money or goods is the idiom for running away after taking them.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2022"
+      ]
+    },
+    {
+      "id": "prep-pms-2023-01",
+      "exam": "PMS",
+      "year": 2023,
+      "sentence": "He insisted ____ seeing the documents.",
+      "options": [
+        "on",
+        "for",
+        "to",
+        "in"
+      ],
+      "answerIndex": 0,
+      "answer": "on",
+      "completed": "He insisted on seeing the documents.",
+      "explanation": "Insist on + gerund is the standard pattern (insist on seeing). Insist to is not used in this way.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "prep-pms-2023-02",
+      "exam": "PMS",
+      "year": 2023,
+      "sentence": "She made a point in coming late so that everyone would look ____ her.",
+      "options": [
+        "at",
+        "on",
+        "to",
+        "for"
+      ],
+      "answerIndex": 0,
+      "answer": "at",
+      "completed": "She made a point in coming late so that everyone would look at her.",
+      "explanation": "Look at is the verb for directing one’s eyes towards someone. (The paper’s made a point in coming is itself slightly non-standard for made a point of coming, but only the blank is filled.)",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "prep-pms-2023-03",
+      "exam": "PMS",
+      "year": 2023,
+      "sentence": "How are you getting ____ at school?",
+      "options": [
+        "on",
+        "in",
+        "up",
+        "off"
+      ],
+      "answerIndex": 0,
+      "answer": "on",
+      "completed": "How are you getting on at school?",
+      "explanation": "The same idiom as PMS 2022: get on (progress / manage) at school. Along is omitted.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "prep-pms-2023-04",
+      "exam": "PMS",
+      "year": 2023,
+      "sentence": "In spite of the heat he refused to take ____ his coat.",
+      "options": [
+        "off",
+        "out",
+        "away",
+        "down"
+      ],
+      "answerIndex": 0,
+      "answer": "off",
+      "completed": "In spite of the heat he refused to take off his coat.",
+      "explanation": "Take off a coat is the phrasal verb for removing clothing.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "prep-pms-2023-05",
+      "exam": "PMS",
+      "year": 2023,
+      "sentence": "He is unreliable do not count ____ his help.",
+      "options": [
+        "on",
+        "for",
+        "to",
+        "in"
+      ],
+      "answerIndex": 0,
+      "answer": "on",
+      "completed": "He is unreliable do not count on his help.",
+      "explanation": "Count on means “rely on.” The paper runs two clauses together without punctuation; only the preposition blank is filled.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "prep-pms-2023-06",
+      "exam": "PMS",
+      "year": 2023,
+      "sentence": "He is interested ____ history.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "answerIndex": 0,
+      "answer": "in",
+      "completed": "He is interested in history.",
+      "explanation": "Interested in is the fixed adjective + preposition.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "prep-pms-2023-07",
+      "exam": "PMS",
+      "year": 2023,
+      "sentence": "He began explaining the wonders of the brain and its ability to conjure ____ subconscious fairy tales.",
+      "options": [
+        "up",
+        "out",
+        "over",
+        "on"
+      ],
+      "answerIndex": 0,
+      "answer": "up",
+      "completed": "He began explaining the wonders of the brain and its ability to conjure up subconscious fairy tales.",
+      "explanation": "Conjure up means call to mind or produce as if by magic.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "prep-pms-2023-08",
+      "exam": "PMS",
+      "year": 2023,
+      "sentence": "In other words, 1,300 people were jostling ____ every single position.",
+      "options": [
+        "for",
+        "at",
+        "on",
+        "to"
+      ],
+      "answerIndex": 0,
+      "answer": "for",
+      "completed": "In other words, 1,300 people were jostling for every single position.",
+      "explanation": "Jostle for a position means compete physically or figuratively to get it.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "prep-pms-2023-09",
+      "exam": "PMS",
+      "year": 2023,
+      "sentence": "They looked back upon his pusillanimity ____ awe.",
+      "options": [
+        "in",
+        "at",
+        "for",
+        "on"
+      ],
+      "answerIndex": 0,
+      "answer": "in",
+      "completed": "They looked back upon his pusillanimity in awe.",
+      "explanation": "In awe is the idiom. With awe is a possible variant and is omitted.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "prep-pms-2023-10",
+      "exam": "PMS",
+      "year": 2023,
+      "sentence": "After all, everyone assumes that people hanker ____ happiness and pleasure.",
+      "options": [
+        "after",
+        "for",
+        "to",
+        "on"
+      ],
+      "answerIndex": 0,
+      "answer": "after",
+      "completed": "After all, everyone assumes that people hanker after happiness and pleasure.",
+      "explanation": "Hanker after (or hanker for) means long for. For is omitted so that the slightly more formal after is unique.",
+      "originalFormat": "fill-in-blank",
+      "sources": [
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "prep-pms-2024-01",
+      "exam": "PMS",
+      "year": 2024,
+      "sentence": "She was very excited ____ her upcoming marriage.",
+      "options": [
+        "at",
+        "with",
+        "about",
+        "over"
+      ],
+      "answerIndex": 2,
+      "answer": "about",
+      "completed": "She was very excited about her upcoming marriage.",
+      "explanation": "Excited about an event is the standard pattern. Excited at can appear with a sudden sight, and excited over is less common; about is the best fit for an upcoming marriage.",
+      "originalFormat": "mcq",
+      "sources": [
+        "PMS 2024"
+      ]
+    },
+    {
+      "id": "prep-pms-2024-02",
+      "exam": "PMS",
+      "year": 2024,
+      "sentence": "I am looking forward ____ buying a new car next month.",
+      "options": [
+        "with",
+        "at",
+        "from",
+        "to"
+      ],
+      "answerIndex": 3,
+      "answer": "to",
+      "completed": "I am looking forward to buying a new car next month.",
+      "explanation": "Look forward to + gerund is a fixed idiom. The to is a preposition, so it is followed by buying, not by an infinitive.",
+      "originalFormat": "mcq",
+      "sources": [
+        "PMS 2024"
+      ]
+    },
+    {
+      "id": "prep-pms-2024-03",
+      "exam": "PMS",
+      "year": 2024,
+      "sentence": "My nephew is married ____ a famous actress.",
+      "options": [
+        "with",
+        "from",
+        "to",
+        "by"
+      ],
+      "answerIndex": 2,
+      "answer": "to",
+      "completed": "My nephew is married to a famous actress.",
+      "explanation": "Be married to someone is the standard preposition. Married with is a common error (with is used in married with two children, referring to accompanying family, not the spouse).",
+      "originalFormat": "mcq",
+      "sources": [
+        "PMS 2024"
+      ]
+    },
+    {
+      "id": "prep-pms-2024-04",
+      "exam": "PMS",
+      "year": 2024,
+      "sentence": "Can you find our town ____ the map?",
+      "options": [
+        "over",
+        "in",
+        "on",
+        "up"
+      ],
+      "answerIndex": 2,
+      "answer": "on",
+      "completed": "Can you find our town on the map?",
+      "explanation": "Things are found on a map, on a page, on a list (on the surface of the document). In the map is a common error.",
+      "originalFormat": "mcq",
+      "sources": [
+        "PMS 2024"
+      ]
+    },
+    {
+      "id": "prep-pms-2024-05",
+      "exam": "PMS",
+      "year": 2024,
+      "sentence": "Please turn ____ the volume of the music. I am getting deaf.",
+      "options": [
+        "down",
+        "over",
+        "behind",
+        "of"
+      ],
+      "answerIndex": 0,
+      "answer": "down",
+      "completed": "Please turn down the volume of the music. I am getting deaf.",
+      "explanation": "Turn down the volume means reduce it. The second sentence (I am getting deaf) confirms that the speaker wants the sound lowered, not raised.",
+      "originalFormat": "mcq",
+      "sources": [
+        "PMS 2024"
+      ]
+    },
+    {
+      "id": "prep-pms-2024-06",
+      "exam": "PMS",
+      "year": 2024,
+      "sentence": "Your absence was fatal ____ our plans.",
+      "options": [
+        "to",
+        "for",
+        "of",
+        "after"
+      ],
+      "answerIndex": 0,
+      "answer": "to",
+      "completed": "Your absence was fatal to our plans.",
+      "explanation": "Fatal to means “causing the failure or ruin of.” Fatal for is sometimes used, but fatal to is the established formal pattern and is the first printed option.",
+      "originalFormat": "mcq",
+      "sources": [
+        "PMS 2024"
+      ]
+    },
+    {
+      "id": "prep-pms-2024-07",
+      "exam": "PMS",
+      "year": 2024,
+      "sentence": "He is blind ____ reason.",
+      "options": [
+        "to",
+        "of",
+        "about",
+        "in"
+      ],
+      "answerIndex": 0,
+      "answer": "to",
+      "completed": "He is blind to reason.",
+      "explanation": "Blind to means “unable or unwilling to see / acknowledge.” Blind of is not used in this figurative sense.",
+      "originalFormat": "mcq",
+      "sources": [
+        "PMS 2024"
+      ]
+    },
+    {
+      "id": "prep-pms-2024-08",
+      "exam": "PMS",
+      "year": 2024,
+      "sentence": "Success consists ____ hard work.",
+      "options": [
+        "at",
+        "of",
+        "to",
+        "in"
+      ],
+      "answerIndex": 3,
+      "answer": "in",
+      "completed": "Success consists in hard work.",
+      "explanation": "In careful formal usage, consist in means “have as its essence” (Success consists in hard work), while consist of means “be made up of parts.” Exam grammar books (the Wren & Martin tradition used in PMS/CSS preparation) test this distinction and expect in here.",
+      "originalFormat": "mcq",
+      "sources": [
+        "PMS 2024"
+      ],
+      "caveat": "Consist of is also widely used in everyday English with a similar meaning, and of is one of the printed options. The intended exam answer, following the consist in / consist of distinction, is in."
+    },
+    {
+      "id": "prep-pms-2024-09",
+      "exam": "PMS",
+      "year": 2024,
+      "sentence": "Do not jeer ____ the poor.",
+      "options": [
+        "about",
+        "for",
+        "on",
+        "at"
+      ],
+      "answerIndex": 3,
+      "answer": "at",
+      "completed": "Do not jeer at the poor.",
+      "explanation": "Jeer at means mock or taunt. Jeer about is not the standard verb + preposition.",
+      "originalFormat": "mcq",
+      "sources": [
+        "PMS 2024"
+      ]
+    },
+    {
+      "id": "prep-pms-2024-10",
+      "exam": "PMS",
+      "year": 2024,
+      "sentence": "She is not mindful ____ her responsibilities.",
+      "options": [
+        "for",
+        "of",
+        "about",
+        "in"
+      ],
+      "answerIndex": 1,
+      "answer": "of",
+      "completed": "She is not mindful of her responsibilities.",
+      "explanation": "Mindful of is the standard formal pattern. Mindful about is informal and less precise.",
+      "originalFormat": "mcq",
+      "sources": [
+        "PMS 2024"
+      ]
+    }
+  ]
+}

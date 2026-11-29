@@ -1,0 +1,89 @@
+{
+ "id": "english-prepositions-css-2017",
+ "name": "Prepositions: CSS 2017",
+ "title": "English Prepositions: CSS 2017",
+ "subtitle": "4 MCQs",
+ "bank": "english-prepositions",
+ "questions": [
+  {
+   "id": 1,
+   "srcId": "prep-css-2017-01",
+   "text": "CSS 2017 — I cannot buy this car ____ this price.",
+   "options": {
+    "A": "for",
+    "B": "in",
+    "C": "at",
+    "D": "on"
+   },
+   "answer": "C",
+   "explanation": "Completed: I cannot buy this car at this price.\nThe idiom is at this price (or at that price). For/in/on this price are not standard.\nSource: CSS 2017.",
+   "section": "CSS 2017",
+   "sources": [
+    "CSS 2017"
+   ],
+   "completed": "I cannot buy this car at this price.",
+   "caveat": "",
+   "originalFormat": "mcq"
+  },
+  {
+   "id": 2,
+   "srcId": "prep-css-2017-02",
+   "text": "CSS 2017 — Send these books ____ my home address.",
+   "options": {
+    "A": "on",
+    "B": "at",
+    "C": "in",
+    "D": "to"
+   },
+   "answer": "D",
+   "explanation": "Completed: Send these books to my home address.\nSend takes to for the destination: send something to an address. On my address is a common exam trap (see also CSS 2020).\nSource: CSS 2017.",
+   "section": "CSS 2017",
+   "sources": [
+    "CSS 2017"
+   ],
+   "completed": "Send these books to my home address.",
+   "caveat": "",
+   "originalFormat": "mcq"
+  },
+  {
+   "id": 3,
+   "srcId": "prep-css-2017-03",
+   "text": "CSS 2017 — Monkeys live ____ trees.",
+   "options": {
+    "A": "in",
+    "B": "at",
+    "C": "upon",
+    "D": "on"
+   },
+   "answer": "A",
+   "explanation": "Completed: Monkeys live in trees.\nThe standard habitat phrase is live in trees (in the branches/canopy). Live on trees is sometimes heard but is less idiomatic in this sense.\nSource: CSS 2017.",
+   "section": "CSS 2017",
+   "sources": [
+    "CSS 2017"
+   ],
+   "completed": "Monkeys live in trees.",
+   "caveat": "A minority of keys choose on. Live in trees is the better standard-English choice.",
+   "originalFormat": "mcq"
+  },
+  {
+   "id": 4,
+   "srcId": "prep-css-2017-04",
+   "text": "CSS 2017 — I said it ____ his face.",
+   "options": {
+    "A": "at",
+    "B": "on",
+    "C": "to",
+    "D": "upon"
+   },
+   "answer": "C",
+   "explanation": "Completed: I said it to his face.\nThe idiom is say something to someone’s face (openly, in their presence). On his face would describe a location on the surface of the face.\nSource: CSS 2017.",
+   "section": "CSS 2017",
+   "sources": [
+    "CSS 2017"
+   ],
+   "completed": "I said it to his face.",
+   "caveat": "",
+   "originalFormat": "mcq"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "english-punctuation-css-2026",
+ "name": "Punctuation: CSS 2026",
+ "title": "Punctuation: CSS 2026",
+ "subtitle": "1 items",
+ "bank": "english-punctuation",
+ "questions": [
+  {
+   "id": 26,
+   "srcId": "punct-css-2026-01",
+   "section": "CSS 2026",
+   "sources": [
+    "CSS 2026"
+   ],
+   "prompt": "Scientists and philosophers of science tend to speak as if “scientific language” were intrinsically precise as if those who use it must understand one another’s meaning even if they disagree but in fact scientific language is not as different from ordinary language as is commonly believed it too is subject to imprecision and ambiguity and hence to imperfect understanding moreover new theories or arguments are rarely if ever constructed by way of clear-cut steps of induction deduction and verification or falsification neither are they defended rejected or accepted in so straightforward a manner in practice scientists combine the rules of scientific methodology with a generous admixture of intuition aesthetics and philosophical commitment the importance of what are sometimes called extra-rational or extra-logical components of thought in the discovery of a new principle or law is generally acknowledged",
+   "answer": "Scientists and philosophers of science tend to speak as if “scientific language” were intrinsically precise, as if those who use it must understand one another’s meaning, even if they disagree. But in fact scientific language is not as different from ordinary language as is commonly believed; it too is subject to imprecision and ambiguity and hence to imperfect understanding. Moreover, new theories or arguments are rarely, if ever, constructed by way of clear-cut steps of induction, deduction, and verification or falsification; neither are they defended, rejected or accepted in so straightforward a manner. In practice, scientists combine the rules of scientific methodology with a generous admixture of intuition, aesthetics and philosophical commitment. The importance of what are sometimes called extra-rational or extra-logical components of thought in the discovery of a new principle or law is generally acknowledged.",
+   "explanation": "The printed passage already uses quotation marks around “scientific language.” Add commas after precise, meaning and practice; a full stop after disagree and commitment; a semicolon before it too and before neither; a comma after Moreover; commas around the parenthetical if ever; commas in the lists induction, deduction, and… and intuition, aesthetics and…; and a full stop at the end.\nSource: CSS 2026.",
+   "notes": "The printed passage already uses quotation marks around “scientific language.” Add commas after precise, meaning and practice; a full stop after disagree and commitment; a semicolon before it too and before neither; a comma after Moreover; commas around the parenthetical if ever; commas in the lists induction, deduction, and… and intuition, aesthetics and…; and a full stop at the end.",
+   "caveat": "",
+   "subkind": "paragraph"
+  }
+ ]
+}

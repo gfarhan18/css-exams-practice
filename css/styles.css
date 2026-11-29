@@ -343,4 +343,16 @@ a.chip{text-decoration:none;flex:none}
 }
 
 /* Pair of Words explanations: preserve line breaks for multi-line meanings */
-.feedback .exp,.rv .exp{white-space:pre-line}
+.feedback .exp,.rv .exp,.study-answer,.study-prompt,.study-para{white-space:pre-line}
+.study-label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.35px;color:var(--muted);margin:16px 0 8px}
+.study-prompt,.study-answer{font-size:16px;line-height:1.55;padding:14px 16px;background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius)}
+.study-para{font-size:15px;line-height:1.65}
+.study-attempt{width:100%;font:inherit;font-size:15px;line-height:1.5;padding:12px 14px;border:1px solid var(--line);border-radius:var(--radius);resize:vertical;min-height:72px}
+.study-actions{display:flex;gap:10px;margin:14px 0 4px;flex-wrap:wrap}
+.study-reveal{display:none;margin-top:12px}
+.study-reveal.show{display:block}
+.study-mark{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.no-change-pill{display:inline-block;margin:8px 0;padding:6px 12px;border-radius:999px;background:var(--teal-soft);color:var(--teal);font-size:13px;font-weight:600}
+.src-tag{display:block;margin-top:10px;font-size:13px;color:var(--muted)}
+.caveat{margin-top:10px;padding:10px 12px;border-left:3px solid var(--gold);background:#fff9ed;font-size:14px;line-height:1.45;border-radius:0 var(--radius) var(--radius) 0}
+.feedback .completed-line{display:block;margin-bottom:8px;font-size:14px}

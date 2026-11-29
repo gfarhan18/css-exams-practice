@@ -1,0 +1,100 @@
+{
+ "id": "english-voices-pms-2019",
+ "name": "Change of Voice: PMS 2019",
+ "title": "Change of Voice: PMS 2019",
+ "subtitle": "7 items",
+ "bank": "english-voices",
+ "questions": [
+  {
+   "id": 1,
+   "srcId": "voice-pms-2019-01",
+   "section": "PMS 2019",
+   "sources": [
+    "PMS 2019"
+   ],
+   "prompt": "Extreme weather causes high temperatures.",
+   "answer": "High temperatures are caused by extreme weather.",
+   "explanation": "Present simple active (causes) becomes present simple passive (are caused). The object high temperatures becomes the subject; the original subject is kept in a by-phrase.\nSource: PMS 2019.",
+   "caveat": "",
+   "direction": "Active to Passive"
+  },
+  {
+   "id": 2,
+   "srcId": "voice-pms-2019-02",
+   "section": "PMS 2019",
+   "sources": [
+    "PMS 2019"
+   ],
+   "prompt": "This morning the police arrested burglar.",
+   "answer": "This morning a burglar was arrested by the police.",
+   "explanation": "Past simple arrested becomes was arrested. The paper prints arrested burglar with no article; the natural passive supplies a burglar. Time adverbial this morning stays at the front (or at the end).\nSource: PMS 2019.",
+   "caveat": "The paper has no article before burglar. The conversion adds a, which the passive sentence requires.",
+   "direction": "Active to Passive"
+  },
+  {
+   "id": 3,
+   "srcId": "voice-pms-2019-03",
+   "section": "PMS 2019",
+   "sources": [
+    "PMS 2019"
+   ],
+   "prompt": "British author George Orwell wrote the allegorical novel Animal Farm during World War II.",
+   "answer": "The allegorical novel Animal Farm was written by British author George Orwell during World War II.",
+   "explanation": "Past simple wrote becomes was written. The long object becomes the subject; the agent and the time phrase are retained.\nSource: PMS 2019.",
+   "caveat": "",
+   "direction": "Active to Passive"
+  },
+  {
+   "id": 4,
+   "srcId": "voice-pms-2019-04",
+   "section": "PMS 2019",
+   "sources": [
+    "PMS 2019"
+   ],
+   "prompt": "Did the mechanic fix your car?",
+   "answer": "Was your car fixed by the mechanic?",
+   "explanation": "A past-simple yes/no question (Did… fix) becomes a past-simple passive question (Was… fixed). The object your car becomes the subject.\nSource: PMS 2019.",
+   "caveat": "",
+   "direction": "Active to Passive"
+  },
+  {
+   "id": 5,
+   "srcId": "voice-pms-2019-05",
+   "section": "PMS 2019",
+   "sources": [
+    "PMS 2019"
+   ],
+   "prompt": "We will have eaten dinner by the time you get there.",
+   "answer": "Dinner will have been eaten by us by the time you get there.",
+   "explanation": "Future perfect active (will have eaten) becomes future perfect passive (will have been eaten). The time clause is unchanged.\nSource: PMS 2019.",
+   "caveat": "",
+   "direction": "Active to Passive"
+  },
+  {
+   "id": 6,
+   "srcId": "voice-pms-2019-06",
+   "section": "PMS 2019",
+   "sources": [
+    "PMS 2019"
+   ],
+   "prompt": "Always speak the truth.",
+   "answer": "Let the truth always be spoken.",
+   "explanation": "An affirmative imperative is changed with let + object + be + past participle. Always is kept with the verb. (The truth should always be spoken is an acceptable modal alternative.)\nSource: PMS 2019.",
+   "caveat": "",
+   "direction": "Active to Passive"
+  },
+  {
+   "id": 7,
+   "srcId": "voice-pms-2019-07",
+   "section": "PMS 2019",
+   "sources": [
+    "PMS 2019"
+   ],
+   "prompt": "Open the front door.",
+   "answer": "Let the front door be opened.",
+   "explanation": "A simple imperative with an object becomes Let + object + be + past participle.\nSource: PMS 2019.",
+   "caveat": "",
+   "direction": "Active to Passive"
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "id": "english-punctuation",
+ "name": "Punctuation",
+ "title": "Punctuation — CSS English Precis & Composition",
+ "subtitle": "CSS Precis 2016–2026 · 26 items (paragraphs & sentences)",
+ "bank": "english-punctuation",
+ "year": null,
+ "rtl": false,
+ "answerKeyNote": "Every item was read from an actual CSS or PMS past-paper PDF or scanned page. Answers were checked against standard formal English; they are practice keys, not official FPSC/PPSC keys.",
+ "source": [
+  "https://cssaspirants.pk/css-past-papers/english-precis-and-composition/",
+  "https://www.ppsc.gop.pk/PMSPastPapers.aspx"
+ ],
+ "questions": [
+  {
+   "id": 1,
+   "srcId": "punct-css-2016-01",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "“It isn’t fair!” shouted Martin. Coach Lewis never lets me start the game!”",
+   "answer": "“It isn’t fair!” shouted Martin. “Coach Lewis never lets me start the game!”",
+   "explanation": "The second quoted sentence is missing its opening quotation mark before Coach.\nSource: CSS 2016.",
+   "notes": "The second quoted sentence is missing its opening quotation mark before Coach.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 2,
+   "srcId": "punct-css-2016-02",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "Maureen’s three sisters, Molly, Shannon, and Patricia are all spending the summer at their grandmother’s beach house.",
+   "answer": "Maureen’s three sisters, Molly, Shannon, and Patricia, are all spending the summer at their grandmother’s beach house.",
+   "explanation": "The list of names is a non-restrictive appositive and must be closed with a comma after Patricia.\nSource: CSS 2016.",
+   "notes": "The list of names is a non-restrictive appositive and must be closed with a comma after Patricia.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 3,
+   "srcId": "punct-css-2016-03",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "For the centrepieces, the florist recommended the following flowers daisies, tulips, daffodils, and hyacinths.",
+   "answer": "For the centrepieces, the florist recommended the following flowers: daisies, tulips, daffodils, and hyacinths.",
+   "explanation": "A colon is needed after flowers to introduce the list.\nSource: CSS 2016.",
+   "notes": "A colon is needed after flowers to introduce the list.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 4,
+   "srcId": "punct-css-2016-04",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "Lily is an accomplished gymnast she won three medals in her last competition.",
+   "answer": "Lily is an accomplished gymnast; she won three medals in her last competition.",
+   "explanation": "Two independent clauses are run on. A semicolon (or a full stop) is required after gymnast. A comma would create a comma splice.\nSource: CSS 2016.",
+   "notes": "Two independent clauses are run on. A semicolon (or a full stop) is required after gymnast. A comma would create a comma splice.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 5,
+   "srcId": "punct-css-2016-05",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "Everyone was shocked when Max Smithfield – a studious, extremely bright high school senior decided that college was not for him.",
+   "answer": "Everyone was shocked when Max Smithfield – a studious, extremely bright high school senior – decided that college was not for him.",
+   "explanation": "The parenthetical description must be closed with a matching dash after senior.\nSource: CSS 2016.",
+   "notes": "The parenthetical description must be closed with a matching dash after senior.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 6,
+   "srcId": "punct-css-2017-01",
+   "section": "CSS 2017",
+   "sources": [
+    "CSS 2017"
+   ],
+   "prompt": "a quaker was one day walking on country road he was suddenly met by a highwayman pointing a pistol the man exclaimed your money or your life my friend said the quaker I cannot deliver my money for i should be helping thee in evildoing however exchange is lawful and i will give thee my purse for the pistol the robber agree on receiving the purse the quaker at once held the pistol at the robbers head and said now friend my purse back or the weapon may go off fire said the robber there is no powder in the pistol",
+   "answer": "A Quaker was one day walking on a country road. He was suddenly met by a highwayman pointing a pistol. The man exclaimed, “Your money or your life!” “My friend,” said the Quaker, “I cannot deliver my money, for I should be helping thee in evildoing. However, exchange is lawful, and I will give thee my purse for the pistol.” The robber agreed. On receiving the purse, the Quaker at once held the pistol at the robber’s head and said, “Now, friend, my purse back, or the weapon may go off.” “Fire,” said the robber, “there is no powder in the pistol.”",
+   "explanation": "Capitalize the start of each sentence and the name Quaker. Add full stops, commas, question-free exclamation marks, and quotation marks around the spoken exchanges. An apostrophe is needed in robber’s. The vocatives my friend and friend are set off with commas. A comma follows introductory On receiving the purse.\nSource: CSS 2017.",
+   "notes": "Capitalize the start of each sentence and the name Quaker. Add full stops, commas, question-free exclamation marks, and quotation marks around the spoken exchanges. An apostrophe is needed in robber’s. The vocatives my friend and friend are set off with commas. A comma follows introductory On receiving the purse.",
+   "caveat": "The paper prints “the robber agree” (no -d). The punctuated version uses agreed, which is the only grammatical reading; the missing -d is treated as a typographical omission, not as a word that should be left uninflected.",
+   "subkind": "paragraph"
+  },
+  {
+   "id": 7,
+   "srcId": "punct-css-2018-01",
+   "section": "CSS 2018",
+   "sources": [
+    "CSS 2018"
+   ],
+   "prompt": "There is a slavery that no legislation can abolish the slavery of caste",
+   "answer": "There is a slavery that no legislation can abolish: the slavery of caste.",
+   "explanation": "A colon (or a dash) introduces the explanatory appositive the slavery of caste. A full stop is also required at the end.\nSource: CSS 2018.",
+   "notes": "A colon (or a dash) introduces the explanatory appositive the slavery of caste. A full stop is also required at the end.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 8,
+   "srcId": "punct-css-2018-02",
+   "section": "CSS 2018",
+   "sources": [
+    "CSS 2018"
+   ],
+   "prompt": "All that I am all that I hope to be I owe to my angel mother.",
+   "answer": "All that I am, all that I hope to be, I owe to my angel mother.",
+   "explanation": "The two parallel noun clauses are parenthetical and should be set off with commas (All that I am, all that I hope to be, I owe…).\nSource: CSS 2018.",
+   "notes": "The two parallel noun clauses are parenthetical and should be set off with commas (All that I am, all that I hope to be, I owe…).",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 9,
+   "srcId": "punct-css-2018-03",
+   "section": "CSS 2018",
+   "sources": [
+    "CSS 2018"
+   ],
+   "prompt": "Take away that bauble said Cromwell pointing to the mace which lay upon the table.",
+   "answer": "“Take away that bauble,” said Cromwell, pointing to the mace which lay upon the table.",
+   "explanation": "Cromwell’s words need quotation marks and a comma before said. A comma also sets off the participial phrase pointing to the mace…\nSource: CSS 2018.",
+   "notes": "Cromwell’s words need quotation marks and a comma before said. A comma also sets off the participial phrase pointing to the mace…",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 10,
+   "srcId": "punct-css-2018-04",
+   "section": "CSS 2018",
+   "sources": [
+    "CSS 2018"
+   ],
+   "prompt": "There is only one cure for the evils which newly acquired freedom produces and that cure is freedom",
+   "answer": "There is only one cure for the evils which newly acquired freedom produces, and that cure is freedom.",
+   "explanation": "A comma is needed before and when it joins two independent clauses. A full stop is required at the end.\nSource: CSS 2018.",
+   "notes": "A comma is needed before and when it joins two independent clauses. A full stop is required at the end.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 11,
+   "srcId": "punct-css-2018-05",
+   "section": "CSS 2018",
+   "sources": [
+    "CSS 2018"
+   ],
+   "prompt": "History it has been said is the essence of innumerable biographies.",
+   "answer": "History, it has been said, is the essence of innumerable biographies.",
+   "explanation": "The commenting clause it has been said is parenthetical and must be enclosed in commas.\nSource: CSS 2018.",
+   "notes": "The commenting clause it has been said is parenthetical and must be enclosed in commas.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 12,
+   "srcId": "punct-css-2019-01",
+   "section": "CSS 2019",
+   "sources": [
+    "CSS 2019"
+   ],
+   "prompt": "a hungry lion slipped out of the forest into a barnyard one evening when he saw a plump donkey his mouth began to water but just as he was ready to jump on the donkey a rooster crowed he was frightened and so turned away into the forest again hey look at that cowardly lion the donkey brayed to the rooster i am going to chase him and the donkey ran after the lion wait the rooster shouted you dont know that but it was too late the lion had turned and killed the donkey ah my poor stupid friend the rooster said as he watched the lion eating the donkey the lion wasnt afraid of you but of my crowing",
+   "answer": "A hungry lion slipped out of the forest into a barnyard one evening. When he saw a plump donkey, his mouth began to water, but just as he was ready to jump on the donkey, a rooster crowed. He was frightened and so turned away into the forest again. “Hey, look at that cowardly lion,” the donkey brayed to the rooster. “I am going to chase him.” And the donkey ran after the lion. “Wait,” the rooster shouted, “you don’t know that—” but it was too late. The lion had turned and killed the donkey. “Ah, my poor stupid friend,” the rooster said as he watched the lion eating the donkey. “The lion wasn’t afraid of you but of my crowing.”",
+   "explanation": "Divide the run-on narrative into sentences, capitalize sentence starts, and put all spoken words in quotation marks. Apostrophes are needed in don’t and wasn’t. Vocatives and interjections (Hey, Wait, Ah, my poor stupid friend) are set off with commas. A comma follows each introductory when / just as clause.\nSource: CSS 2019.",
+   "notes": "Divide the run-on narrative into sentences, capitalize sentence starts, and put all spoken words in quotation marks. Apostrophes are needed in don’t and wasn’t. Vocatives and interjections (Hey, Wait, Ah, my poor stupid friend) are set off with commas. A comma follows each introductory when / just as clause.",
+   "caveat": "",
+   "subkind": "paragraph"
+  },
+  {
+   "id": 13,
+   "srcId": "punct-css-2020-01",
+   "section": "CSS 2020",
+   "sources": [
+    "CSS 2020"
+   ],
+   "prompt": "Letters between relatives and friends are called personal letters the most important thing in such letters is the content don’t begin with a hackneyed phrase like I was delighted to get your letter received your letter or I have often thought of writing to you use a vigorous clear chatty style",
+   "answer": "Letters between relatives and friends are called personal letters. The most important thing in such letters is the content. Don’t begin with a hackneyed phrase like “I was delighted to get your letter,” “Received your letter,” or “I have often thought of writing to you.” Use a vigorous, clear, chatty style.",
+   "explanation": "Full stops divide the run-on advice into sentences. Don’t needs an apostrophe. The sample opening phrases are quoted (and an editorial comma is placed after the first quoted phrase). Commas separate the coordinated adjectives vigorous, clear, chatty.\nSource: CSS 2020.",
+   "notes": "Full stops divide the run-on advice into sentences. Don’t needs an apostrophe. The sample opening phrases are quoted (and an editorial comma is placed after the first quoted phrase). Commas separate the coordinated adjectives vigorous, clear, chatty.",
+   "caveat": "",
+   "subkind": "paragraph"
+  },
+  {
+   "id": 14,
+   "srcId": "punct-css-2021-01",
+   "section": "CSS 2021",
+   "sources": [
+    "CSS 2021"
+   ],
+   "prompt": "That familiarity produces neglect has been long observed the effect of all external objects however great or splendid ceases with their novelty the courtier stands without emotion in the royal presence the music tramples under his foot the beauties of the spring with little attention to their fragrance and the inhabitant of the coast darts his eye upon the immense diffusion of waters without awe wonder or terror.",
+   "answer": "That familiarity produces neglect has been long observed. The effect of all external objects, however great or splendid, ceases with their novelty. The courtier stands without emotion in the royal presence; the music tramples under his foot the beauties of the spring, with little attention to their fragrance; and the inhabitant of the coast darts his eye upon the immense diffusion of waters, without awe, wonder or terror.",
+   "explanation": "The opening generalization is a complete sentence and needs a full stop after observed. The parenthetical however great or splendid is set off with commas. The three parallel illustrations are best joined by semicolons. Commas also precede the with / without adjuncts and separate the list awe, wonder or terror.\nSource: CSS 2021.",
+   "notes": "The opening generalization is a complete sentence and needs a full stop after observed. The parenthetical however great or splendid is set off with commas. The three parallel illustrations are best joined by semicolons. Commas also precede the with / without adjuncts and separate the list awe, wonder or terror.",
+   "caveat": "The paper prints “the music tramples under his foot the beauties of the spring.” The well-known Johnson source of this passage has “the rustic,” but the punctuated version keeps the paper’s wording (music) and only supplies punctuation.",
+   "subkind": "paragraph"
+  },
+  {
+   "id": 15,
+   "srcId": "punct-css-2022-01",
+   "section": "CSS 2022",
+   "sources": [
+    "CSS 2022"
+   ],
+   "prompt": "unfortunately we often miss a basic school lesson every big task consists of several small ones done precisely and perfectly as a nation we acutely need to learn the art of breaking down our moonlit goals into small accomplishable tasks it will reduce frustration anxiety depression in society and embarrassment for the government machinery too as they dont have to defend their unkept promises.",
+   "answer": "Unfortunately, we often miss a basic school lesson: every big task consists of several small ones done precisely and perfectly. As a nation, we acutely need to learn the art of breaking down our moonlit goals into small, accomplishable tasks. It will reduce frustration, anxiety and depression in society, and embarrassment for the government machinery too, as they don’t have to defend their unkept promises.",
+   "explanation": "Capitalize Unfortunately and start new sentences at As a nation and It will. A colon (or a full stop) introduces the “lesson.” Commas follow introductory Unfortunately / As a nation, separate the list frustration, anxiety and depression, and set off the too-clause. Don’t needs an apostrophe. A comma is helpful between small and accomplishable.\nSource: CSS 2022.",
+   "notes": "Capitalize Unfortunately and start new sentences at As a nation and It will. A colon (or a full stop) introduces the “lesson.” Commas follow introductory Unfortunately / As a nation, separate the list frustration, anxiety and depression, and set off the too-clause. Don’t needs an apostrophe. A comma is helpful between small and accomplishable.",
+   "caveat": "",
+   "subkind": "paragraph"
+  },
+  {
+   "id": 16,
+   "srcId": "punct-css-2023-01",
+   "section": "CSS 2023",
+   "sources": [
+    "CSS 2023"
+   ],
+   "prompt": "while taking a nap on the porch one hot summer day hodga dreamed that a stranger promised to give him ten pieces of gold the stranger placed them in hodgas hand one by one until he reached the tenth piece which he hesitated to give him come on what are you waiting for said hodga you promised me ten just then he woke up he immediately looked at his hand and saw that it was empty he quickly shut his eyes again stretched out his hand and said all right i ll settle for nine.",
+   "answer": "While taking a nap on the porch one hot summer day, Hodga dreamed that a stranger promised to give him ten pieces of gold. The stranger placed them in Hodga’s hand one by one until he reached the tenth piece, which he hesitated to give him. “Come on, what are you waiting for?” said Hodga. “You promised me ten.” Just then he woke up. He immediately looked at his hand and saw that it was empty. He quickly shut his eyes again, stretched out his hand and said, “All right, I’ll settle for nine.”",
+   "explanation": "Capitalize the name Hodga and every sentence start. A comma follows the long introductory participial phrase. An apostrophe is needed in Hodga’s and I’ll. The relative clause which he hesitated… is set off with a comma. All dialogue is quoted, and Come on / All right are followed by commas. A question mark closes What are you waiting for?\nSource: CSS 2023.",
+   "notes": "Capitalize the name Hodga and every sentence start. A comma follows the long introductory participial phrase. An apostrophe is needed in Hodga’s and I’ll. The relative clause which he hesitated… is set off with a comma. All dialogue is quoted, and Come on / All right are followed by commas. A question mark closes What are you waiting for?",
+   "caveat": "",
+   "subkind": "paragraph"
+  },
+  {
+   "id": 17,
+   "srcId": "punct-css-2024-01",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "The cordless vacuum one of the least interesting of the household appliances got its start as a moon drill.",
+   "answer": "The cordless vacuum, one of the least interesting of the household appliances, got its start as a moon drill.",
+   "explanation": "The phrase one of the least interesting of the household appliances is a non-restrictive appositive and must be enclosed in commas.\nSource: CSS 2024.",
+   "notes": "The phrase one of the least interesting of the household appliances is a non-restrictive appositive and must be enclosed in commas.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 18,
+   "srcId": "punct-css-2024-02",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "Dr. Seuss books are famous for their delightful rhymes and nonsense words If I Ran a Zoo, however, likely gave us the real word nerd.",
+   "answer": "Dr. Seuss books are famous for their delightful rhymes and nonsense words; If I Ran a Zoo, however, likely gave us the real word “nerd.”",
+   "explanation": "The paper forbids splitting a sentence, so a semicolon, not a full stop, joins the two independent clauses. The book title If I Ran a Zoo is already capitalised in the paper; the coined word nerd should be placed in quotation marks. However is already set off with commas.\nSource: CSS 2024.",
+   "notes": "The paper forbids splitting a sentence, so a semicolon, not a full stop, joins the two independent clauses. The book title If I Ran a Zoo is already capitalised in the paper; the coined word nerd should be placed in quotation marks. However is already set off with commas.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 19,
+   "srcId": "punct-css-2024-03",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "There are many theories about Edgar Allan Poe's mysterious death, including rabies, alcoholism, and a truly strange possibility he may have been a victim of a voter fraud scheme.",
+   "answer": "There are many theories about Edgar Allan Poe's mysterious death, including rabies, alcoholism, and a truly strange possibility: he may have been a victim of a voter fraud scheme.",
+   "explanation": "A colon introduces the clause that explains the “truly strange possibility.”\nSource: CSS 2024.",
+   "notes": "A colon introduces the clause that explains the “truly strange possibility.”",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 20,
+   "srcId": "punct-css-2024-04",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "The film critic said, \"One of the most misquoted lines in movie history is Play it again, Sam.\"",
+   "answer": "The film critic said, \"One of the most misquoted lines in movie history is 'Play it again, Sam.'\"",
+   "explanation": "The quoted movie line is a quotation inside a quotation, so it takes inner single quotes (in a double-quoted outer sentence).\nSource: CSS 2024.",
+   "notes": "The quoted movie line is a quotation inside a quotation, so it takes inner single quotes (in a double-quoted outer sentence).",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 21,
+   "srcId": "punct-css-2024-05",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "Poorly named animals include: the flying fox, which is really a bat the electric eel, which is really a knifefish and the honey badger, which is the only member of its genus and species!",
+   "answer": "Poorly named animals include: the flying fox, which is really a bat; the electric eel, which is really a knifefish; and the honey badger, which is the only member of its genus and species!",
+   "explanation": "Because the listed items themselves contain commas (which-clauses), the items must be separated by semicolons.\nSource: CSS 2024.",
+   "notes": "Because the listed items themselves contain commas (which-clauses), the items must be separated by semicolons.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 22,
+   "srcId": "punct-css-2024-06",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "The Haskell Opera House sits right on the US Canadian border with the stage in Quebec and many of the seats in Vermont.",
+   "answer": "The Haskell Opera House sits right on the US-Canadian border, with the stage in Quebec and many of the seats in Vermont.",
+   "explanation": "US-Canadian is a hyphenated compound adjective. A comma precedes the with-phrase, which adds extra information rather than defining the verb.\nSource: CSS 2024.",
+   "notes": "US-Canadian is a hyphenated compound adjective. A comma precedes the with-phrase, which adds extra information rather than defining the verb.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 23,
+   "srcId": "punct-css-2024-07",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "Most carnivorous plants attract and digest insects and other invertebrates but some large pitcher plants have been known to digest frogs, rodents, and other vertebrates.",
+   "answer": "Most carnivorous plants attract and digest insects and other invertebrates, but some large pitcher plants have been known to digest frogs, rodents, and other vertebrates.",
+   "explanation": "A comma is required before but when it joins two independent clauses.\nSource: CSS 2024.",
+   "notes": "A comma is required before but when it joins two independent clauses.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 24,
+   "srcId": "punct-css-2024-08",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "Harvey is a good driver moreover he is a very friendly one.",
+   "answer": "Harvey is a good driver; moreover, he is a very friendly one.",
+   "explanation": "Moreover is a conjunctive adverb joining two independent clauses, so a semicolon precedes it and a comma follows it.\nSource: CSS 2024.",
+   "notes": "Moreover is a conjunctive adverb joining two independent clauses, so a semicolon precedes it and a comma follows it.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 25,
+   "srcId": "punct-css-2025-01",
+   "section": "CSS 2025",
+   "sources": [
+    "CSS 2025"
+   ],
+   "prompt": "In Pakistani folklore Heer Ranjha Sohni Mahiwal and Sassi Punnu are iconic tales of star-crossed lovers. These stories deeply rooted in tribal connections serve as allegories and commentaries on spiritual and romantic love they explore the complexities of human emotion the trials of love and the transformative power of spiritual elevation The themes of trial emotional anguish separation and expulsion resulting in the moral polishing of the lovers are timeless and universal... Heer Ranjha's epic tale penned by Waris Shah is a masterpiece of Punjabi literature a testament to the power of love to transcend mortal bounds.",
+   "answer": "In Pakistani folklore, Heer Ranjha, Sohni Mahiwal and Sassi Punnu are iconic tales of star-crossed lovers. These stories, deeply rooted in tribal connections, serve as allegories and commentaries on spiritual and romantic love; they explore the complexities of human emotion, the trials of love and the transformative power of spiritual elevation. The themes of trial, emotional anguish, separation and expulsion, resulting in the moral polishing of the lovers, are timeless and universal. Heer Ranjha's epic tale, penned by Waris Shah, is a masterpiece of Punjabi literature, a testament to the power of love to transcend mortal bounds.",
+   "explanation": "A comma follows folklore, and commas separate the three tale titles. The participial phrase deeply rooted… is a non-restrictive modifier and is set off with commas. A semicolon (or a full stop) is needed before they explore, and commas split the list of themes. The paper’s ellipsis can be replaced by a full stop. Penned by Waris Shah and a testament… are appositives and take commas.\nSource: CSS 2025.",
+   "notes": "A comma follows folklore, and commas separate the three tale titles. The participial phrase deeply rooted… is a non-restrictive modifier and is set off with commas. A semicolon (or a full stop) is needed before they explore, and commas split the list of themes. The paper’s ellipsis can be replaced by a full stop. Penned by Waris Shah and a testament… are appositives and take commas.",
+   "caveat": "",
+   "subkind": "paragraph"
+  },
+  {
+   "id": 26,
+   "srcId": "punct-css-2026-01",
+   "section": "CSS 2026",
+   "sources": [
+    "CSS 2026"
+   ],
+   "prompt": "Scientists and philosophers of science tend to speak as if “scientific language” were intrinsically precise as if those who use it must understand one another’s meaning even if they disagree but in fact scientific language is not as different from ordinary language as is commonly believed it too is subject to imprecision and ambiguity and hence to imperfect understanding moreover new theories or arguments are rarely if ever constructed by way of clear-cut steps of induction deduction and verification or falsification neither are they defended rejected or accepted in so straightforward a manner in practice scientists combine the rules of scientific methodology with a generous admixture of intuition aesthetics and philosophical commitment the importance of what are sometimes called extra-rational or extra-logical components of thought in the discovery of a new principle or law is generally acknowledged",
+   "answer": "Scientists and philosophers of science tend to speak as if “scientific language” were intrinsically precise, as if those who use it must understand one another’s meaning, even if they disagree. But in fact scientific language is not as different from ordinary language as is commonly believed; it too is subject to imprecision and ambiguity and hence to imperfect understanding. Moreover, new theories or arguments are rarely, if ever, constructed by way of clear-cut steps of induction, deduction, and verification or falsification; neither are they defended, rejected or accepted in so straightforward a manner. In practice, scientists combine the rules of scientific methodology with a generous admixture of intuition, aesthetics and philosophical commitment. The importance of what are sometimes called extra-rational or extra-logical components of thought in the discovery of a new principle or law is generally acknowledged.",
+   "explanation": "The printed passage already uses quotation marks around “scientific language.” Add commas after precise, meaning and practice; a full stop after disagree and commitment; a semicolon before it too and before neither; a comma after Moreover; commas around the parenthetical if ever; commas in the lists induction, deduction, and… and intuition, aesthetics and…; and a full stop at the end.\nSource: CSS 2026.",
+   "notes": "The printed passage already uses quotation marks around “scientific language.” Add commas after precise, meaning and practice; a full stop after disagree and commitment; a semicolon before it too and before neither; a comma after Moreover; commas around the parenthetical if ever; commas in the lists induction, deduction, and… and intuition, aesthetics and…; and a full stop at the end.",
+   "caveat": "",
+   "subkind": "paragraph"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "id": "english-sentence-correction-css-2023",
+ "name": "Sentence Correction: CSS 2023",
+ "title": "Sentence Correction: CSS 2023",
+ "subtitle": "8 items",
+ "bank": "english-sentence-correction",
+ "questions": [
+  {
+   "id": 57,
+   "srcId": "sc-css-2023-01",
+   "section": "CSS 2023",
+   "sources": [
+    "CSS 2023"
+   ],
+   "prompt": "His knowledge of languages and international relations aid him in his work.",
+   "answer": "His knowledge of languages and international relations aids him in his work.",
+   "explanation": "The subject is knowledge (singular), not languages and international relations. The verb must be aids.\nSource: CSS 2023.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 58,
+   "srcId": "sc-css-2023-02",
+   "section": "CSS 2023",
+   "sources": [
+    "CSS 2023"
+   ],
+   "prompt": "The ambassador, with his family and staff, invite you to a reception at the embassy on Tuesday afternoon.",
+   "answer": "The ambassador, with his family and staff, invites you to a reception at the embassy on Tuesday afternoon.",
+   "explanation": "Phrases beginning with with, together with or along with do not make the subject plural. The subject is the ambassador, so the verb is invites.\nSource: CSS 2023.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 59,
+   "srcId": "sc-css-2023-03",
+   "section": "CSS 2023",
+   "sources": [
+    "CSS 2023"
+   ],
+   "prompt": "This year, he will sit in the CSS examination.",
+   "answer": "This year, he will sit for the CSS examination.",
+   "explanation": "The idiom is sit for an examination (or take / appear in an examination), not sit in.\nSource: CSS 2023.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 60,
+   "srcId": "sc-css-2023-04",
+   "section": "CSS 2023",
+   "sources": [
+    "CSS 2023"
+   ],
+   "prompt": "The Chief Executive will let us know whether or not he can attend the meeting.",
+   "answer": "The Chief Executive will let us know whether or not he can attend the meeting.",
+   "explanation": "This sentence is already grammatical. Whether or not is a standard and acceptable construction (whether alone would also be correct, but or not is not an error). In a “correct only five” set this item can be left unchanged.\nSource: CSS 2023.",
+   "caveat": "",
+   "alreadyCorrect": true
+  },
+  {
+   "id": 61,
+   "srcId": "sc-css-2023-05",
+   "section": "CSS 2023",
+   "sources": [
+    "CSS 2023"
+   ],
+   "prompt": "When he came back from vacation, Aslam and me plan to look for another apartment.",
+   "answer": "When he comes back from vacation, Aslam and I plan to look for another apartment.",
+   "explanation": "Two errors: the pronoun after and in a subject position must be I, not me; and the when-clause should match the main-clause tense (comes… plan, or came… planned).\nSource: CSS 2023.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 62,
+   "srcId": "sc-css-2023-06",
+   "section": "CSS 2023",
+   "sources": [
+    "CSS 2023"
+   ],
+   "prompt": "If some of you make a noise, they shall be punished.",
+   "answer": "If some of you make a noise, you shall be punished.",
+   "explanation": "The pronoun must agree with you (the people being addressed). They has no plural antecedent other than some of you, which is second person.\nSource: CSS 2023.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 63,
+   "srcId": "sc-css-2023-07",
+   "section": "CSS 2023",
+   "sources": [
+    "CSS 2023"
+   ],
+   "prompt": "He came to me to enquire what is the salary attached to the appointment.",
+   "answer": "He came to me to enquire what salary was attached to the appointment.",
+   "explanation": "An embedded question uses statement word order (what the salary was / what salary was), not the inverted is the salary, and the tense is normally backshifted after a past reporting verb.\nSource: CSS 2023.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 64,
+   "srcId": "sc-css-2023-08",
+   "section": "CSS 2023",
+   "sources": [
+    "CSS 2023"
+   ],
+   "prompt": "I am too tired that I do not hunt words and idioms in my English book.",
+   "answer": "I am too tired to hunt for words and idioms in my English book.",
+   "explanation": "Too is followed by an infinitive (too tired to…), not by that. So…that would be the alternative pattern: I am so tired that I cannot hunt…\nSource: CSS 2023.",
+   "caveat": "",
+   "alreadyCorrect": false
+  }
+ ]
+}

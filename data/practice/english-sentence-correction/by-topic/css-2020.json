@@ -1,0 +1,113 @@
+{
+ "id": "english-sentence-correction-css-2020",
+ "name": "Sentence Correction: CSS 2020",
+ "title": "Sentence Correction: CSS 2020",
+ "subtitle": "8 items",
+ "bank": "english-sentence-correction",
+ "questions": [
+  {
+   "id": 33,
+   "srcId": "sc-css-2020-01",
+   "section": "CSS 2020",
+   "sources": [
+    "CSS 2020"
+   ],
+   "prompt": "I won him in the race.",
+   "answer": "I beat him in the race.",
+   "explanation": "You win a race, a prize or a match; you beat an opponent. Won him is not standard.\nSource: CSS 2020.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 34,
+   "srcId": "sc-css-2020-02",
+   "section": "CSS 2020",
+   "sources": [
+    "CSS 2020"
+   ],
+   "prompt": "He said that I am playing chess.",
+   "answer": "He said that he was playing chess.",
+   "explanation": "In reported speech the tense normally backshifts (am playing → was playing). The pronoun I in the paper is also almost certainly meant to be he, reporting the speaker’s own words about himself. If the reporter really is quoting a statement about the reporter, He said that I was playing chess would be the tense-only fix.\nSource: CSS 2020.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 35,
+   "srcId": "sc-css-2020-03",
+   "section": "CSS 2020",
+   "sources": [
+    "CSS 2020"
+   ],
+   "prompt": "Unless you do not try, you will never succeed.",
+   "answer": "Unless you try, you will never succeed.",
+   "explanation": "Unless already means if…not, so unless you do not try is a double negative. Use Unless you try or If you do not try.\nSource: CSS 2020.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 36,
+   "srcId": "sc-css-2020-04",
+   "section": "CSS 2020",
+   "sources": [
+    "CSS 2020"
+   ],
+   "prompt": "He wrote with ink.",
+   "answer": "He wrote in ink.",
+   "explanation": "The idiom is write in ink (or in pencil), not with ink. With is used for the instrument (with a pen).\nSource: CSS 2020.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 37,
+   "srcId": "sc-css-2020-05",
+   "section": "CSS 2020",
+   "sources": [
+    "CSS 2020"
+   ],
+   "prompt": "What country he belongs to?",
+   "answer": "Which country does he belong to?",
+   "explanation": "A direct question needs subject–auxiliary inversion: does he belong. Which is also slightly more precise than What before country.\nSource: CSS 2020.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 38,
+   "srcId": "sc-css-2020-06",
+   "section": "CSS 2020",
+   "sources": [
+    "CSS 2020"
+   ],
+   "prompt": "When he reaches to manhood, he will visit to England.",
+   "answer": "When he reaches manhood, he will visit England.",
+   "explanation": "Reach and visit are transitive in these senses and do not take to: reach manhood, visit England.\nSource: CSS 2020.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 39,
+   "srcId": "sc-css-2020-07",
+   "section": "CSS 2020",
+   "sources": [
+    "CSS 2020"
+   ],
+   "prompt": "The new session commences from February 1st, 2020.",
+   "answer": "The new session commences on 1 February 2020.",
+   "explanation": "Events commence on a date, not from a date. From would be used for a starting point of a period (from February to June).\nSource: CSS 2020.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 40,
+   "srcId": "sc-css-2020-08",
+   "section": "CSS 2020",
+   "sources": [
+    "CSS 2020"
+   ],
+   "prompt": "Please send this letter on my address.",
+   "answer": "Please send this letter to my address.",
+   "explanation": "Send takes to for the destination: send something to an address, not on.\nSource: CSS 2020.",
+   "caveat": "",
+   "alreadyCorrect": false
+  }
+ ]
+}

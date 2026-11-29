@@ -1,0 +1,79 @@
+{
+ "id": "english-punctuation-css-2016",
+ "name": "Punctuation: CSS 2016",
+ "title": "Punctuation: CSS 2016",
+ "subtitle": "5 items",
+ "bank": "english-punctuation",
+ "questions": [
+  {
+   "id": 1,
+   "srcId": "punct-css-2016-01",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "“It isn’t fair!” shouted Martin. Coach Lewis never lets me start the game!”",
+   "answer": "“It isn’t fair!” shouted Martin. “Coach Lewis never lets me start the game!”",
+   "explanation": "The second quoted sentence is missing its opening quotation mark before Coach.\nSource: CSS 2016.",
+   "notes": "The second quoted sentence is missing its opening quotation mark before Coach.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 2,
+   "srcId": "punct-css-2016-02",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "Maureen’s three sisters, Molly, Shannon, and Patricia are all spending the summer at their grandmother’s beach house.",
+   "answer": "Maureen’s three sisters, Molly, Shannon, and Patricia, are all spending the summer at their grandmother’s beach house.",
+   "explanation": "The list of names is a non-restrictive appositive and must be closed with a comma after Patricia.\nSource: CSS 2016.",
+   "notes": "The list of names is a non-restrictive appositive and must be closed with a comma after Patricia.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 3,
+   "srcId": "punct-css-2016-03",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "For the centrepieces, the florist recommended the following flowers daisies, tulips, daffodils, and hyacinths.",
+   "answer": "For the centrepieces, the florist recommended the following flowers: daisies, tulips, daffodils, and hyacinths.",
+   "explanation": "A colon is needed after flowers to introduce the list.\nSource: CSS 2016.",
+   "notes": "A colon is needed after flowers to introduce the list.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 4,
+   "srcId": "punct-css-2016-04",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "Lily is an accomplished gymnast she won three medals in her last competition.",
+   "answer": "Lily is an accomplished gymnast; she won three medals in her last competition.",
+   "explanation": "Two independent clauses are run on. A semicolon (or a full stop) is required after gymnast. A comma would create a comma splice.\nSource: CSS 2016.",
+   "notes": "Two independent clauses are run on. A semicolon (or a full stop) is required after gymnast. A comma would create a comma splice.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 5,
+   "srcId": "punct-css-2016-05",
+   "section": "CSS 2016",
+   "sources": [
+    "CSS 2016"
+   ],
+   "prompt": "Everyone was shocked when Max Smithfield – a studious, extremely bright high school senior decided that college was not for him.",
+   "answer": "Everyone was shocked when Max Smithfield – a studious, extremely bright high school senior – decided that college was not for him.",
+   "explanation": "The parenthetical description must be closed with a matching dash after senior.\nSource: CSS 2016.",
+   "notes": "The parenthetical description must be closed with a matching dash after senior.",
+   "caveat": "",
+   "subkind": "sentence"
+  }
+ ]
+}

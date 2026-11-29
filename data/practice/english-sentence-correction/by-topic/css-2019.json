@@ -1,0 +1,113 @@
+{
+ "id": "english-sentence-correction-css-2019",
+ "name": "Sentence Correction: CSS 2019",
+ "title": "Sentence Correction: CSS 2019",
+ "subtitle": "8 items",
+ "bank": "english-sentence-correction",
+ "questions": [
+  {
+   "id": 25,
+   "srcId": "sc-css-2019-01",
+   "section": "CSS 2019",
+   "sources": [
+    "CSS 2019"
+   ],
+   "prompt": "He enjoyed during the holidays.",
+   "answer": "He enjoyed himself during the holidays.",
+   "explanation": "Enjoy is transitive and needs an object. The reflexive himself (or a noun such as the holidays) is required. Enjoyed during is incomplete.\nSource: CSS 2019.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 26,
+   "srcId": "sc-css-2019-02",
+   "section": "CSS 2019",
+   "sources": [
+    "CSS 2019"
+   ],
+   "prompt": "None of the boys had learnt their lesson.",
+   "answer": "None of the boys had learnt his lesson.",
+   "explanation": "In formal exam usage, none is treated as singular when it means “not one,” so the traditional pronoun is his. Informal their is widely used today, but CSS keys typically expect the singular.\nSource: CSS 2019.",
+   "caveat": "Modern English widely accepts their with none. The traditional FPSC-style answer is his.",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 27,
+   "srcId": "sc-css-2019-03",
+   "section": "CSS 2019",
+   "sources": [
+    "CSS 2019"
+   ],
+   "prompt": "He is abusing the money of his father.",
+   "answer": "He is misusing his father’s money.",
+   "explanation": "Abuse is not idiomatically used with money. The natural verbs are misuse, squander or waste, and of his father is better as a possessive (his father’s money).\nSource: CSS 2019.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 28,
+   "srcId": "sc-css-2019-04",
+   "section": "CSS 2019",
+   "sources": [
+    "CSS 2019"
+   ],
+   "prompt": "I regret at the delay.",
+   "answer": "I regret the delay.",
+   "explanation": "Regret is a transitive verb and takes a direct object with no preposition: regret the delay, not regret at.\nSource: CSS 2019.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 29,
+   "srcId": "sc-css-2019-05",
+   "section": "CSS 2019",
+   "sources": [
+    "CSS 2019"
+   ],
+   "prompt": "I could not help but laugh.",
+   "answer": "I could not help laughing.",
+   "explanation": "The standard formal pattern is cannot help + gerund. Cannot help but + infinitive is common in informal English, but CSS correction items usually treat help but as non-standard.\nSource: CSS 2019.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 30,
+   "srcId": "sc-css-2019-06",
+   "section": "CSS 2019",
+   "sources": [
+    "CSS 2019"
+   ],
+   "prompt": "I always have and always shall be your friend.",
+   "answer": "I always have been and always shall be your friend.",
+   "explanation": "The auxiliary have cannot share the complement be. Each verb needs its own participle/infinitive: have been… shall be.\nSource: CSS 2019.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 31,
+   "srcId": "sc-css-2019-07",
+   "section": "CSS 2019",
+   "sources": [
+    "CSS 2019"
+   ],
+   "prompt": "I was out walking when I saw the new moon in the garden.",
+   "answer": "I was walking in the garden when I saw the new moon.",
+   "explanation": "In the garden is a misplaced modifier: it appears to locate the moon in the garden. Move the phrase so that it modifies the walker.\nSource: CSS 2019.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 32,
+   "srcId": "sc-css-2019-08",
+   "section": "CSS 2019",
+   "sources": [
+    "CSS 2019"
+   ],
+   "prompt": "He cried as if he was mad.",
+   "answer": "He cried as if he were mad.",
+   "explanation": "As if expressing a hypothetical or unreal comparison takes the subjunctive were, not was.\nSource: CSS 2019.",
+   "caveat": "",
+   "alreadyCorrect": false
+  }
+ ]
+}
