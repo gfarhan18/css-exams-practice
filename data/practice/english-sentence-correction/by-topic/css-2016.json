@@ -2,112 +2,168 @@
  "id": "english-sentence-correction-css-2016",
  "name": "Sentence Correction: CSS 2016",
  "title": "Sentence Correction: CSS 2016",
- "subtitle": "8 items",
+ "subtitle": "8 MCQs",
  "bank": "english-sentence-correction",
  "questions": [
   {
    "id": 1,
    "srcId": "sc-css-2016-01",
+   "text": "CSS 2016 — Choose the correct version of: \"We were staying at my sister’s cape’s code vacation home.\"",
+   "options": {
+    "A": "We were staying at my sister’s Cape Cod vacation home.",
+    "B": "We were staying at my sister’s Capes Code vacation home.",
+    "C": "We were staying at my sister’s cape’s code vacation home.",
+    "D": "We were staying at my sisters Cape Cod vacation home."
+   },
+   "answer": "A",
+   "explanation": "Cape Cod is a place name, not a possessive. The paper’s “cape’s code” is a word-choice/apostrophe error for the Massachusetts peninsula Cape Cod.\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "We were staying at my sister’s cape’s code vacation home.",
-   "answer": "We were staying at my sister’s Cape Cod vacation home.",
-   "explanation": "Cape Cod is a place name, not a possessive. The paper’s “cape’s code” is a word-choice/apostrophe error for the Massachusetts peninsula Cape Cod.\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Word Choice"
   },
   {
    "id": 2,
    "srcId": "sc-css-2016-02",
+   "text": "CSS 2016 — Choose the correct version of: \"She recommended me that I take a few days off from work.\"",
+   "options": {
+    "A": "She recommended me to take a few days off from work.",
+    "B": "She recommended me that I take a few days off from work.",
+    "C": "She recommended that I took a few days off from work.",
+    "D": "She recommended that I take a few days off from work."
+   },
+   "answer": "D",
+   "explanation": "Recommend is not followed by an indirect object pronoun. The correct pattern is recommend that + clause (or recommend + -ing / recommend something to someone).\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "She recommended me that I take a few days off from work.",
-   "answer": "She recommended that I take a few days off from work.",
-   "explanation": "Recommend is not followed by an indirect object pronoun. The correct pattern is recommend that + clause (or recommend + -ing / recommend something to someone).\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 3,
    "srcId": "sc-css-2016-03",
+   "text": "CSS 2016 — Choose the correct version of: \"I tried to explain him the problem, but he had difficulty understanding me.\"",
+   "options": {
+    "A": "I tried to explain him of the problem, but he had difficulty understanding me.",
+    "B": "I tried to explain him about the problem, but he had difficulty understanding me.",
+    "C": "I tried to explain him the problem, but he had difficulty understanding me.",
+    "D": "I tried to explain the problem to him, but he had difficulty understanding me."
+   },
+   "answer": "D",
+   "explanation": "Explain does not take an indirect object before the direct object. Use explain something to someone.\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "I tried to explain him the problem, but he had difficulty understanding me.",
-   "answer": "I tried to explain the problem to him, but he had difficulty understanding me.",
-   "explanation": "Explain does not take an indirect object before the direct object. Use explain something to someone.\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 4,
    "srcId": "sc-css-2016-04",
+   "text": "CSS 2016 — Choose the correct version of: \"I’ll do the grocery shopping for you grandma, Lucy said.\"",
+   "options": {
+    "A": "I’ll do the grocery shopping for you grandma, Lucy said.",
+    "B": "I’ll do the grocery shopping for you, grandma, Lucy said.",
+    "C": "“I’ll do the grocery shopping for you grandma”, Lucy said.",
+    "D": "“I’ll do the grocery shopping for you, Grandma,” Lucy said."
+   },
+   "answer": "D",
+   "explanation": "This is direct speech, so it needs quotation marks. A comma is also required before the vocative Grandma, and another comma (or a period) before the reporting clause.\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "I’ll do the grocery shopping for you grandma, Lucy said.",
-   "answer": "“I’ll do the grocery shopping for you, Grandma,” Lucy said.",
-   "explanation": "This is direct speech, so it needs quotation marks. A comma is also required before the vocative Grandma, and another comma (or a period) before the reporting clause.\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Punctuation"
   },
   {
    "id": 5,
    "srcId": "sc-css-2016-05",
+   "text": "CSS 2016 — Choose the correct version of: \"We took a tent, a cooler, and a sleeping bag.\"",
+   "options": {
+    "A": "No correction needed (the sentence is already correct)",
+    "B": "We took a tent, a cooler, or a sleeping bags.",
+    "C": "We was taking a tent, a cooler, and a sleeping bag.",
+    "D": "We took a tent a cooler and a sleeping bag."
+   },
+   "answer": "A",
+   "explanation": "No grammatical or punctuation error. The list is correctly coordinated, and the Oxford comma is acceptable. In a “correct only five” set, this sentence can be left unchanged.\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "We took a tent, a cooler, and a sleeping bag.",
-   "answer": "We took a tent, a cooler, and a sleeping bag.",
-   "explanation": "No grammatical or punctuation error. The list is correctly coordinated, and the Oxford comma is acceptable. In a “correct only five” set, this sentence can be left unchanged.\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": true
+   "alreadyCorrect": true,
+   "category": "Already Correct"
   },
   {
    "id": 6,
    "srcId": "sc-css-2016-06",
+   "text": "CSS 2016 — Choose the correct version of: \"I don’t know why you didn’t go. If I were you, I should have gone.\"",
+   "options": {
+    "A": "I don’t know why you didn’t go. If I had been you, I will have gone.",
+    "B": "I don’t know why you didn’t go. If I were you, I should have gone.",
+    "C": "I don’t know why you didn’t go. If I had been you, I would have gone.",
+    "D": "I don’t know why you didn’t go. If I have been you, I would have gone."
+   },
+   "answer": "C",
+   "explanation": "The second sentence refers to a past, unfulfilled action, so it needs a past unreal conditional: If I had been you, I would have gone. (If I were you, I would go is used for present/future advice.) “Should have gone” is not the standard form here.\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "I don’t know why you didn’t go. If I were you, I should have gone.",
-   "answer": "I don’t know why you didn’t go. If I had been you, I would have gone.",
-   "explanation": "The second sentence refers to a past, unfulfilled action, so it needs a past unreal conditional: If I had been you, I would have gone. (If I were you, I would go is used for present/future advice.) “Should have gone” is not the standard form here.\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 7,
    "srcId": "sc-css-2016-07",
+   "text": "CSS 2016 — Choose the correct version of: \"Kevin says he stopped to travel internationally because of his family.\"",
+   "options": {
+    "A": "Kevin says he stopped to travelling internationally because of his family.",
+    "B": "Kevin says he stopped travelling internationally because of his family.",
+    "C": "Kevin says he stopped to travel internationally because of his family.",
+    "D": "Kevin says he has stopped travel internationally because of his family."
+   },
+   "answer": "B",
+   "explanation": "Stop + infinitive means “pause in order to do something.” Stop + gerund means “give up a habit.” The intended meaning is that he gave up international travel, so stopped travelling (US: traveling) is required.\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "Kevin says he stopped to travel internationally because of his family.",
-   "answer": "Kevin says he stopped travelling internationally because of his family.",
-   "explanation": "Stop + infinitive means “pause in order to do something.” Stop + gerund means “give up a habit.” The intended meaning is that he gave up international travel, so stopped travelling (US: traveling) is required.\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 8,
    "srcId": "sc-css-2016-08",
+   "text": "CSS 2016 — Choose the correct version of: \"Don’t run! Mr. Salman shouted.\"",
+   "options": {
+    "A": "Don’t run!” Mr. Salman shouted.",
+    "B": "Don’t run, Mr. Salman shouted.",
+    "C": "“Don’t run!” Mr. Salman shouted.",
+    "D": "Don’t run! Mr. Salman shouted."
+   },
+   "answer": "C",
+   "explanation": "The imperative is direct speech and must be enclosed in quotation marks.\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "Don’t run! Mr. Salman shouted.",
-   "answer": "“Don’t run!” Mr. Salman shouted.",
-   "explanation": "The imperative is direct speech and must be enclosed in quotation marks.\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Punctuation"
   }
  ]
 }

@@ -41,8 +41,8 @@
     "PMS 2022 and PMS 2023 print the same seven voice sentences; they are stored once with sources [\"PMS 2022\", \"PMS 2023\"]."
   ],
   "sourceNote": "Every item was read from an actual CSS or PMS past-paper PDF or scanned page. Answers were checked against standard formal English; they are practice keys, not official FPSC/PPSC keys.",
-  "title": "Change of Voice — PMS English Precis, Comprehension & Translation",
-  "description": "Every “Change the voice” item from PMS English Precis papers 2019, 2020, 2022, 2023 and 2024. CSS Precis papers 2016–2026 do not set a change-of-voice question. PMS 2022 and 2023 share the same seven sentences (merged sources).",
+  "title": "Change of Voice — 4-option MCQs (PMS 2019–2024)",
+  "description": "The 27 PMS change-of-voice items recast as four-option MCQs. One option is the verified conversion; the other three are classic voice errors. For the intransitive sentence “The sun rises in the east,” the right option is “No passive voice possible (intransitive verb)”.",
   "itemCount": 27,
   "directionCounts": {
     "Active to Passive": 24,
@@ -60,7 +60,15 @@
       "explanation": "Present simple active (causes) becomes present simple passive (are caused). The object high temperatures becomes the subject; the original subject is kept in a by-phrase.",
       "sources": [
         "PMS 2019"
-      ]
+      ],
+      "options": [
+        "High temperatures are cause by extreme weather.",
+        "High temperatures are caused by extreme weather.",
+        "Extreme weather is caused high temperatures.",
+        "High temperatures is caused by extreme weather."
+      ],
+      "answerIndex": 1,
+      "answer": "High temperatures are caused by extreme weather."
     },
     {
       "id": "voice-pms-2019-02",
@@ -73,7 +81,15 @@
       "sources": [
         "PMS 2019"
       ],
-      "caveat": "The paper has no article before burglar. The conversion adds a, which the passive sentence requires."
+      "caveat": "The paper has no article before burglar. The conversion adds a, which the passive sentence requires.",
+      "options": [
+        "This morning a burglar is arrested by the police.",
+        "This morning the police was arrested by burglar.",
+        "This morning burglar was arrest by the police.",
+        "This morning a burglar was arrested by the police."
+      ],
+      "answerIndex": 3,
+      "answer": "This morning a burglar was arrested by the police."
     },
     {
       "id": "voice-pms-2019-03",
@@ -85,7 +101,15 @@
       "explanation": "Past simple wrote becomes was written. The long object becomes the subject; the agent and the time phrase are retained.",
       "sources": [
         "PMS 2019"
-      ]
+      ],
+      "options": [
+        "The allegorical novel Animal Farm was written by British author George Orwell during World War II.",
+        "The allegorical novel Animal Farm was wrote by British author George Orwell during World War II.",
+        "British author George Orwell was written the allegorical novel Animal Farm during World War II.",
+        "The allegorical novel Animal Farm is written by British author George Orwell during World War II."
+      ],
+      "answerIndex": 0,
+      "answer": "The allegorical novel Animal Farm was written by British author George Orwell during World War II."
     },
     {
       "id": "voice-pms-2019-04",
@@ -97,7 +121,15 @@
       "explanation": "A past-simple yes/no question (Did… fix) becomes a past-simple passive question (Was… fixed). The object your car becomes the subject.",
       "sources": [
         "PMS 2019"
-      ]
+      ],
+      "options": [
+        "Was the mechanic fixed by your car?",
+        "Was your car fix by the mechanic?",
+        "Was your car fixed by the mechanic?",
+        "Did your car fixed by the mechanic?"
+      ],
+      "answerIndex": 2,
+      "answer": "Was your car fixed by the mechanic?"
     },
     {
       "id": "voice-pms-2019-05",
@@ -109,7 +141,15 @@
       "explanation": "Future perfect active (will have eaten) becomes future perfect passive (will have been eaten). The time clause is unchanged.",
       "sources": [
         "PMS 2019"
-      ]
+      ],
+      "options": [
+        "Dinner will have been eaten by us by the time you get there.",
+        "Dinner will have eaten by us by the time you get there.",
+        "Dinner will be eaten by us by the time you get there.",
+        "Dinner will have been eating by us by the time you get there."
+      ],
+      "answerIndex": 0,
+      "answer": "Dinner will have been eaten by us by the time you get there."
     },
     {
       "id": "voice-pms-2019-06",
@@ -121,7 +161,15 @@
       "explanation": "An affirmative imperative is changed with let + object + be + past participle. Always is kept with the verb. (The truth should always be spoken is an acceptable modal alternative.)",
       "sources": [
         "PMS 2019"
-      ]
+      ],
+      "options": [
+        "Let the truth always be speaking.",
+        "Let the truth always be spoken.",
+        "Always the truth is speak.",
+        "Let the truth always spoken."
+      ],
+      "answerIndex": 1,
+      "answer": "Let the truth always be spoken."
     },
     {
       "id": "voice-pms-2019-07",
@@ -133,7 +181,15 @@
       "explanation": "A simple imperative with an object becomes Let + object + be + past participle.",
       "sources": [
         "PMS 2019"
-      ]
+      ],
+      "options": [
+        "The front door is open by you.",
+        "Let the front door opened.",
+        "Let the front door be opened.",
+        "Let the front door be opening."
+      ],
+      "answerIndex": 2,
+      "answer": "Let the front door be opened."
     },
     {
       "id": "voice-pms-2020-01",
@@ -145,7 +201,15 @@
       "explanation": "Past simple wrote becomes was written. The direct object a letter becomes the subject; the prepositional complement to his friend and the time adverb yesterday are kept.",
       "sources": [
         "PMS 2020"
-      ]
+      ],
+      "options": [
+        "A letter was written to his friend by him yesterday.",
+        "A letter is written to his friend by him yesterday.",
+        "A letter was written his friend by him yesterday.",
+        "A letter was wrote to his friend by him yesterday."
+      ],
+      "answerIndex": 0,
+      "answer": "A letter was written to his friend by him yesterday."
     },
     {
       "id": "voice-pms-2020-02",
@@ -157,7 +221,15 @@
       "explanation": "An imperative with an object becomes Let + object + be + past participle. The paper prints the verb in lower case; the converted sentence is capitalised as a stand-alone sentence.",
       "sources": [
         "PMS 2020"
-      ]
+      ],
+      "options": [
+        "Let the door of my car opened.",
+        "Let the door of my car be opening.",
+        "The door of my car is open.",
+        "Let the door of my car be opened."
+      ],
+      "answerIndex": 3,
+      "answer": "Let the door of my car be opened."
     },
     {
       "id": "voice-pms-2020-03",
@@ -169,7 +241,15 @@
       "explanation": "This sentence is already passive. Change of voice therefore means going back to the active: the agent the police becomes the subject, and was arrested becomes arrested.",
       "sources": [
         "PMS 2020"
-      ]
+      ],
+      "options": [
+        "The police arrested the thief.",
+        "The police were arrested the thief.",
+        "The police was arrested the thief.",
+        "The thief arrested by the police."
+      ],
+      "answerIndex": 0,
+      "answer": "The police arrested the thief."
     },
     {
       "id": "voice-pms-2020-04",
@@ -181,7 +261,15 @@
       "explanation": "Past simple broke becomes was broken. The object the window pane becomes the subject.",
       "sources": [
         "PMS 2020"
-      ]
+      ],
+      "options": [
+        "The window pane was broke by him.",
+        "The window pane is broken by him.",
+        "The window pane was broken by him.",
+        "The window pane was breaking by him."
+      ],
+      "answerIndex": 2,
+      "answer": "The window pane was broken by him."
     },
     {
       "id": "voice-pms-2020-05",
@@ -193,7 +281,15 @@
       "explanation": "A modal active (should support) becomes modal + be + past participle (should be supported). The needy is a plural-in-form noun phrase and keeps a plural reading.",
       "sources": [
         "PMS 2020"
-      ]
+      ],
+      "options": [
+        "The needy should supported by us.",
+        "The needy should being supported by us.",
+        "The needy should be support by us.",
+        "The needy should be supported by us."
+      ],
+      "answerIndex": 3,
+      "answer": "The needy should be supported by us."
     },
     {
       "id": "voice-pms-2020-06",
@@ -205,7 +301,15 @@
       "explanation": "Past simple abdicated becomes was abdicated. The throne becomes the subject.",
       "sources": [
         "PMS 2020"
-      ]
+      ],
+      "options": [
+        "The throne was abdicate by the king.",
+        "The throne is abdicated by the king.",
+        "The throne was abdicated the king.",
+        "The throne was abdicated by the king."
+      ],
+      "answerIndex": 3,
+      "answer": "The throne was abdicated by the king."
     },
     {
       "id": "voice-pms-2020-07",
@@ -218,7 +322,15 @@
       "sources": [
         "PMS 2020"
       ],
-      "caveat": "Some cheap exam keys invent a passive for this sentence. There is no grammatical passive because rise has no object."
+      "caveat": "Some cheap exam keys invent a passive for this sentence. There is no grammatical passive because rise has no object.",
+      "options": [
+        "No passive voice possible (intransitive verb)",
+        "In the east, the sun is risen.",
+        "The sun is risen in the east.",
+        "The east is risen by the sun."
+      ],
+      "answerIndex": 0,
+      "answer": "No passive voice possible (intransitive verb)"
     },
     {
       "id": "voice-pms-2022-01",
@@ -231,7 +343,15 @@
       "sources": [
         "PMS 2022",
         "PMS 2023"
-      ]
+      ],
+      "options": [
+        "Let him not be paid anything.",
+        "Let him not be pay anything.",
+        "Do not him be paid anything.",
+        "Let him not paid anything."
+      ],
+      "answerIndex": 0,
+      "answer": "Let him not be paid anything."
     },
     {
       "id": "voice-pms-2022-02",
@@ -244,7 +364,15 @@
       "sources": [
         "PMS 2022",
         "PMS 2023"
-      ]
+      ],
+      "options": [
+        "The thief will have been caught by them.",
+        "The thief will have caught by them.",
+        "The thief will be caught by them.",
+        "The thief will have been catching by them."
+      ],
+      "answerIndex": 0,
+      "answer": "The thief will have been caught by them."
     },
     {
       "id": "voice-pms-2022-03",
@@ -257,7 +385,15 @@
       "sources": [
         "PMS 2022",
         "PMS 2023"
-      ]
+      ],
+      "options": [
+        "Her innocence shall be prove by me.",
+        "Her innocence shall be proving by me.",
+        "Her innocence shall be proved by me.",
+        "Her innocence shall proved by me."
+      ],
+      "answerIndex": 2,
+      "answer": "Her innocence shall be proved by me."
     },
     {
       "id": "voice-pms-2022-04",
@@ -270,7 +406,15 @@
       "sources": [
         "PMS 2022",
         "PMS 2023"
-      ]
+      ],
+      "options": [
+        "Let the door locked.",
+        "The door is lock.",
+        "Let the door be locked.",
+        "Let the door be locking."
+      ],
+      "answerIndex": 2,
+      "answer": "Let the door be locked."
     },
     {
       "id": "voice-pms-2022-05",
@@ -283,7 +427,15 @@
       "sources": [
         "PMS 2022",
         "PMS 2023"
-      ]
+      ],
+      "options": [
+        "The bell was been rung by me.",
+        "The bell had been rung by me.",
+        "The bell had been rang by me.",
+        "The bell had rung by me."
+      ],
+      "answerIndex": 1,
+      "answer": "The bell had been rung by me."
     },
     {
       "id": "voice-pms-2022-06",
@@ -296,7 +448,15 @@
       "sources": [
         "PMS 2022",
         "PMS 2023"
-      ]
+      ],
+      "options": [
+        "Two books were buying by me.",
+        "Two books were bought by me.",
+        "Two books was bought by me.",
+        "Two books were buy by me."
+      ],
+      "answerIndex": 1,
+      "answer": "Two books were bought by me."
     },
     {
       "id": "voice-pms-2022-07",
@@ -309,7 +469,15 @@
       "sources": [
         "PMS 2022",
         "PMS 2023"
-      ]
+      ],
+      "options": [
+        "Three tickets were issued them by him.",
+        "Three tickets was issued to them by him.",
+        "Three tickets were issued to them by him.",
+        "Three tickets were issue to them by him."
+      ],
+      "answerIndex": 2,
+      "answer": "Three tickets were issued to them by him."
     },
     {
       "id": "voice-pms-2024-01",
@@ -322,7 +490,15 @@
       "sources": [
         "PMS 2024"
       ],
-      "caveat": "Future continuous passives (will be being…) are grammatically valid but stylistically heavy. A simplified exam-style version uses will not be pulled / will be kept / will not be spilled, at the cost of changing the original tense."
+      "caveat": "Future continuous passives (will be being…) are grammatically valid but stylistically heavy. A simplified exam-style version uses will not be pulled / will be kept / will not be spilled, at the cost of changing the original tense.",
+      "options": [
+        "The strings will not being pulled by anyone from behind the scenes to reveal the truth, because the secret will being kept under lock and key by the fancy words of the conspirators, and the beans won't being spilled by them anytime soon.",
+        "The strings will not be being pulled by anyone from behind the scenes to reveal the truth, because the secret will be being kept under lock and key by the fancy words of the conspirators, and the beans won't be being spilled by them anytime soon.",
+        "The strings will not be being pull by anyone from behind the scenes to reveal the truth, because the secret will be being kept under lock and key by the fancy words of the conspirators, and the beans won't be being spilled by them anytime soon.",
+        "No one will be being pulled the strings from behind the scenes to reveal the truth, because the fancy words of the conspirators will be being kept the secret under lock and key, and they won't be being spilled the beans anytime soon."
+      ],
+      "answerIndex": 1,
+      "answer": "The strings will not be being pulled by anyone from behind the scenes to reveal the truth, because the secret will be being kept under lock and key by the fancy words of the conspirators, and the beans won't be being spilled by them anytime soon."
     },
     {
       "id": "voice-pms-2024-02",
@@ -334,7 +510,15 @@
       "explanation": "Present continuous active (is compromising) becomes present continuous passive (are being compromised). Perpetually can stand before compromised or after being.",
       "sources": [
         "PMS 2024"
-      ]
+      ],
+      "options": [
+        "The security protocols are being perpetually compromise by the clandestine operative.",
+        "The security protocols is being perpetually compromised by the clandestine operative.",
+        "The security protocols are been perpetually compromised by the clandestine operative.",
+        "The security protocols are being perpetually compromised by the clandestine operative."
+      ],
+      "answerIndex": 3,
+      "answer": "The security protocols are being perpetually compromised by the clandestine operative."
     },
     {
       "id": "voice-pms-2024-03",
@@ -346,7 +530,15 @@
       "explanation": "The outer frame It is estimated that… is already passive and can stay. Change of voice applies to the inner clause: visit becomes is visited, and the site becomes the subject.",
       "sources": [
         "PMS 2024"
-      ]
+      ],
+      "options": [
+        "It is estimated that the site are visited by millions of people every year.",
+        "It is estimated that the site is visit by millions of people every year.",
+        "It is estimated that the site is visited by millions of people every year.",
+        "It is estimated that millions of people is visited the site every year."
+      ],
+      "answerIndex": 2,
+      "answer": "It is estimated that the site is visited by millions of people every year."
     },
     {
       "id": "voice-pms-2024-04",
@@ -358,7 +550,15 @@
       "explanation": "A future-simple question (will she meet) becomes will you be met. The object you becomes the subject; she is kept as a by-agent.",
       "sources": [
         "PMS 2024"
-      ]
+      ],
+      "options": [
+        "Where will you be meet by her?",
+        "Where will you be met by her?",
+        "Where will she be met you?",
+        "Where will you met by her?"
+      ],
+      "answerIndex": 1,
+      "answer": "Where will you be met by her?"
     },
     {
       "id": "voice-pms-2024-05",
@@ -370,7 +570,15 @@
       "explanation": "This sentence is already passive (had to be carried). The agent the old lady becomes the subject, and had to be carried becomes had to carry.",
       "sources": [
         "PMS 2024"
-      ]
+      ],
+      "options": [
+        "The old lady had carried to the chairs upstairs.",
+        "The old lady had to carry the chairs upstairs.",
+        "The old lady had to carried the chairs upstairs.",
+        "The old lady had to be carry the chairs upstairs."
+      ],
+      "answerIndex": 1,
+      "answer": "The old lady had to carry the chairs upstairs."
     },
     {
       "id": "voice-pms-2024-06",
@@ -382,7 +590,22 @@
       "explanation": "The reporting pattern is said to + infinitive is kept, and the inner infinitive hide becomes to be hidden. The object a secret becomes the new subject.",
       "sources": [
         "PMS 2024"
-      ]
+      ],
+      "options": [
+        "A secret is said to be hid by her smile.",
+        "A secret is said to hidden by her smile.",
+        "A secret is said to be hide by her smile.",
+        "A secret is said to be hidden by her smile."
+      ],
+      "answerIndex": 3,
+      "answer": "A secret is said to be hidden by her smile."
     }
-  ]
+  ],
+  "format": "mcq",
+  "answerIndexDistribution": {
+    "0": 7,
+    "1": 7,
+    "2": 7,
+    "3": 6
+  }
 }

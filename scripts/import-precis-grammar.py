@@ -22,7 +22,6 @@ def section_from_sources(sources):
 
 
 def year_topic_ids(sources):
-    """Topic pack ids like css-2016 or pms-2019 from sources array."""
     out = []
     for src in sources:
         m = re.match(r"(CSS|PMS)\s+(\d{4})", src)
@@ -38,7 +37,7 @@ def write_json(path, doc):
         f.write("\n")
 
 
-def bank_shell(bank_id, name, title, subtitle, answer_key, source_urls, source_note):
+def bank_shell(bank_id, name, title, subtitle, answer_key, source_urls):
     return {
         "id": bank_id,
         "name": name,
@@ -53,122 +52,140 @@ def bank_shell(bank_id, name, title, subtitle, answer_key, source_urls, source_n
     }
 
 
-def import_prepositions():
-    path = os.path.join(SRC, "prepositions.json")
-    raw = json.load(open(path, encoding="utf-8"))
-    bank_id = "english-prepositions"
-    root = os.path.join(HERE, "data", "practice", bank_id)
-    doc = bank_shell(
-        bank_id,
-        "English Prepositions",
-        raw["title"],
-        f"CSS Precis 2017–2026 + PMS English Precis 2019–2024 · {raw['itemCount']} MCQs",
-        raw["sourceNote"],
-        ["https://cssaspirants.pk/css-past-papers/english-precis-and-composition/", "https://www.ppsc.gop.pk/PMSPastPapers.aspx"],
-        raw.get("sourceNote", ""),
-    )
-    by_topic = {}
-    for n, item in enumerate(raw["items"], 1):
-        sources = sources_list(item)
-        section = section_from_sources(sources)
-        opts = item["options"]
-        if len(opts) != 4:
-            sys.exit(f"prepositions item {item.get('id')}: need 4 options")
-        options = {L: opts[i] for i, L in enumerate(LETTERS)}
-        ans = LETTERS[item["answerIndex"]]
-        exp_parts = []
-        if item.get("completed"):
-            exp_parts.append("Completed: " + item["completed"])
-        if item.get("explanation"):
-            exp_parts.append(item["explanation"])
-        if sources:
-            exp_parts.append("Source: " + ", ".join(sources) + ".")
-        q = {
-            "id": n,
-            "srcId": item["id"],
-            "text": (section + " — " if section else "") + item["sentence"],
-            "options": options,
-            "answer": ans,
-            "explanation": "\n".join(exp_parts),
-            "section": section,
-            "sources": sources,
-            "completed": item.get("completed", ""),
-            "caveat": item.get("caveat", ""),
-            "originalFormat": item.get("originalFormat", ""),
-        }
-        doc["questions"].append(q)
-        for tid in year_topic_ids(sources):
-            by_topic.setdefault(tid, []).append(q)
-    write_json(os.path.join(root, "english-prepositions-practice.json"), doc)
-    for tid, qs in sorted(by_topic.items()):
-        label = tid.replace("-", " ").upper().replace("CSS", "CSS").replace("PMS", "PMS")
-        m = re.match(r"(css|pms)-(\d{4})", tid)
-        nice = (m.group(1).upper() + " " + m.group(2)) if m else label
-        tdoc = {
-            "id": f"{bank_id}-{tid}",
-            "name": f"Prepositions: {nice}",
-            "title": f"English Prepositions: {nice}",
-            "subtitle": f"{len(qs)} MCQs",
-            "bank": bank_id,
-            "questions": qs,
-        }
-        write_json(os.path.join(root, "by-topic", f"{tid}-prepositions.json"), tdoc)
-    return len(doc["questions"])
+def mcq_question(n, item, sources, text, explanation_parts):
+    opts = item["options"]
+    if len(opts) != 4:
+        sys.exit(f"item {item.get('id')}: need 4 options")
+    if item.get("answerIndex") not in (0, 1, 2, 3):
+        sys.exit(f"item {item.get('id')}: bad answerIndex")
+    section = section_from_sources(sources)
+    options = {L: opts[i] for i, L in enumerate(LETTERS)}
+    exp_parts = list(explanation_parts)
+    if item.get("explanation"):
+        exp_parts.append(item["explanation"])
+    if sources:
+        exp_parts.append("Source: " + ", ".join(sources) + ".")
+    q = {
+        "id": n,
+        "srcId": item["id"],
+        "text": ((section + " — ") if section else "") + text,
+        "options": options,
+        "answer": LETTERS[item["answerIndex"]],
+        "explanation": "\n".join(exp_parts),
+        "section": section,
+        "sources": sources,
+        "caveat": item.get("caveat", ""),
+    }
+    if "alreadyCorrect" in item:
+        q["alreadyCorrect"] = bool(item["alreadyCorrect"])
+    if item.get("category"):
+        q["category"] = item["category"]
+    if item.get("direction"):
+        q["direction"] = item["direction"]
+    return q
 
 
-def import_study_bank(filename, bank_id, folder_name, name, icon_subtitle_fn):
-    path = os.path.join(SRC, filename)
-    raw = json.load(open(path, encoding="utf-8"))
-    root = os.path.join(HERE, "data", "practice", folder_name)
+def write_mcq_bank(raw, bank_id, folder, practice_name, name, topic_label_fn, text_fn, subtitle_fn, extra_exp=None, extra_q=None, topic_suffix=""):
+    root = os.path.join(HERE, "data", "practice", folder)
     doc = bank_shell(
         bank_id,
         name,
         raw["title"],
-        icon_subtitle_fn(raw),
+        subtitle_fn(raw),
         raw["sourceNote"],
-        ["https://cssaspirants.pk/css-past-papers/english-precis-and-composition/", "https://www.ppsc.gop.pk/PMSPastPapers.aspx"],
-        raw.get("sourceNote", ""),
+        [
+            "https://cssaspirants.pk/css-past-papers/english-precis-and-composition/",
+            "https://www.ppsc.gop.pk/PMSPastPapers.aspx",
+        ],
     )
     by_topic = {}
-    convert = CONVERTERS[bank_id]
     for n, item in enumerate(raw["items"], 1):
         sources = sources_list(item)
-        q = convert(n, item, sources)
+        lead = extra_exp(item) if extra_exp else []
+        q = mcq_question(n, item, sources, text_fn(item), lead)
+        if extra_q:
+            extra_q(q, item)
         doc["questions"].append(q)
         for tid in year_topic_ids(sources):
             by_topic.setdefault(tid, []).append(q)
-    write_json(os.path.join(root, f"{folder_name}-practice.json"), doc)
+    write_json(os.path.join(root, practice_name), doc)
     for tid, qs in sorted(by_topic.items()):
         m = re.match(r"(css|pms)-(\d{4})", tid)
         nice = (m.group(1).upper() + " " + m.group(2)) if m else tid
         tdoc = {
             "id": f"{bank_id}-{tid}",
-            "name": f"{name}: {nice}",
-            "title": f"{name}: {nice}",
-            "subtitle": f"{len(qs)} items",
+            "name": topic_label_fn(nice),
+            "title": topic_label_fn(nice),
+            "subtitle": f"{len(qs)} MCQs",
             "bank": bank_id,
             "questions": qs,
         }
-        write_json(os.path.join(root, "by-topic", f"{tid}.json"), tdoc)
+        write_json(os.path.join(root, "by-topic", f"{tid}{topic_suffix}.json"), tdoc)
     return len(doc["questions"])
 
 
-def convert_sentence_correction(n, item, sources):
-    section = section_from_sources(sources)
-    exp = item.get("explanation") or ""
-    if sources:
-        exp = (exp + "\n" if exp else "") + "Source: " + ", ".join(sources) + "."
-    return {
-        "id": n,
-        "srcId": item["id"],
-        "section": section,
-        "sources": sources,
-        "prompt": item.get("incorrect", ""),
-        "answer": item.get("correct", ""),
-        "explanation": exp,
-        "caveat": item.get("caveat", ""),
-        "alreadyCorrect": bool(item.get("alreadyCorrect")),
-    }
+def import_prepositions():
+    raw = json.load(open(os.path.join(SRC, "prepositions.json"), encoding="utf-8"))
+
+    def text(item):
+        return item["sentence"]
+
+    def extra_exp(item):
+        return (["Completed: " + item["completed"]] if item.get("completed") else [])
+
+    def extra_q(q, item):
+        q["completed"] = item.get("completed", "")
+        q["originalFormat"] = item.get("originalFormat", "")
+
+    return write_mcq_bank(
+        raw,
+        "english-prepositions",
+        "english-prepositions",
+        "english-prepositions-practice.json",
+        "English Prepositions",
+        lambda nice: f"English Prepositions: {nice}",
+        text,
+        lambda r: f"CSS Precis 2017–2026 + PMS English Precis 2019–2024 · {r['itemCount']} MCQs",
+        extra_exp=extra_exp,
+        extra_q=extra_q,
+        topic_suffix="-prepositions",
+    )
+
+
+def import_sentence_correction():
+    raw = json.load(open(os.path.join(SRC, "sentence-correction.json"), encoding="utf-8"))
+
+    def text(item):
+        return f'Choose the correct version of: "{item["incorrect"]}"'
+
+    return write_mcq_bank(
+        raw,
+        "english-sentence-correction",
+        "english-sentence-correction",
+        "english-sentence-correction-practice.json",
+        "Sentence Correction",
+        lambda nice: f"Sentence Correction: {nice}",
+        text,
+        lambda r: f"CSS Precis 2016–2026 · {r['itemCount']} MCQs",
+    )
+
+
+def import_voices():
+    raw = json.load(open(os.path.join(SRC, "voices.json"), encoding="utf-8"))
+
+    def text(item):
+        return f'{item["direction"]}: "{item["original"]}"'
+
+    return write_mcq_bank(
+        raw,
+        "english-voices",
+        "english-voices",
+        "english-voices-practice.json",
+        "Change of Voice",
+        lambda nice: f"Change of Voice: {nice}",
+        text,
+        lambda r: f"PMS English Precis 2019–2024 · {r['itemCount']} MCQs",
+    )
 
 
 def convert_punctuation(n, item, sources):
@@ -191,59 +208,57 @@ def convert_punctuation(n, item, sources):
     }
 
 
-def convert_voices(n, item, sources):
-    section = section_from_sources(sources)
-    exp = item.get("explanation") or ""
-    if sources:
-        exp = (exp + "\n" if exp else "") + "Source: " + ", ".join(sources) + "."
-    return {
-        "id": n,
-        "srcId": item["id"],
-        "section": section,
-        "sources": sources,
-        "prompt": item.get("original", ""),
-        "answer": item.get("converted", ""),
-        "explanation": exp,
-        "caveat": item.get("caveat", ""),
-        "direction": item.get("direction", ""),
-    }
-
-
-CONVERTERS = {
-    "english-sentence-correction": convert_sentence_correction,
-    "english-punctuation": convert_punctuation,
-    "english-voices": convert_voices,
-}
+def import_punctuation_study():
+    path = os.path.join(SRC, "punctuation.json")
+    raw = json.load(open(path, encoding="utf-8"))
+    bank_id = "english-punctuation"
+    root = os.path.join(HERE, "data", "practice", bank_id)
+    doc = bank_shell(
+        bank_id,
+        "Punctuation",
+        raw["title"],
+        f"CSS Precis 2016–2026 · {raw['itemCount']} items (paragraphs & sentences)",
+        raw["sourceNote"],
+        [
+            "https://cssaspirants.pk/css-past-papers/english-precis-and-composition/",
+            "https://www.ppsc.gop.pk/PMSPastPapers.aspx",
+        ],
+    )
+    by_topic = {}
+    for n, item in enumerate(raw["items"], 1):
+        sources = sources_list(item)
+        q = convert_punctuation(n, item, sources)
+        doc["questions"].append(q)
+        for tid in year_topic_ids(sources):
+            by_topic.setdefault(tid, []).append(q)
+    write_json(os.path.join(root, "english-punctuation-practice.json"), doc)
+    for tid, qs in sorted(by_topic.items()):
+        m = re.match(r"(css|pms)-(\d{4})", tid)
+        nice = (m.group(1).upper() + " " + m.group(2)) if m else tid
+        tdoc = {
+            "id": f"{bank_id}-{tid}",
+            "name": f"Punctuation: {nice}",
+            "title": f"Punctuation: {nice}",
+            "subtitle": f"{len(qs)} items",
+            "bank": bank_id,
+            "questions": qs,
+        }
+        write_json(os.path.join(root, "by-topic", f"{tid}.json"), tdoc)
+    return len(doc["questions"])
 
 
 def main():
-    for name in ("sentence-correction.json", "punctuation.json", "voices.json", "prepositions.json"):
+    needed = ("sentence-correction.json", "punctuation.json", "voices.json", "prepositions.json")
+    for name in needed:
         if not os.path.exists(os.path.join(SRC, name)):
             sys.exit(f"Missing {SRC}/{name}")
-    os.makedirs(SRC, exist_ok=True)
-    n_prep = import_prepositions()
-    n_sc = import_study_bank(
-        "sentence-correction.json",
-        "english-sentence-correction",
-        "english-sentence-correction",
-        "Sentence Correction",
-        lambda r: f"CSS Precis 2016–2026 · {r['itemCount']} sentences",
-    )
-    n_punct = import_study_bank(
-        "punctuation.json",
-        "english-punctuation",
-        "english-punctuation",
-        "Punctuation",
-        lambda r: f"CSS Precis 2016–2026 · {r['itemCount']} items (paragraphs & sentences)",
-    )
-    n_voices = import_study_bank(
-        "voices.json",
-        "english-voices",
-        "english-voices",
-        "Change of Voice",
-        lambda r: f"PMS English Precis 2019–2024 · {r['itemCount']} sentences",
-    )
-    print("Imported:", {"prepositions": n_prep, "sentence-correction": n_sc, "punctuation": n_punct, "voices": n_voices})
+    counts = {
+        "prepositions": import_prepositions(),
+        "sentence-correction": import_sentence_correction(),
+        "punctuation": import_punctuation_study(),
+        "voices": import_voices(),
+    }
+    print("Imported:", counts)
 
 
 if __name__ == "__main__":

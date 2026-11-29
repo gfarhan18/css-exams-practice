@@ -82,7 +82,7 @@ if os.path.exists(prcat_path):
                    or not all(str(v).strip() for v in q["options"].values()):
                     perr.append(f"{b['file']} Q{q.get('id')}: bad shape")
             key = lambda q: q.get("srcId") or json.dumps([q["text"], q["options"], q["answer"]], ensure_ascii=False)
-            mcq_qfields = ("id", "text", "options", "answer", "explanation", "section", "sources", "completed", "caveat", "originalFormat", "srcId")
+            mcq_qfields = ("id", "text", "options", "answer", "explanation", "section", "sources", "completed", "caveat", "originalFormat", "srcId", "alreadyCorrect", "category", "direction")
         pos = {key(q): i for i, q in enumerate(qs)}
         packs = []
         # 1) year packs from sources (CSS YYYY / PMS YYYY); fall back to section suffix for older banks

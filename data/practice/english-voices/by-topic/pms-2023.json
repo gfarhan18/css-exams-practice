@@ -2,104 +2,146 @@
  "id": "english-voices-pms-2023",
  "name": "Change of Voice: PMS 2023",
  "title": "Change of Voice: PMS 2023",
- "subtitle": "7 items",
+ "subtitle": "7 MCQs",
  "bank": "english-voices",
  "questions": [
   {
    "id": 15,
    "srcId": "voice-pms-2022-01",
+   "text": "PMS 2022 · PMS 2023 — Active to Passive: \"Do not pay him anything.\"",
+   "options": {
+    "A": "Let him not be paid anything.",
+    "B": "Let him not be pay anything.",
+    "C": "Do not him be paid anything.",
+    "D": "Let him not paid anything."
+   },
+   "answer": "A",
+   "explanation": "A negative imperative with two objects is made passive with let + indirect object + not be + past participle (Let him not be paid anything). Let nothing be paid to him is also acceptable.\nSource: PMS 2022, PMS 2023.",
    "section": "PMS 2022 · PMS 2023",
    "sources": [
     "PMS 2022",
     "PMS 2023"
    ],
-   "prompt": "Do not pay him anything.",
-   "answer": "Let him not be paid anything.",
-   "explanation": "A negative imperative with two objects is made passive with let + indirect object + not be + past participle (Let him not be paid anything). Let nothing be paid to him is also acceptable.\nSource: PMS 2022, PMS 2023.",
    "caveat": "",
    "direction": "Active to Passive"
   },
   {
    "id": 16,
    "srcId": "voice-pms-2022-02",
+   "text": "PMS 2022 · PMS 2023 — Active to Passive: \"They will have caught the thief\"",
+   "options": {
+    "A": "The thief will have been caught by them.",
+    "B": "The thief will have caught by them.",
+    "C": "The thief will be caught by them.",
+    "D": "The thief will have been catching by them."
+   },
+   "answer": "A",
+   "explanation": "Future perfect active (will have caught) becomes future perfect passive (will have been caught). The paper has no full stop; the converted sentence supplies one.\nSource: PMS 2022, PMS 2023.",
    "section": "PMS 2022 · PMS 2023",
    "sources": [
     "PMS 2022",
     "PMS 2023"
    ],
-   "prompt": "They will have caught the thief",
-   "answer": "The thief will have been caught by them.",
-   "explanation": "Future perfect active (will have caught) becomes future perfect passive (will have been caught). The paper has no full stop; the converted sentence supplies one.\nSource: PMS 2022, PMS 2023.",
    "caveat": "",
    "direction": "Active to Passive"
   },
   {
    "id": 17,
    "srcId": "voice-pms-2022-03",
+   "text": "PMS 2022 · PMS 2023 — Active to Passive: \"I shall prove her innocence.\"",
+   "options": {
+    "A": "Her innocence shall be prove by me.",
+    "B": "Her innocence shall be proving by me.",
+    "C": "Her innocence shall be proved by me.",
+    "D": "Her innocence shall proved by me."
+   },
+   "answer": "C",
+   "explanation": "Shall prove becomes shall be proved (proved is the usual British past participle; proven is also possible). The object her innocence becomes the subject.\nSource: PMS 2022, PMS 2023.",
    "section": "PMS 2022 · PMS 2023",
    "sources": [
     "PMS 2022",
     "PMS 2023"
    ],
-   "prompt": "I shall prove her innocence.",
-   "answer": "Her innocence shall be proved by me.",
-   "explanation": "Shall prove becomes shall be proved (proved is the usual British past participle; proven is also possible). The object her innocence becomes the subject.\nSource: PMS 2022, PMS 2023.",
    "caveat": "",
    "direction": "Active to Passive"
   },
   {
    "id": 18,
    "srcId": "voice-pms-2022-04",
+   "text": "PMS 2022 · PMS 2023 — Active to Passive: \"Lock the door.\"",
+   "options": {
+    "A": "Let the door locked.",
+    "B": "The door is lock.",
+    "C": "Let the door be locked.",
+    "D": "Let the door be locking."
+   },
+   "answer": "C",
+   "explanation": "A simple affirmative imperative becomes Let + object + be + past participle.\nSource: PMS 2022, PMS 2023.",
    "section": "PMS 2022 · PMS 2023",
    "sources": [
     "PMS 2022",
     "PMS 2023"
    ],
-   "prompt": "Lock the door.",
-   "answer": "Let the door be locked.",
-   "explanation": "A simple affirmative imperative becomes Let + object + be + past participle.\nSource: PMS 2022, PMS 2023.",
    "caveat": "",
    "direction": "Active to Passive"
   },
   {
    "id": 19,
    "srcId": "voice-pms-2022-05",
+   "text": "PMS 2022 · PMS 2023 — Active to Passive: \"I had rung the bell.\"",
+   "options": {
+    "A": "The bell was been rung by me.",
+    "B": "The bell had been rung by me.",
+    "C": "The bell had been rang by me.",
+    "D": "The bell had rung by me."
+   },
+   "answer": "B",
+   "explanation": "Past perfect active (had rung) becomes past perfect passive (had been rung).\nSource: PMS 2022, PMS 2023.",
    "section": "PMS 2022 · PMS 2023",
    "sources": [
     "PMS 2022",
     "PMS 2023"
    ],
-   "prompt": "I had rung the bell.",
-   "answer": "The bell had been rung by me.",
-   "explanation": "Past perfect active (had rung) becomes past perfect passive (had been rung).\nSource: PMS 2022, PMS 2023.",
    "caveat": "",
    "direction": "Active to Passive"
   },
   {
    "id": 20,
    "srcId": "voice-pms-2022-06",
+   "text": "PMS 2022 · PMS 2023 — Active to Passive: \"I bought two books.\"",
+   "options": {
+    "A": "Two books were buying by me.",
+    "B": "Two books were bought by me.",
+    "C": "Two books was bought by me.",
+    "D": "Two books were buy by me."
+   },
+   "answer": "B",
+   "explanation": "Past simple bought becomes were bought, agreeing with the plural subject two books.\nSource: PMS 2022, PMS 2023.",
    "section": "PMS 2022 · PMS 2023",
    "sources": [
     "PMS 2022",
     "PMS 2023"
    ],
-   "prompt": "I bought two books.",
-   "answer": "Two books were bought by me.",
-   "explanation": "Past simple bought becomes were bought, agreeing with the plural subject two books.\nSource: PMS 2022, PMS 2023.",
    "caveat": "",
    "direction": "Active to Passive"
   },
   {
    "id": 21,
    "srcId": "voice-pms-2022-07",
+   "text": "PMS 2022 · PMS 2023 — Active to Passive: \"He issued three tickets to them.\"",
+   "options": {
+    "A": "Three tickets were issued them by him.",
+    "B": "Three tickets was issued to them by him.",
+    "C": "Three tickets were issued to them by him.",
+    "D": "Three tickets were issue to them by him."
+   },
+   "answer": "C",
+   "explanation": "Past simple issued becomes were issued. The direct object three tickets becomes the subject; the prepositional complement to them is kept.\nSource: PMS 2022, PMS 2023.",
    "section": "PMS 2022 · PMS 2023",
    "sources": [
     "PMS 2022",
     "PMS 2023"
    ],
-   "prompt": "He issued three tickets to them.",
-   "answer": "Three tickets were issued to them by him.",
-   "explanation": "Past simple issued becomes were issued. The direct object three tickets becomes the subject; the prepositional complement to them is kept.\nSource: PMS 2022, PMS 2023.",
    "caveat": "",
    "direction": "Active to Passive"
   }

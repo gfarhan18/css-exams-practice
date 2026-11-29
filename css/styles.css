@@ -71,13 +71,14 @@ button{font:inherit;cursor:pointer}
 .section-tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.4px;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
 .qtext{font-size:clamp(17px,2.1vw,20px);line-height:1.55;margin:0 0 20px;font-weight:600}
 .options{display:grid;gap:12px}
-.opt{display:flex;align-items:center;gap:14px;text-align:left;width:100%;padding:14px 16px;border-radius:14px;
+.opt{display:flex;align-items:flex-start;gap:14px;text-align:left;width:100%;padding:14px 16px;border-radius:14px;
   border:1.5px solid var(--line);background:#fff;color:var(--ink);font-size:16px;line-height:1.4;position:relative;overflow:hidden;
   transition:border-color .15s,background .15s,transform .1s}
 .opt:hover:not(:disabled){border-color:var(--teal-2);background:#f7fbfa}
 .opt:active:not(:disabled){transform:scale(.995)}
 .opt:disabled{cursor:default}
-.opt .key{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-weight:700;background:var(--bg2);color:var(--teal)}
+.opt .key{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-weight:700;background:var(--bg2);color:var(--teal);margin-top:1px}
+.opt .txt{flex:1;min-width:0;line-height:1.5;overflow-wrap:anywhere;word-break:normal}
 .opt .mark{margin-left:auto;font-weight:700;font-size:18px}
 .opt.correct{border-color:var(--green-bd);background:var(--green-bg);border-left:8px solid var(--green)}
 .opt.correct .key{background:var(--green);color:#fff}

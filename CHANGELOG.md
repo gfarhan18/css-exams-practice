@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-29 — Sentence Correction & Change of Voice → MCQ mode
+
+### Changed
+- **Sentence Correction** (88) and **Change of Voice** (27) now use the standard four-option MCQ quiz (scores, year/topic packs, instant feedback) instead of reveal/textarea study mode.
+- MCQ sources: `data/sources/english-grammar/sentence-correction.json` and `voices.json` (4-option datasets with balanced `answerIndex`).
+- Question stems: `Choose the correct version of: "…"` and `{direction}: "…"`. Options keep the source order A–D.
+- **Punctuation** remains study/reveal mode; **Prepositions** unchanged.
+- Option buttons use improved wrapping for long sentence choices on mobile.
+
 ## 2026-11-29 — English Precis grammar practice banks (Sentence Correction, Punctuation, Voices, Prepositions)
 
 ### Added

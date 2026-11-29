@@ -2,97 +2,139 @@
  "id": "english-voices-pms-2020",
  "name": "Change of Voice: PMS 2020",
  "title": "Change of Voice: PMS 2020",
- "subtitle": "7 items",
+ "subtitle": "7 MCQs",
  "bank": "english-voices",
  "questions": [
   {
    "id": 8,
    "srcId": "voice-pms-2020-01",
+   "text": "PMS 2020 — Active to Passive: \"He wrote a letter to his friend yesterday.\"",
+   "options": {
+    "A": "A letter was written to his friend by him yesterday.",
+    "B": "A letter is written to his friend by him yesterday.",
+    "C": "A letter was written his friend by him yesterday.",
+    "D": "A letter was wrote to his friend by him yesterday."
+   },
+   "answer": "A",
+   "explanation": "Past simple wrote becomes was written. The direct object a letter becomes the subject; the prepositional complement to his friend and the time adverb yesterday are kept.\nSource: PMS 2020.",
    "section": "PMS 2020",
    "sources": [
     "PMS 2020"
    ],
-   "prompt": "He wrote a letter to his friend yesterday.",
-   "answer": "A letter was written to his friend by him yesterday.",
-   "explanation": "Past simple wrote becomes was written. The direct object a letter becomes the subject; the prepositional complement to his friend and the time adverb yesterday are kept.\nSource: PMS 2020.",
    "caveat": "",
    "direction": "Active to Passive"
   },
   {
    "id": 9,
    "srcId": "voice-pms-2020-02",
+   "text": "PMS 2020 — Active to Passive: \"open the door of my car.\"",
+   "options": {
+    "A": "Let the door of my car opened.",
+    "B": "Let the door of my car be opening.",
+    "C": "The door of my car is open.",
+    "D": "Let the door of my car be opened."
+   },
+   "answer": "D",
+   "explanation": "An imperative with an object becomes Let + object + be + past participle. The paper prints the verb in lower case; the converted sentence is capitalised as a stand-alone sentence.\nSource: PMS 2020.",
    "section": "PMS 2020",
    "sources": [
     "PMS 2020"
    ],
-   "prompt": "open the door of my car.",
-   "answer": "Let the door of my car be opened.",
-   "explanation": "An imperative with an object becomes Let + object + be + past participle. The paper prints the verb in lower case; the converted sentence is capitalised as a stand-alone sentence.\nSource: PMS 2020.",
    "caveat": "",
    "direction": "Active to Passive"
   },
   {
    "id": 10,
    "srcId": "voice-pms-2020-03",
+   "text": "PMS 2020 — Passive to Active: \"The thief was arrested by the police.\"",
+   "options": {
+    "A": "The police arrested the thief.",
+    "B": "The police were arrested the thief.",
+    "C": "The police was arrested the thief.",
+    "D": "The thief arrested by the police."
+   },
+   "answer": "A",
+   "explanation": "This sentence is already passive. Change of voice therefore means going back to the active: the agent the police becomes the subject, and was arrested becomes arrested.\nSource: PMS 2020.",
    "section": "PMS 2020",
    "sources": [
     "PMS 2020"
    ],
-   "prompt": "The thief was arrested by the police.",
-   "answer": "The police arrested the thief.",
-   "explanation": "This sentence is already passive. Change of voice therefore means going back to the active: the agent the police becomes the subject, and was arrested becomes arrested.\nSource: PMS 2020.",
    "caveat": "",
    "direction": "Passive to Active"
   },
   {
    "id": 11,
    "srcId": "voice-pms-2020-04",
+   "text": "PMS 2020 — Active to Passive: \"He broke the window pane.\"",
+   "options": {
+    "A": "The window pane was broke by him.",
+    "B": "The window pane is broken by him.",
+    "C": "The window pane was broken by him.",
+    "D": "The window pane was breaking by him."
+   },
+   "answer": "C",
+   "explanation": "Past simple broke becomes was broken. The object the window pane becomes the subject.\nSource: PMS 2020.",
    "section": "PMS 2020",
    "sources": [
     "PMS 2020"
    ],
-   "prompt": "He broke the window pane.",
-   "answer": "The window pane was broken by him.",
-   "explanation": "Past simple broke becomes was broken. The object the window pane becomes the subject.\nSource: PMS 2020.",
    "caveat": "",
    "direction": "Active to Passive"
   },
   {
    "id": 12,
    "srcId": "voice-pms-2020-05",
+   "text": "PMS 2020 — Active to Passive: \"We should support the needy.\"",
+   "options": {
+    "A": "The needy should supported by us.",
+    "B": "The needy should being supported by us.",
+    "C": "The needy should be support by us.",
+    "D": "The needy should be supported by us."
+   },
+   "answer": "D",
+   "explanation": "A modal active (should support) becomes modal + be + past participle (should be supported). The needy is a plural-in-form noun phrase and keeps a plural reading.\nSource: PMS 2020.",
    "section": "PMS 2020",
    "sources": [
     "PMS 2020"
    ],
-   "prompt": "We should support the needy.",
-   "answer": "The needy should be supported by us.",
-   "explanation": "A modal active (should support) becomes modal + be + past participle (should be supported). The needy is a plural-in-form noun phrase and keeps a plural reading.\nSource: PMS 2020.",
    "caveat": "",
    "direction": "Active to Passive"
   },
   {
    "id": 13,
    "srcId": "voice-pms-2020-06",
+   "text": "PMS 2020 — Active to Passive: \"The king abdicated the throne.\"",
+   "options": {
+    "A": "The throne was abdicate by the king.",
+    "B": "The throne is abdicated by the king.",
+    "C": "The throne was abdicated the king.",
+    "D": "The throne was abdicated by the king."
+   },
+   "answer": "D",
+   "explanation": "Past simple abdicated becomes was abdicated. The throne becomes the subject.\nSource: PMS 2020.",
    "section": "PMS 2020",
    "sources": [
     "PMS 2020"
    ],
-   "prompt": "The king abdicated the throne.",
-   "answer": "The throne was abdicated by the king.",
-   "explanation": "Past simple abdicated becomes was abdicated. The throne becomes the subject.\nSource: PMS 2020.",
    "caveat": "",
    "direction": "Active to Passive"
   },
   {
    "id": 14,
    "srcId": "voice-pms-2020-07",
+   "text": "PMS 2020 — Change the Voice: \"The sun rises in the east.\"",
+   "options": {
+    "A": "No passive voice possible (intransitive verb)",
+    "B": "In the east, the sun is risen.",
+    "C": "The sun is risen in the east.",
+    "D": "The east is risen by the sun."
+   },
+   "answer": "A",
+   "explanation": "Rise is an intransitive verb here and has no direct object, so a true passive is not possible. Forms such as The east is risen in by the sun are not standard English and should not be used.\nSource: PMS 2020.",
    "section": "PMS 2020",
    "sources": [
     "PMS 2020"
    ],
-   "prompt": "The sun rises in the east.",
-   "answer": "This sentence cannot be changed into the passive voice.",
-   "explanation": "Rise is an intransitive verb here and has no direct object, so a true passive is not possible. Forms such as The east is risen in by the sun are not standard English and should not be used.\nSource: PMS 2020.",
    "caveat": "Some cheap exam keys invent a passive for this sentence. There is no grammatical passive because rise has no object.",
    "direction": "Change the Voice"
   }

@@ -2,112 +2,168 @@
  "id": "english-sentence-correction-css-2021",
  "name": "Sentence Correction: CSS 2021",
  "title": "Sentence Correction: CSS 2021",
- "subtitle": "8 items",
+ "subtitle": "8 MCQs",
  "bank": "english-sentence-correction",
  "questions": [
   {
    "id": 41,
    "srcId": "sc-css-2021-01",
+   "text": "CSS 2021 — Choose the correct version of: \"They were lieing in the sun.\"",
+   "options": {
+    "A": "They were laying in the sun.",
+    "B": "They were lieing in the sun.",
+    "C": "They were lain in the sun.",
+    "D": "They were lying in the sun."
+   },
+   "answer": "D",
+   "explanation": "The present participle of lie (to recline) is lying. Lieing is not a standard spelling. (Laying would also be wrong, because lay is transitive.)\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "They were lieing in the sun.",
-   "answer": "They were lying in the sun.",
-   "explanation": "The present participle of lie (to recline) is lying. Lieing is not a standard spelling. (Laying would also be wrong, because lay is transitive.)\nSource: CSS 2021.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Word Choice"
   },
   {
    "id": 42,
    "srcId": "sc-css-2021-02",
+   "text": "CSS 2021 — Choose the correct version of: \"He will not come without he is asked.\"",
+   "options": {
+    "A": "He will not come unless he will be asked.",
+    "B": "He will not come without he asked.",
+    "C": "He will not come without he is asked.",
+    "D": "He will not come unless he is asked."
+   },
+   "answer": "D",
+   "explanation": "Without cannot introduce a finite clause in this way. Use unless he is asked, or without being asked.\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "He will not come without he is asked.",
-   "answer": "He will not come unless he is asked.",
-   "explanation": "Without cannot introduce a finite clause in this way. Use unless he is asked, or without being asked.\nSource: CSS 2021.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 43,
    "srcId": "sc-css-2021-03",
+   "text": "CSS 2021 — Choose the correct version of: \"John as well as Harry bear witness to it.\"",
+   "options": {
+    "A": "John as well as Harry bear witness to it.",
+    "B": "John as well as Harry bears witness to it.",
+    "C": "John as well as Harry have bear witness to it.",
+    "D": "John as well as Harry are bearing witness to it."
+   },
+   "answer": "B",
+   "explanation": "When two subjects are joined by as well as, the verb agrees with the first subject: John… bears.\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "John as well as Harry bear witness to it.",
-   "answer": "John as well as Harry bears witness to it.",
-   "explanation": "When two subjects are joined by as well as, the verb agrees with the first subject: John… bears.\nSource: CSS 2021.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Subject-Verb Agreement"
   },
   {
    "id": 44,
    "srcId": "sc-css-2021-04",
+   "text": "CSS 2021 — Choose the correct version of: \"The crew was now on board and they soon busied themselves in preparing to meet the coming storm.\"",
+   "options": {
+    "A": "The crew were now on board and they soon busied themselves in preparing to meet the coming storm.",
+    "B": "The crew were now on board and it soon busied themselves in preparing to meet the coming storm.",
+    "C": "The crew was now on board and they soon busied themselves in preparing to meet the coming storm.",
+    "D": "The crew was now on board and they soon busied itself in preparing to meet the coming storm."
+   },
+   "answer": "A",
+   "explanation": "The sentence mixes a singular verb (was) with a plural pronoun (they). Treat crew as plural throughout (were… they… themselves), which is the usual British choice when the members act individually.\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "The crew was now on board and they soon busied themselves in preparing to meet the coming storm.",
-   "answer": "The crew were now on board and they soon busied themselves in preparing to meet the coming storm.",
-   "explanation": "The sentence mixes a singular verb (was) with a plural pronoun (they). Treat crew as plural throughout (were… they… themselves), which is the usual British choice when the members act individually.\nSource: CSS 2021.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Subject-Verb Agreement"
   },
   {
    "id": 45,
    "srcId": "sc-css-2021-05",
+   "text": "CSS 2021 — Choose the correct version of: \"Could I have piece of please?\"",
+   "options": {
+    "A": "Could I have piece, please?",
+    "B": "Could I have a piece, please?",
+    "C": "Could I have the piece of please?",
+    "D": "Could I have piece of please?"
+   },
+   "answer": "B",
+   "explanation": "The printed wording is incomplete and almost certainly missing a noun after of (very likely pie) as well as the article a and a comma before please. The conservative grammatical fix is Could I have a piece, please? If the intended noun is pie, the full correction is Could I have a piece of pie, please?\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "Could I have piece of please?",
-   "answer": "Could I have a piece, please?",
-   "explanation": "The printed wording is incomplete and almost certainly missing a noun after of (very likely pie) as well as the article a and a comma before please. The conservative grammatical fix is Could I have a piece, please? If the intended noun is pie, the full correction is Could I have a piece of pie, please?\nSource: CSS 2021.",
    "caveat": "The paper prints the odd wording “piece of please,” which may be a typesetting omission of a noun such as pie. The article a and the comma before please are certainly required.",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Article"
   },
   {
    "id": 46,
    "srcId": "sc-css-2021-06",
+   "text": "CSS 2021 — Choose the correct version of: \"Is there a sport club near by?\"",
+   "options": {
+    "A": "Is there a sport club nearby?",
+    "B": "Is there a sports club near by?",
+    "C": "Is there a sports club nearby?",
+    "D": "Is there a sport club near by?"
+   },
+   "answer": "C",
+   "explanation": "The usual compound is sports club (sports as a classifying noun), and nearby is written as one word when used as an adverb.\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "Is there a sport club near by?",
-   "answer": "Is there a sports club nearby?",
-   "explanation": "The usual compound is sports club (sports as a classifying noun), and nearby is written as one word when used as an adverb.\nSource: CSS 2021.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Word Choice"
   },
   {
    "id": 47,
    "srcId": "sc-css-2021-07",
+   "text": "CSS 2021 — Choose the correct version of: \"The coat is quite big.\"",
+   "options": {
+    "A": "The coat is quite a big.",
+    "B": "No correction needed (the sentence is already correct)",
+    "C": "The coat are quite big.",
+    "D": "The coat is quite bigger."
+   },
+   "answer": "B",
+   "explanation": "There is no grammatical error. Quite big is standard English. In a “correct only five” set this sentence can be left unchanged. (Too big would change the meaning to excess rather than correct an error.)\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "The coat is quite big.",
-   "answer": "The coat is quite big.",
-   "explanation": "There is no grammatical error. Quite big is standard English. In a “correct only five” set this sentence can be left unchanged. (Too big would change the meaning to excess rather than correct an error.)\nSource: CSS 2021.",
    "caveat": "",
-   "alreadyCorrect": true
+   "alreadyCorrect": true,
+   "category": "Already Correct"
   },
   {
    "id": 48,
    "srcId": "sc-css-2021-08",
+   "text": "CSS 2021 — Choose the correct version of: \"It’s only a short travel by train.\"",
+   "options": {
+    "A": "It’s only a short travel by train.",
+    "B": "It’s only short travel by train.",
+    "C": "It’s only a short journey by train.",
+    "D": "It’s only a short travels by train."
+   },
+   "answer": "C",
+   "explanation": "Travel is normally uncountable and is not used with a after short. The countable noun needed here is journey or trip.\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "It’s only a short travel by train.",
-   "answer": "It’s only a short journey by train.",
-   "explanation": "Travel is normally uncountable and is not used with a after short. The countable noun needed here is journey or trip.\nSource: CSS 2021.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Word Choice"
   }
  ]
 }
