@@ -1,8 +1,8 @@
 {
  "id": "english-sentence-correction",
  "name": "Sentence Correction",
- "title": "Sentence Correction — CSS English Precis & Composition",
- "subtitle": "CSS Precis 2016–2026 · 88 sentences",
+ "title": "Sentence Correction — 4-option MCQs (CSS 2016–2026)",
+ "subtitle": "CSS Precis 2016–2026 · 88 MCQs",
  "bank": "english-sentence-correction",
  "year": null,
  "rtl": false,
@@ -15,1146 +15,1762 @@
   {
    "id": 1,
    "srcId": "sc-css-2016-01",
+   "text": "CSS 2016 — Choose the correct version of: \"We were staying at my sister’s cape’s code vacation home.\"",
+   "options": {
+    "A": "We were staying at my sister’s Cape Cod vacation home.",
+    "B": "We were staying at my sister’s Capes Code vacation home.",
+    "C": "We were staying at my sister’s cape’s code vacation home.",
+    "D": "We were staying at my sisters Cape Cod vacation home."
+   },
+   "answer": "A",
+   "explanation": "Cape Cod is a place name, not a possessive. The paper’s “cape’s code” is a word-choice/apostrophe error for the Massachusetts peninsula Cape Cod.\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "We were staying at my sister’s cape’s code vacation home.",
-   "answer": "We were staying at my sister’s Cape Cod vacation home.",
-   "explanation": "Cape Cod is a place name, not a possessive. The paper’s “cape’s code” is a word-choice/apostrophe error for the Massachusetts peninsula Cape Cod.\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Word Choice"
   },
   {
    "id": 2,
    "srcId": "sc-css-2016-02",
+   "text": "CSS 2016 — Choose the correct version of: \"She recommended me that I take a few days off from work.\"",
+   "options": {
+    "A": "She recommended me to take a few days off from work.",
+    "B": "She recommended me that I take a few days off from work.",
+    "C": "She recommended that I took a few days off from work.",
+    "D": "She recommended that I take a few days off from work."
+   },
+   "answer": "D",
+   "explanation": "Recommend is not followed by an indirect object pronoun. The correct pattern is recommend that + clause (or recommend + -ing / recommend something to someone).\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "She recommended me that I take a few days off from work.",
-   "answer": "She recommended that I take a few days off from work.",
-   "explanation": "Recommend is not followed by an indirect object pronoun. The correct pattern is recommend that + clause (or recommend + -ing / recommend something to someone).\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 3,
    "srcId": "sc-css-2016-03",
+   "text": "CSS 2016 — Choose the correct version of: \"I tried to explain him the problem, but he had difficulty understanding me.\"",
+   "options": {
+    "A": "I tried to explain him of the problem, but he had difficulty understanding me.",
+    "B": "I tried to explain him about the problem, but he had difficulty understanding me.",
+    "C": "I tried to explain him the problem, but he had difficulty understanding me.",
+    "D": "I tried to explain the problem to him, but he had difficulty understanding me."
+   },
+   "answer": "D",
+   "explanation": "Explain does not take an indirect object before the direct object. Use explain something to someone.\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "I tried to explain him the problem, but he had difficulty understanding me.",
-   "answer": "I tried to explain the problem to him, but he had difficulty understanding me.",
-   "explanation": "Explain does not take an indirect object before the direct object. Use explain something to someone.\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 4,
    "srcId": "sc-css-2016-04",
+   "text": "CSS 2016 — Choose the correct version of: \"I’ll do the grocery shopping for you grandma, Lucy said.\"",
+   "options": {
+    "A": "I’ll do the grocery shopping for you grandma, Lucy said.",
+    "B": "I’ll do the grocery shopping for you, grandma, Lucy said.",
+    "C": "“I’ll do the grocery shopping for you grandma”, Lucy said.",
+    "D": "“I’ll do the grocery shopping for you, Grandma,” Lucy said."
+   },
+   "answer": "D",
+   "explanation": "This is direct speech, so it needs quotation marks. A comma is also required before the vocative Grandma, and another comma (or a period) before the reporting clause.\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "I’ll do the grocery shopping for you grandma, Lucy said.",
-   "answer": "“I’ll do the grocery shopping for you, Grandma,” Lucy said.",
-   "explanation": "This is direct speech, so it needs quotation marks. A comma is also required before the vocative Grandma, and another comma (or a period) before the reporting clause.\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Punctuation"
   },
   {
    "id": 5,
    "srcId": "sc-css-2016-05",
+   "text": "CSS 2016 — Choose the correct version of: \"We took a tent, a cooler, and a sleeping bag.\"",
+   "options": {
+    "A": "No correction needed (the sentence is already correct)",
+    "B": "We took a tent, a cooler, or a sleeping bags.",
+    "C": "We was taking a tent, a cooler, and a sleeping bag.",
+    "D": "We took a tent a cooler and a sleeping bag."
+   },
+   "answer": "A",
+   "explanation": "No grammatical or punctuation error. The list is correctly coordinated, and the Oxford comma is acceptable. In a “correct only five” set, this sentence can be left unchanged.\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "We took a tent, a cooler, and a sleeping bag.",
-   "answer": "We took a tent, a cooler, and a sleeping bag.",
-   "explanation": "No grammatical or punctuation error. The list is correctly coordinated, and the Oxford comma is acceptable. In a “correct only five” set, this sentence can be left unchanged.\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": true
+   "alreadyCorrect": true,
+   "category": "Already Correct"
   },
   {
    "id": 6,
    "srcId": "sc-css-2016-06",
+   "text": "CSS 2016 — Choose the correct version of: \"I don’t know why you didn’t go. If I were you, I should have gone.\"",
+   "options": {
+    "A": "I don’t know why you didn’t go. If I had been you, I will have gone.",
+    "B": "I don’t know why you didn’t go. If I were you, I should have gone.",
+    "C": "I don’t know why you didn’t go. If I had been you, I would have gone.",
+    "D": "I don’t know why you didn’t go. If I have been you, I would have gone."
+   },
+   "answer": "C",
+   "explanation": "The second sentence refers to a past, unfulfilled action, so it needs a past unreal conditional: If I had been you, I would have gone. (If I were you, I would go is used for present/future advice.) “Should have gone” is not the standard form here.\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "I don’t know why you didn’t go. If I were you, I should have gone.",
-   "answer": "I don’t know why you didn’t go. If I had been you, I would have gone.",
-   "explanation": "The second sentence refers to a past, unfulfilled action, so it needs a past unreal conditional: If I had been you, I would have gone. (If I were you, I would go is used for present/future advice.) “Should have gone” is not the standard form here.\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 7,
    "srcId": "sc-css-2016-07",
+   "text": "CSS 2016 — Choose the correct version of: \"Kevin says he stopped to travel internationally because of his family.\"",
+   "options": {
+    "A": "Kevin says he stopped to travelling internationally because of his family.",
+    "B": "Kevin says he stopped travelling internationally because of his family.",
+    "C": "Kevin says he stopped to travel internationally because of his family.",
+    "D": "Kevin says he has stopped travel internationally because of his family."
+   },
+   "answer": "B",
+   "explanation": "Stop + infinitive means “pause in order to do something.” Stop + gerund means “give up a habit.” The intended meaning is that he gave up international travel, so stopped travelling (US: traveling) is required.\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "Kevin says he stopped to travel internationally because of his family.",
-   "answer": "Kevin says he stopped travelling internationally because of his family.",
-   "explanation": "Stop + infinitive means “pause in order to do something.” Stop + gerund means “give up a habit.” The intended meaning is that he gave up international travel, so stopped travelling (US: traveling) is required.\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 8,
    "srcId": "sc-css-2016-08",
+   "text": "CSS 2016 — Choose the correct version of: \"Don’t run! Mr. Salman shouted.\"",
+   "options": {
+    "A": "Don’t run!” Mr. Salman shouted.",
+    "B": "Don’t run, Mr. Salman shouted.",
+    "C": "“Don’t run!” Mr. Salman shouted.",
+    "D": "Don’t run! Mr. Salman shouted."
+   },
+   "answer": "C",
+   "explanation": "The imperative is direct speech and must be enclosed in quotation marks.\nSource: CSS 2016.",
    "section": "CSS 2016",
    "sources": [
     "CSS 2016"
    ],
-   "prompt": "Don’t run! Mr. Salman shouted.",
-   "answer": "“Don’t run!” Mr. Salman shouted.",
-   "explanation": "The imperative is direct speech and must be enclosed in quotation marks.\nSource: CSS 2016.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Punctuation"
   },
   {
    "id": 9,
    "srcId": "sc-css-2017-01",
+   "text": "CSS 2017 — Choose the correct version of: \"In the accident one of my arms was broken and my legs bruised.\"",
+   "options": {
+    "A": "In the accident one of my arms was broken and my legs were bruised.",
+    "B": "In the accident one of my arms was broken and my legs bruised.",
+    "C": "In the accident one of my arms was broken and my legs was bruised.",
+    "D": "In the accident one of my arms were broken and my legs bruised."
+   },
+   "answer": "A",
+   "explanation": "The second clause needs its own verb. Were cannot be omitted because the two subjects (one arm / my legs) do not share the same verb form in a way that allows ellipsis of was.\nSource: CSS 2017.",
    "section": "CSS 2017",
    "sources": [
     "CSS 2017"
    ],
-   "prompt": "In the accident one of my arms was broken and my legs bruised.",
-   "answer": "In the accident one of my arms was broken and my legs were bruised.",
-   "explanation": "The second clause needs its own verb. Were cannot be omitted because the two subjects (one arm / my legs) do not share the same verb form in a way that allows ellipsis of was.\nSource: CSS 2017.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Parallelism"
   },
   {
    "id": 10,
    "srcId": "sc-css-2017-02",
+   "text": "CSS 2017 — Choose the correct version of: \"The people who had been raising slogans against the government for many hours they wanted increase in their salaries.\"",
+   "options": {
+    "A": "The people who had been raising slogans against the government for many hours wanted increase in their salaries.",
+    "B": "The people who had been raising slogans against the government for many hours they wanted an increase in their salaries.",
+    "C": "The people who had been raising slogans against the government for many hours wanted an increase in their salaries.",
+    "D": "The people who had been raising slogans against the government for many hours they wanted increase in their salaries."
+   },
+   "answer": "C",
+   "explanation": "The relative clause already contains the subject (the people). The extra pronoun they is a double-subject error. Also add the article an before increase.\nSource: CSS 2017.",
    "section": "CSS 2017",
    "sources": [
     "CSS 2017"
    ],
-   "prompt": "The people who had been raising slogans against the government for many hours they wanted increase in their salaries.",
-   "answer": "The people who had been raising slogans against the government for many hours wanted an increase in their salaries.",
-   "explanation": "The relative clause already contains the subject (the people). The extra pronoun they is a double-subject error. Also add the article an before increase.\nSource: CSS 2017.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Pronoun"
   },
   {
    "id": 11,
    "srcId": "sc-css-2017-03",
+   "text": "CSS 2017 — Choose the correct version of: \"You have been working very hard for the last two years. Isn’t it?\"",
+   "options": {
+    "A": "You have been working very hard for the last two years, haven’t you?",
+    "B": "You have been working very hard for the last two years. Isn’t it?",
+    "C": "You have been working very hard for the last two years, haven’t it?",
+    "D": "You have been working very hard for the last two years, isn’t you?"
+   },
+   "answer": "A",
+   "explanation": "A question tag must match the auxiliary and subject of the main clause: have been → haven’t you. Isn’t it? is not a valid tag here.\nSource: CSS 2017.",
    "section": "CSS 2017",
    "sources": [
     "CSS 2017"
    ],
-   "prompt": "You have been working very hard for the last two years. Isn’t it?",
-   "answer": "You have been working very hard for the last two years, haven’t you?",
-   "explanation": "A question tag must match the auxiliary and subject of the main clause: have been → haven’t you. Isn’t it? is not a valid tag here.\nSource: CSS 2017.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Subject-Verb Agreement"
   },
   {
    "id": 12,
    "srcId": "sc-css-2017-04",
+   "text": "CSS 2017 — Choose the correct version of: \"John could hardly do no better than to have caught a bass of such dimensions.\"",
+   "options": {
+    "A": "John could hardly do no better than to have caught a bass of such dimensions.",
+    "B": "John could hardly not do better than to have caught a bass of such dimensions.",
+    "C": "John could hardly do better than catch a bass of such dimensions.",
+    "D": "John could hardly do no better than catch a bass of such dimensions."
+   },
+   "answer": "C",
+   "explanation": "Hardly is already negative, so no creates a double negative. Also, than is followed by the bare infinitive catch, not to have caught.\nSource: CSS 2017.",
    "section": "CSS 2017",
    "sources": [
     "CSS 2017"
    ],
-   "prompt": "John could hardly do no better than to have caught a bass of such dimensions.",
-   "answer": "John could hardly do better than catch a bass of such dimensions.",
-   "explanation": "Hardly is already negative, so no creates a double negative. Also, than is followed by the bare infinitive catch, not to have caught.\nSource: CSS 2017.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Redundancy"
   },
   {
    "id": 13,
    "srcId": "sc-css-2017-05",
+   "text": "CSS 2017 — Choose the correct version of: \"I who have no chance to meet him would rather go with you instead of sitting at home.\"",
+   "options": {
+    "A": "I, who have no chance of meeting him, would rather go with you than sit at home.",
+    "B": "I who have no chance to meet him would rather go with you instead of sitting at home.",
+    "C": "I, who have no chance of meeting him, would rather go with you instead of sit at home.",
+    "D": "I, who have no chance to meet him, would rather go with you instead of sitting at home."
+   },
+   "answer": "A",
+   "explanation": "The relative clause should be set off with commas. The idiom is chance of meeting, and rather…than (not rather…instead of) is the parallel comparative structure.\nSource: CSS 2017.",
    "section": "CSS 2017",
    "sources": [
     "CSS 2017"
    ],
-   "prompt": "I who have no chance to meet him would rather go with you instead of sitting at home.",
-   "answer": "I, who have no chance of meeting him, would rather go with you than sit at home.",
-   "explanation": "The relative clause should be set off with commas. The idiom is chance of meeting, and rather…than (not rather…instead of) is the parallel comparative structure.\nSource: CSS 2017.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 14,
    "srcId": "sc-css-2017-06",
+   "text": "CSS 2017 — Choose the correct version of: \"He not only comes there for swimming but also for coaching new swimmers.\"",
+   "options": {
+    "A": "He comes there not only for swimming but also for coaching new swimmers.",
+    "B": "He comes there not only for swimming but also he coaches new swimmers.",
+    "C": "Not only he comes there for swimming but also for coaching new swimmers.",
+    "D": "He not only comes there for swimming but also for coaching new swimmers."
+   },
+   "answer": "A",
+   "explanation": "Not only…but also must be placed immediately before the two parallel elements. Here the parallel items are the two prepositional phrases (for swimming / for coaching), not the verb comes.\nSource: CSS 2017.",
    "section": "CSS 2017",
    "sources": [
     "CSS 2017"
    ],
-   "prompt": "He not only comes there for swimming but also for coaching new swimmers.",
-   "answer": "He comes there not only for swimming but also for coaching new swimmers.",
-   "explanation": "Not only…but also must be placed immediately before the two parallel elements. Here the parallel items are the two prepositional phrases (for swimming / for coaching), not the verb comes.\nSource: CSS 2017.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Parallelism"
   },
   {
    "id": 15,
    "srcId": "sc-css-2017-07",
+   "text": "CSS 2017 — Choose the correct version of: \"When he visited the fair last time, he bought no less than twenty school bags.\"",
+   "options": {
+    "A": "When he visited the fair last time, he bought not less than twenty school bags.",
+    "B": "When he visited the fair last time, he bought no fewer than twenty school bags.",
+    "C": "When he visited the fair last time, he bought no fewer then twenty school bags.",
+    "D": "When he visited the fair last time, he bought no less than twenty school bags."
+   },
+   "answer": "B",
+   "explanation": "Fewer is used with countable nouns (bags). Less is used with uncountable nouns.\nSource: CSS 2017.",
    "section": "CSS 2017",
    "sources": [
     "CSS 2017"
    ],
-   "prompt": "When he visited the fair last time, he bought no less than twenty school bags.",
-   "answer": "When he visited the fair last time, he bought no fewer than twenty school bags.",
-   "explanation": "Fewer is used with countable nouns (bags). Less is used with uncountable nouns.\nSource: CSS 2017.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Word Choice"
   },
   {
    "id": 16,
    "srcId": "sc-css-2017-08",
+   "text": "CSS 2017 — Choose the correct version of: \"Ten cattles were grazing in the field.\"",
+   "options": {
+    "A": "Ten cattles was grazing in the field.",
+    "B": "Ten cattle was grazing in the field.",
+    "C": "Ten cattle were grazing in the field.",
+    "D": "Ten cattles were grazing in the field."
+   },
+   "answer": "C",
+   "explanation": "Cattle is already a plural noun and has no singular or -s form in this sense. Ten cattle (or ten head of cattle) is correct.\nSource: CSS 2017.",
    "section": "CSS 2017",
    "sources": [
     "CSS 2017"
    ],
-   "prompt": "Ten cattles were grazing in the field.",
-   "answer": "Ten cattle were grazing in the field.",
-   "explanation": "Cattle is already a plural noun and has no singular or -s form in this sense. Ten cattle (or ten head of cattle) is correct.\nSource: CSS 2017.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Word Choice"
   },
   {
    "id": 17,
    "srcId": "sc-css-2018-01",
+   "text": "CSS 2018 — Choose the correct version of: \"They only work when they have no money.\"",
+   "options": {
+    "A": "They only work when they have no money.",
+    "B": "They only works when they have no money.",
+    "C": "They are only work when they have no money.",
+    "D": "They work only when they have no money."
+   },
+   "answer": "D",
+   "explanation": "Only should be placed immediately before the word or clause it limits. Here it modifies the time clause when they have no money, not the verb work.\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "They only work when they have no money.",
-   "answer": "They work only when they have no money.",
-   "explanation": "Only should be placed immediately before the word or clause it limits. Here it modifies the time clause when they have no money, not the verb work.\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Modifier"
   },
   {
    "id": 18,
    "srcId": "sc-css-2018-02",
+   "text": "CSS 2018 — Choose the correct version of: \"They left the hotel here they had been staying in a motor-car.\"",
+   "options": {
+    "A": "They left the hotel where they had been staying in.",
+    "B": "They left the hotel here they had been staying, in a motor-car.",
+    "C": "They left, in a motor-car, the hotel where they had been staying.",
+    "D": "They left the hotel here they had been staying in a motor-car."
+   },
+   "answer": "C",
+   "explanation": "Here is a relative-adverb error for where. The phrase in a motor-car was also misplaced so that it seemed to modify staying rather than left.\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "They left the hotel here they had been staying in a motor-car.",
-   "answer": "They left, in a motor-car, the hotel where they had been staying.",
-   "explanation": "Here is a relative-adverb error for where. The phrase in a motor-car was also misplaced so that it seemed to modify staying rather than left.\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Modifier"
   },
   {
    "id": 19,
    "srcId": "sc-css-2018-03",
+   "text": "CSS 2018 — Choose the correct version of: \"I cannot by no means allow you to do so.\"",
+   "options": {
+    "A": "I can by no means allow you to do so.",
+    "B": "I cannot by none means allow you to do so.",
+    "C": "I cannot by no means allow you to do so.",
+    "D": "I can by no means not allow you to do so."
+   },
+   "answer": "A",
+   "explanation": "Cannot and by no means are both negative, producing a double negative. Use either I cannot allow or I can by no means allow.\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "I cannot by no means allow you to do so.",
-   "answer": "I can by no means allow you to do so.",
-   "explanation": "Cannot and by no means are both negative, producing a double negative. Use either I cannot allow or I can by no means allow.\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Redundancy"
   },
   {
    "id": 20,
    "srcId": "sc-css-2018-04",
+   "text": "CSS 2018 — Choose the correct version of: \"My friend said he never remembered having read a more enjoyable book.\"",
+   "options": {
+    "A": "My friend said he could not remember having read a more enjoyable book.",
+    "B": "My friend said he never remember having read a more enjoyable book.",
+    "C": "My friend said he never remembered having read a more enjoyable book.",
+    "D": "My friend said he could not remembered having read a more enjoyable book."
+   },
+   "answer": "A",
+   "explanation": "Never remembered is unidiomatic for a single past recollection. The standard pattern is could not remember / did not remember ever having read…\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "My friend said he never remembered having read a more enjoyable book.",
-   "answer": "My friend said he could not remember having read a more enjoyable book.",
-   "explanation": "Never remembered is unidiomatic for a single past recollection. The standard pattern is could not remember / did not remember ever having read…\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 21,
    "srcId": "sc-css-2018-05",
+   "text": "CSS 2018 — Choose the correct version of: \"Going up the hill, an old temple was seen.\"",
+   "options": {
+    "A": "Going up the hill, an old temple saw us.",
+    "B": "Going up the hill, an old temple was seeing.",
+    "C": "Going up the hill, we saw an old temple.",
+    "D": "Going up the hill, an old temple was seen."
+   },
+   "answer": "C",
+   "explanation": "This is a dangling modifier: going up the hill appears to modify an old temple. The understood subject who went up the hill must be stated (we saw / I saw).\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "Going up the hill, an old temple was seen.",
-   "answer": "Going up the hill, we saw an old temple.",
-   "explanation": "This is a dangling modifier: going up the hill appears to modify an old temple. The understood subject who went up the hill must be stated (we saw / I saw).\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Modifier"
   },
   {
    "id": 22,
    "srcId": "sc-css-2018-06",
+   "text": "CSS 2018 — Choose the correct version of: \"One day the bird did not perform certain tricks which had thought it to his satisfaction.\"",
+   "options": {
+    "A": "One day the bird did not perform certain tricks which he had thought it to his satisfaction.",
+    "B": "One day the bird did not perform certain tricks which had taught it to his satisfaction.",
+    "C": "One day the bird did not perform certain tricks which he had taught it to his satisfaction.",
+    "D": "One day the bird did not perform certain tricks which had thought it to his satisfaction."
+   },
+   "answer": "C",
+   "explanation": "The relative clause is missing a human subject and uses thought where taught is required: tricks which he had taught it.\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "One day the bird did not perform certain tricks which had thought it to his satisfaction.",
-   "answer": "One day the bird did not perform certain tricks which he had taught it to his satisfaction.",
-   "explanation": "The relative clause is missing a human subject and uses thought where taught is required: tricks which he had taught it.\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Word Choice"
   },
   {
    "id": 23,
    "srcId": "sc-css-2018-07",
+   "text": "CSS 2018 — Choose the correct version of: \"I was rather impressed by the manner of the orator than by his matter.\"",
+   "options": {
+    "A": "I was impressed rather than by the manner of the orator than by his matter.",
+    "B": "I was rather impressed by the manner of the orator than his matter.",
+    "C": "I was impressed more by the manner of the orator than by his matter.",
+    "D": "I was rather impressed by the manner of the orator than by his matter."
+   },
+   "answer": "C",
+   "explanation": "The comparative contrast than requires more (or rather placed before the first compared phrase: rather by the manner than by the matter). I was rather impressed…than is not a complete comparative.\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "I was rather impressed by the manner of the orator than by his matter.",
-   "answer": "I was impressed more by the manner of the orator than by his matter.",
-   "explanation": "The comparative contrast than requires more (or rather placed before the first compared phrase: rather by the manner than by the matter). I was rather impressed…than is not a complete comparative.\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Parallelism"
   },
   {
    "id": 24,
    "srcId": "sc-css-2018-08",
+   "text": "CSS 2018 — Choose the correct version of: \"What an awful weather!\"",
+   "options": {
+    "A": "What an awful weathers!",
+    "B": "What an awful weather!",
+    "C": "What a awful weather!",
+    "D": "What awful weather!"
+   },
+   "answer": "D",
+   "explanation": "Weather is uncountable, so it does not take the indefinite article an.\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "What an awful weather!",
-   "answer": "What awful weather!",
-   "explanation": "Weather is uncountable, so it does not take the indefinite article an.\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Article"
   },
   {
    "id": 25,
    "srcId": "sc-css-2019-01",
+   "text": "CSS 2019 — Choose the correct version of: \"He enjoyed during the holidays.\"",
+   "options": {
+    "A": "He enjoyed during the holidays.",
+    "B": "He enjoyed during the holidays himself.",
+    "C": "He was enjoyed during the holidays.",
+    "D": "He enjoyed himself during the holidays."
+   },
+   "answer": "D",
+   "explanation": "Enjoy is transitive and needs an object. The reflexive himself (or a noun such as the holidays) is required. Enjoyed during is incomplete.\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "He enjoyed during the holidays.",
-   "answer": "He enjoyed himself during the holidays.",
-   "explanation": "Enjoy is transitive and needs an object. The reflexive himself (or a noun such as the holidays) is required. Enjoyed during is incomplete.\nSource: CSS 2019.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 26,
    "srcId": "sc-css-2019-02",
+   "text": "CSS 2019 — Choose the correct version of: \"None of the boys had learnt their lesson.\"",
+   "options": {
+    "A": "None of the boys had learnt them lesson.",
+    "B": "None of the boys had learnt her lesson.",
+    "C": "None of the boys had learnt his lesson.",
+    "D": "None of the boy had learnt his lesson."
+   },
+   "answer": "C",
+   "explanation": "In formal exam usage, none is treated as singular when it means “not one,” so the traditional pronoun is his. Informal their is widely used today, but CSS keys typically expect the singular.\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "None of the boys had learnt their lesson.",
-   "answer": "None of the boys had learnt his lesson.",
-   "explanation": "In formal exam usage, none is treated as singular when it means “not one,” so the traditional pronoun is his. Informal their is widely used today, but CSS keys typically expect the singular.\nSource: CSS 2019.",
    "caveat": "Modern English widely accepts their with none. The traditional FPSC-style answer is his.",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Pronoun"
   },
   {
    "id": 27,
    "srcId": "sc-css-2019-03",
+   "text": "CSS 2019 — Choose the correct version of: \"He is abusing the money of his father.\"",
+   "options": {
+    "A": "He is abusing the money of his father.",
+    "B": "He is abusing his father’s money.",
+    "C": "He is misusing the money of his father by abusing it.",
+    "D": "He is misusing his father’s money."
+   },
+   "answer": "D",
+   "explanation": "Abuse is not idiomatically used with money. The natural verbs are misuse, squander or waste, and of his father is better as a possessive (his father’s money).\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "He is abusing the money of his father.",
-   "answer": "He is misusing his father’s money.",
-   "explanation": "Abuse is not idiomatically used with money. The natural verbs are misuse, squander or waste, and of his father is better as a possessive (his father’s money).\nSource: CSS 2019.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 28,
    "srcId": "sc-css-2019-04",
+   "text": "CSS 2019 — Choose the correct version of: \"I regret at the delay.\"",
+   "options": {
+    "A": "I regret the delay.",
+    "B": "I regret for the delay.",
+    "C": "I regret at the delay.",
+    "D": "I regret about the delay."
+   },
+   "answer": "A",
+   "explanation": "Regret is a transitive verb and takes a direct object with no preposition: regret the delay, not regret at.\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "I regret at the delay.",
-   "answer": "I regret the delay.",
-   "explanation": "Regret is a transitive verb and takes a direct object with no preposition: regret the delay, not regret at.\nSource: CSS 2019.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Preposition"
   },
   {
    "id": 29,
    "srcId": "sc-css-2019-05",
+   "text": "CSS 2019 — Choose the correct version of: \"I could not help but laugh.\"",
+   "options": {
+    "A": "I could not help laughing.",
+    "B": "I could not help but laughing.",
+    "C": "I could not help to laugh.",
+    "D": "I could not helped laughing."
+   },
+   "answer": "A",
+   "explanation": "The standard formal pattern is cannot help + gerund. Cannot help but + infinitive is common in informal English, but CSS correction items usually treat help but as non-standard.\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "I could not help but laugh.",
-   "answer": "I could not help laughing.",
-   "explanation": "The standard formal pattern is cannot help + gerund. Cannot help but + infinitive is common in informal English, but CSS correction items usually treat help but as non-standard.\nSource: CSS 2019.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 30,
    "srcId": "sc-css-2019-06",
+   "text": "CSS 2019 — Choose the correct version of: \"I always have and always shall be your friend.\"",
+   "options": {
+    "A": "I always have and always shall been your friend.",
+    "B": "I always have and always shall be your friend.",
+    "C": "I always have be and always shall be your friend.",
+    "D": "I always have been and always shall be your friend."
+   },
+   "answer": "D",
+   "explanation": "The auxiliary have cannot share the complement be. Each verb needs its own participle/infinitive: have been… shall be.\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "I always have and always shall be your friend.",
-   "answer": "I always have been and always shall be your friend.",
-   "explanation": "The auxiliary have cannot share the complement be. Each verb needs its own participle/infinitive: have been… shall be.\nSource: CSS 2019.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Parallelism"
   },
   {
    "id": 31,
    "srcId": "sc-css-2019-07",
+   "text": "CSS 2019 — Choose the correct version of: \"I was out walking when I saw the new moon in the garden.\"",
+   "options": {
+    "A": "I was out walking in the garden when I saw the new moon in the garden.",
+    "B": "I was out walking when I saw the new moon in the garden.",
+    "C": "I was walking in the garden when I saw the new moon.",
+    "D": "I was out walking when the new moon saw me in the garden."
+   },
+   "answer": "C",
+   "explanation": "In the garden is a misplaced modifier: it appears to locate the moon in the garden. Move the phrase so that it modifies the walker.\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "I was out walking when I saw the new moon in the garden.",
-   "answer": "I was walking in the garden when I saw the new moon.",
-   "explanation": "In the garden is a misplaced modifier: it appears to locate the moon in the garden. Move the phrase so that it modifies the walker.\nSource: CSS 2019.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Modifier"
   },
   {
    "id": 32,
    "srcId": "sc-css-2019-08",
+   "text": "CSS 2019 — Choose the correct version of: \"He cried as if he was mad.\"",
+   "options": {
+    "A": "He cried as if he was mad.",
+    "B": "He cried as if he has been mad.",
+    "C": "He cried as if he is mad.",
+    "D": "He cried as if he were mad."
+   },
+   "answer": "D",
+   "explanation": "As if expressing a hypothetical or unreal comparison takes the subjunctive were, not was.\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "He cried as if he was mad.",
-   "answer": "He cried as if he were mad.",
-   "explanation": "As if expressing a hypothetical or unreal comparison takes the subjunctive were, not was.\nSource: CSS 2019.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 33,
    "srcId": "sc-css-2020-01",
+   "text": "CSS 2020 — Choose the correct version of: \"I won him in the race.\"",
+   "options": {
+    "A": "I won him in the race.",
+    "B": "I beat him in the race.",
+    "C": "I was won him in the race.",
+    "D": "I won to him in the race."
+   },
+   "answer": "B",
+   "explanation": "You win a race, a prize or a match; you beat an opponent. Won him is not standard.\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "I won him in the race.",
-   "answer": "I beat him in the race.",
-   "explanation": "You win a race, a prize or a match; you beat an opponent. Won him is not standard.\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 34,
    "srcId": "sc-css-2020-02",
+   "text": "CSS 2020 — Choose the correct version of: \"He said that I am playing chess.\"",
+   "options": {
+    "A": "He said that I am playing chess.",
+    "B": "He said that he was playing chess.",
+    "C": "He said that he is playing chess.",
+    "D": "He said that he has been playing chess."
+   },
+   "answer": "B",
+   "explanation": "In reported speech the tense normally backshifts (am playing → was playing). The pronoun I in the paper is also almost certainly meant to be he, reporting the speaker’s own words about himself. If the reporter really is quoting a statement about the reporter, He said that I was playing chess would be the tense-only fix.\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "He said that I am playing chess.",
-   "answer": "He said that he was playing chess.",
-   "explanation": "In reported speech the tense normally backshifts (am playing → was playing). The pronoun I in the paper is also almost certainly meant to be he, reporting the speaker’s own words about himself. If the reporter really is quoting a statement about the reporter, He said that I was playing chess would be the tense-only fix.\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 35,
    "srcId": "sc-css-2020-03",
+   "text": "CSS 2020 — Choose the correct version of: \"Unless you do not try, you will never succeed.\"",
+   "options": {
+    "A": "Unless you try, you will never succeed.",
+    "B": "Unless you do not try, you will succeed.",
+    "C": "Unless you trying, you will never succeed.",
+    "D": "Unless you do not try, you will never succeed."
+   },
+   "answer": "A",
+   "explanation": "Unless already means if…not, so unless you do not try is a double negative. Use Unless you try or If you do not try.\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "Unless you do not try, you will never succeed.",
-   "answer": "Unless you try, you will never succeed.",
-   "explanation": "Unless already means if…not, so unless you do not try is a double negative. Use Unless you try or If you do not try.\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Redundancy"
   },
   {
    "id": 36,
    "srcId": "sc-css-2020-04",
+   "text": "CSS 2020 — Choose the correct version of: \"He wrote with ink.\"",
+   "options": {
+    "A": "He wrote in ink.",
+    "B": "He wrote from ink.",
+    "C": "He wrote by ink.",
+    "D": "He wrote with ink."
+   },
+   "answer": "A",
+   "explanation": "The idiom is write in ink (or in pencil), not with ink. With is used for the instrument (with a pen).\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "He wrote with ink.",
-   "answer": "He wrote in ink.",
-   "explanation": "The idiom is write in ink (or in pencil), not with ink. With is used for the instrument (with a pen).\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Preposition"
   },
   {
    "id": 37,
    "srcId": "sc-css-2020-05",
+   "text": "CSS 2020 — Choose the correct version of: \"What country he belongs to?\"",
+   "options": {
+    "A": "Which country he does belong to?",
+    "B": "What country he belongs to?",
+    "C": "Which country does he belong to?",
+    "D": "Which country he belong to?"
+   },
+   "answer": "C",
+   "explanation": "A direct question needs subject–auxiliary inversion: does he belong. Which is also slightly more precise than What before country.\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "What country he belongs to?",
-   "answer": "Which country does he belong to?",
-   "explanation": "A direct question needs subject–auxiliary inversion: does he belong. Which is also slightly more precise than What before country.\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 38,
    "srcId": "sc-css-2020-06",
+   "text": "CSS 2020 — Choose the correct version of: \"When he reaches to manhood, he will visit to England.\"",
+   "options": {
+    "A": "When he reaches manhood, he will visit England.",
+    "B": "When he reaches to manhood, he will visit to England.",
+    "C": "When he reaches to manhood, he will visit England.",
+    "D": "When he reaches manhood, he will visit to England."
+   },
+   "answer": "A",
+   "explanation": "Reach and visit are transitive in these senses and do not take to: reach manhood, visit England.\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "When he reaches to manhood, he will visit to England.",
-   "answer": "When he reaches manhood, he will visit England.",
-   "explanation": "Reach and visit are transitive in these senses and do not take to: reach manhood, visit England.\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Preposition"
   },
   {
    "id": 39,
    "srcId": "sc-css-2020-07",
+   "text": "CSS 2020 — Choose the correct version of: \"The new session commences from February 1st, 2020.\"",
+   "options": {
+    "A": "The new session commences at February 1st, 2020.",
+    "B": "The new session commences from 1 February 2020.",
+    "C": "The new session commences from February 1st, 2020.",
+    "D": "The new session commences on 1 February 2020."
+   },
+   "answer": "D",
+   "explanation": "Events commence on a date, not from a date. From would be used for a starting point of a period (from February to June).\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "The new session commences from February 1st, 2020.",
-   "answer": "The new session commences on 1 February 2020.",
-   "explanation": "Events commence on a date, not from a date. From would be used for a starting point of a period (from February to June).\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Preposition"
   },
   {
    "id": 40,
    "srcId": "sc-css-2020-08",
+   "text": "CSS 2020 — Choose the correct version of: \"Please send this letter on my address.\"",
+   "options": {
+    "A": "Please send this letter in my address.",
+    "B": "Please send this letter to my address.",
+    "C": "Please send this letter at my address.",
+    "D": "Please send this letter on my address."
+   },
+   "answer": "B",
+   "explanation": "Send takes to for the destination: send something to an address, not on.\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "Please send this letter on my address.",
-   "answer": "Please send this letter to my address.",
-   "explanation": "Send takes to for the destination: send something to an address, not on.\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Preposition"
   },
   {
    "id": 41,
    "srcId": "sc-css-2021-01",
+   "text": "CSS 2021 — Choose the correct version of: \"They were lieing in the sun.\"",
+   "options": {
+    "A": "They were laying in the sun.",
+    "B": "They were lieing in the sun.",
+    "C": "They were lain in the sun.",
+    "D": "They were lying in the sun."
+   },
+   "answer": "D",
+   "explanation": "The present participle of lie (to recline) is lying. Lieing is not a standard spelling. (Laying would also be wrong, because lay is transitive.)\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "They were lieing in the sun.",
-   "answer": "They were lying in the sun.",
-   "explanation": "The present participle of lie (to recline) is lying. Lieing is not a standard spelling. (Laying would also be wrong, because lay is transitive.)\nSource: CSS 2021.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Word Choice"
   },
   {
    "id": 42,
    "srcId": "sc-css-2021-02",
+   "text": "CSS 2021 — Choose the correct version of: \"He will not come without he is asked.\"",
+   "options": {
+    "A": "He will not come unless he will be asked.",
+    "B": "He will not come without he asked.",
+    "C": "He will not come without he is asked.",
+    "D": "He will not come unless he is asked."
+   },
+   "answer": "D",
+   "explanation": "Without cannot introduce a finite clause in this way. Use unless he is asked, or without being asked.\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "He will not come without he is asked.",
-   "answer": "He will not come unless he is asked.",
-   "explanation": "Without cannot introduce a finite clause in this way. Use unless he is asked, or without being asked.\nSource: CSS 2021.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 43,
    "srcId": "sc-css-2021-03",
+   "text": "CSS 2021 — Choose the correct version of: \"John as well as Harry bear witness to it.\"",
+   "options": {
+    "A": "John as well as Harry bear witness to it.",
+    "B": "John as well as Harry bears witness to it.",
+    "C": "John as well as Harry have bear witness to it.",
+    "D": "John as well as Harry are bearing witness to it."
+   },
+   "answer": "B",
+   "explanation": "When two subjects are joined by as well as, the verb agrees with the first subject: John… bears.\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "John as well as Harry bear witness to it.",
-   "answer": "John as well as Harry bears witness to it.",
-   "explanation": "When two subjects are joined by as well as, the verb agrees with the first subject: John… bears.\nSource: CSS 2021.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Subject-Verb Agreement"
   },
   {
    "id": 44,
    "srcId": "sc-css-2021-04",
+   "text": "CSS 2021 — Choose the correct version of: \"The crew was now on board and they soon busied themselves in preparing to meet the coming storm.\"",
+   "options": {
+    "A": "The crew were now on board and they soon busied themselves in preparing to meet the coming storm.",
+    "B": "The crew were now on board and it soon busied themselves in preparing to meet the coming storm.",
+    "C": "The crew was now on board and they soon busied themselves in preparing to meet the coming storm.",
+    "D": "The crew was now on board and they soon busied itself in preparing to meet the coming storm."
+   },
+   "answer": "A",
+   "explanation": "The sentence mixes a singular verb (was) with a plural pronoun (they). Treat crew as plural throughout (were… they… themselves), which is the usual British choice when the members act individually.\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "The crew was now on board and they soon busied themselves in preparing to meet the coming storm.",
-   "answer": "The crew were now on board and they soon busied themselves in preparing to meet the coming storm.",
-   "explanation": "The sentence mixes a singular verb (was) with a plural pronoun (they). Treat crew as plural throughout (were… they… themselves), which is the usual British choice when the members act individually.\nSource: CSS 2021.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Subject-Verb Agreement"
   },
   {
    "id": 45,
    "srcId": "sc-css-2021-05",
+   "text": "CSS 2021 — Choose the correct version of: \"Could I have piece of please?\"",
+   "options": {
+    "A": "Could I have piece, please?",
+    "B": "Could I have a piece, please?",
+    "C": "Could I have the piece of please?",
+    "D": "Could I have piece of please?"
+   },
+   "answer": "B",
+   "explanation": "The printed wording is incomplete and almost certainly missing a noun after of (very likely pie) as well as the article a and a comma before please. The conservative grammatical fix is Could I have a piece, please? If the intended noun is pie, the full correction is Could I have a piece of pie, please?\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "Could I have piece of please?",
-   "answer": "Could I have a piece, please?",
-   "explanation": "The printed wording is incomplete and almost certainly missing a noun after of (very likely pie) as well as the article a and a comma before please. The conservative grammatical fix is Could I have a piece, please? If the intended noun is pie, the full correction is Could I have a piece of pie, please?\nSource: CSS 2021.",
    "caveat": "The paper prints the odd wording “piece of please,” which may be a typesetting omission of a noun such as pie. The article a and the comma before please are certainly required.",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Article"
   },
   {
    "id": 46,
    "srcId": "sc-css-2021-06",
+   "text": "CSS 2021 — Choose the correct version of: \"Is there a sport club near by?\"",
+   "options": {
+    "A": "Is there a sport club nearby?",
+    "B": "Is there a sports club near by?",
+    "C": "Is there a sports club nearby?",
+    "D": "Is there a sport club near by?"
+   },
+   "answer": "C",
+   "explanation": "The usual compound is sports club (sports as a classifying noun), and nearby is written as one word when used as an adverb.\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "Is there a sport club near by?",
-   "answer": "Is there a sports club nearby?",
-   "explanation": "The usual compound is sports club (sports as a classifying noun), and nearby is written as one word when used as an adverb.\nSource: CSS 2021.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Word Choice"
   },
   {
    "id": 47,
    "srcId": "sc-css-2021-07",
+   "text": "CSS 2021 — Choose the correct version of: \"The coat is quite big.\"",
+   "options": {
+    "A": "The coat is quite a big.",
+    "B": "No correction needed (the sentence is already correct)",
+    "C": "The coat are quite big.",
+    "D": "The coat is quite bigger."
+   },
+   "answer": "B",
+   "explanation": "There is no grammatical error. Quite big is standard English. In a “correct only five” set this sentence can be left unchanged. (Too big would change the meaning to excess rather than correct an error.)\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "The coat is quite big.",
-   "answer": "The coat is quite big.",
-   "explanation": "There is no grammatical error. Quite big is standard English. In a “correct only five” set this sentence can be left unchanged. (Too big would change the meaning to excess rather than correct an error.)\nSource: CSS 2021.",
    "caveat": "",
-   "alreadyCorrect": true
+   "alreadyCorrect": true,
+   "category": "Already Correct"
   },
   {
    "id": 48,
    "srcId": "sc-css-2021-08",
+   "text": "CSS 2021 — Choose the correct version of: \"It’s only a short travel by train.\"",
+   "options": {
+    "A": "It’s only a short travel by train.",
+    "B": "It’s only short travel by train.",
+    "C": "It’s only a short journey by train.",
+    "D": "It’s only a short travels by train."
+   },
+   "answer": "C",
+   "explanation": "Travel is normally uncountable and is not used with a after short. The countable noun needed here is journey or trip.\nSource: CSS 2021.",
    "section": "CSS 2021",
    "sources": [
     "CSS 2021"
    ],
-   "prompt": "It’s only a short travel by train.",
-   "answer": "It’s only a short journey by train.",
-   "explanation": "Travel is normally uncountable and is not used with a after short. The countable noun needed here is journey or trip.\nSource: CSS 2021.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Word Choice"
   },
   {
    "id": 49,
    "srcId": "sc-css-2022-01",
+   "text": "CSS 2022 — Choose the correct version of: \"I must walk two miles to school every morning when I was a child.\"",
+   "options": {
+    "A": "I must walked two miles to school every morning when I was a child.",
+    "B": "I had to walk two miles to school every morning when I was a child.",
+    "C": "I must walk two miles to school every morning when I was a child.",
+    "D": "I must have walk two miles to school every morning when I was a child."
+   },
+   "answer": "B",
+   "explanation": "Must walk is present obligation and clashes with when I was a child. Past necessity is expressed by had to walk (or simply walked).\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "I must walk two miles to school every morning when I was a child.",
-   "answer": "I had to walk two miles to school every morning when I was a child.",
-   "explanation": "Must walk is present obligation and clashes with when I was a child. Past necessity is expressed by had to walk (or simply walked).\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 50,
    "srcId": "sc-css-2022-02",
+   "text": "CSS 2022 — Choose the correct version of: \"After the storm, we had got to pick up some fallen branches..\"",
+   "options": {
+    "A": "After the storm, we had to pick up some fallen branches.",
+    "B": "After the storm, we had got to pick up some fallen branches..",
+    "C": "After the storm, we had got to pick up some fallen branches.",
+    "D": "After the storm, we have got to pick up some fallen branches."
+   },
+   "answer": "A",
+   "explanation": "Had got to is non-standard here; had to expresses past necessity. The paper also ends with a double period, which should be a single full stop.\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "After the storm, we had got to pick up some fallen branches..",
-   "answer": "After the storm, we had to pick up some fallen branches.",
-   "explanation": "Had got to is non-standard here; had to expresses past necessity. The paper also ends with a double period, which should be a single full stop.\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 51,
    "srcId": "sc-css-2022-03",
+   "text": "CSS 2022 — Choose the correct version of: \"Guitar is most popular instrument among teen age boys, but not girls.\"",
+   "options": {
+    "A": "The guitar is the most popular instrument among teenage boys, but not among girls.",
+    "B": "Guitar is most popular instrument among teen age boys, but not girls.",
+    "C": "The guitar is most popular instrument among teenage boys, but not girls.",
+    "D": "Guitar is the most popular instrument among teen age boys, but not among girls."
+   },
+   "answer": "A",
+   "explanation": "The definite article is needed both before guitar (the instrument as a class) and before most popular (superlative). Teen age should be the compound teenage, and the preposition among should be repeated for the second noun.\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "Guitar is most popular instrument among teen age boys, but not girls.",
-   "answer": "The guitar is the most popular instrument among teenage boys, but not among girls.",
-   "explanation": "The definite article is needed both before guitar (the instrument as a class) and before most popular (superlative). Teen age should be the compound teenage, and the preposition among should be repeated for the second noun.\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Article"
   },
   {
    "id": 52,
    "srcId": "sc-css-2022-04",
+   "text": "CSS 2022 — Choose the correct version of: \"You are not well and I wish you feel better soon.\"",
+   "options": {
+    "A": "You are not well, and I hope you feel better soon.",
+    "B": "You are not well, and I wish you feel better soon.",
+    "C": "You are not well, and I hope you feels better soon.",
+    "D": "You are not well and I wish you feel better soon."
+   },
+   "answer": "A",
+   "explanation": "Wish is not the idiomatic verb for a desired future recovery (I wish you feel is ungrammatical). Use I hope you feel / get better soon, and a comma before and is appropriate between the two clauses.\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "You are not well and I wish you feel better soon.",
-   "answer": "You are not well, and I hope you feel better soon.",
-   "explanation": "Wish is not the idiomatic verb for a desired future recovery (I wish you feel is ungrammatical). Use I hope you feel / get better soon, and a comma before and is appropriate between the two clauses.\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 53,
    "srcId": "sc-css-2022-05",
+   "text": "CSS 2022 — Choose the correct version of: \"The grass not looking green now because it is not raining since last month.\"",
+   "options": {
+    "A": "The grass is not looking green now because it is not raining since last month.",
+    "B": "The grass is not looking green now because it has not rained since last month.",
+    "C": "The grass is not looking green now because it was not raining since last month.",
+    "D": "The grass not looking green now because it is not raining since last month."
+   },
+   "answer": "B",
+   "explanation": "The main clause needs a finite verb (is not looking). Since last month requires the present perfect (has not rained / has not been raining), not the present continuous is not raining.\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "The grass not looking green now because it is not raining since last month.",
-   "answer": "The grass is not looking green now because it has not rained since last month.",
-   "explanation": "The main clause needs a finite verb (is not looking). Since last month requires the present perfect (has not rained / has not been raining), not the present continuous is not raining.\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 54,
    "srcId": "sc-css-2022-06",
+   "text": "CSS 2022 — Choose the correct version of: \"The cold air made me shiver a little when I was waiting for him.\"",
+   "options": {
+    "A": "The cold air make me shiver a little when I was waiting for him.",
+    "B": "The cold air made me to shiver a little when I waiting for him.",
+    "C": "No correction needed (the sentence is already correct)",
+    "D": "The cold air made I shiver a little when I was waiting for him."
+   },
+   "answer": "C",
+   "explanation": "The sentence is already grammatical. When I was waiting correctly sets the background time. In a “correct only five” set this item can be left unchanged. While I was waiting is an optional stylistic variant, not a required correction.\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "The cold air made me shiver a little when I was waiting for him.",
-   "answer": "The cold air made me shiver a little when I was waiting for him.",
-   "explanation": "The sentence is already grammatical. When I was waiting correctly sets the background time. In a “correct only five” set this item can be left unchanged. While I was waiting is an optional stylistic variant, not a required correction.\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": true
+   "alreadyCorrect": true,
+   "category": "Already Correct"
   },
   {
    "id": 55,
    "srcId": "sc-css-2022-07",
+   "text": "CSS 2022 — Choose the correct version of: \"I offered my seat to an older woman who just smiled me.\"",
+   "options": {
+    "A": "I offered my seat to an older woman who just smiled on me.",
+    "B": "I offered my seat to an older woman who just smiled at me.",
+    "C": "I offered my seat to an older woman who just smiled me.",
+    "D": "I offered my seat to an older woman who just smiled to me."
+   },
+   "answer": "B",
+   "explanation": "Smile is intransitive in this sense and takes the preposition at: smiled at me.\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "I offered my seat to an older woman who just smiled me.",
-   "answer": "I offered my seat to an older woman who just smiled at me.",
-   "explanation": "Smile is intransitive in this sense and takes the preposition at: smiled at me.\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Preposition"
   },
   {
    "id": 56,
    "srcId": "sc-css-2022-08",
+   "text": "CSS 2022 — Choose the correct version of: \"She packed her bags, carried downstairs and put the back seat of her car.\"",
+   "options": {
+    "A": "She packed her bags, carried downstairs and put them the back seat of her car.",
+    "B": "She packed her bags, carried them downstairs and put them on the back seat of her car.",
+    "C": "She packed her bags, carried them downstairs and put them the back seat of her car.",
+    "D": "She packed her bags, carried downstairs and put the back seat of her car."
+   },
+   "answer": "B",
+   "explanation": "The verbs carried and put need an object (them, referring to the bags), and put requires the preposition on before the back seat.\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "She packed her bags, carried downstairs and put the back seat of her car.",
-   "answer": "She packed her bags, carried them downstairs and put them on the back seat of her car.",
-   "explanation": "The verbs carried and put need an object (them, referring to the bags), and put requires the preposition on before the back seat.\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Pronoun"
   },
   {
    "id": 57,
    "srcId": "sc-css-2023-01",
+   "text": "CSS 2023 — Choose the correct version of: \"His knowledge of languages and international relations aid him in his work.\"",
+   "options": {
+    "A": "His knowledge of languages and international relations have aid him in his work.",
+    "B": "His knowledge of languages and international relations aids him in his work.",
+    "C": "His knowledge of languages and international relations aid him in his work.",
+    "D": "His knowledge of languages and international relations are aiding him in his work."
+   },
+   "answer": "B",
+   "explanation": "The subject is knowledge (singular), not languages and international relations. The verb must be aids.\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "His knowledge of languages and international relations aid him in his work.",
-   "answer": "His knowledge of languages and international relations aids him in his work.",
-   "explanation": "The subject is knowledge (singular), not languages and international relations. The verb must be aids.\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Subject-Verb Agreement"
   },
   {
    "id": 58,
    "srcId": "sc-css-2023-02",
+   "text": "CSS 2023 — Choose the correct version of: \"The ambassador, with his family and staff, invite you to a reception at the embassy on Tuesday afternoon.\"",
+   "options": {
+    "A": "The ambassador, with his family and staff, have invite you to a reception at the embassy on Tuesday afternoon.",
+    "B": "The ambassador, with his family and staff, invites you to a reception at the embassy on Tuesday afternoon.",
+    "C": "The ambassador, with his family and staff, invite you to a reception at the embassy on Tuesday afternoon.",
+    "D": "The ambassador, with his family and staff, are inviting you to a reception at the embassy on Tuesday afternoon."
+   },
+   "answer": "B",
+   "explanation": "Phrases beginning with with, together with or along with do not make the subject plural. The subject is the ambassador, so the verb is invites.\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "The ambassador, with his family and staff, invite you to a reception at the embassy on Tuesday afternoon.",
-   "answer": "The ambassador, with his family and staff, invites you to a reception at the embassy on Tuesday afternoon.",
-   "explanation": "Phrases beginning with with, together with or along with do not make the subject plural. The subject is the ambassador, so the verb is invites.\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Subject-Verb Agreement"
   },
   {
    "id": 59,
    "srcId": "sc-css-2023-03",
+   "text": "CSS 2023 — Choose the correct version of: \"This year, he will sit in the CSS examination.\"",
+   "options": {
+    "A": "This year, he will sit on the CSS examination.",
+    "B": "This year, he will sit to the CSS examination.",
+    "C": "This year, he will sit in the CSS examination.",
+    "D": "This year, he will sit for the CSS examination."
+   },
+   "answer": "D",
+   "explanation": "The idiom is sit for an examination (or take / appear in an examination), not sit in.\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "This year, he will sit in the CSS examination.",
-   "answer": "This year, he will sit for the CSS examination.",
-   "explanation": "The idiom is sit for an examination (or take / appear in an examination), not sit in.\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Preposition"
   },
   {
    "id": 60,
    "srcId": "sc-css-2023-04",
+   "text": "CSS 2023 — Choose the correct version of: \"The Chief Executive will let us know whether or not he can attend the meeting.\"",
+   "options": {
+    "A": "The Chief Executive will let us know whether or not he can attends the meeting.",
+    "B": "The Chief Executive will let we know whether or not he can attend the meeting.",
+    "C": "The Chief Executive will lets us know whether or not he can attend the meeting.",
+    "D": "No correction needed (the sentence is already correct)"
+   },
+   "answer": "D",
+   "explanation": "This sentence is already grammatical. Whether or not is a standard and acceptable construction (whether alone would also be correct, but or not is not an error). In a “correct only five” set this item can be left unchanged.\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "The Chief Executive will let us know whether or not he can attend the meeting.",
-   "answer": "The Chief Executive will let us know whether or not he can attend the meeting.",
-   "explanation": "This sentence is already grammatical. Whether or not is a standard and acceptable construction (whether alone would also be correct, but or not is not an error). In a “correct only five” set this item can be left unchanged.\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": true
+   "alreadyCorrect": true,
+   "category": "Already Correct"
   },
   {
    "id": 61,
    "srcId": "sc-css-2023-05",
+   "text": "CSS 2023 — Choose the correct version of: \"When he came back from vacation, Aslam and me plan to look for another apartment.\"",
+   "options": {
+    "A": "When he comes back from vacation, Aslam and I plan to look for another apartment.",
+    "B": "When he comes back from vacation, Aslam and me plan to look for another apartment.",
+    "C": "When he came back from vacation, Aslam and me plan to look for another apartment.",
+    "D": "When he comes back from vacation, Aslam and I plans to look for another apartment."
+   },
+   "answer": "A",
+   "explanation": "Two errors: the pronoun after and in a subject position must be I, not me; and the when-clause should match the main-clause tense (comes… plan, or came… planned).\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "When he came back from vacation, Aslam and me plan to look for another apartment.",
-   "answer": "When he comes back from vacation, Aslam and I plan to look for another apartment.",
-   "explanation": "Two errors: the pronoun after and in a subject position must be I, not me; and the when-clause should match the main-clause tense (comes… plan, or came… planned).\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Pronoun"
   },
   {
    "id": 62,
    "srcId": "sc-css-2023-06",
+   "text": "CSS 2023 — Choose the correct version of: \"If some of you make a noise, they shall be punished.\"",
+   "options": {
+    "A": "If some of you make a noise, they shall be punished.",
+    "B": "If some of you make a noise, you shall be punished.",
+    "C": "If some of you make a noise, them shall be punished.",
+    "D": "If some of you make a noise, he shall be punished."
+   },
+   "answer": "B",
+   "explanation": "The pronoun must agree with you (the people being addressed). They has no plural antecedent other than some of you, which is second person.\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "If some of you make a noise, they shall be punished.",
-   "answer": "If some of you make a noise, you shall be punished.",
-   "explanation": "The pronoun must agree with you (the people being addressed). They has no plural antecedent other than some of you, which is second person.\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Pronoun"
   },
   {
    "id": 63,
    "srcId": "sc-css-2023-07",
+   "text": "CSS 2023 — Choose the correct version of: \"He came to me to enquire what is the salary attached to the appointment.\"",
+   "options": {
+    "A": "He came to me to enquire what was is the salary attached to the appointment.",
+    "B": "He came to me to enquire what is the salary attached to the appointment.",
+    "C": "He came to me to enquire what salary is attached to the appointment.",
+    "D": "He came to me to enquire what salary was attached to the appointment."
+   },
+   "answer": "D",
+   "explanation": "An embedded question uses statement word order (what the salary was / what salary was), not the inverted is the salary, and the tense is normally backshifted after a past reporting verb.\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "He came to me to enquire what is the salary attached to the appointment.",
-   "answer": "He came to me to enquire what salary was attached to the appointment.",
-   "explanation": "An embedded question uses statement word order (what the salary was / what salary was), not the inverted is the salary, and the tense is normally backshifted after a past reporting verb.\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 64,
    "srcId": "sc-css-2023-08",
+   "text": "CSS 2023 — Choose the correct version of: \"I am too tired that I do not hunt words and idioms in my English book.\"",
+   "options": {
+    "A": "I am too tired that I cannot hunt words and idioms in my English book.",
+    "B": "I am too tired for hunt words and idioms in my English book.",
+    "C": "I am too tired to hunt for words and idioms in my English book.",
+    "D": "I am too tired that I do not hunt words and idioms in my English book."
+   },
+   "answer": "C",
+   "explanation": "Too is followed by an infinitive (too tired to…), not by that. So…that would be the alternative pattern: I am so tired that I cannot hunt…\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "I am too tired that I do not hunt words and idioms in my English book.",
-   "answer": "I am too tired to hunt for words and idioms in my English book.",
-   "explanation": "Too is followed by an infinitive (too tired to…), not by that. So…that would be the alternative pattern: I am so tired that I cannot hunt…\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 65,
    "srcId": "sc-css-2024-01",
+   "text": "CSS 2024 — Choose the correct version of: \"Chewing slowly, the pepperoni pizza tasted delicious\"",
+   "options": {
+    "A": "Chewing slowly, the pepperoni pizza was tasting delicious.",
+    "B": "Chewing slowly, I found the pepperoni pizza delicious.",
+    "C": "Chewing slowly, the pepperoni pizza tasted delicious.",
+    "D": "Chewing slowly, the pepperoni pizza tasted delicious"
+   },
+   "answer": "B",
+   "explanation": "This is a dangling modifier: chewing slowly appears to modify the pizza. The chewer must be the grammatical subject, or the sentence should be recast (The pepperoni pizza tasted delicious as I chewed it slowly.). A full stop is also missing at the end of the printed sentence.\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "Chewing slowly, the pepperoni pizza tasted delicious",
-   "answer": "Chewing slowly, I found the pepperoni pizza delicious.",
-   "explanation": "This is a dangling modifier: chewing slowly appears to modify the pizza. The chewer must be the grammatical subject, or the sentence should be recast (The pepperoni pizza tasted delicious as I chewed it slowly.). A full stop is also missing at the end of the printed sentence.\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Modifier"
   },
   {
    "id": 66,
    "srcId": "sc-css-2024-02",
+   "text": "CSS 2024 — Choose the correct version of: \"Kicking and screaming, the exasperated father dragged his toddler out of the grocery store.\"",
+   "options": {
+    "A": "Kicking and screaming, the exasperated father dragged his toddler out of the grocery store.",
+    "B": "Kicking and screaming, the toddler was dragged out of the grocery store by his exasperated father.",
+    "C": "Kicking and screaming, the exasperated father was dragged his toddler out of the grocery store.",
+    "D": "Kicking and screaming, his toddler dragged the exasperated father out of the grocery store."
+   },
+   "answer": "B",
+   "explanation": "Kicking and screaming grammatically modifies the exasperated father, which is the wrong person. The participial phrase must be attached to the toddler (or the sentence recast: The exasperated father dragged his kicking and screaming toddler…).\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "Kicking and screaming, the exasperated father dragged his toddler out of the grocery store.",
-   "answer": "Kicking and screaming, the toddler was dragged out of the grocery store by his exasperated father.",
-   "explanation": "Kicking and screaming grammatically modifies the exasperated father, which is the wrong person. The participial phrase must be attached to the toddler (or the sentence recast: The exasperated father dragged his kicking and screaming toddler…).\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Modifier"
   },
   {
    "id": 67,
    "srcId": "sc-css-2024-03",
+   "text": "CSS 2024 — Choose the correct version of: \"A young girl in the corner, holding a red balloon.\"",
+   "options": {
+    "A": "A young girl in the corner, hold a red balloon.",
+    "B": "A young girl in the corner, holding a red balloon.",
+    "C": "A young girl in the corner was holding a red balloon.",
+    "D": "A young girl in the corner holding a red balloon,."
+   },
+   "answer": "C",
+   "explanation": "This is a sentence fragment: it has no finite verb. Add was holding (or There was a young girl in the corner, holding a red balloon).\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "A young girl in the corner, holding a red balloon.",
-   "answer": "A young girl in the corner was holding a red balloon.",
-   "explanation": "This is a sentence fragment: it has no finite verb. Add was holding (or There was a young girl in the corner, holding a red balloon).\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 68,
    "srcId": "sc-css-2024-04",
+   "text": "CSS 2024 — Choose the correct version of: \"Whom do you like more?\"",
+   "options": {
+    "A": "No correction needed (the sentence is already correct)",
+    "B": "Whom do you likes more?",
+    "C": "Whom are you like more?",
+    "D": "Whom do you like more him?"
+   },
+   "answer": "A",
+   "explanation": "The sentence is already correct. Whom is the object of like. In a “correct only five” set this item can be left unchanged. (Who do you like more? is informal but is not required.)\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "Whom do you like more?",
-   "answer": "Whom do you like more?",
-   "explanation": "The sentence is already correct. Whom is the object of like. In a “correct only five” set this item can be left unchanged. (Who do you like more? is informal but is not required.)\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": true
+   "alreadyCorrect": true,
+   "category": "Already Correct"
   },
   {
    "id": 69,
    "srcId": "sc-css-2024-05",
+   "text": "CSS 2024 — Choose the correct version of: \"He ordered a meal from the restaurant that was high in protein.\"",
+   "options": {
+    "A": "He ordered a meal from the restaurant that was high in protein.",
+    "B": "He ordered a meal that was high in protein from the restaurant.",
+    "C": "He ordered a meal from the restaurant which it was high in protein.",
+    "D": "He ordered from the restaurant that was high in protein a meal."
+   },
+   "answer": "B",
+   "explanation": "The relative clause that was high in protein is misplaced and appears to modify the restaurant rather than the meal.\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "He ordered a meal from the restaurant that was high in protein.",
-   "answer": "He ordered a meal that was high in protein from the restaurant.",
-   "explanation": "The relative clause that was high in protein is misplaced and appears to modify the restaurant rather than the meal.\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Modifier"
   },
   {
    "id": 70,
    "srcId": "sc-css-2024-06",
+   "text": "CSS 2024 — Choose the correct version of: \"My favorite pizza topping is mushrooms they are really tasty I also like pizza with olives.\"",
+   "options": {
+    "A": "My favourite pizza topping is mushrooms, they are really tasty, I also like pizza with olives.",
+    "B": "My favorite pizza topping is mushrooms they are really tasty I also like pizza with olives.",
+    "C": "My favourite pizza topping is mushrooms; they are really tasty. I also like pizza with olives.",
+    "D": "My favourite pizza topping is mushrooms they are really tasty I also like pizza with olives."
+   },
+   "answer": "C",
+   "explanation": "This is a run-on (two or three independent clauses jammed together). Use a semicolon or a full stop after mushrooms, and a full stop after tasty.\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "My favorite pizza topping is mushrooms they are really tasty I also like pizza with olives.",
-   "answer": "My favourite pizza topping is mushrooms; they are really tasty. I also like pizza with olives.",
-   "explanation": "This is a run-on (two or three independent clauses jammed together). Use a semicolon or a full stop after mushrooms, and a full stop after tasty.\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Punctuation"
   },
   {
    "id": 71,
    "srcId": "sc-css-2024-07",
+   "text": "CSS 2024 — Choose the correct version of: \"The group asked to hear the report that Shirley and me prepared.\"",
+   "options": {
+    "A": "The group asked to hear the report that Shirley and me prepared.",
+    "B": "The group asked to hear the report that Shirley and myself prepared.",
+    "C": "The group asked to hear the report that Shirley and I prepared.",
+    "D": "The group asked to hear the report that me and Shirley prepared."
+   },
+   "answer": "C",
+   "explanation": "Shirley and I is the subject of prepared, so the nominative I is required, not me. (Test: I prepared, not me prepared.)\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "The group asked to hear the report that Shirley and me prepared.",
-   "answer": "The group asked to hear the report that Shirley and I prepared.",
-   "explanation": "Shirley and I is the subject of prepared, so the nominative I is required, not me. (Test: I prepared, not me prepared.)\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Pronoun"
   },
   {
    "id": 72,
    "srcId": "sc-css-2024-08",
+   "text": "CSS 2024 — Choose the correct version of: \"I managed finishing the painting.\"",
+   "options": {
+    "A": "I managed finish the painting.",
+    "B": "I managed of finishing the painting.",
+    "C": "I managed to finish the painting.",
+    "D": "I managed finishing the painting."
+   },
+   "answer": "C",
+   "explanation": "Manage takes a to-infinitive, not a gerund: managed to finish, not managed finishing. (Finish can itself take a gerund in other patterns, but not after manage.)\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "I managed finishing the painting.",
-   "answer": "I managed to finish the painting.",
-   "explanation": "Manage takes a to-infinitive, not a gerund: managed to finish, not managed finishing. (Finish can itself take a gerund in other patterns, but not after manage.)\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 73,
    "srcId": "sc-css-2025-01",
+   "text": "CSS 2025 — Choose the correct version of: \"Having been perpetuated for centuries the systemic inequalities and discriminatory policies of the government which has been institutionalized, are a form of structural violence that affect marginalized communities.\"",
+   "options": {
+    "A": "Having been perpetuated for centuries, the systemic inequalities and discriminatory policies of the government, which has been institutionalized, are a form of structural violence that affect marginalized communities.",
+    "B": "Having been perpetuated for centuries, the systemic inequalities and discriminatory policies of the government, which have been institutionalized, are a form of structural violence that affect marginalized communities.",
+    "C": "Having been perpetuated for centuries the systemic inequalities and discriminatory policies of the government which has been institutionalized, are a form of structural violence that affect marginalized communities.",
+    "D": "Having been perpetuated for centuries, the systemic inequalities and discriminatory policies of the government, which have been institutionalized, are a form of structural violence that affects marginalized communities."
+   },
+   "answer": "D",
+   "explanation": "A comma is needed after centuries. The relative clause refers to plural inequalities and policies, so have (not has) is required. The relative that refers to a form (singular), so affects is required.\nSource: CSS 2025.",
    "section": "CSS 2025",
    "sources": [
     "CSS 2025"
    ],
-   "prompt": "Having been perpetuated for centuries the systemic inequalities and discriminatory policies of the government which has been institutionalized, are a form of structural violence that affect marginalized communities.",
-   "answer": "Having been perpetuated for centuries, the systemic inequalities and discriminatory policies of the government, which have been institutionalized, are a form of structural violence that affects marginalized communities.",
-   "explanation": "A comma is needed after centuries. The relative clause refers to plural inequalities and policies, so have (not has) is required. The relative that refers to a form (singular), so affects is required.\nSource: CSS 2025.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Subject-Verb Agreement"
   },
   {
    "id": 74,
    "srcId": "sc-css-2025-02",
+   "text": "CSS 2025 — Choose the correct version of: \"We cleaned all the kitchen while our parents were out to dinner.\"",
+   "options": {
+    "A": "We cleaned the whole kitchens while our parents were out to dinner.",
+    "B": "We cleaned all kitchen while our parents were out to dinner.",
+    "C": "We cleaned the whole kitchen while our parents were out to dinner.",
+    "D": "We cleaned all the kitchen while our parents were out to dinner."
+   },
+   "answer": "C",
+   "explanation": "All the kitchen is unidiomatic with a singular room/space; use the whole kitchen or all of the kitchen. Out to dinner is standard and does not need to be changed.\nSource: CSS 2025.",
    "section": "CSS 2025",
    "sources": [
     "CSS 2025"
    ],
-   "prompt": "We cleaned all the kitchen while our parents were out to dinner.",
-   "answer": "We cleaned the whole kitchen while our parents were out to dinner.",
-   "explanation": "All the kitchen is unidiomatic with a singular room/space; use the whole kitchen or all of the kitchen. Out to dinner is standard and does not need to be changed.\nSource: CSS 2025.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 75,
    "srcId": "sc-css-2025-03",
+   "text": "CSS 2025 — Choose the correct version of: \"If I’m stressed out about something, I tend to have problem to fall asleep.\"",
+   "options": {
+    "A": "If I’m stressed out about something, I tend to have problem to fall asleep.",
+    "B": "If I’m stressed out about something, I tend to have trouble to fall asleep.",
+    "C": "If I’m stressed out about something, I tend to have problem falling asleep.",
+    "D": "If I’m stressed out about something, I tend to have trouble falling asleep."
+   },
+   "answer": "D",
+   "explanation": "Problem needs an article (a problem) or, more idiomatically, trouble/difficulty + gerund: have trouble falling asleep, not have problem to fall.\nSource: CSS 2025.",
    "section": "CSS 2025",
    "sources": [
     "CSS 2025"
    ],
-   "prompt": "If I’m stressed out about something, I tend to have problem to fall asleep.",
-   "answer": "If I’m stressed out about something, I tend to have trouble falling asleep.",
-   "explanation": "Problem needs an article (a problem) or, more idiomatically, trouble/difficulty + gerund: have trouble falling asleep, not have problem to fall.\nSource: CSS 2025.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 76,
    "srcId": "sc-css-2025-04",
+   "text": "CSS 2025 — Choose the correct version of: \"If I will be in Lahore, I will contact to you.\"",
+   "options": {
+    "A": "If I will be in Lahore, I will contact to you.",
+    "B": "If I am in Lahore, I will contact to you.",
+    "C": "If I am in Lahore, I will contact you.",
+    "D": "If I will be in Lahore, I will contact you."
+   },
+   "answer": "C",
+   "explanation": "A first-conditional if-clause takes the present simple (If I am), not will. Contact is transitive and does not take to: contact you, not contact to you.\nSource: CSS 2025.",
    "section": "CSS 2025",
    "sources": [
     "CSS 2025"
    ],
-   "prompt": "If I will be in Lahore, I will contact to you.",
-   "answer": "If I am in Lahore, I will contact you.",
-   "explanation": "A first-conditional if-clause takes the present simple (If I am), not will. Contact is transitive and does not take to: contact you, not contact to you.\nSource: CSS 2025.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 77,
    "srcId": "sc-css-2025-05",
+   "text": "CSS 2025 — Choose the correct version of: \"The cultural globalization—it is a phenomenon that has been driven by technological advancements and economic integration—is a threat to local cultures.\"",
+   "options": {
+    "A": "Cultural globalization—a phenomenon that has been driven by technological advancements and economic integration—is a threat to local cultures.",
+    "B": "The cultural globalization—it is a phenomenon that has been driven by technological advancements and economic integration—are a threat to local cultures.",
+    "C": "The cultural globalization—it is a phenomenon that has been driven by technological advancements and economic integration—is a threat to local cultures.",
+    "D": "Cultural globalization—it is a phenomenon that has been driven by technological advancements and economic integration—is a threat to local cultures."
+   },
+   "answer": "A",
+   "explanation": "The construction The cultural globalization—it is a phenomenon… is a broken apposition (a pronoun stands where a noun phrase should). Drop the and the dummy it is, and use a proper appositive dash.\nSource: CSS 2025.",
    "section": "CSS 2025",
    "sources": [
     "CSS 2025"
    ],
-   "prompt": "The cultural globalization—it is a phenomenon that has been driven by technological advancements and economic integration—is a threat to local cultures.",
-   "answer": "Cultural globalization—a phenomenon that has been driven by technological advancements and economic integration—is a threat to local cultures.",
-   "explanation": "The construction The cultural globalization—it is a phenomenon… is a broken apposition (a pronoun stands where a noun phrase should). Drop the and the dummy it is, and use a proper appositive dash.\nSource: CSS 2025.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Punctuation"
   },
   {
    "id": 78,
    "srcId": "sc-css-2025-06",
+   "text": "CSS 2025 — Choose the correct version of: \"The impact of cybertechnology on modern society is being studied by researchers, who has found that it has both positive and negative effects.\"",
+   "options": {
+    "A": "The impact of cybertechnology on modern society is being studied by researchers, who has found that they has both positive and negative effects.",
+    "B": "The impact of cybertechnology on modern society is being studied by researchers, who have found that it have both positive and negative effects.",
+    "C": "The impact of cybertechnology on modern society is being studied by researchers, who has found that it has both positive and negative effects.",
+    "D": "The impact of cybertechnology on modern society is being studied by researchers, who have found that it has both positive and negative effects."
+   },
+   "answer": "D",
+   "explanation": "The relative pronoun who refers to researchers (plural), so the verb is have found, not has found.\nSource: CSS 2025.",
    "section": "CSS 2025",
    "sources": [
     "CSS 2025"
    ],
-   "prompt": "The impact of cybertechnology on modern society is being studied by researchers, who has found that it has both positive and negative effects.",
-   "answer": "The impact of cybertechnology on modern society is being studied by researchers, who have found that it has both positive and negative effects.",
-   "explanation": "The relative pronoun who refers to researchers (plural), so the verb is have found, not has found.\nSource: CSS 2025.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Subject-Verb Agreement"
   },
   {
    "id": 79,
    "srcId": "sc-css-2025-07",
+   "text": "CSS 2025 — Choose the correct version of: \"The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it will have been widely accepted by the time it is recognized as a masterpiece.\"",
+   "options": {
+    "A": "The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it will have been widely accepted by the time it is recognized as a masterpiece.",
+    "B": "The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it will have be widely accepted by the time it is recognized as a masterpiece.",
+    "C": "The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it would have been widely accepted by the time it is recognized as a masterpiece.",
+    "D": "The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it will be widely accepted by the time it is recognized as a masterpiece."
+   },
+   "answer": "D",
+   "explanation": "The future perfect will have been widely accepted is the wrong tense for a state that simply exists at a future point (by the time it is recognized). The simple future will be widely accepted is the natural form.\nSource: CSS 2025.",
    "section": "CSS 2025",
    "sources": [
     "CSS 2025"
    ],
-   "prompt": "The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it will have been widely accepted by the time it is recognized as a masterpiece.",
-   "answer": "The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it will be widely accepted by the time it is recognized as a masterpiece.",
-   "explanation": "The future perfect will have been widely accepted is the wrong tense for a state that simply exists at a future point (by the time it is recognized). The simple future will be widely accepted is the natural form.\nSource: CSS 2025.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 80,
    "srcId": "sc-css-2025-08",
+   "text": "CSS 2025 — Choose the correct version of: \"The honor killings that having been perpetuate by the societies are exacting a deadly toll on the vulnerable individuals which are exacerbating the excruciating norms more.\"",
+   "options": {
+    "A": "The honour killings that have been perpetuate by societies are exacting a deadly toll on vulnerable individuals and further exacerbating already harsh social norms.",
+    "B": "The honor killings that having been perpetuate by the societies are exacting a deadly toll on the vulnerable individuals which are exacerbating the excruciating norms more.",
+    "C": "The honour killings that have been perpetuated by societies are exacting a deadly toll on vulnerable individuals and further exacerbating already harsh social norms.",
+    "D": "The honour killings that having been perpetuated by the societies are exacting a deadly toll on the vulnerable individuals which are exacerbating the excruciating norms more."
+   },
+   "answer": "C",
+   "explanation": "Several errors coincide: having been perpetuate is not a finite verb (use that have been perpetuated); the societies and the vulnerable individuals are over-determined; which has no clear grammatical antecedent for are exacerbating; and more at the end is empty. Recast with a finite relative clause and a clear second verb.\nSource: CSS 2025.",
    "section": "CSS 2025",
    "sources": [
     "CSS 2025"
    ],
-   "prompt": "The honor killings that having been perpetuate by the societies are exacting a deadly toll on the vulnerable individuals which are exacerbating the excruciating norms more.",
-   "answer": "The honour killings that have been perpetuated by societies are exacting a deadly toll on vulnerable individuals and further exacerbating already harsh social norms.",
-   "explanation": "Several errors coincide: having been perpetuate is not a finite verb (use that have been perpetuated); the societies and the vulnerable individuals are over-determined; which has no clear grammatical antecedent for are exacerbating; and more at the end is empty. Recast with a finite relative clause and a clear second verb.\nSource: CSS 2025.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 81,
    "srcId": "sc-css-2026-01",
+   "text": "CSS 2026 — Choose the correct version of: \"It is a fact that I almost drowned makes me very careful about water safety whenever I go swimming.\"",
+   "options": {
+    "A": "It is a fact that I almost drowned makes me very careful about water safety whenever I go swimming.",
+    "B": "The fact that I almost drowned make me very careful about water safety whenever I go swimming.",
+    "C": "The fact that I almost drowned makes me very careful about water safety whenever I go swimming.",
+    "D": "It is a fact that I almost drowned make me very careful about water safety whenever I go swimming."
+   },
+   "answer": "C",
+   "explanation": "It is a fact that… makes is a broken subject: a that-clause of fact needs The fact that… as the subject of makes (or recast as The fact that I almost drowned has made me…).\nSource: CSS 2026.",
    "section": "CSS 2026",
    "sources": [
     "CSS 2026"
    ],
-   "prompt": "It is a fact that I almost drowned makes me very careful about water safety whenever I go swimming.",
-   "answer": "The fact that I almost drowned makes me very careful about water safety whenever I go swimming.",
-   "explanation": "It is a fact that… makes is a broken subject: a that-clause of fact needs The fact that… as the subject of makes (or recast as The fact that I almost drowned has made me…).\nSource: CSS 2026.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Subject-Verb Agreement"
   },
   {
    "id": 82,
    "srcId": "sc-css-2026-02",
+   "text": "CSS 2026 — Choose the correct version of: \"The amount they receive in wages is greater than twenty years ago.\"",
+   "options": {
+    "A": "The amount they receive in wages is greater than it was twenty years ago.",
+    "B": "The amount they receive in wages are greater than twenty years ago.",
+    "C": "The amount they receive in wages is greater than they was twenty years ago.",
+    "D": "The amount they receive in wages is greater than twenty years ago."
+   },
+   "answer": "A",
+   "explanation": "A comparative than must compare like with like. Than twenty years ago compares an amount with a time. Add it was (or that of twenty years ago).\nSource: CSS 2026.",
    "section": "CSS 2026",
    "sources": [
     "CSS 2026"
    ],
-   "prompt": "The amount they receive in wages is greater than twenty years ago.",
-   "answer": "The amount they receive in wages is greater than it was twenty years ago.",
-   "explanation": "A comparative than must compare like with like. Than twenty years ago compares an amount with a time. Add it was (or that of twenty years ago).\nSource: CSS 2026.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Parallelism"
   },
   {
    "id": 83,
    "srcId": "sc-css-2026-03",
+   "text": "CSS 2026 — Choose the correct version of: \"Playing a game regularly is better than to read books always.\"",
+   "options": {
+    "A": "Playing a game regularly is better than to read books always.",
+    "B": "Playing a game regularly is better than reading books all the time.",
+    "C": "Playing a game regularly is better than read books all the time.",
+    "D": "Playing a game regularly is better than to reading books all the time."
+   },
+   "answer": "B",
+   "explanation": "The two sides of than must be parallel: a gerund (playing) should be compared with a gerund (reading), not with a to-infinitive. Always is also less natural than all the time in this contrast.\nSource: CSS 2026.",
    "section": "CSS 2026",
    "sources": [
     "CSS 2026"
    ],
-   "prompt": "Playing a game regularly is better than to read books always.",
-   "answer": "Playing a game regularly is better than reading books all the time.",
-   "explanation": "The two sides of than must be parallel: a gerund (playing) should be compared with a gerund (reading), not with a to-infinitive. Always is also less natural than all the time in this contrast.\nSource: CSS 2026.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Parallelism"
   },
   {
    "id": 84,
    "srcId": "sc-css-2026-04",
+   "text": "CSS 2026 — Choose the correct version of: \"It is one of the best speeches that ever been made in the General Assembly.\"",
+   "options": {
+    "A": "It is one of the best speeches that ever been made in the General Assembly.",
+    "B": "It is one of the best speeches that ever have make in the General Assembly.",
+    "C": "It is one of the best speeches that has ever been made in the General Assembly.",
+    "D": "It is one of the best speeches that have ever been made in the General Assembly."
+   },
+   "answer": "D",
+   "explanation": "The relative clause needs a finite verb: that have ever been made. After one of the + plural noun, the relative clause agrees with the plural noun (speeches).\nSource: CSS 2026.",
    "section": "CSS 2026",
    "sources": [
     "CSS 2026"
    ],
-   "prompt": "It is one of the best speeches that ever been made in the General Assembly.",
-   "answer": "It is one of the best speeches that have ever been made in the General Assembly.",
-   "explanation": "The relative clause needs a finite verb: that have ever been made. After one of the + plural noun, the relative clause agrees with the plural noun (speeches).\nSource: CSS 2026.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Subject-Verb Agreement"
   },
   {
    "id": 85,
    "srcId": "sc-css-2026-05",
+   "text": "CSS 2026 — Choose the correct version of: \"Ever since they had heard about the burglaries in neighbourhood they kept on the light all the time and close all the doors and the windows very carefully.\"",
+   "options": {
+    "A": "Ever since they heard about the burglaries in the neighbourhood, they kept the light on all the time and closed all the doors and windows very carefully.",
+    "B": "Ever since they heard about the burglaries in the neighbourhood, they have kept the light on all the time and closed all the doors and windows very carefully.",
+    "C": "Ever since they had heard about the burglaries in neighbourhood they kept on the light all the time and close all the doors and the windows very carefully.",
+    "D": "Ever since they have heard about the burglaries in the neighbourhood, they kept on the light all the time and close all the doors and windows very carefully."
+   },
+   "answer": "B",
+   "explanation": "Ever since requires the present perfect in the main clause (have kept / have closed), not a mixed past + present (kept… and close). Neighbourhood also needs the article the, and the idiom is keep the light on, not keep on the light.\nSource: CSS 2026.",
    "section": "CSS 2026",
    "sources": [
     "CSS 2026"
    ],
-   "prompt": "Ever since they had heard about the burglaries in neighbourhood they kept on the light all the time and close all the doors and the windows very carefully.",
-   "answer": "Ever since they heard about the burglaries in the neighbourhood, they have kept the light on all the time and closed all the doors and windows very carefully.",
-   "explanation": "Ever since requires the present perfect in the main clause (have kept / have closed), not a mixed past + present (kept… and close). Neighbourhood also needs the article the, and the idiom is keep the light on, not keep on the light.\nSource: CSS 2026.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 86,
    "srcId": "sc-css-2026-06",
+   "text": "CSS 2026 — Choose the correct version of: \"When Susan realised that all of her bottles of the mail polish dries out she decides to keep them for decoration.\"",
+   "options": {
+    "A": "When Susan realised that all of her bottles of the mail polish dries out she decides to keep them for decoration.",
+    "B": "When Susan realised that all of her bottles of nail polish had dried out, she decided to keep them for decoration.",
+    "C": "When Susan realised that all of her bottles of the mail polish had dried out, she decided to keep them for decoration.",
+    "D": "When Susan realised that all of her bottles of nail polish dries out, she decides to keep them for decoration."
+   },
+   "answer": "B",
+   "explanation": "The verbs must be consistent with the past realised: had dried out and decided, not dries / decides. Bottles of nail polish (no the) is the natural noun phrase. The paper prints “mail polish,” which is not a dictionary phrase and is almost certainly a typographical error for nail polish.\nSource: CSS 2026.",
    "section": "CSS 2026",
    "sources": [
     "CSS 2026"
    ],
-   "prompt": "When Susan realised that all of her bottles of the mail polish dries out she decides to keep them for decoration.",
-   "answer": "When Susan realised that all of her bottles of nail polish had dried out, she decided to keep them for decoration.",
-   "explanation": "The verbs must be consistent with the past realised: had dried out and decided, not dries / decides. Bottles of nail polish (no the) is the natural noun phrase. The paper prints “mail polish,” which is not a dictionary phrase and is almost certainly a typographical error for nail polish.\nSource: CSS 2026.",
    "caveat": "The paper clearly prints “mail polish.” The intended noun is almost certainly nail polish, and the correction uses that reading.",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 87,
    "srcId": "sc-css-2026-07",
+   "text": "CSS 2026 — Choose the correct version of: \"It was late in night and a boy rode his bike along the path when suddenly he stopped in shock as his head lamp was not working anymore.\"",
+   "options": {
+    "A": "It was late in night and a boy rode his bike along the path when suddenly he stopped in shock as his head lamp was not working anymore.",
+    "B": "It was late at night, and a boy was riding his bike along the path when suddenly he stopped in shock, as his headlamp was not working anymore.",
+    "C": "It was late at night, and a boy ridden his bike along the path when suddenly he stopped in shock, as his headlamp was not working anymore.",
+    "D": "It was late in night, and a boy was riding his bike along the path when suddenly he stopped in shock, as his headlamp was not working anymore."
+   },
+   "answer": "B",
+   "explanation": "The idiom is at night, not in night. The background action is better in the past continuous (was riding) before when suddenly he stopped. Headlamp is normally one word, and a comma after shock is helpful.\nSource: CSS 2026.",
    "section": "CSS 2026",
    "sources": [
     "CSS 2026"
    ],
-   "prompt": "It was late in night and a boy rode his bike along the path when suddenly he stopped in shock as his head lamp was not working anymore.",
-   "answer": "It was late at night, and a boy was riding his bike along the path when suddenly he stopped in shock, as his headlamp was not working anymore.",
-   "explanation": "The idiom is at night, not in night. The background action is better in the past continuous (was riding) before when suddenly he stopped. Headlamp is normally one word, and a comma after shock is helpful.\nSource: CSS 2026.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 88,
    "srcId": "sc-css-2026-08",
+   "text": "CSS 2026 — Choose the correct version of: \"The girl told the conductor that she lost her train ticket and knew not how she would get home.\"",
+   "options": {
+    "A": "The girl told the conductor that she lost her train ticket and knew not how she would get home.",
+    "B": "The girl told the conductor that she lost her train ticket and did not know how she would get home.",
+    "C": "The girl told the conductor that she had lost her train ticket and know not how she would get home.",
+    "D": "The girl told the conductor that she had lost her train ticket and did not know how she would get home."
+   },
+   "answer": "D",
+   "explanation": "After a past reporting verb, a prior loss is backshifted to the past perfect (had lost). Knew not is archaic; the modern form is did not know.\nSource: CSS 2026.",
    "section": "CSS 2026",
    "sources": [
     "CSS 2026"
    ],
-   "prompt": "The girl told the conductor that she lost her train ticket and knew not how she would get home.",
-   "answer": "The girl told the conductor that she had lost her train ticket and did not know how she would get home.",
-   "explanation": "After a past reporting verb, a prior loss is backshifted to the past perfect (had lost). Knew not is archaic; the modern form is did not know.\nSource: CSS 2026.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   }
  ]
 }

@@ -2,112 +2,168 @@
  "id": "english-sentence-correction-css-2019",
  "name": "Sentence Correction: CSS 2019",
  "title": "Sentence Correction: CSS 2019",
- "subtitle": "8 items",
+ "subtitle": "8 MCQs",
  "bank": "english-sentence-correction",
  "questions": [
   {
    "id": 25,
    "srcId": "sc-css-2019-01",
+   "text": "CSS 2019 — Choose the correct version of: \"He enjoyed during the holidays.\"",
+   "options": {
+    "A": "He enjoyed during the holidays.",
+    "B": "He enjoyed during the holidays himself.",
+    "C": "He was enjoyed during the holidays.",
+    "D": "He enjoyed himself during the holidays."
+   },
+   "answer": "D",
+   "explanation": "Enjoy is transitive and needs an object. The reflexive himself (or a noun such as the holidays) is required. Enjoyed during is incomplete.\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "He enjoyed during the holidays.",
-   "answer": "He enjoyed himself during the holidays.",
-   "explanation": "Enjoy is transitive and needs an object. The reflexive himself (or a noun such as the holidays) is required. Enjoyed during is incomplete.\nSource: CSS 2019.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 26,
    "srcId": "sc-css-2019-02",
+   "text": "CSS 2019 — Choose the correct version of: \"None of the boys had learnt their lesson.\"",
+   "options": {
+    "A": "None of the boys had learnt them lesson.",
+    "B": "None of the boys had learnt her lesson.",
+    "C": "None of the boys had learnt his lesson.",
+    "D": "None of the boy had learnt his lesson."
+   },
+   "answer": "C",
+   "explanation": "In formal exam usage, none is treated as singular when it means “not one,” so the traditional pronoun is his. Informal their is widely used today, but CSS keys typically expect the singular.\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "None of the boys had learnt their lesson.",
-   "answer": "None of the boys had learnt his lesson.",
-   "explanation": "In formal exam usage, none is treated as singular when it means “not one,” so the traditional pronoun is his. Informal their is widely used today, but CSS keys typically expect the singular.\nSource: CSS 2019.",
    "caveat": "Modern English widely accepts their with none. The traditional FPSC-style answer is his.",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Pronoun"
   },
   {
    "id": 27,
    "srcId": "sc-css-2019-03",
+   "text": "CSS 2019 — Choose the correct version of: \"He is abusing the money of his father.\"",
+   "options": {
+    "A": "He is abusing the money of his father.",
+    "B": "He is abusing his father’s money.",
+    "C": "He is misusing the money of his father by abusing it.",
+    "D": "He is misusing his father’s money."
+   },
+   "answer": "D",
+   "explanation": "Abuse is not idiomatically used with money. The natural verbs are misuse, squander or waste, and of his father is better as a possessive (his father’s money).\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "He is abusing the money of his father.",
-   "answer": "He is misusing his father’s money.",
-   "explanation": "Abuse is not idiomatically used with money. The natural verbs are misuse, squander or waste, and of his father is better as a possessive (his father’s money).\nSource: CSS 2019.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 28,
    "srcId": "sc-css-2019-04",
+   "text": "CSS 2019 — Choose the correct version of: \"I regret at the delay.\"",
+   "options": {
+    "A": "I regret the delay.",
+    "B": "I regret for the delay.",
+    "C": "I regret at the delay.",
+    "D": "I regret about the delay."
+   },
+   "answer": "A",
+   "explanation": "Regret is a transitive verb and takes a direct object with no preposition: regret the delay, not regret at.\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "I regret at the delay.",
-   "answer": "I regret the delay.",
-   "explanation": "Regret is a transitive verb and takes a direct object with no preposition: regret the delay, not regret at.\nSource: CSS 2019.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Preposition"
   },
   {
    "id": 29,
    "srcId": "sc-css-2019-05",
+   "text": "CSS 2019 — Choose the correct version of: \"I could not help but laugh.\"",
+   "options": {
+    "A": "I could not help laughing.",
+    "B": "I could not help but laughing.",
+    "C": "I could not help to laugh.",
+    "D": "I could not helped laughing."
+   },
+   "answer": "A",
+   "explanation": "The standard formal pattern is cannot help + gerund. Cannot help but + infinitive is common in informal English, but CSS correction items usually treat help but as non-standard.\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "I could not help but laugh.",
-   "answer": "I could not help laughing.",
-   "explanation": "The standard formal pattern is cannot help + gerund. Cannot help but + infinitive is common in informal English, but CSS correction items usually treat help but as non-standard.\nSource: CSS 2019.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 30,
    "srcId": "sc-css-2019-06",
+   "text": "CSS 2019 — Choose the correct version of: \"I always have and always shall be your friend.\"",
+   "options": {
+    "A": "I always have and always shall been your friend.",
+    "B": "I always have and always shall be your friend.",
+    "C": "I always have be and always shall be your friend.",
+    "D": "I always have been and always shall be your friend."
+   },
+   "answer": "D",
+   "explanation": "The auxiliary have cannot share the complement be. Each verb needs its own participle/infinitive: have been… shall be.\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "I always have and always shall be your friend.",
-   "answer": "I always have been and always shall be your friend.",
-   "explanation": "The auxiliary have cannot share the complement be. Each verb needs its own participle/infinitive: have been… shall be.\nSource: CSS 2019.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Parallelism"
   },
   {
    "id": 31,
    "srcId": "sc-css-2019-07",
+   "text": "CSS 2019 — Choose the correct version of: \"I was out walking when I saw the new moon in the garden.\"",
+   "options": {
+    "A": "I was out walking in the garden when I saw the new moon in the garden.",
+    "B": "I was out walking when I saw the new moon in the garden.",
+    "C": "I was walking in the garden when I saw the new moon.",
+    "D": "I was out walking when the new moon saw me in the garden."
+   },
+   "answer": "C",
+   "explanation": "In the garden is a misplaced modifier: it appears to locate the moon in the garden. Move the phrase so that it modifies the walker.\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "I was out walking when I saw the new moon in the garden.",
-   "answer": "I was walking in the garden when I saw the new moon.",
-   "explanation": "In the garden is a misplaced modifier: it appears to locate the moon in the garden. Move the phrase so that it modifies the walker.\nSource: CSS 2019.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Modifier"
   },
   {
    "id": 32,
    "srcId": "sc-css-2019-08",
+   "text": "CSS 2019 — Choose the correct version of: \"He cried as if he was mad.\"",
+   "options": {
+    "A": "He cried as if he was mad.",
+    "B": "He cried as if he has been mad.",
+    "C": "He cried as if he is mad.",
+    "D": "He cried as if he were mad."
+   },
+   "answer": "D",
+   "explanation": "As if expressing a hypothetical or unreal comparison takes the subjunctive were, not was.\nSource: CSS 2019.",
    "section": "CSS 2019",
    "sources": [
     "CSS 2019"
    ],
-   "prompt": "He cried as if he was mad.",
-   "answer": "He cried as if he were mad.",
-   "explanation": "As if expressing a hypothetical or unreal comparison takes the subjunctive were, not was.\nSource: CSS 2019.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   }
  ]
 }

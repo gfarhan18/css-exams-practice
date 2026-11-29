@@ -2,112 +2,168 @@
  "id": "english-sentence-correction-css-2024",
  "name": "Sentence Correction: CSS 2024",
  "title": "Sentence Correction: CSS 2024",
- "subtitle": "8 items",
+ "subtitle": "8 MCQs",
  "bank": "english-sentence-correction",
  "questions": [
   {
    "id": 65,
    "srcId": "sc-css-2024-01",
+   "text": "CSS 2024 — Choose the correct version of: \"Chewing slowly, the pepperoni pizza tasted delicious\"",
+   "options": {
+    "A": "Chewing slowly, the pepperoni pizza was tasting delicious.",
+    "B": "Chewing slowly, I found the pepperoni pizza delicious.",
+    "C": "Chewing slowly, the pepperoni pizza tasted delicious.",
+    "D": "Chewing slowly, the pepperoni pizza tasted delicious"
+   },
+   "answer": "B",
+   "explanation": "This is a dangling modifier: chewing slowly appears to modify the pizza. The chewer must be the grammatical subject, or the sentence should be recast (The pepperoni pizza tasted delicious as I chewed it slowly.). A full stop is also missing at the end of the printed sentence.\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "Chewing slowly, the pepperoni pizza tasted delicious",
-   "answer": "Chewing slowly, I found the pepperoni pizza delicious.",
-   "explanation": "This is a dangling modifier: chewing slowly appears to modify the pizza. The chewer must be the grammatical subject, or the sentence should be recast (The pepperoni pizza tasted delicious as I chewed it slowly.). A full stop is also missing at the end of the printed sentence.\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Modifier"
   },
   {
    "id": 66,
    "srcId": "sc-css-2024-02",
+   "text": "CSS 2024 — Choose the correct version of: \"Kicking and screaming, the exasperated father dragged his toddler out of the grocery store.\"",
+   "options": {
+    "A": "Kicking and screaming, the exasperated father dragged his toddler out of the grocery store.",
+    "B": "Kicking and screaming, the toddler was dragged out of the grocery store by his exasperated father.",
+    "C": "Kicking and screaming, the exasperated father was dragged his toddler out of the grocery store.",
+    "D": "Kicking and screaming, his toddler dragged the exasperated father out of the grocery store."
+   },
+   "answer": "B",
+   "explanation": "Kicking and screaming grammatically modifies the exasperated father, which is the wrong person. The participial phrase must be attached to the toddler (or the sentence recast: The exasperated father dragged his kicking and screaming toddler…).\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "Kicking and screaming, the exasperated father dragged his toddler out of the grocery store.",
-   "answer": "Kicking and screaming, the toddler was dragged out of the grocery store by his exasperated father.",
-   "explanation": "Kicking and screaming grammatically modifies the exasperated father, which is the wrong person. The participial phrase must be attached to the toddler (or the sentence recast: The exasperated father dragged his kicking and screaming toddler…).\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Modifier"
   },
   {
    "id": 67,
    "srcId": "sc-css-2024-03",
+   "text": "CSS 2024 — Choose the correct version of: \"A young girl in the corner, holding a red balloon.\"",
+   "options": {
+    "A": "A young girl in the corner, hold a red balloon.",
+    "B": "A young girl in the corner, holding a red balloon.",
+    "C": "A young girl in the corner was holding a red balloon.",
+    "D": "A young girl in the corner holding a red balloon,."
+   },
+   "answer": "C",
+   "explanation": "This is a sentence fragment: it has no finite verb. Add was holding (or There was a young girl in the corner, holding a red balloon).\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "A young girl in the corner, holding a red balloon.",
-   "answer": "A young girl in the corner was holding a red balloon.",
-   "explanation": "This is a sentence fragment: it has no finite verb. Add was holding (or There was a young girl in the corner, holding a red balloon).\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 68,
    "srcId": "sc-css-2024-04",
+   "text": "CSS 2024 — Choose the correct version of: \"Whom do you like more?\"",
+   "options": {
+    "A": "No correction needed (the sentence is already correct)",
+    "B": "Whom do you likes more?",
+    "C": "Whom are you like more?",
+    "D": "Whom do you like more him?"
+   },
+   "answer": "A",
+   "explanation": "The sentence is already correct. Whom is the object of like. In a “correct only five” set this item can be left unchanged. (Who do you like more? is informal but is not required.)\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "Whom do you like more?",
-   "answer": "Whom do you like more?",
-   "explanation": "The sentence is already correct. Whom is the object of like. In a “correct only five” set this item can be left unchanged. (Who do you like more? is informal but is not required.)\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": true
+   "alreadyCorrect": true,
+   "category": "Already Correct"
   },
   {
    "id": 69,
    "srcId": "sc-css-2024-05",
+   "text": "CSS 2024 — Choose the correct version of: \"He ordered a meal from the restaurant that was high in protein.\"",
+   "options": {
+    "A": "He ordered a meal from the restaurant that was high in protein.",
+    "B": "He ordered a meal that was high in protein from the restaurant.",
+    "C": "He ordered a meal from the restaurant which it was high in protein.",
+    "D": "He ordered from the restaurant that was high in protein a meal."
+   },
+   "answer": "B",
+   "explanation": "The relative clause that was high in protein is misplaced and appears to modify the restaurant rather than the meal.\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "He ordered a meal from the restaurant that was high in protein.",
-   "answer": "He ordered a meal that was high in protein from the restaurant.",
-   "explanation": "The relative clause that was high in protein is misplaced and appears to modify the restaurant rather than the meal.\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Modifier"
   },
   {
    "id": 70,
    "srcId": "sc-css-2024-06",
+   "text": "CSS 2024 — Choose the correct version of: \"My favorite pizza topping is mushrooms they are really tasty I also like pizza with olives.\"",
+   "options": {
+    "A": "My favourite pizza topping is mushrooms, they are really tasty, I also like pizza with olives.",
+    "B": "My favorite pizza topping is mushrooms they are really tasty I also like pizza with olives.",
+    "C": "My favourite pizza topping is mushrooms; they are really tasty. I also like pizza with olives.",
+    "D": "My favourite pizza topping is mushrooms they are really tasty I also like pizza with olives."
+   },
+   "answer": "C",
+   "explanation": "This is a run-on (two or three independent clauses jammed together). Use a semicolon or a full stop after mushrooms, and a full stop after tasty.\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "My favorite pizza topping is mushrooms they are really tasty I also like pizza with olives.",
-   "answer": "My favourite pizza topping is mushrooms; they are really tasty. I also like pizza with olives.",
-   "explanation": "This is a run-on (two or three independent clauses jammed together). Use a semicolon or a full stop after mushrooms, and a full stop after tasty.\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Punctuation"
   },
   {
    "id": 71,
    "srcId": "sc-css-2024-07",
+   "text": "CSS 2024 — Choose the correct version of: \"The group asked to hear the report that Shirley and me prepared.\"",
+   "options": {
+    "A": "The group asked to hear the report that Shirley and me prepared.",
+    "B": "The group asked to hear the report that Shirley and myself prepared.",
+    "C": "The group asked to hear the report that Shirley and I prepared.",
+    "D": "The group asked to hear the report that me and Shirley prepared."
+   },
+   "answer": "C",
+   "explanation": "Shirley and I is the subject of prepared, so the nominative I is required, not me. (Test: I prepared, not me prepared.)\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "The group asked to hear the report that Shirley and me prepared.",
-   "answer": "The group asked to hear the report that Shirley and I prepared.",
-   "explanation": "Shirley and I is the subject of prepared, so the nominative I is required, not me. (Test: I prepared, not me prepared.)\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Pronoun"
   },
   {
    "id": 72,
    "srcId": "sc-css-2024-08",
+   "text": "CSS 2024 — Choose the correct version of: \"I managed finishing the painting.\"",
+   "options": {
+    "A": "I managed finish the painting.",
+    "B": "I managed of finishing the painting.",
+    "C": "I managed to finish the painting.",
+    "D": "I managed finishing the painting."
+   },
+   "answer": "C",
+   "explanation": "Manage takes a to-infinitive, not a gerund: managed to finish, not managed finishing. (Finish can itself take a gerund in other patterns, but not after manage.)\nSource: CSS 2024.",
    "section": "CSS 2024",
    "sources": [
     "CSS 2024"
    ],
-   "prompt": "I managed finishing the painting.",
-   "answer": "I managed to finish the painting.",
-   "explanation": "Manage takes a to-infinitive, not a gerund: managed to finish, not managed finishing. (Finish can itself take a gerund in other patterns, but not after manage.)\nSource: CSS 2024.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   }
  ]
 }

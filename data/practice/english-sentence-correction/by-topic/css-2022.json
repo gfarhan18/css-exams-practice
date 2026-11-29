@@ -2,112 +2,168 @@
  "id": "english-sentence-correction-css-2022",
  "name": "Sentence Correction: CSS 2022",
  "title": "Sentence Correction: CSS 2022",
- "subtitle": "8 items",
+ "subtitle": "8 MCQs",
  "bank": "english-sentence-correction",
  "questions": [
   {
    "id": 49,
    "srcId": "sc-css-2022-01",
+   "text": "CSS 2022 — Choose the correct version of: \"I must walk two miles to school every morning when I was a child.\"",
+   "options": {
+    "A": "I must walked two miles to school every morning when I was a child.",
+    "B": "I had to walk two miles to school every morning when I was a child.",
+    "C": "I must walk two miles to school every morning when I was a child.",
+    "D": "I must have walk two miles to school every morning when I was a child."
+   },
+   "answer": "B",
+   "explanation": "Must walk is present obligation and clashes with when I was a child. Past necessity is expressed by had to walk (or simply walked).\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "I must walk two miles to school every morning when I was a child.",
-   "answer": "I had to walk two miles to school every morning when I was a child.",
-   "explanation": "Must walk is present obligation and clashes with when I was a child. Past necessity is expressed by had to walk (or simply walked).\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 50,
    "srcId": "sc-css-2022-02",
+   "text": "CSS 2022 — Choose the correct version of: \"After the storm, we had got to pick up some fallen branches..\"",
+   "options": {
+    "A": "After the storm, we had to pick up some fallen branches.",
+    "B": "After the storm, we had got to pick up some fallen branches..",
+    "C": "After the storm, we had got to pick up some fallen branches.",
+    "D": "After the storm, we have got to pick up some fallen branches."
+   },
+   "answer": "A",
+   "explanation": "Had got to is non-standard here; had to expresses past necessity. The paper also ends with a double period, which should be a single full stop.\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "After the storm, we had got to pick up some fallen branches..",
-   "answer": "After the storm, we had to pick up some fallen branches.",
-   "explanation": "Had got to is non-standard here; had to expresses past necessity. The paper also ends with a double period, which should be a single full stop.\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 51,
    "srcId": "sc-css-2022-03",
+   "text": "CSS 2022 — Choose the correct version of: \"Guitar is most popular instrument among teen age boys, but not girls.\"",
+   "options": {
+    "A": "The guitar is the most popular instrument among teenage boys, but not among girls.",
+    "B": "Guitar is most popular instrument among teen age boys, but not girls.",
+    "C": "The guitar is most popular instrument among teenage boys, but not girls.",
+    "D": "Guitar is the most popular instrument among teen age boys, but not among girls."
+   },
+   "answer": "A",
+   "explanation": "The definite article is needed both before guitar (the instrument as a class) and before most popular (superlative). Teen age should be the compound teenage, and the preposition among should be repeated for the second noun.\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "Guitar is most popular instrument among teen age boys, but not girls.",
-   "answer": "The guitar is the most popular instrument among teenage boys, but not among girls.",
-   "explanation": "The definite article is needed both before guitar (the instrument as a class) and before most popular (superlative). Teen age should be the compound teenage, and the preposition among should be repeated for the second noun.\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Article"
   },
   {
    "id": 52,
    "srcId": "sc-css-2022-04",
+   "text": "CSS 2022 — Choose the correct version of: \"You are not well and I wish you feel better soon.\"",
+   "options": {
+    "A": "You are not well, and I hope you feel better soon.",
+    "B": "You are not well, and I wish you feel better soon.",
+    "C": "You are not well, and I hope you feels better soon.",
+    "D": "You are not well and I wish you feel better soon."
+   },
+   "answer": "A",
+   "explanation": "Wish is not the idiomatic verb for a desired future recovery (I wish you feel is ungrammatical). Use I hope you feel / get better soon, and a comma before and is appropriate between the two clauses.\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "You are not well and I wish you feel better soon.",
-   "answer": "You are not well, and I hope you feel better soon.",
-   "explanation": "Wish is not the idiomatic verb for a desired future recovery (I wish you feel is ungrammatical). Use I hope you feel / get better soon, and a comma before and is appropriate between the two clauses.\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 53,
    "srcId": "sc-css-2022-05",
+   "text": "CSS 2022 — Choose the correct version of: \"The grass not looking green now because it is not raining since last month.\"",
+   "options": {
+    "A": "The grass is not looking green now because it is not raining since last month.",
+    "B": "The grass is not looking green now because it has not rained since last month.",
+    "C": "The grass is not looking green now because it was not raining since last month.",
+    "D": "The grass not looking green now because it is not raining since last month."
+   },
+   "answer": "B",
+   "explanation": "The main clause needs a finite verb (is not looking). Since last month requires the present perfect (has not rained / has not been raining), not the present continuous is not raining.\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "The grass not looking green now because it is not raining since last month.",
-   "answer": "The grass is not looking green now because it has not rained since last month.",
-   "explanation": "The main clause needs a finite verb (is not looking). Since last month requires the present perfect (has not rained / has not been raining), not the present continuous is not raining.\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 54,
    "srcId": "sc-css-2022-06",
+   "text": "CSS 2022 — Choose the correct version of: \"The cold air made me shiver a little when I was waiting for him.\"",
+   "options": {
+    "A": "The cold air make me shiver a little when I was waiting for him.",
+    "B": "The cold air made me to shiver a little when I waiting for him.",
+    "C": "No correction needed (the sentence is already correct)",
+    "D": "The cold air made I shiver a little when I was waiting for him."
+   },
+   "answer": "C",
+   "explanation": "The sentence is already grammatical. When I was waiting correctly sets the background time. In a “correct only five” set this item can be left unchanged. While I was waiting is an optional stylistic variant, not a required correction.\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "The cold air made me shiver a little when I was waiting for him.",
-   "answer": "The cold air made me shiver a little when I was waiting for him.",
-   "explanation": "The sentence is already grammatical. When I was waiting correctly sets the background time. In a “correct only five” set this item can be left unchanged. While I was waiting is an optional stylistic variant, not a required correction.\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": true
+   "alreadyCorrect": true,
+   "category": "Already Correct"
   },
   {
    "id": 55,
    "srcId": "sc-css-2022-07",
+   "text": "CSS 2022 — Choose the correct version of: \"I offered my seat to an older woman who just smiled me.\"",
+   "options": {
+    "A": "I offered my seat to an older woman who just smiled on me.",
+    "B": "I offered my seat to an older woman who just smiled at me.",
+    "C": "I offered my seat to an older woman who just smiled me.",
+    "D": "I offered my seat to an older woman who just smiled to me."
+   },
+   "answer": "B",
+   "explanation": "Smile is intransitive in this sense and takes the preposition at: smiled at me.\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "I offered my seat to an older woman who just smiled me.",
-   "answer": "I offered my seat to an older woman who just smiled at me.",
-   "explanation": "Smile is intransitive in this sense and takes the preposition at: smiled at me.\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Preposition"
   },
   {
    "id": 56,
    "srcId": "sc-css-2022-08",
+   "text": "CSS 2022 — Choose the correct version of: \"She packed her bags, carried downstairs and put the back seat of her car.\"",
+   "options": {
+    "A": "She packed her bags, carried downstairs and put them the back seat of her car.",
+    "B": "She packed her bags, carried them downstairs and put them on the back seat of her car.",
+    "C": "She packed her bags, carried them downstairs and put them the back seat of her car.",
+    "D": "She packed her bags, carried downstairs and put the back seat of her car."
+   },
+   "answer": "B",
+   "explanation": "The verbs carried and put need an object (them, referring to the bags), and put requires the preposition on before the back seat.\nSource: CSS 2022.",
    "section": "CSS 2022",
    "sources": [
     "CSS 2022"
    ],
-   "prompt": "She packed her bags, carried downstairs and put the back seat of her car.",
-   "answer": "She packed her bags, carried them downstairs and put them on the back seat of her car.",
-   "explanation": "The verbs carried and put need an object (them, referring to the bags), and put requires the preposition on before the back seat.\nSource: CSS 2022.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Pronoun"
   }
  ]
 }

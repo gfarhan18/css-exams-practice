@@ -2,112 +2,168 @@
  "id": "english-sentence-correction-css-2018",
  "name": "Sentence Correction: CSS 2018",
  "title": "Sentence Correction: CSS 2018",
- "subtitle": "8 items",
+ "subtitle": "8 MCQs",
  "bank": "english-sentence-correction",
  "questions": [
   {
    "id": 17,
    "srcId": "sc-css-2018-01",
+   "text": "CSS 2018 — Choose the correct version of: \"They only work when they have no money.\"",
+   "options": {
+    "A": "They only work when they have no money.",
+    "B": "They only works when they have no money.",
+    "C": "They are only work when they have no money.",
+    "D": "They work only when they have no money."
+   },
+   "answer": "D",
+   "explanation": "Only should be placed immediately before the word or clause it limits. Here it modifies the time clause when they have no money, not the verb work.\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "They only work when they have no money.",
-   "answer": "They work only when they have no money.",
-   "explanation": "Only should be placed immediately before the word or clause it limits. Here it modifies the time clause when they have no money, not the verb work.\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Modifier"
   },
   {
    "id": 18,
    "srcId": "sc-css-2018-02",
+   "text": "CSS 2018 — Choose the correct version of: \"They left the hotel here they had been staying in a motor-car.\"",
+   "options": {
+    "A": "They left the hotel where they had been staying in.",
+    "B": "They left the hotel here they had been staying, in a motor-car.",
+    "C": "They left, in a motor-car, the hotel where they had been staying.",
+    "D": "They left the hotel here they had been staying in a motor-car."
+   },
+   "answer": "C",
+   "explanation": "Here is a relative-adverb error for where. The phrase in a motor-car was also misplaced so that it seemed to modify staying rather than left.\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "They left the hotel here they had been staying in a motor-car.",
-   "answer": "They left, in a motor-car, the hotel where they had been staying.",
-   "explanation": "Here is a relative-adverb error for where. The phrase in a motor-car was also misplaced so that it seemed to modify staying rather than left.\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Modifier"
   },
   {
    "id": 19,
    "srcId": "sc-css-2018-03",
+   "text": "CSS 2018 — Choose the correct version of: \"I cannot by no means allow you to do so.\"",
+   "options": {
+    "A": "I can by no means allow you to do so.",
+    "B": "I cannot by none means allow you to do so.",
+    "C": "I cannot by no means allow you to do so.",
+    "D": "I can by no means not allow you to do so."
+   },
+   "answer": "A",
+   "explanation": "Cannot and by no means are both negative, producing a double negative. Use either I cannot allow or I can by no means allow.\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "I cannot by no means allow you to do so.",
-   "answer": "I can by no means allow you to do so.",
-   "explanation": "Cannot and by no means are both negative, producing a double negative. Use either I cannot allow or I can by no means allow.\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Redundancy"
   },
   {
    "id": 20,
    "srcId": "sc-css-2018-04",
+   "text": "CSS 2018 — Choose the correct version of: \"My friend said he never remembered having read a more enjoyable book.\"",
+   "options": {
+    "A": "My friend said he could not remember having read a more enjoyable book.",
+    "B": "My friend said he never remember having read a more enjoyable book.",
+    "C": "My friend said he never remembered having read a more enjoyable book.",
+    "D": "My friend said he could not remembered having read a more enjoyable book."
+   },
+   "answer": "A",
+   "explanation": "Never remembered is unidiomatic for a single past recollection. The standard pattern is could not remember / did not remember ever having read…\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "My friend said he never remembered having read a more enjoyable book.",
-   "answer": "My friend said he could not remember having read a more enjoyable book.",
-   "explanation": "Never remembered is unidiomatic for a single past recollection. The standard pattern is could not remember / did not remember ever having read…\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 21,
    "srcId": "sc-css-2018-05",
+   "text": "CSS 2018 — Choose the correct version of: \"Going up the hill, an old temple was seen.\"",
+   "options": {
+    "A": "Going up the hill, an old temple saw us.",
+    "B": "Going up the hill, an old temple was seeing.",
+    "C": "Going up the hill, we saw an old temple.",
+    "D": "Going up the hill, an old temple was seen."
+   },
+   "answer": "C",
+   "explanation": "This is a dangling modifier: going up the hill appears to modify an old temple. The understood subject who went up the hill must be stated (we saw / I saw).\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "Going up the hill, an old temple was seen.",
-   "answer": "Going up the hill, we saw an old temple.",
-   "explanation": "This is a dangling modifier: going up the hill appears to modify an old temple. The understood subject who went up the hill must be stated (we saw / I saw).\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Modifier"
   },
   {
    "id": 22,
    "srcId": "sc-css-2018-06",
+   "text": "CSS 2018 — Choose the correct version of: \"One day the bird did not perform certain tricks which had thought it to his satisfaction.\"",
+   "options": {
+    "A": "One day the bird did not perform certain tricks which he had thought it to his satisfaction.",
+    "B": "One day the bird did not perform certain tricks which had taught it to his satisfaction.",
+    "C": "One day the bird did not perform certain tricks which he had taught it to his satisfaction.",
+    "D": "One day the bird did not perform certain tricks which had thought it to his satisfaction."
+   },
+   "answer": "C",
+   "explanation": "The relative clause is missing a human subject and uses thought where taught is required: tricks which he had taught it.\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "One day the bird did not perform certain tricks which had thought it to his satisfaction.",
-   "answer": "One day the bird did not perform certain tricks which he had taught it to his satisfaction.",
-   "explanation": "The relative clause is missing a human subject and uses thought where taught is required: tricks which he had taught it.\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Word Choice"
   },
   {
    "id": 23,
    "srcId": "sc-css-2018-07",
+   "text": "CSS 2018 — Choose the correct version of: \"I was rather impressed by the manner of the orator than by his matter.\"",
+   "options": {
+    "A": "I was impressed rather than by the manner of the orator than by his matter.",
+    "B": "I was rather impressed by the manner of the orator than his matter.",
+    "C": "I was impressed more by the manner of the orator than by his matter.",
+    "D": "I was rather impressed by the manner of the orator than by his matter."
+   },
+   "answer": "C",
+   "explanation": "The comparative contrast than requires more (or rather placed before the first compared phrase: rather by the manner than by the matter). I was rather impressed…than is not a complete comparative.\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "I was rather impressed by the manner of the orator than by his matter.",
-   "answer": "I was impressed more by the manner of the orator than by his matter.",
-   "explanation": "The comparative contrast than requires more (or rather placed before the first compared phrase: rather by the manner than by the matter). I was rather impressed…than is not a complete comparative.\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Parallelism"
   },
   {
    "id": 24,
    "srcId": "sc-css-2018-08",
+   "text": "CSS 2018 — Choose the correct version of: \"What an awful weather!\"",
+   "options": {
+    "A": "What an awful weathers!",
+    "B": "What an awful weather!",
+    "C": "What a awful weather!",
+    "D": "What awful weather!"
+   },
+   "answer": "D",
+   "explanation": "Weather is uncountable, so it does not take the indefinite article an.\nSource: CSS 2018.",
    "section": "CSS 2018",
    "sources": [
     "CSS 2018"
    ],
-   "prompt": "What an awful weather!",
-   "answer": "What awful weather!",
-   "explanation": "Weather is uncountable, so it does not take the indefinite article an.\nSource: CSS 2018.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Article"
   }
  ]
 }

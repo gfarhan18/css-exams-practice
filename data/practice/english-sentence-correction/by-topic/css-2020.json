@@ -2,112 +2,168 @@
  "id": "english-sentence-correction-css-2020",
  "name": "Sentence Correction: CSS 2020",
  "title": "Sentence Correction: CSS 2020",
- "subtitle": "8 items",
+ "subtitle": "8 MCQs",
  "bank": "english-sentence-correction",
  "questions": [
   {
    "id": 33,
    "srcId": "sc-css-2020-01",
+   "text": "CSS 2020 — Choose the correct version of: \"I won him in the race.\"",
+   "options": {
+    "A": "I won him in the race.",
+    "B": "I beat him in the race.",
+    "C": "I was won him in the race.",
+    "D": "I won to him in the race."
+   },
+   "answer": "B",
+   "explanation": "You win a race, a prize or a match; you beat an opponent. Won him is not standard.\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "I won him in the race.",
-   "answer": "I beat him in the race.",
-   "explanation": "You win a race, a prize or a match; you beat an opponent. Won him is not standard.\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   },
   {
    "id": 34,
    "srcId": "sc-css-2020-02",
+   "text": "CSS 2020 — Choose the correct version of: \"He said that I am playing chess.\"",
+   "options": {
+    "A": "He said that I am playing chess.",
+    "B": "He said that he was playing chess.",
+    "C": "He said that he is playing chess.",
+    "D": "He said that he has been playing chess."
+   },
+   "answer": "B",
+   "explanation": "In reported speech the tense normally backshifts (am playing → was playing). The pronoun I in the paper is also almost certainly meant to be he, reporting the speaker’s own words about himself. If the reporter really is quoting a statement about the reporter, He said that I was playing chess would be the tense-only fix.\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "He said that I am playing chess.",
-   "answer": "He said that he was playing chess.",
-   "explanation": "In reported speech the tense normally backshifts (am playing → was playing). The pronoun I in the paper is also almost certainly meant to be he, reporting the speaker’s own words about himself. If the reporter really is quoting a statement about the reporter, He said that I was playing chess would be the tense-only fix.\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 35,
    "srcId": "sc-css-2020-03",
+   "text": "CSS 2020 — Choose the correct version of: \"Unless you do not try, you will never succeed.\"",
+   "options": {
+    "A": "Unless you try, you will never succeed.",
+    "B": "Unless you do not try, you will succeed.",
+    "C": "Unless you trying, you will never succeed.",
+    "D": "Unless you do not try, you will never succeed."
+   },
+   "answer": "A",
+   "explanation": "Unless already means if…not, so unless you do not try is a double negative. Use Unless you try or If you do not try.\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "Unless you do not try, you will never succeed.",
-   "answer": "Unless you try, you will never succeed.",
-   "explanation": "Unless already means if…not, so unless you do not try is a double negative. Use Unless you try or If you do not try.\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Redundancy"
   },
   {
    "id": 36,
    "srcId": "sc-css-2020-04",
+   "text": "CSS 2020 — Choose the correct version of: \"He wrote with ink.\"",
+   "options": {
+    "A": "He wrote in ink.",
+    "B": "He wrote from ink.",
+    "C": "He wrote by ink.",
+    "D": "He wrote with ink."
+   },
+   "answer": "A",
+   "explanation": "The idiom is write in ink (or in pencil), not with ink. With is used for the instrument (with a pen).\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "He wrote with ink.",
-   "answer": "He wrote in ink.",
-   "explanation": "The idiom is write in ink (or in pencil), not with ink. With is used for the instrument (with a pen).\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Preposition"
   },
   {
    "id": 37,
    "srcId": "sc-css-2020-05",
+   "text": "CSS 2020 — Choose the correct version of: \"What country he belongs to?\"",
+   "options": {
+    "A": "Which country he does belong to?",
+    "B": "What country he belongs to?",
+    "C": "Which country does he belong to?",
+    "D": "Which country he belong to?"
+   },
+   "answer": "C",
+   "explanation": "A direct question needs subject–auxiliary inversion: does he belong. Which is also slightly more precise than What before country.\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "What country he belongs to?",
-   "answer": "Which country does he belong to?",
-   "explanation": "A direct question needs subject–auxiliary inversion: does he belong. Which is also slightly more precise than What before country.\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 38,
    "srcId": "sc-css-2020-06",
+   "text": "CSS 2020 — Choose the correct version of: \"When he reaches to manhood, he will visit to England.\"",
+   "options": {
+    "A": "When he reaches manhood, he will visit England.",
+    "B": "When he reaches to manhood, he will visit to England.",
+    "C": "When he reaches to manhood, he will visit England.",
+    "D": "When he reaches manhood, he will visit to England."
+   },
+   "answer": "A",
+   "explanation": "Reach and visit are transitive in these senses and do not take to: reach manhood, visit England.\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "When he reaches to manhood, he will visit to England.",
-   "answer": "When he reaches manhood, he will visit England.",
-   "explanation": "Reach and visit are transitive in these senses and do not take to: reach manhood, visit England.\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Preposition"
   },
   {
    "id": 39,
    "srcId": "sc-css-2020-07",
+   "text": "CSS 2020 — Choose the correct version of: \"The new session commences from February 1st, 2020.\"",
+   "options": {
+    "A": "The new session commences at February 1st, 2020.",
+    "B": "The new session commences from 1 February 2020.",
+    "C": "The new session commences from February 1st, 2020.",
+    "D": "The new session commences on 1 February 2020."
+   },
+   "answer": "D",
+   "explanation": "Events commence on a date, not from a date. From would be used for a starting point of a period (from February to June).\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "The new session commences from February 1st, 2020.",
-   "answer": "The new session commences on 1 February 2020.",
-   "explanation": "Events commence on a date, not from a date. From would be used for a starting point of a period (from February to June).\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Preposition"
   },
   {
    "id": 40,
    "srcId": "sc-css-2020-08",
+   "text": "CSS 2020 — Choose the correct version of: \"Please send this letter on my address.\"",
+   "options": {
+    "A": "Please send this letter in my address.",
+    "B": "Please send this letter to my address.",
+    "C": "Please send this letter at my address.",
+    "D": "Please send this letter on my address."
+   },
+   "answer": "B",
+   "explanation": "Send takes to for the destination: send something to an address, not on.\nSource: CSS 2020.",
    "section": "CSS 2020",
    "sources": [
     "CSS 2020"
    ],
-   "prompt": "Please send this letter on my address.",
-   "answer": "Please send this letter to my address.",
-   "explanation": "Send takes to for the destination: send something to an address, not on.\nSource: CSS 2020.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Preposition"
   }
  ]
 }

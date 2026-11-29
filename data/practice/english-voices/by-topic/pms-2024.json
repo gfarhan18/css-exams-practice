@@ -2,84 +2,120 @@
  "id": "english-voices-pms-2024",
  "name": "Change of Voice: PMS 2024",
  "title": "Change of Voice: PMS 2024",
- "subtitle": "6 items",
+ "subtitle": "6 MCQs",
  "bank": "english-voices",
  "questions": [
   {
    "id": 22,
    "srcId": "voice-pms-2024-01",
+   "text": "PMS 2024 — Active to Passive: \"No one will be pulling the strings from behind the scenes to reveal the truth, because the fancy words of the conspirators will be keeping the secret under lock and key, and they won't be spilling the beans anytime soon.\"",
+   "options": {
+    "A": "The strings will not being pulled by anyone from behind the scenes to reveal the truth, because the secret will being kept under lock and key by the fancy words of the conspirators, and the beans won't being spilled by them anytime soon.",
+    "B": "The strings will not be being pulled by anyone from behind the scenes to reveal the truth, because the secret will be being kept under lock and key by the fancy words of the conspirators, and the beans won't be being spilled by them anytime soon.",
+    "C": "The strings will not be being pull by anyone from behind the scenes to reveal the truth, because the secret will be being kept under lock and key by the fancy words of the conspirators, and the beans won't be being spilled by them anytime soon.",
+    "D": "No one will be being pulled the strings from behind the scenes to reveal the truth, because the fancy words of the conspirators will be being kept the secret under lock and key, and they won't be being spilled the beans anytime soon."
+   },
+   "answer": "B",
+   "explanation": "Each verb is in the future continuous (will be pulling / will be keeping / won't be spilling). The matching passive is will be being + past participle (rarely used in real prose, but it is the grammatically complete tense-preserving conversion). Idioms (pull the strings, under lock and key, spill the beans) are kept intact as the new subjects or complements.\nSource: PMS 2024.",
    "section": "PMS 2024",
    "sources": [
     "PMS 2024"
    ],
-   "prompt": "No one will be pulling the strings from behind the scenes to reveal the truth, because the fancy words of the conspirators will be keeping the secret under lock and key, and they won't be spilling the beans anytime soon.",
-   "answer": "The strings will not be being pulled by anyone from behind the scenes to reveal the truth, because the secret will be being kept under lock and key by the fancy words of the conspirators, and the beans won't be being spilled by them anytime soon.",
-   "explanation": "Each verb is in the future continuous (will be pulling / will be keeping / won't be spilling). The matching passive is will be being + past participle (rarely used in real prose, but it is the grammatically complete tense-preserving conversion). Idioms (pull the strings, under lock and key, spill the beans) are kept intact as the new subjects or complements.\nSource: PMS 2024.",
    "caveat": "Future continuous passives (will be being…) are grammatically valid but stylistically heavy. A simplified exam-style version uses will not be pulled / will be kept / will not be spilled, at the cost of changing the original tense.",
    "direction": "Active to Passive"
   },
   {
    "id": 23,
    "srcId": "voice-pms-2024-02",
+   "text": "PMS 2024 — Active to Passive: \"The clandestine operative is perpetually compromising the security protocols.\"",
+   "options": {
+    "A": "The security protocols are being perpetually compromise by the clandestine operative.",
+    "B": "The security protocols is being perpetually compromised by the clandestine operative.",
+    "C": "The security protocols are been perpetually compromised by the clandestine operative.",
+    "D": "The security protocols are being perpetually compromised by the clandestine operative."
+   },
+   "answer": "D",
+   "explanation": "Present continuous active (is compromising) becomes present continuous passive (are being compromised). Perpetually can stand before compromised or after being.\nSource: PMS 2024.",
    "section": "PMS 2024",
    "sources": [
     "PMS 2024"
    ],
-   "prompt": "The clandestine operative is perpetually compromising the security protocols.",
-   "answer": "The security protocols are being perpetually compromised by the clandestine operative.",
-   "explanation": "Present continuous active (is compromising) becomes present continuous passive (are being compromised). Perpetually can stand before compromised or after being.\nSource: PMS 2024.",
    "caveat": "",
    "direction": "Active to Passive"
   },
   {
    "id": 24,
    "srcId": "voice-pms-2024-03",
+   "text": "PMS 2024 — Active to Passive: \"It is estimated that millions of people visit the site every year.\"",
+   "options": {
+    "A": "It is estimated that the site are visited by millions of people every year.",
+    "B": "It is estimated that the site is visit by millions of people every year.",
+    "C": "It is estimated that the site is visited by millions of people every year.",
+    "D": "It is estimated that millions of people is visited the site every year."
+   },
+   "answer": "C",
+   "explanation": "The outer frame It is estimated that… is already passive and can stay. Change of voice applies to the inner clause: visit becomes is visited, and the site becomes the subject.\nSource: PMS 2024.",
    "section": "PMS 2024",
    "sources": [
     "PMS 2024"
    ],
-   "prompt": "It is estimated that millions of people visit the site every year.",
-   "answer": "It is estimated that the site is visited by millions of people every year.",
-   "explanation": "The outer frame It is estimated that… is already passive and can stay. Change of voice applies to the inner clause: visit becomes is visited, and the site becomes the subject.\nSource: PMS 2024.",
    "caveat": "",
    "direction": "Active to Passive"
   },
   {
    "id": 25,
    "srcId": "voice-pms-2024-04",
+   "text": "PMS 2024 — Active to Passive: \"Where will she meet you?\"",
+   "options": {
+    "A": "Where will you be meet by her?",
+    "B": "Where will you be met by her?",
+    "C": "Where will she be met you?",
+    "D": "Where will you met by her?"
+   },
+   "answer": "B",
+   "explanation": "A future-simple question (will she meet) becomes will you be met. The object you becomes the subject; she is kept as a by-agent.\nSource: PMS 2024.",
    "section": "PMS 2024",
    "sources": [
     "PMS 2024"
    ],
-   "prompt": "Where will she meet you?",
-   "answer": "Where will you be met by her?",
-   "explanation": "A future-simple question (will she meet) becomes will you be met. The object you becomes the subject; she is kept as a by-agent.\nSource: PMS 2024.",
    "caveat": "",
    "direction": "Active to Passive"
   },
   {
    "id": 26,
    "srcId": "voice-pms-2024-05",
+   "text": "PMS 2024 — Passive to Active: \"The chairs had to be carried upstairs by the old lady.\"",
+   "options": {
+    "A": "The old lady had carried to the chairs upstairs.",
+    "B": "The old lady had to carry the chairs upstairs.",
+    "C": "The old lady had to carried the chairs upstairs.",
+    "D": "The old lady had to be carry the chairs upstairs."
+   },
+   "answer": "B",
+   "explanation": "This sentence is already passive (had to be carried). The agent the old lady becomes the subject, and had to be carried becomes had to carry.\nSource: PMS 2024.",
    "section": "PMS 2024",
    "sources": [
     "PMS 2024"
    ],
-   "prompt": "The chairs had to be carried upstairs by the old lady.",
-   "answer": "The old lady had to carry the chairs upstairs.",
-   "explanation": "This sentence is already passive (had to be carried). The agent the old lady becomes the subject, and had to be carried becomes had to carry.\nSource: PMS 2024.",
    "caveat": "",
    "direction": "Passive to Active"
   },
   {
    "id": 27,
    "srcId": "voice-pms-2024-06",
+   "text": "PMS 2024 — Active to Passive: \"Her smile is said to hide a secret.\"",
+   "options": {
+    "A": "A secret is said to be hid by her smile.",
+    "B": "A secret is said to hidden by her smile.",
+    "C": "A secret is said to be hide by her smile.",
+    "D": "A secret is said to be hidden by her smile."
+   },
+   "answer": "D",
+   "explanation": "The reporting pattern is said to + infinitive is kept, and the inner infinitive hide becomes to be hidden. The object a secret becomes the new subject.\nSource: PMS 2024.",
    "section": "PMS 2024",
    "sources": [
     "PMS 2024"
    ],
-   "prompt": "Her smile is said to hide a secret.",
-   "answer": "A secret is said to be hidden by her smile.",
-   "explanation": "The reporting pattern is said to + infinitive is kept, and the inner infinitive hide becomes to be hidden. The object a secret becomes the new subject.\nSource: PMS 2024.",
    "caveat": "",
    "direction": "Active to Passive"
   }

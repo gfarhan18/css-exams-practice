@@ -2,112 +2,168 @@
  "id": "english-sentence-correction-css-2023",
  "name": "Sentence Correction: CSS 2023",
  "title": "Sentence Correction: CSS 2023",
- "subtitle": "8 items",
+ "subtitle": "8 MCQs",
  "bank": "english-sentence-correction",
  "questions": [
   {
    "id": 57,
    "srcId": "sc-css-2023-01",
+   "text": "CSS 2023 — Choose the correct version of: \"His knowledge of languages and international relations aid him in his work.\"",
+   "options": {
+    "A": "His knowledge of languages and international relations have aid him in his work.",
+    "B": "His knowledge of languages and international relations aids him in his work.",
+    "C": "His knowledge of languages and international relations aid him in his work.",
+    "D": "His knowledge of languages and international relations are aiding him in his work."
+   },
+   "answer": "B",
+   "explanation": "The subject is knowledge (singular), not languages and international relations. The verb must be aids.\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "His knowledge of languages and international relations aid him in his work.",
-   "answer": "His knowledge of languages and international relations aids him in his work.",
-   "explanation": "The subject is knowledge (singular), not languages and international relations. The verb must be aids.\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Subject-Verb Agreement"
   },
   {
    "id": 58,
    "srcId": "sc-css-2023-02",
+   "text": "CSS 2023 — Choose the correct version of: \"The ambassador, with his family and staff, invite you to a reception at the embassy on Tuesday afternoon.\"",
+   "options": {
+    "A": "The ambassador, with his family and staff, have invite you to a reception at the embassy on Tuesday afternoon.",
+    "B": "The ambassador, with his family and staff, invites you to a reception at the embassy on Tuesday afternoon.",
+    "C": "The ambassador, with his family and staff, invite you to a reception at the embassy on Tuesday afternoon.",
+    "D": "The ambassador, with his family and staff, are inviting you to a reception at the embassy on Tuesday afternoon."
+   },
+   "answer": "B",
+   "explanation": "Phrases beginning with with, together with or along with do not make the subject plural. The subject is the ambassador, so the verb is invites.\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "The ambassador, with his family and staff, invite you to a reception at the embassy on Tuesday afternoon.",
-   "answer": "The ambassador, with his family and staff, invites you to a reception at the embassy on Tuesday afternoon.",
-   "explanation": "Phrases beginning with with, together with or along with do not make the subject plural. The subject is the ambassador, so the verb is invites.\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Subject-Verb Agreement"
   },
   {
    "id": 59,
    "srcId": "sc-css-2023-03",
+   "text": "CSS 2023 — Choose the correct version of: \"This year, he will sit in the CSS examination.\"",
+   "options": {
+    "A": "This year, he will sit on the CSS examination.",
+    "B": "This year, he will sit to the CSS examination.",
+    "C": "This year, he will sit in the CSS examination.",
+    "D": "This year, he will sit for the CSS examination."
+   },
+   "answer": "D",
+   "explanation": "The idiom is sit for an examination (or take / appear in an examination), not sit in.\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "This year, he will sit in the CSS examination.",
-   "answer": "This year, he will sit for the CSS examination.",
-   "explanation": "The idiom is sit for an examination (or take / appear in an examination), not sit in.\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Preposition"
   },
   {
    "id": 60,
    "srcId": "sc-css-2023-04",
+   "text": "CSS 2023 — Choose the correct version of: \"The Chief Executive will let us know whether or not he can attend the meeting.\"",
+   "options": {
+    "A": "The Chief Executive will let us know whether or not he can attends the meeting.",
+    "B": "The Chief Executive will let we know whether or not he can attend the meeting.",
+    "C": "The Chief Executive will lets us know whether or not he can attend the meeting.",
+    "D": "No correction needed (the sentence is already correct)"
+   },
+   "answer": "D",
+   "explanation": "This sentence is already grammatical. Whether or not is a standard and acceptable construction (whether alone would also be correct, but or not is not an error). In a “correct only five” set this item can be left unchanged.\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "The Chief Executive will let us know whether or not he can attend the meeting.",
-   "answer": "The Chief Executive will let us know whether or not he can attend the meeting.",
-   "explanation": "This sentence is already grammatical. Whether or not is a standard and acceptable construction (whether alone would also be correct, but or not is not an error). In a “correct only five” set this item can be left unchanged.\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": true
+   "alreadyCorrect": true,
+   "category": "Already Correct"
   },
   {
    "id": 61,
    "srcId": "sc-css-2023-05",
+   "text": "CSS 2023 — Choose the correct version of: \"When he came back from vacation, Aslam and me plan to look for another apartment.\"",
+   "options": {
+    "A": "When he comes back from vacation, Aslam and I plan to look for another apartment.",
+    "B": "When he comes back from vacation, Aslam and me plan to look for another apartment.",
+    "C": "When he came back from vacation, Aslam and me plan to look for another apartment.",
+    "D": "When he comes back from vacation, Aslam and I plans to look for another apartment."
+   },
+   "answer": "A",
+   "explanation": "Two errors: the pronoun after and in a subject position must be I, not me; and the when-clause should match the main-clause tense (comes… plan, or came… planned).\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "When he came back from vacation, Aslam and me plan to look for another apartment.",
-   "answer": "When he comes back from vacation, Aslam and I plan to look for another apartment.",
-   "explanation": "Two errors: the pronoun after and in a subject position must be I, not me; and the when-clause should match the main-clause tense (comes… plan, or came… planned).\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Pronoun"
   },
   {
    "id": 62,
    "srcId": "sc-css-2023-06",
+   "text": "CSS 2023 — Choose the correct version of: \"If some of you make a noise, they shall be punished.\"",
+   "options": {
+    "A": "If some of you make a noise, they shall be punished.",
+    "B": "If some of you make a noise, you shall be punished.",
+    "C": "If some of you make a noise, them shall be punished.",
+    "D": "If some of you make a noise, he shall be punished."
+   },
+   "answer": "B",
+   "explanation": "The pronoun must agree with you (the people being addressed). They has no plural antecedent other than some of you, which is second person.\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "If some of you make a noise, they shall be punished.",
-   "answer": "If some of you make a noise, you shall be punished.",
-   "explanation": "The pronoun must agree with you (the people being addressed). They has no plural antecedent other than some of you, which is second person.\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Pronoun"
   },
   {
    "id": 63,
    "srcId": "sc-css-2023-07",
+   "text": "CSS 2023 — Choose the correct version of: \"He came to me to enquire what is the salary attached to the appointment.\"",
+   "options": {
+    "A": "He came to me to enquire what was is the salary attached to the appointment.",
+    "B": "He came to me to enquire what is the salary attached to the appointment.",
+    "C": "He came to me to enquire what salary is attached to the appointment.",
+    "D": "He came to me to enquire what salary was attached to the appointment."
+   },
+   "answer": "D",
+   "explanation": "An embedded question uses statement word order (what the salary was / what salary was), not the inverted is the salary, and the tense is normally backshifted after a past reporting verb.\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "He came to me to enquire what is the salary attached to the appointment.",
-   "answer": "He came to me to enquire what salary was attached to the appointment.",
-   "explanation": "An embedded question uses statement word order (what the salary was / what salary was), not the inverted is the salary, and the tense is normally backshifted after a past reporting verb.\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Tense"
   },
   {
    "id": 64,
    "srcId": "sc-css-2023-08",
+   "text": "CSS 2023 — Choose the correct version of: \"I am too tired that I do not hunt words and idioms in my English book.\"",
+   "options": {
+    "A": "I am too tired that I cannot hunt words and idioms in my English book.",
+    "B": "I am too tired for hunt words and idioms in my English book.",
+    "C": "I am too tired to hunt for words and idioms in my English book.",
+    "D": "I am too tired that I do not hunt words and idioms in my English book."
+   },
+   "answer": "C",
+   "explanation": "Too is followed by an infinitive (too tired to…), not by that. So…that would be the alternative pattern: I am so tired that I cannot hunt…\nSource: CSS 2023.",
    "section": "CSS 2023",
    "sources": [
     "CSS 2023"
    ],
-   "prompt": "I am too tired that I do not hunt words and idioms in my English book.",
-   "answer": "I am too tired to hunt for words and idioms in my English book.",
-   "explanation": "Too is followed by an infinitive (too tired to…), not by that. So…that would be the alternative pattern: I am so tired that I cannot hunt…\nSource: CSS 2023.",
    "caveat": "",
-   "alreadyCorrect": false
+   "alreadyCorrect": false,
+   "category": "Idiom/Usage"
   }
  ]
 }

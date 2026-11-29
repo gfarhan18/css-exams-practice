@@ -41,8 +41,8 @@
     "PMS 2022 and PMS 2023 print the same seven voice sentences; they are stored once with sources [\"PMS 2022\", \"PMS 2023\"]."
   ],
   "sourceNote": "Every item was read from an actual CSS or PMS past-paper PDF or scanned page. Answers were checked against standard formal English; they are practice keys, not official FPSC/PPSC keys.",
-  "title": "Sentence Correction — CSS English Precis & Composition",
-  "description": "Every “Correct only FIVE of the following” / “Re-write any FIVE sentences after correcting them” item from CSS Precis papers 2016–2026. PMS papers in the scanned set have no sentence-correction question. Five items in “correct only five of eight” sets appear already grammatical and are flagged alreadyCorrect.",
+  "title": "Sentence Correction — 4-option MCQs (CSS 2016–2026)",
+  "description": "The 88 CSS sentence-correction items recast as four-option MCQs. One option is the verified correction; the other three are realistic but unambiguously wrong. For the five already-correct sentences, the right option is “No correction needed (the sentence is already correct)”.",
   "itemCount": 88,
   "alreadyCorrectCount": 5,
   "items": [
@@ -57,7 +57,15 @@
       "sources": [
         "CSS 2016"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "We were staying at my sister’s Cape Cod vacation home.",
+        "We were staying at my sister’s Capes Code vacation home.",
+        "We were staying at my sister’s cape’s code vacation home.",
+        "We were staying at my sisters Cape Cod vacation home."
+      ],
+      "answerIndex": 0,
+      "answer": "We were staying at my sister’s Cape Cod vacation home."
     },
     {
       "id": "sc-css-2016-02",
@@ -70,7 +78,15 @@
       "sources": [
         "CSS 2016"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "She recommended me to take a few days off from work.",
+        "She recommended me that I take a few days off from work.",
+        "She recommended that I took a few days off from work.",
+        "She recommended that I take a few days off from work."
+      ],
+      "answerIndex": 3,
+      "answer": "She recommended that I take a few days off from work."
     },
     {
       "id": "sc-css-2016-03",
@@ -83,7 +99,15 @@
       "sources": [
         "CSS 2016"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "I tried to explain him of the problem, but he had difficulty understanding me.",
+        "I tried to explain him about the problem, but he had difficulty understanding me.",
+        "I tried to explain him the problem, but he had difficulty understanding me.",
+        "I tried to explain the problem to him, but he had difficulty understanding me."
+      ],
+      "answerIndex": 3,
+      "answer": "I tried to explain the problem to him, but he had difficulty understanding me."
     },
     {
       "id": "sc-css-2016-04",
@@ -96,7 +120,15 @@
       "sources": [
         "CSS 2016"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "I’ll do the grocery shopping for you grandma, Lucy said.",
+        "I’ll do the grocery shopping for you, grandma, Lucy said.",
+        "“I’ll do the grocery shopping for you grandma”, Lucy said.",
+        "“I’ll do the grocery shopping for you, Grandma,” Lucy said."
+      ],
+      "answerIndex": 3,
+      "answer": "“I’ll do the grocery shopping for you, Grandma,” Lucy said."
     },
     {
       "id": "sc-css-2016-05",
@@ -109,7 +141,15 @@
       "sources": [
         "CSS 2016"
       ],
-      "alreadyCorrect": true
+      "alreadyCorrect": true,
+      "options": [
+        "No correction needed (the sentence is already correct)",
+        "We took a tent, a cooler, or a sleeping bags.",
+        "We was taking a tent, a cooler, and a sleeping bag.",
+        "We took a tent a cooler and a sleeping bag."
+      ],
+      "answerIndex": 0,
+      "answer": "No correction needed (the sentence is already correct)"
     },
     {
       "id": "sc-css-2016-06",
@@ -122,7 +162,15 @@
       "sources": [
         "CSS 2016"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "I don’t know why you didn’t go. If I had been you, I will have gone.",
+        "I don’t know why you didn’t go. If I were you, I should have gone.",
+        "I don’t know why you didn’t go. If I had been you, I would have gone.",
+        "I don’t know why you didn’t go. If I have been you, I would have gone."
+      ],
+      "answerIndex": 2,
+      "answer": "I don’t know why you didn’t go. If I had been you, I would have gone."
     },
     {
       "id": "sc-css-2016-07",
@@ -135,7 +183,15 @@
       "sources": [
         "CSS 2016"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "Kevin says he stopped to travelling internationally because of his family.",
+        "Kevin says he stopped travelling internationally because of his family.",
+        "Kevin says he stopped to travel internationally because of his family.",
+        "Kevin says he has stopped travel internationally because of his family."
+      ],
+      "answerIndex": 1,
+      "answer": "Kevin says he stopped travelling internationally because of his family."
     },
     {
       "id": "sc-css-2016-08",
@@ -148,7 +204,15 @@
       "sources": [
         "CSS 2016"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "Don’t run!” Mr. Salman shouted.",
+        "Don’t run, Mr. Salman shouted.",
+        "“Don’t run!” Mr. Salman shouted.",
+        "Don’t run! Mr. Salman shouted."
+      ],
+      "answerIndex": 2,
+      "answer": "“Don’t run!” Mr. Salman shouted."
     },
     {
       "id": "sc-css-2017-01",
@@ -161,7 +225,15 @@
       "sources": [
         "CSS 2017"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "In the accident one of my arms was broken and my legs were bruised.",
+        "In the accident one of my arms was broken and my legs bruised.",
+        "In the accident one of my arms was broken and my legs was bruised.",
+        "In the accident one of my arms were broken and my legs bruised."
+      ],
+      "answerIndex": 0,
+      "answer": "In the accident one of my arms was broken and my legs were bruised."
     },
     {
       "id": "sc-css-2017-02",
@@ -174,7 +246,15 @@
       "sources": [
         "CSS 2017"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "The people who had been raising slogans against the government for many hours wanted increase in their salaries.",
+        "The people who had been raising slogans against the government for many hours they wanted an increase in their salaries.",
+        "The people who had been raising slogans against the government for many hours wanted an increase in their salaries.",
+        "The people who had been raising slogans against the government for many hours they wanted increase in their salaries."
+      ],
+      "answerIndex": 2,
+      "answer": "The people who had been raising slogans against the government for many hours wanted an increase in their salaries."
     },
     {
       "id": "sc-css-2017-03",
@@ -187,7 +267,15 @@
       "sources": [
         "CSS 2017"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "You have been working very hard for the last two years, haven’t you?",
+        "You have been working very hard for the last two years. Isn’t it?",
+        "You have been working very hard for the last two years, haven’t it?",
+        "You have been working very hard for the last two years, isn’t you?"
+      ],
+      "answerIndex": 0,
+      "answer": "You have been working very hard for the last two years, haven’t you?"
     },
     {
       "id": "sc-css-2017-04",
@@ -200,7 +288,15 @@
       "sources": [
         "CSS 2017"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "John could hardly do no better than to have caught a bass of such dimensions.",
+        "John could hardly not do better than to have caught a bass of such dimensions.",
+        "John could hardly do better than catch a bass of such dimensions.",
+        "John could hardly do no better than catch a bass of such dimensions."
+      ],
+      "answerIndex": 2,
+      "answer": "John could hardly do better than catch a bass of such dimensions."
     },
     {
       "id": "sc-css-2017-05",
@@ -213,7 +309,15 @@
       "sources": [
         "CSS 2017"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "I, who have no chance of meeting him, would rather go with you than sit at home.",
+        "I who have no chance to meet him would rather go with you instead of sitting at home.",
+        "I, who have no chance of meeting him, would rather go with you instead of sit at home.",
+        "I, who have no chance to meet him, would rather go with you instead of sitting at home."
+      ],
+      "answerIndex": 0,
+      "answer": "I, who have no chance of meeting him, would rather go with you than sit at home."
     },
     {
       "id": "sc-css-2017-06",
@@ -226,7 +330,15 @@
       "sources": [
         "CSS 2017"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "He comes there not only for swimming but also for coaching new swimmers.",
+        "He comes there not only for swimming but also he coaches new swimmers.",
+        "Not only he comes there for swimming but also for coaching new swimmers.",
+        "He not only comes there for swimming but also for coaching new swimmers."
+      ],
+      "answerIndex": 0,
+      "answer": "He comes there not only for swimming but also for coaching new swimmers."
     },
     {
       "id": "sc-css-2017-07",
@@ -239,7 +351,15 @@
       "sources": [
         "CSS 2017"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "When he visited the fair last time, he bought not less than twenty school bags.",
+        "When he visited the fair last time, he bought no fewer than twenty school bags.",
+        "When he visited the fair last time, he bought no fewer then twenty school bags.",
+        "When he visited the fair last time, he bought no less than twenty school bags."
+      ],
+      "answerIndex": 1,
+      "answer": "When he visited the fair last time, he bought no fewer than twenty school bags."
     },
     {
       "id": "sc-css-2017-08",
@@ -252,7 +372,15 @@
       "sources": [
         "CSS 2017"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "Ten cattles was grazing in the field.",
+        "Ten cattle was grazing in the field.",
+        "Ten cattle were grazing in the field.",
+        "Ten cattles were grazing in the field."
+      ],
+      "answerIndex": 2,
+      "answer": "Ten cattle were grazing in the field."
     },
     {
       "id": "sc-css-2018-01",
@@ -265,7 +393,15 @@
       "sources": [
         "CSS 2018"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "They only work when they have no money.",
+        "They only works when they have no money.",
+        "They are only work when they have no money.",
+        "They work only when they have no money."
+      ],
+      "answerIndex": 3,
+      "answer": "They work only when they have no money."
     },
     {
       "id": "sc-css-2018-02",
@@ -278,7 +414,15 @@
       "sources": [
         "CSS 2018"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "They left the hotel where they had been staying in.",
+        "They left the hotel here they had been staying, in a motor-car.",
+        "They left, in a motor-car, the hotel where they had been staying.",
+        "They left the hotel here they had been staying in a motor-car."
+      ],
+      "answerIndex": 2,
+      "answer": "They left, in a motor-car, the hotel where they had been staying."
     },
     {
       "id": "sc-css-2018-03",
@@ -291,7 +435,15 @@
       "sources": [
         "CSS 2018"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "I can by no means allow you to do so.",
+        "I cannot by none means allow you to do so.",
+        "I cannot by no means allow you to do so.",
+        "I can by no means not allow you to do so."
+      ],
+      "answerIndex": 0,
+      "answer": "I can by no means allow you to do so."
     },
     {
       "id": "sc-css-2018-04",
@@ -304,7 +456,15 @@
       "sources": [
         "CSS 2018"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "My friend said he could not remember having read a more enjoyable book.",
+        "My friend said he never remember having read a more enjoyable book.",
+        "My friend said he never remembered having read a more enjoyable book.",
+        "My friend said he could not remembered having read a more enjoyable book."
+      ],
+      "answerIndex": 0,
+      "answer": "My friend said he could not remember having read a more enjoyable book."
     },
     {
       "id": "sc-css-2018-05",
@@ -317,7 +477,15 @@
       "sources": [
         "CSS 2018"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "Going up the hill, an old temple saw us.",
+        "Going up the hill, an old temple was seeing.",
+        "Going up the hill, we saw an old temple.",
+        "Going up the hill, an old temple was seen."
+      ],
+      "answerIndex": 2,
+      "answer": "Going up the hill, we saw an old temple."
     },
     {
       "id": "sc-css-2018-06",
@@ -330,7 +498,15 @@
       "sources": [
         "CSS 2018"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "One day the bird did not perform certain tricks which he had thought it to his satisfaction.",
+        "One day the bird did not perform certain tricks which had taught it to his satisfaction.",
+        "One day the bird did not perform certain tricks which he had taught it to his satisfaction.",
+        "One day the bird did not perform certain tricks which had thought it to his satisfaction."
+      ],
+      "answerIndex": 2,
+      "answer": "One day the bird did not perform certain tricks which he had taught it to his satisfaction."
     },
     {
       "id": "sc-css-2018-07",
@@ -343,7 +519,15 @@
       "sources": [
         "CSS 2018"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "I was impressed rather than by the manner of the orator than by his matter.",
+        "I was rather impressed by the manner of the orator than his matter.",
+        "I was impressed more by the manner of the orator than by his matter.",
+        "I was rather impressed by the manner of the orator than by his matter."
+      ],
+      "answerIndex": 2,
+      "answer": "I was impressed more by the manner of the orator than by his matter."
     },
     {
       "id": "sc-css-2018-08",
@@ -356,7 +540,15 @@
       "sources": [
         "CSS 2018"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "What an awful weathers!",
+        "What an awful weather!",
+        "What a awful weather!",
+        "What awful weather!"
+      ],
+      "answerIndex": 3,
+      "answer": "What awful weather!"
     },
     {
       "id": "sc-css-2019-01",
@@ -369,7 +561,15 @@
       "sources": [
         "CSS 2019"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "He enjoyed during the holidays.",
+        "He enjoyed during the holidays himself.",
+        "He was enjoyed during the holidays.",
+        "He enjoyed himself during the holidays."
+      ],
+      "answerIndex": 3,
+      "answer": "He enjoyed himself during the holidays."
     },
     {
       "id": "sc-css-2019-02",
@@ -383,7 +583,15 @@
         "CSS 2019"
       ],
       "alreadyCorrect": false,
-      "caveat": "Modern English widely accepts their with none. The traditional FPSC-style answer is his."
+      "caveat": "Modern English widely accepts their with none. The traditional FPSC-style answer is his.",
+      "options": [
+        "None of the boys had learnt them lesson.",
+        "None of the boys had learnt her lesson.",
+        "None of the boys had learnt his lesson.",
+        "None of the boy had learnt his lesson."
+      ],
+      "answerIndex": 2,
+      "answer": "None of the boys had learnt his lesson."
     },
     {
       "id": "sc-css-2019-03",
@@ -396,7 +604,15 @@
       "sources": [
         "CSS 2019"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "He is abusing the money of his father.",
+        "He is abusing his father’s money.",
+        "He is misusing the money of his father by abusing it.",
+        "He is misusing his father’s money."
+      ],
+      "answerIndex": 3,
+      "answer": "He is misusing his father’s money."
     },
     {
       "id": "sc-css-2019-04",
@@ -409,7 +625,15 @@
       "sources": [
         "CSS 2019"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "I regret the delay.",
+        "I regret for the delay.",
+        "I regret at the delay.",
+        "I regret about the delay."
+      ],
+      "answerIndex": 0,
+      "answer": "I regret the delay."
     },
     {
       "id": "sc-css-2019-05",
@@ -422,7 +646,15 @@
       "sources": [
         "CSS 2019"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "I could not help laughing.",
+        "I could not help but laughing.",
+        "I could not help to laugh.",
+        "I could not helped laughing."
+      ],
+      "answerIndex": 0,
+      "answer": "I could not help laughing."
     },
     {
       "id": "sc-css-2019-06",
@@ -435,7 +667,15 @@
       "sources": [
         "CSS 2019"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "I always have and always shall been your friend.",
+        "I always have and always shall be your friend.",
+        "I always have be and always shall be your friend.",
+        "I always have been and always shall be your friend."
+      ],
+      "answerIndex": 3,
+      "answer": "I always have been and always shall be your friend."
     },
     {
       "id": "sc-css-2019-07",
@@ -448,7 +688,15 @@
       "sources": [
         "CSS 2019"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "I was out walking in the garden when I saw the new moon in the garden.",
+        "I was out walking when I saw the new moon in the garden.",
+        "I was walking in the garden when I saw the new moon.",
+        "I was out walking when the new moon saw me in the garden."
+      ],
+      "answerIndex": 2,
+      "answer": "I was walking in the garden when I saw the new moon."
     },
     {
       "id": "sc-css-2019-08",
@@ -461,7 +709,15 @@
       "sources": [
         "CSS 2019"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "He cried as if he was mad.",
+        "He cried as if he has been mad.",
+        "He cried as if he is mad.",
+        "He cried as if he were mad."
+      ],
+      "answerIndex": 3,
+      "answer": "He cried as if he were mad."
     },
     {
       "id": "sc-css-2020-01",
@@ -474,7 +730,15 @@
       "sources": [
         "CSS 2020"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "I won him in the race.",
+        "I beat him in the race.",
+        "I was won him in the race.",
+        "I won to him in the race."
+      ],
+      "answerIndex": 1,
+      "answer": "I beat him in the race."
     },
     {
       "id": "sc-css-2020-02",
@@ -487,7 +751,15 @@
       "sources": [
         "CSS 2020"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "He said that I am playing chess.",
+        "He said that he was playing chess.",
+        "He said that he is playing chess.",
+        "He said that he has been playing chess."
+      ],
+      "answerIndex": 1,
+      "answer": "He said that he was playing chess."
     },
     {
       "id": "sc-css-2020-03",
@@ -500,7 +772,15 @@
       "sources": [
         "CSS 2020"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "Unless you try, you will never succeed.",
+        "Unless you do not try, you will succeed.",
+        "Unless you trying, you will never succeed.",
+        "Unless you do not try, you will never succeed."
+      ],
+      "answerIndex": 0,
+      "answer": "Unless you try, you will never succeed."
     },
     {
       "id": "sc-css-2020-04",
@@ -513,7 +793,15 @@
       "sources": [
         "CSS 2020"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "He wrote in ink.",
+        "He wrote from ink.",
+        "He wrote by ink.",
+        "He wrote with ink."
+      ],
+      "answerIndex": 0,
+      "answer": "He wrote in ink."
     },
     {
       "id": "sc-css-2020-05",
@@ -526,7 +814,15 @@
       "sources": [
         "CSS 2020"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "Which country he does belong to?",
+        "What country he belongs to?",
+        "Which country does he belong to?",
+        "Which country he belong to?"
+      ],
+      "answerIndex": 2,
+      "answer": "Which country does he belong to?"
     },
     {
       "id": "sc-css-2020-06",
@@ -539,7 +835,15 @@
       "sources": [
         "CSS 2020"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "When he reaches manhood, he will visit England.",
+        "When he reaches to manhood, he will visit to England.",
+        "When he reaches to manhood, he will visit England.",
+        "When he reaches manhood, he will visit to England."
+      ],
+      "answerIndex": 0,
+      "answer": "When he reaches manhood, he will visit England."
     },
     {
       "id": "sc-css-2020-07",
@@ -552,7 +856,15 @@
       "sources": [
         "CSS 2020"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "The new session commences at February 1st, 2020.",
+        "The new session commences from 1 February 2020.",
+        "The new session commences from February 1st, 2020.",
+        "The new session commences on 1 February 2020."
+      ],
+      "answerIndex": 3,
+      "answer": "The new session commences on 1 February 2020."
     },
     {
       "id": "sc-css-2020-08",
@@ -565,7 +877,15 @@
       "sources": [
         "CSS 2020"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "Please send this letter in my address.",
+        "Please send this letter to my address.",
+        "Please send this letter at my address.",
+        "Please send this letter on my address."
+      ],
+      "answerIndex": 1,
+      "answer": "Please send this letter to my address."
     },
     {
       "id": "sc-css-2021-01",
@@ -578,7 +898,15 @@
       "sources": [
         "CSS 2021"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "They were laying in the sun.",
+        "They were lieing in the sun.",
+        "They were lain in the sun.",
+        "They were lying in the sun."
+      ],
+      "answerIndex": 3,
+      "answer": "They were lying in the sun."
     },
     {
       "id": "sc-css-2021-02",
@@ -591,7 +919,15 @@
       "sources": [
         "CSS 2021"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "He will not come unless he will be asked.",
+        "He will not come without he asked.",
+        "He will not come without he is asked.",
+        "He will not come unless he is asked."
+      ],
+      "answerIndex": 3,
+      "answer": "He will not come unless he is asked."
     },
     {
       "id": "sc-css-2021-03",
@@ -604,7 +940,15 @@
       "sources": [
         "CSS 2021"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "John as well as Harry bear witness to it.",
+        "John as well as Harry bears witness to it.",
+        "John as well as Harry have bear witness to it.",
+        "John as well as Harry are bearing witness to it."
+      ],
+      "answerIndex": 1,
+      "answer": "John as well as Harry bears witness to it."
     },
     {
       "id": "sc-css-2021-04",
@@ -617,7 +961,15 @@
       "sources": [
         "CSS 2021"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "The crew were now on board and they soon busied themselves in preparing to meet the coming storm.",
+        "The crew were now on board and it soon busied themselves in preparing to meet the coming storm.",
+        "The crew was now on board and they soon busied themselves in preparing to meet the coming storm.",
+        "The crew was now on board and they soon busied itself in preparing to meet the coming storm."
+      ],
+      "answerIndex": 0,
+      "answer": "The crew were now on board and they soon busied themselves in preparing to meet the coming storm."
     },
     {
       "id": "sc-css-2021-05",
@@ -631,7 +983,15 @@
         "CSS 2021"
       ],
       "alreadyCorrect": false,
-      "caveat": "The paper prints the odd wording “piece of please,” which may be a typesetting omission of a noun such as pie. The article a and the comma before please are certainly required."
+      "caveat": "The paper prints the odd wording “piece of please,” which may be a typesetting omission of a noun such as pie. The article a and the comma before please are certainly required.",
+      "options": [
+        "Could I have piece, please?",
+        "Could I have a piece, please?",
+        "Could I have the piece of please?",
+        "Could I have piece of please?"
+      ],
+      "answerIndex": 1,
+      "answer": "Could I have a piece, please?"
     },
     {
       "id": "sc-css-2021-06",
@@ -644,7 +1004,15 @@
       "sources": [
         "CSS 2021"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "Is there a sport club nearby?",
+        "Is there a sports club near by?",
+        "Is there a sports club nearby?",
+        "Is there a sport club near by?"
+      ],
+      "answerIndex": 2,
+      "answer": "Is there a sports club nearby?"
     },
     {
       "id": "sc-css-2021-07",
@@ -657,7 +1025,15 @@
       "sources": [
         "CSS 2021"
       ],
-      "alreadyCorrect": true
+      "alreadyCorrect": true,
+      "options": [
+        "The coat is quite a big.",
+        "No correction needed (the sentence is already correct)",
+        "The coat are quite big.",
+        "The coat is quite bigger."
+      ],
+      "answerIndex": 1,
+      "answer": "No correction needed (the sentence is already correct)"
     },
     {
       "id": "sc-css-2021-08",
@@ -670,7 +1046,15 @@
       "sources": [
         "CSS 2021"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "It’s only a short travel by train.",
+        "It’s only short travel by train.",
+        "It’s only a short journey by train.",
+        "It’s only a short travels by train."
+      ],
+      "answerIndex": 2,
+      "answer": "It’s only a short journey by train."
     },
     {
       "id": "sc-css-2022-01",
@@ -683,7 +1067,15 @@
       "sources": [
         "CSS 2022"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "I must walked two miles to school every morning when I was a child.",
+        "I had to walk two miles to school every morning when I was a child.",
+        "I must walk two miles to school every morning when I was a child.",
+        "I must have walk two miles to school every morning when I was a child."
+      ],
+      "answerIndex": 1,
+      "answer": "I had to walk two miles to school every morning when I was a child."
     },
     {
       "id": "sc-css-2022-02",
@@ -696,7 +1088,15 @@
       "sources": [
         "CSS 2022"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "After the storm, we had to pick up some fallen branches.",
+        "After the storm, we had got to pick up some fallen branches..",
+        "After the storm, we had got to pick up some fallen branches.",
+        "After the storm, we have got to pick up some fallen branches."
+      ],
+      "answerIndex": 0,
+      "answer": "After the storm, we had to pick up some fallen branches."
     },
     {
       "id": "sc-css-2022-03",
@@ -709,7 +1109,15 @@
       "sources": [
         "CSS 2022"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "The guitar is the most popular instrument among teenage boys, but not among girls.",
+        "Guitar is most popular instrument among teen age boys, but not girls.",
+        "The guitar is most popular instrument among teenage boys, but not girls.",
+        "Guitar is the most popular instrument among teen age boys, but not among girls."
+      ],
+      "answerIndex": 0,
+      "answer": "The guitar is the most popular instrument among teenage boys, but not among girls."
     },
     {
       "id": "sc-css-2022-04",
@@ -722,7 +1130,15 @@
       "sources": [
         "CSS 2022"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "You are not well, and I hope you feel better soon.",
+        "You are not well, and I wish you feel better soon.",
+        "You are not well, and I hope you feels better soon.",
+        "You are not well and I wish you feel better soon."
+      ],
+      "answerIndex": 0,
+      "answer": "You are not well, and I hope you feel better soon."
     },
     {
       "id": "sc-css-2022-05",
@@ -735,7 +1151,15 @@
       "sources": [
         "CSS 2022"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "The grass is not looking green now because it is not raining since last month.",
+        "The grass is not looking green now because it has not rained since last month.",
+        "The grass is not looking green now because it was not raining since last month.",
+        "The grass not looking green now because it is not raining since last month."
+      ],
+      "answerIndex": 1,
+      "answer": "The grass is not looking green now because it has not rained since last month."
     },
     {
       "id": "sc-css-2022-06",
@@ -748,7 +1172,15 @@
       "sources": [
         "CSS 2022"
       ],
-      "alreadyCorrect": true
+      "alreadyCorrect": true,
+      "options": [
+        "The cold air make me shiver a little when I was waiting for him.",
+        "The cold air made me to shiver a little when I waiting for him.",
+        "No correction needed (the sentence is already correct)",
+        "The cold air made I shiver a little when I was waiting for him."
+      ],
+      "answerIndex": 2,
+      "answer": "No correction needed (the sentence is already correct)"
     },
     {
       "id": "sc-css-2022-07",
@@ -761,7 +1193,15 @@
       "sources": [
         "CSS 2022"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "I offered my seat to an older woman who just smiled on me.",
+        "I offered my seat to an older woman who just smiled at me.",
+        "I offered my seat to an older woman who just smiled me.",
+        "I offered my seat to an older woman who just smiled to me."
+      ],
+      "answerIndex": 1,
+      "answer": "I offered my seat to an older woman who just smiled at me."
     },
     {
       "id": "sc-css-2022-08",
@@ -774,7 +1214,15 @@
       "sources": [
         "CSS 2022"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "She packed her bags, carried downstairs and put them the back seat of her car.",
+        "She packed her bags, carried them downstairs and put them on the back seat of her car.",
+        "She packed her bags, carried them downstairs and put them the back seat of her car.",
+        "She packed her bags, carried downstairs and put the back seat of her car."
+      ],
+      "answerIndex": 1,
+      "answer": "She packed her bags, carried them downstairs and put them on the back seat of her car."
     },
     {
       "id": "sc-css-2023-01",
@@ -787,7 +1235,15 @@
       "sources": [
         "CSS 2023"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "His knowledge of languages and international relations have aid him in his work.",
+        "His knowledge of languages and international relations aids him in his work.",
+        "His knowledge of languages and international relations aid him in his work.",
+        "His knowledge of languages and international relations are aiding him in his work."
+      ],
+      "answerIndex": 1,
+      "answer": "His knowledge of languages and international relations aids him in his work."
     },
     {
       "id": "sc-css-2023-02",
@@ -800,7 +1256,15 @@
       "sources": [
         "CSS 2023"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "The ambassador, with his family and staff, have invite you to a reception at the embassy on Tuesday afternoon.",
+        "The ambassador, with his family and staff, invites you to a reception at the embassy on Tuesday afternoon.",
+        "The ambassador, with his family and staff, invite you to a reception at the embassy on Tuesday afternoon.",
+        "The ambassador, with his family and staff, are inviting you to a reception at the embassy on Tuesday afternoon."
+      ],
+      "answerIndex": 1,
+      "answer": "The ambassador, with his family and staff, invites you to a reception at the embassy on Tuesday afternoon."
     },
     {
       "id": "sc-css-2023-03",
@@ -813,7 +1277,15 @@
       "sources": [
         "CSS 2023"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "This year, he will sit on the CSS examination.",
+        "This year, he will sit to the CSS examination.",
+        "This year, he will sit in the CSS examination.",
+        "This year, he will sit for the CSS examination."
+      ],
+      "answerIndex": 3,
+      "answer": "This year, he will sit for the CSS examination."
     },
     {
       "id": "sc-css-2023-04",
@@ -826,7 +1298,15 @@
       "sources": [
         "CSS 2023"
       ],
-      "alreadyCorrect": true
+      "alreadyCorrect": true,
+      "options": [
+        "The Chief Executive will let us know whether or not he can attends the meeting.",
+        "The Chief Executive will let we know whether or not he can attend the meeting.",
+        "The Chief Executive will lets us know whether or not he can attend the meeting.",
+        "No correction needed (the sentence is already correct)"
+      ],
+      "answerIndex": 3,
+      "answer": "No correction needed (the sentence is already correct)"
     },
     {
       "id": "sc-css-2023-05",
@@ -839,7 +1319,15 @@
       "sources": [
         "CSS 2023"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "When he comes back from vacation, Aslam and I plan to look for another apartment.",
+        "When he comes back from vacation, Aslam and me plan to look for another apartment.",
+        "When he came back from vacation, Aslam and me plan to look for another apartment.",
+        "When he comes back from vacation, Aslam and I plans to look for another apartment."
+      ],
+      "answerIndex": 0,
+      "answer": "When he comes back from vacation, Aslam and I plan to look for another apartment."
     },
     {
       "id": "sc-css-2023-06",
@@ -852,7 +1340,15 @@
       "sources": [
         "CSS 2023"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "If some of you make a noise, they shall be punished.",
+        "If some of you make a noise, you shall be punished.",
+        "If some of you make a noise, them shall be punished.",
+        "If some of you make a noise, he shall be punished."
+      ],
+      "answerIndex": 1,
+      "answer": "If some of you make a noise, you shall be punished."
     },
     {
       "id": "sc-css-2023-07",
@@ -865,7 +1361,15 @@
       "sources": [
         "CSS 2023"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "He came to me to enquire what was is the salary attached to the appointment.",
+        "He came to me to enquire what is the salary attached to the appointment.",
+        "He came to me to enquire what salary is attached to the appointment.",
+        "He came to me to enquire what salary was attached to the appointment."
+      ],
+      "answerIndex": 3,
+      "answer": "He came to me to enquire what salary was attached to the appointment."
     },
     {
       "id": "sc-css-2023-08",
@@ -878,7 +1382,15 @@
       "sources": [
         "CSS 2023"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "I am too tired that I cannot hunt words and idioms in my English book.",
+        "I am too tired for hunt words and idioms in my English book.",
+        "I am too tired to hunt for words and idioms in my English book.",
+        "I am too tired that I do not hunt words and idioms in my English book."
+      ],
+      "answerIndex": 2,
+      "answer": "I am too tired to hunt for words and idioms in my English book."
     },
     {
       "id": "sc-css-2024-01",
@@ -891,7 +1403,15 @@
       "sources": [
         "CSS 2024"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "Chewing slowly, the pepperoni pizza was tasting delicious.",
+        "Chewing slowly, I found the pepperoni pizza delicious.",
+        "Chewing slowly, the pepperoni pizza tasted delicious.",
+        "Chewing slowly, the pepperoni pizza tasted delicious"
+      ],
+      "answerIndex": 1,
+      "answer": "Chewing slowly, I found the pepperoni pizza delicious."
     },
     {
       "id": "sc-css-2024-02",
@@ -904,7 +1424,15 @@
       "sources": [
         "CSS 2024"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "Kicking and screaming, the exasperated father dragged his toddler out of the grocery store.",
+        "Kicking and screaming, the toddler was dragged out of the grocery store by his exasperated father.",
+        "Kicking and screaming, the exasperated father was dragged his toddler out of the grocery store.",
+        "Kicking and screaming, his toddler dragged the exasperated father out of the grocery store."
+      ],
+      "answerIndex": 1,
+      "answer": "Kicking and screaming, the toddler was dragged out of the grocery store by his exasperated father."
     },
     {
       "id": "sc-css-2024-03",
@@ -917,7 +1445,15 @@
       "sources": [
         "CSS 2024"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "A young girl in the corner, hold a red balloon.",
+        "A young girl in the corner, holding a red balloon.",
+        "A young girl in the corner was holding a red balloon.",
+        "A young girl in the corner holding a red balloon,."
+      ],
+      "answerIndex": 2,
+      "answer": "A young girl in the corner was holding a red balloon."
     },
     {
       "id": "sc-css-2024-04",
@@ -930,7 +1466,15 @@
       "sources": [
         "CSS 2024"
       ],
-      "alreadyCorrect": true
+      "alreadyCorrect": true,
+      "options": [
+        "No correction needed (the sentence is already correct)",
+        "Whom do you likes more?",
+        "Whom are you like more?",
+        "Whom do you like more him?"
+      ],
+      "answerIndex": 0,
+      "answer": "No correction needed (the sentence is already correct)"
     },
     {
       "id": "sc-css-2024-05",
@@ -943,7 +1487,15 @@
       "sources": [
         "CSS 2024"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "He ordered a meal from the restaurant that was high in protein.",
+        "He ordered a meal that was high in protein from the restaurant.",
+        "He ordered a meal from the restaurant which it was high in protein.",
+        "He ordered from the restaurant that was high in protein a meal."
+      ],
+      "answerIndex": 1,
+      "answer": "He ordered a meal that was high in protein from the restaurant."
     },
     {
       "id": "sc-css-2024-06",
@@ -956,7 +1508,15 @@
       "sources": [
         "CSS 2024"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "My favourite pizza topping is mushrooms, they are really tasty, I also like pizza with olives.",
+        "My favorite pizza topping is mushrooms they are really tasty I also like pizza with olives.",
+        "My favourite pizza topping is mushrooms; they are really tasty. I also like pizza with olives.",
+        "My favourite pizza topping is mushrooms they are really tasty I also like pizza with olives."
+      ],
+      "answerIndex": 2,
+      "answer": "My favourite pizza topping is mushrooms; they are really tasty. I also like pizza with olives."
     },
     {
       "id": "sc-css-2024-07",
@@ -969,7 +1529,15 @@
       "sources": [
         "CSS 2024"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "The group asked to hear the report that Shirley and me prepared.",
+        "The group asked to hear the report that Shirley and myself prepared.",
+        "The group asked to hear the report that Shirley and I prepared.",
+        "The group asked to hear the report that me and Shirley prepared."
+      ],
+      "answerIndex": 2,
+      "answer": "The group asked to hear the report that Shirley and I prepared."
     },
     {
       "id": "sc-css-2024-08",
@@ -982,7 +1550,15 @@
       "sources": [
         "CSS 2024"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "I managed finish the painting.",
+        "I managed of finishing the painting.",
+        "I managed to finish the painting.",
+        "I managed finishing the painting."
+      ],
+      "answerIndex": 2,
+      "answer": "I managed to finish the painting."
     },
     {
       "id": "sc-css-2025-01",
@@ -995,7 +1571,15 @@
       "sources": [
         "CSS 2025"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "Having been perpetuated for centuries, the systemic inequalities and discriminatory policies of the government, which has been institutionalized, are a form of structural violence that affect marginalized communities.",
+        "Having been perpetuated for centuries, the systemic inequalities and discriminatory policies of the government, which have been institutionalized, are a form of structural violence that affect marginalized communities.",
+        "Having been perpetuated for centuries the systemic inequalities and discriminatory policies of the government which has been institutionalized, are a form of structural violence that affect marginalized communities.",
+        "Having been perpetuated for centuries, the systemic inequalities and discriminatory policies of the government, which have been institutionalized, are a form of structural violence that affects marginalized communities."
+      ],
+      "answerIndex": 3,
+      "answer": "Having been perpetuated for centuries, the systemic inequalities and discriminatory policies of the government, which have been institutionalized, are a form of structural violence that affects marginalized communities."
     },
     {
       "id": "sc-css-2025-02",
@@ -1008,7 +1592,15 @@
       "sources": [
         "CSS 2025"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "We cleaned the whole kitchens while our parents were out to dinner.",
+        "We cleaned all kitchen while our parents were out to dinner.",
+        "We cleaned the whole kitchen while our parents were out to dinner.",
+        "We cleaned all the kitchen while our parents were out to dinner."
+      ],
+      "answerIndex": 2,
+      "answer": "We cleaned the whole kitchen while our parents were out to dinner."
     },
     {
       "id": "sc-css-2025-03",
@@ -1021,7 +1613,15 @@
       "sources": [
         "CSS 2025"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "If I’m stressed out about something, I tend to have problem to fall asleep.",
+        "If I’m stressed out about something, I tend to have trouble to fall asleep.",
+        "If I’m stressed out about something, I tend to have problem falling asleep.",
+        "If I’m stressed out about something, I tend to have trouble falling asleep."
+      ],
+      "answerIndex": 3,
+      "answer": "If I’m stressed out about something, I tend to have trouble falling asleep."
     },
     {
       "id": "sc-css-2025-04",
@@ -1034,7 +1634,15 @@
       "sources": [
         "CSS 2025"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "If I will be in Lahore, I will contact to you.",
+        "If I am in Lahore, I will contact to you.",
+        "If I am in Lahore, I will contact you.",
+        "If I will be in Lahore, I will contact you."
+      ],
+      "answerIndex": 2,
+      "answer": "If I am in Lahore, I will contact you."
     },
     {
       "id": "sc-css-2025-05",
@@ -1047,7 +1655,15 @@
       "sources": [
         "CSS 2025"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "Cultural globalization—a phenomenon that has been driven by technological advancements and economic integration—is a threat to local cultures.",
+        "The cultural globalization—it is a phenomenon that has been driven by technological advancements and economic integration—are a threat to local cultures.",
+        "The cultural globalization—it is a phenomenon that has been driven by technological advancements and economic integration—is a threat to local cultures.",
+        "Cultural globalization—it is a phenomenon that has been driven by technological advancements and economic integration—is a threat to local cultures."
+      ],
+      "answerIndex": 0,
+      "answer": "Cultural globalization—a phenomenon that has been driven by technological advancements and economic integration—is a threat to local cultures."
     },
     {
       "id": "sc-css-2025-06",
@@ -1060,7 +1676,15 @@
       "sources": [
         "CSS 2025"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "The impact of cybertechnology on modern society is being studied by researchers, who has found that they has both positive and negative effects.",
+        "The impact of cybertechnology on modern society is being studied by researchers, who have found that it have both positive and negative effects.",
+        "The impact of cybertechnology on modern society is being studied by researchers, who has found that it has both positive and negative effects.",
+        "The impact of cybertechnology on modern society is being studied by researchers, who have found that it has both positive and negative effects."
+      ],
+      "answerIndex": 3,
+      "answer": "The impact of cybertechnology on modern society is being studied by researchers, who have found that it has both positive and negative effects."
     },
     {
       "id": "sc-css-2025-07",
@@ -1073,7 +1697,15 @@
       "sources": [
         "CSS 2025"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it will have been widely accepted by the time it is recognized as a masterpiece.",
+        "The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it will have be widely accepted by the time it is recognized as a masterpiece.",
+        "The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it would have been widely accepted by the time it is recognized as a masterpiece.",
+        "The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it will be widely accepted by the time it is recognized as a masterpiece."
+      ],
+      "answerIndex": 3,
+      "answer": "The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it will be widely accepted by the time it is recognized as a masterpiece."
     },
     {
       "id": "sc-css-2025-08",
@@ -1086,7 +1718,15 @@
       "sources": [
         "CSS 2025"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "The honour killings that have been perpetuate by societies are exacting a deadly toll on vulnerable individuals and further exacerbating already harsh social norms.",
+        "The honor killings that having been perpetuate by the societies are exacting a deadly toll on the vulnerable individuals which are exacerbating the excruciating norms more.",
+        "The honour killings that have been perpetuated by societies are exacting a deadly toll on vulnerable individuals and further exacerbating already harsh social norms.",
+        "The honour killings that having been perpetuated by the societies are exacting a deadly toll on the vulnerable individuals which are exacerbating the excruciating norms more."
+      ],
+      "answerIndex": 2,
+      "answer": "The honour killings that have been perpetuated by societies are exacting a deadly toll on vulnerable individuals and further exacerbating already harsh social norms."
     },
     {
       "id": "sc-css-2026-01",
@@ -1099,7 +1739,15 @@
       "sources": [
         "CSS 2026"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "It is a fact that I almost drowned makes me very careful about water safety whenever I go swimming.",
+        "The fact that I almost drowned make me very careful about water safety whenever I go swimming.",
+        "The fact that I almost drowned makes me very careful about water safety whenever I go swimming.",
+        "It is a fact that I almost drowned make me very careful about water safety whenever I go swimming."
+      ],
+      "answerIndex": 2,
+      "answer": "The fact that I almost drowned makes me very careful about water safety whenever I go swimming."
     },
     {
       "id": "sc-css-2026-02",
@@ -1112,7 +1760,15 @@
       "sources": [
         "CSS 2026"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "The amount they receive in wages is greater than it was twenty years ago.",
+        "The amount they receive in wages are greater than twenty years ago.",
+        "The amount they receive in wages is greater than they was twenty years ago.",
+        "The amount they receive in wages is greater than twenty years ago."
+      ],
+      "answerIndex": 0,
+      "answer": "The amount they receive in wages is greater than it was twenty years ago."
     },
     {
       "id": "sc-css-2026-03",
@@ -1125,7 +1781,15 @@
       "sources": [
         "CSS 2026"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "Playing a game regularly is better than to read books always.",
+        "Playing a game regularly is better than reading books all the time.",
+        "Playing a game regularly is better than read books all the time.",
+        "Playing a game regularly is better than to reading books all the time."
+      ],
+      "answerIndex": 1,
+      "answer": "Playing a game regularly is better than reading books all the time."
     },
     {
       "id": "sc-css-2026-04",
@@ -1138,7 +1802,15 @@
       "sources": [
         "CSS 2026"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "It is one of the best speeches that ever been made in the General Assembly.",
+        "It is one of the best speeches that ever have make in the General Assembly.",
+        "It is one of the best speeches that has ever been made in the General Assembly.",
+        "It is one of the best speeches that have ever been made in the General Assembly."
+      ],
+      "answerIndex": 3,
+      "answer": "It is one of the best speeches that have ever been made in the General Assembly."
     },
     {
       "id": "sc-css-2026-05",
@@ -1151,7 +1823,15 @@
       "sources": [
         "CSS 2026"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "Ever since they heard about the burglaries in the neighbourhood, they kept the light on all the time and closed all the doors and windows very carefully.",
+        "Ever since they heard about the burglaries in the neighbourhood, they have kept the light on all the time and closed all the doors and windows very carefully.",
+        "Ever since they had heard about the burglaries in neighbourhood they kept on the light all the time and close all the doors and the windows very carefully.",
+        "Ever since they have heard about the burglaries in the neighbourhood, they kept on the light all the time and close all the doors and windows very carefully."
+      ],
+      "answerIndex": 1,
+      "answer": "Ever since they heard about the burglaries in the neighbourhood, they have kept the light on all the time and closed all the doors and windows very carefully."
     },
     {
       "id": "sc-css-2026-06",
@@ -1165,7 +1845,15 @@
         "CSS 2026"
       ],
       "alreadyCorrect": false,
-      "caveat": "The paper clearly prints “mail polish.” The intended noun is almost certainly nail polish, and the correction uses that reading."
+      "caveat": "The paper clearly prints “mail polish.” The intended noun is almost certainly nail polish, and the correction uses that reading.",
+      "options": [
+        "When Susan realised that all of her bottles of the mail polish dries out she decides to keep them for decoration.",
+        "When Susan realised that all of her bottles of nail polish had dried out, she decided to keep them for decoration.",
+        "When Susan realised that all of her bottles of the mail polish had dried out, she decided to keep them for decoration.",
+        "When Susan realised that all of her bottles of nail polish dries out, she decides to keep them for decoration."
+      ],
+      "answerIndex": 1,
+      "answer": "When Susan realised that all of her bottles of nail polish had dried out, she decided to keep them for decoration."
     },
     {
       "id": "sc-css-2026-07",
@@ -1178,7 +1866,15 @@
       "sources": [
         "CSS 2026"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "It was late in night and a boy rode his bike along the path when suddenly he stopped in shock as his head lamp was not working anymore.",
+        "It was late at night, and a boy was riding his bike along the path when suddenly he stopped in shock, as his headlamp was not working anymore.",
+        "It was late at night, and a boy ridden his bike along the path when suddenly he stopped in shock, as his headlamp was not working anymore.",
+        "It was late in night, and a boy was riding his bike along the path when suddenly he stopped in shock, as his headlamp was not working anymore."
+      ],
+      "answerIndex": 1,
+      "answer": "It was late at night, and a boy was riding his bike along the path when suddenly he stopped in shock, as his headlamp was not working anymore."
     },
     {
       "id": "sc-css-2026-08",
@@ -1191,7 +1887,22 @@
       "sources": [
         "CSS 2026"
       ],
-      "alreadyCorrect": false
+      "alreadyCorrect": false,
+      "options": [
+        "The girl told the conductor that she lost her train ticket and knew not how she would get home.",
+        "The girl told the conductor that she lost her train ticket and did not know how she would get home.",
+        "The girl told the conductor that she had lost her train ticket and know not how she would get home.",
+        "The girl told the conductor that she had lost her train ticket and did not know how she would get home."
+      ],
+      "answerIndex": 3,
+      "answer": "The girl told the conductor that she had lost her train ticket and did not know how she would get home."
     }
-  ]
+  ],
+  "format": "mcq",
+  "answerIndexDistribution": {
+    "0": 21,
+    "1": 22,
+    "2": 24,
+    "3": 21
+  }
 }

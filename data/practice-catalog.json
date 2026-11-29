@@ -180,7 +180,6 @@
       "name": "Sentence Correction",
       "shortName": "Sentence Correction",
       "icon": "✏️",
-      "bankKind": "study",
       "file": "data/practice/english-sentence-correction/english-sentence-correction-practice.json",
       "setSize": 8,
       "partSize": 8,
@@ -197,7 +196,7 @@
         { "id": "css-2025", "file": "data/practice/english-sentence-correction/by-topic/css-2025.json", "icon": "✏️" },
         { "id": "css-2026", "file": "data/practice/english-sentence-correction/by-topic/css-2026.json", "icon": "✏️" }
       ],
-      "sourceNotes": "Every “correct only five” sentence from CSS English Precis papers 2016–2026 on cssaspirants.pk. Five items flagged already correct (no change needed). Practice keys, not official FPSC keys.",
+      "sourceNotes": "Four-option MCQs from CSS English Precis “correct only five” sentences 2016–2026 on cssaspirants.pk. Five items use “No correction needed” as the keyed option. Practice keys, not official FPSC keys.",
       "setOrderNote": "Paper order (2016 → 2026); topics = one CSS year"
     },
     {
@@ -230,7 +229,6 @@
       "name": "Change of Voice",
       "shortName": "Voices",
       "icon": "🔁",
-      "bankKind": "study",
       "file": "data/practice/english-voices/english-voices-practice.json",
       "setSize": 10,
       "partSize": 10,
@@ -241,7 +239,7 @@
         { "id": "pms-2023", "file": "data/practice/english-voices/by-topic/pms-2023.json", "icon": "🔁" },
         { "id": "pms-2024", "file": "data/practice/english-voices/by-topic/pms-2024.json", "icon": "🔁" }
       ],
-      "sourceNotes": "Change-of-voice sentences from PMS English Precis 2019–2024 (CSS Precis 2016–2026 does not set voice items). PMS 2022 and 2023 share the same seven sentences (merged). Practice keys, not official PPSC keys.",
+      "sourceNotes": "Four-option MCQs from PMS English Precis change-of-voice sentences 2019–2024 (CSS Precis 2016–2026 does not set voice items). PMS 2022 and 2023 share the same seven sentences (merged). Practice keys, not official PPSC keys.",
       "setOrderNote": "PMS paper order"
     },
     {
