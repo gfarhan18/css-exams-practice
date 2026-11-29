@@ -1,0 +1,121 @@
+{
+ "id": "english-punctuation-css-2024",
+ "name": "Punctuation: CSS 2024",
+ "title": "Punctuation: CSS 2024",
+ "subtitle": "8 items",
+ "bank": "english-punctuation",
+ "questions": [
+  {
+   "id": 17,
+   "srcId": "punct-css-2024-01",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "The cordless vacuum one of the least interesting of the household appliances got its start as a moon drill.",
+   "answer": "The cordless vacuum, one of the least interesting of the household appliances, got its start as a moon drill.",
+   "explanation": "The phrase one of the least interesting of the household appliances is a non-restrictive appositive and must be enclosed in commas.\nSource: CSS 2024.",
+   "notes": "The phrase one of the least interesting of the household appliances is a non-restrictive appositive and must be enclosed in commas.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 18,
+   "srcId": "punct-css-2024-02",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "Dr. Seuss books are famous for their delightful rhymes and nonsense words If I Ran a Zoo, however, likely gave us the real word nerd.",
+   "answer": "Dr. Seuss books are famous for their delightful rhymes and nonsense words; If I Ran a Zoo, however, likely gave us the real word “nerd.”",
+   "explanation": "The paper forbids splitting a sentence, so a semicolon, not a full stop, joins the two independent clauses. The book title If I Ran a Zoo is already capitalised in the paper; the coined word nerd should be placed in quotation marks. However is already set off with commas.\nSource: CSS 2024.",
+   "notes": "The paper forbids splitting a sentence, so a semicolon, not a full stop, joins the two independent clauses. The book title If I Ran a Zoo is already capitalised in the paper; the coined word nerd should be placed in quotation marks. However is already set off with commas.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 19,
+   "srcId": "punct-css-2024-03",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "There are many theories about Edgar Allan Poe's mysterious death, including rabies, alcoholism, and a truly strange possibility he may have been a victim of a voter fraud scheme.",
+   "answer": "There are many theories about Edgar Allan Poe's mysterious death, including rabies, alcoholism, and a truly strange possibility: he may have been a victim of a voter fraud scheme.",
+   "explanation": "A colon introduces the clause that explains the “truly strange possibility.”\nSource: CSS 2024.",
+   "notes": "A colon introduces the clause that explains the “truly strange possibility.”",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 20,
+   "srcId": "punct-css-2024-04",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "The film critic said, \"One of the most misquoted lines in movie history is Play it again, Sam.\"",
+   "answer": "The film critic said, \"One of the most misquoted lines in movie history is 'Play it again, Sam.'\"",
+   "explanation": "The quoted movie line is a quotation inside a quotation, so it takes inner single quotes (in a double-quoted outer sentence).\nSource: CSS 2024.",
+   "notes": "The quoted movie line is a quotation inside a quotation, so it takes inner single quotes (in a double-quoted outer sentence).",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 21,
+   "srcId": "punct-css-2024-05",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "Poorly named animals include: the flying fox, which is really a bat the electric eel, which is really a knifefish and the honey badger, which is the only member of its genus and species!",
+   "answer": "Poorly named animals include: the flying fox, which is really a bat; the electric eel, which is really a knifefish; and the honey badger, which is the only member of its genus and species!",
+   "explanation": "Because the listed items themselves contain commas (which-clauses), the items must be separated by semicolons.\nSource: CSS 2024.",
+   "notes": "Because the listed items themselves contain commas (which-clauses), the items must be separated by semicolons.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 22,
+   "srcId": "punct-css-2024-06",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "The Haskell Opera House sits right on the US Canadian border with the stage in Quebec and many of the seats in Vermont.",
+   "answer": "The Haskell Opera House sits right on the US-Canadian border, with the stage in Quebec and many of the seats in Vermont.",
+   "explanation": "US-Canadian is a hyphenated compound adjective. A comma precedes the with-phrase, which adds extra information rather than defining the verb.\nSource: CSS 2024.",
+   "notes": "US-Canadian is a hyphenated compound adjective. A comma precedes the with-phrase, which adds extra information rather than defining the verb.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 23,
+   "srcId": "punct-css-2024-07",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "Most carnivorous plants attract and digest insects and other invertebrates but some large pitcher plants have been known to digest frogs, rodents, and other vertebrates.",
+   "answer": "Most carnivorous plants attract and digest insects and other invertebrates, but some large pitcher plants have been known to digest frogs, rodents, and other vertebrates.",
+   "explanation": "A comma is required before but when it joins two independent clauses.\nSource: CSS 2024.",
+   "notes": "A comma is required before but when it joins two independent clauses.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 24,
+   "srcId": "punct-css-2024-08",
+   "section": "CSS 2024",
+   "sources": [
+    "CSS 2024"
+   ],
+   "prompt": "Harvey is a good driver moreover he is a very friendly one.",
+   "answer": "Harvey is a good driver; moreover, he is a very friendly one.",
+   "explanation": "Moreover is a conjunctive adverb joining two independent clauses, so a semicolon precedes it and a comma follows it.\nSource: CSS 2024.",
+   "notes": "Moreover is a conjunctive adverb joining two independent clauses, so a semicolon precedes it and a comma follows it.",
+   "caveat": "",
+   "subkind": "sentence"
+  }
+ ]
+}

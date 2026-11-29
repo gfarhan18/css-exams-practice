@@ -1,0 +1,1197 @@
+{
+  "papersScanned": {
+    "CSS English (Precis & Composition)": {
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "source": "https://cssaspirants.pk/css-past-papers/english-precis-and-composition/",
+      "localPdfs": "/workspace/css-mcqs-vercel/papers/english-precis-and-composition/YYYY.pdf",
+      "notes": "cssaspirants.pk publishes 2016–2026 only. CSS 2026 is a scanned image PDF; Q.4–Q.5 were read from the rendered page. CSS 2016–2023 PDFs on that site generally omit Part-I vocabulary MCQs and start at Part II; Part II is complete. No CSS Precis paper in this range sets a change-of-voice question."
+    },
+    "PMS English (Precis, Comprehension & Translation)": {
+      "years": [
+        2019,
+        2020,
+        2022,
+        2023,
+        2024
+      ],
+      "source": "PPSC past papers already fetched earlier (2019, 2020, 2022, 2023, 2024; no 2021 paper on the PPSC site).",
+      "localPdfs": "/workspace/pms-papers/pdfs/pms-english-precis-YYYY.pdf",
+      "notes": "All five papers were read from the scanned pages. They contain voice, prepositions and narration, but no sentence-correction set and no punctuation paragraph."
+    }
+  },
+  "gaps": [
+    "CSS Precis papers before 2016 are not published on cssaspirants.pk, so they are not included (same gap as the existing Pair of Words bank).",
+    "PMS 2021 English Precis is not on the PPSC site (already established when those papers were fetched).",
+    "CSS Part-I MCQs (synonyms/antonyms) in 2016–2023 are missing from the cssaspirants.pk PDFs; the 2024–2026 Part-I papers that are included are vocabulary only and contain no preposition, voice or sentence-correction MCQs.",
+    "CSS 2016 and CSS 2018 set a dialogue/narration rewrite, not a change-of-voice question; those narration items are not in voices.json.",
+    "CSS 2017 Q.4(b) items (v)–(viii) are mixed tense/vocabulary/agreement MCQs, not prepositions, and were left out of prepositions.json.",
+    "No PMS paper in 2019, 2020, 2022, 2023 or 2024 sets sentence correction or a punctuation paragraph.",
+    "PMS 2022 and PMS 2023 print the same seven voice sentences; they are stored once with sources [\"PMS 2022\", \"PMS 2023\"]."
+  ],
+  "sourceNote": "Every item was read from an actual CSS or PMS past-paper PDF or scanned page. Answers were checked against standard formal English; they are practice keys, not official FPSC/PPSC keys.",
+  "title": "Sentence Correction — CSS English Precis & Composition",
+  "description": "Every “Correct only FIVE of the following” / “Re-write any FIVE sentences after correcting them” item from CSS Precis papers 2016–2026. PMS papers in the scanned set have no sentence-correction question. Five items in “correct only five of eight” sets appear already grammatical and are flagged alreadyCorrect.",
+  "itemCount": 88,
+  "alreadyCorrectCount": 5,
+  "items": [
+    {
+      "id": "sc-css-2016-01",
+      "exam": "CSS",
+      "year": 2016,
+      "incorrect": "We were staying at my sister’s cape’s code vacation home.",
+      "correct": "We were staying at my sister’s Cape Cod vacation home.",
+      "explanation": "Cape Cod is a place name, not a possessive. The paper’s “cape’s code” is a word-choice/apostrophe error for the Massachusetts peninsula Cape Cod.",
+      "category": "Word Choice",
+      "sources": [
+        "CSS 2016"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2016-02",
+      "exam": "CSS",
+      "year": 2016,
+      "incorrect": "She recommended me that I take a few days off from work.",
+      "correct": "She recommended that I take a few days off from work.",
+      "explanation": "Recommend is not followed by an indirect object pronoun. The correct pattern is recommend that + clause (or recommend + -ing / recommend something to someone).",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2016"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2016-03",
+      "exam": "CSS",
+      "year": 2016,
+      "incorrect": "I tried to explain him the problem, but he had difficulty understanding me.",
+      "correct": "I tried to explain the problem to him, but he had difficulty understanding me.",
+      "explanation": "Explain does not take an indirect object before the direct object. Use explain something to someone.",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2016"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2016-04",
+      "exam": "CSS",
+      "year": 2016,
+      "incorrect": "I’ll do the grocery shopping for you grandma, Lucy said.",
+      "correct": "“I’ll do the grocery shopping for you, Grandma,” Lucy said.",
+      "explanation": "This is direct speech, so it needs quotation marks. A comma is also required before the vocative Grandma, and another comma (or a period) before the reporting clause.",
+      "category": "Punctuation",
+      "sources": [
+        "CSS 2016"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2016-05",
+      "exam": "CSS",
+      "year": 2016,
+      "incorrect": "We took a tent, a cooler, and a sleeping bag.",
+      "correct": "We took a tent, a cooler, and a sleeping bag.",
+      "explanation": "No grammatical or punctuation error. The list is correctly coordinated, and the Oxford comma is acceptable. In a “correct only five” set, this sentence can be left unchanged.",
+      "category": "Already Correct",
+      "sources": [
+        "CSS 2016"
+      ],
+      "alreadyCorrect": true
+    },
+    {
+      "id": "sc-css-2016-06",
+      "exam": "CSS",
+      "year": 2016,
+      "incorrect": "I don’t know why you didn’t go. If I were you, I should have gone.",
+      "correct": "I don’t know why you didn’t go. If I had been you, I would have gone.",
+      "explanation": "The second sentence refers to a past, unfulfilled action, so it needs a past unreal conditional: If I had been you, I would have gone. (If I were you, I would go is used for present/future advice.) “Should have gone” is not the standard form here.",
+      "category": "Tense",
+      "sources": [
+        "CSS 2016"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2016-07",
+      "exam": "CSS",
+      "year": 2016,
+      "incorrect": "Kevin says he stopped to travel internationally because of his family.",
+      "correct": "Kevin says he stopped travelling internationally because of his family.",
+      "explanation": "Stop + infinitive means “pause in order to do something.” Stop + gerund means “give up a habit.” The intended meaning is that he gave up international travel, so stopped travelling (US: traveling) is required.",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2016"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2016-08",
+      "exam": "CSS",
+      "year": 2016,
+      "incorrect": "Don’t run! Mr. Salman shouted.",
+      "correct": "“Don’t run!” Mr. Salman shouted.",
+      "explanation": "The imperative is direct speech and must be enclosed in quotation marks.",
+      "category": "Punctuation",
+      "sources": [
+        "CSS 2016"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2017-01",
+      "exam": "CSS",
+      "year": 2017,
+      "incorrect": "In the accident one of my arms was broken and my legs bruised.",
+      "correct": "In the accident one of my arms was broken and my legs were bruised.",
+      "explanation": "The second clause needs its own verb. Were cannot be omitted because the two subjects (one arm / my legs) do not share the same verb form in a way that allows ellipsis of was.",
+      "category": "Parallelism",
+      "sources": [
+        "CSS 2017"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2017-02",
+      "exam": "CSS",
+      "year": 2017,
+      "incorrect": "The people who had been raising slogans against the government for many hours they wanted increase in their salaries.",
+      "correct": "The people who had been raising slogans against the government for many hours wanted an increase in their salaries.",
+      "explanation": "The relative clause already contains the subject (the people). The extra pronoun they is a double-subject error. Also add the article an before increase.",
+      "category": "Pronoun",
+      "sources": [
+        "CSS 2017"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2017-03",
+      "exam": "CSS",
+      "year": 2017,
+      "incorrect": "You have been working very hard for the last two years. Isn’t it?",
+      "correct": "You have been working very hard for the last two years, haven’t you?",
+      "explanation": "A question tag must match the auxiliary and subject of the main clause: have been → haven’t you. Isn’t it? is not a valid tag here.",
+      "category": "Subject-Verb Agreement",
+      "sources": [
+        "CSS 2017"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2017-04",
+      "exam": "CSS",
+      "year": 2017,
+      "incorrect": "John could hardly do no better than to have caught a bass of such dimensions.",
+      "correct": "John could hardly do better than catch a bass of such dimensions.",
+      "explanation": "Hardly is already negative, so no creates a double negative. Also, than is followed by the bare infinitive catch, not to have caught.",
+      "category": "Redundancy",
+      "sources": [
+        "CSS 2017"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2017-05",
+      "exam": "CSS",
+      "year": 2017,
+      "incorrect": "I who have no chance to meet him would rather go with you instead of sitting at home.",
+      "correct": "I, who have no chance of meeting him, would rather go with you than sit at home.",
+      "explanation": "The relative clause should be set off with commas. The idiom is chance of meeting, and rather…than (not rather…instead of) is the parallel comparative structure.",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2017"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2017-06",
+      "exam": "CSS",
+      "year": 2017,
+      "incorrect": "He not only comes there for swimming but also for coaching new swimmers.",
+      "correct": "He comes there not only for swimming but also for coaching new swimmers.",
+      "explanation": "Not only…but also must be placed immediately before the two parallel elements. Here the parallel items are the two prepositional phrases (for swimming / for coaching), not the verb comes.",
+      "category": "Parallelism",
+      "sources": [
+        "CSS 2017"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2017-07",
+      "exam": "CSS",
+      "year": 2017,
+      "incorrect": "When he visited the fair last time, he bought no less than twenty school bags.",
+      "correct": "When he visited the fair last time, he bought no fewer than twenty school bags.",
+      "explanation": "Fewer is used with countable nouns (bags). Less is used with uncountable nouns.",
+      "category": "Word Choice",
+      "sources": [
+        "CSS 2017"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2017-08",
+      "exam": "CSS",
+      "year": 2017,
+      "incorrect": "Ten cattles were grazing in the field.",
+      "correct": "Ten cattle were grazing in the field.",
+      "explanation": "Cattle is already a plural noun and has no singular or -s form in this sense. Ten cattle (or ten head of cattle) is correct.",
+      "category": "Word Choice",
+      "sources": [
+        "CSS 2017"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2018-01",
+      "exam": "CSS",
+      "year": 2018,
+      "incorrect": "They only work when they have no money.",
+      "correct": "They work only when they have no money.",
+      "explanation": "Only should be placed immediately before the word or clause it limits. Here it modifies the time clause when they have no money, not the verb work.",
+      "category": "Modifier",
+      "sources": [
+        "CSS 2018"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2018-02",
+      "exam": "CSS",
+      "year": 2018,
+      "incorrect": "They left the hotel here they had been staying in a motor-car.",
+      "correct": "They left, in a motor-car, the hotel where they had been staying.",
+      "explanation": "Here is a relative-adverb error for where. The phrase in a motor-car was also misplaced so that it seemed to modify staying rather than left.",
+      "category": "Modifier",
+      "sources": [
+        "CSS 2018"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2018-03",
+      "exam": "CSS",
+      "year": 2018,
+      "incorrect": "I cannot by no means allow you to do so.",
+      "correct": "I can by no means allow you to do so.",
+      "explanation": "Cannot and by no means are both negative, producing a double negative. Use either I cannot allow or I can by no means allow.",
+      "category": "Redundancy",
+      "sources": [
+        "CSS 2018"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2018-04",
+      "exam": "CSS",
+      "year": 2018,
+      "incorrect": "My friend said he never remembered having read a more enjoyable book.",
+      "correct": "My friend said he could not remember having read a more enjoyable book.",
+      "explanation": "Never remembered is unidiomatic for a single past recollection. The standard pattern is could not remember / did not remember ever having read…",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2018"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2018-05",
+      "exam": "CSS",
+      "year": 2018,
+      "incorrect": "Going up the hill, an old temple was seen.",
+      "correct": "Going up the hill, we saw an old temple.",
+      "explanation": "This is a dangling modifier: going up the hill appears to modify an old temple. The understood subject who went up the hill must be stated (we saw / I saw).",
+      "category": "Modifier",
+      "sources": [
+        "CSS 2018"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2018-06",
+      "exam": "CSS",
+      "year": 2018,
+      "incorrect": "One day the bird did not perform certain tricks which had thought it to his satisfaction.",
+      "correct": "One day the bird did not perform certain tricks which he had taught it to his satisfaction.",
+      "explanation": "The relative clause is missing a human subject and uses thought where taught is required: tricks which he had taught it.",
+      "category": "Word Choice",
+      "sources": [
+        "CSS 2018"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2018-07",
+      "exam": "CSS",
+      "year": 2018,
+      "incorrect": "I was rather impressed by the manner of the orator than by his matter.",
+      "correct": "I was impressed more by the manner of the orator than by his matter.",
+      "explanation": "The comparative contrast than requires more (or rather placed before the first compared phrase: rather by the manner than by the matter). I was rather impressed…than is not a complete comparative.",
+      "category": "Parallelism",
+      "sources": [
+        "CSS 2018"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2018-08",
+      "exam": "CSS",
+      "year": 2018,
+      "incorrect": "What an awful weather!",
+      "correct": "What awful weather!",
+      "explanation": "Weather is uncountable, so it does not take the indefinite article an.",
+      "category": "Article",
+      "sources": [
+        "CSS 2018"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2019-01",
+      "exam": "CSS",
+      "year": 2019,
+      "incorrect": "He enjoyed during the holidays.",
+      "correct": "He enjoyed himself during the holidays.",
+      "explanation": "Enjoy is transitive and needs an object. The reflexive himself (or a noun such as the holidays) is required. Enjoyed during is incomplete.",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2019"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2019-02",
+      "exam": "CSS",
+      "year": 2019,
+      "incorrect": "None of the boys had learnt their lesson.",
+      "correct": "None of the boys had learnt his lesson.",
+      "explanation": "In formal exam usage, none is treated as singular when it means “not one,” so the traditional pronoun is his. Informal their is widely used today, but CSS keys typically expect the singular.",
+      "category": "Pronoun",
+      "sources": [
+        "CSS 2019"
+      ],
+      "alreadyCorrect": false,
+      "caveat": "Modern English widely accepts their with none. The traditional FPSC-style answer is his."
+    },
+    {
+      "id": "sc-css-2019-03",
+      "exam": "CSS",
+      "year": 2019,
+      "incorrect": "He is abusing the money of his father.",
+      "correct": "He is misusing his father’s money.",
+      "explanation": "Abuse is not idiomatically used with money. The natural verbs are misuse, squander or waste, and of his father is better as a possessive (his father’s money).",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2019"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2019-04",
+      "exam": "CSS",
+      "year": 2019,
+      "incorrect": "I regret at the delay.",
+      "correct": "I regret the delay.",
+      "explanation": "Regret is a transitive verb and takes a direct object with no preposition: regret the delay, not regret at.",
+      "category": "Preposition",
+      "sources": [
+        "CSS 2019"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2019-05",
+      "exam": "CSS",
+      "year": 2019,
+      "incorrect": "I could not help but laugh.",
+      "correct": "I could not help laughing.",
+      "explanation": "The standard formal pattern is cannot help + gerund. Cannot help but + infinitive is common in informal English, but CSS correction items usually treat help but as non-standard.",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2019"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2019-06",
+      "exam": "CSS",
+      "year": 2019,
+      "incorrect": "I always have and always shall be your friend.",
+      "correct": "I always have been and always shall be your friend.",
+      "explanation": "The auxiliary have cannot share the complement be. Each verb needs its own participle/infinitive: have been… shall be.",
+      "category": "Parallelism",
+      "sources": [
+        "CSS 2019"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2019-07",
+      "exam": "CSS",
+      "year": 2019,
+      "incorrect": "I was out walking when I saw the new moon in the garden.",
+      "correct": "I was walking in the garden when I saw the new moon.",
+      "explanation": "In the garden is a misplaced modifier: it appears to locate the moon in the garden. Move the phrase so that it modifies the walker.",
+      "category": "Modifier",
+      "sources": [
+        "CSS 2019"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2019-08",
+      "exam": "CSS",
+      "year": 2019,
+      "incorrect": "He cried as if he was mad.",
+      "correct": "He cried as if he were mad.",
+      "explanation": "As if expressing a hypothetical or unreal comparison takes the subjunctive were, not was.",
+      "category": "Tense",
+      "sources": [
+        "CSS 2019"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2020-01",
+      "exam": "CSS",
+      "year": 2020,
+      "incorrect": "I won him in the race.",
+      "correct": "I beat him in the race.",
+      "explanation": "You win a race, a prize or a match; you beat an opponent. Won him is not standard.",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2020"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2020-02",
+      "exam": "CSS",
+      "year": 2020,
+      "incorrect": "He said that I am playing chess.",
+      "correct": "He said that he was playing chess.",
+      "explanation": "In reported speech the tense normally backshifts (am playing → was playing). The pronoun I in the paper is also almost certainly meant to be he, reporting the speaker’s own words about himself. If the reporter really is quoting a statement about the reporter, He said that I was playing chess would be the tense-only fix.",
+      "category": "Tense",
+      "sources": [
+        "CSS 2020"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2020-03",
+      "exam": "CSS",
+      "year": 2020,
+      "incorrect": "Unless you do not try, you will never succeed.",
+      "correct": "Unless you try, you will never succeed.",
+      "explanation": "Unless already means if…not, so unless you do not try is a double negative. Use Unless you try or If you do not try.",
+      "category": "Redundancy",
+      "sources": [
+        "CSS 2020"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2020-04",
+      "exam": "CSS",
+      "year": 2020,
+      "incorrect": "He wrote with ink.",
+      "correct": "He wrote in ink.",
+      "explanation": "The idiom is write in ink (or in pencil), not with ink. With is used for the instrument (with a pen).",
+      "category": "Preposition",
+      "sources": [
+        "CSS 2020"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2020-05",
+      "exam": "CSS",
+      "year": 2020,
+      "incorrect": "What country he belongs to?",
+      "correct": "Which country does he belong to?",
+      "explanation": "A direct question needs subject–auxiliary inversion: does he belong. Which is also slightly more precise than What before country.",
+      "category": "Tense",
+      "sources": [
+        "CSS 2020"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2020-06",
+      "exam": "CSS",
+      "year": 2020,
+      "incorrect": "When he reaches to manhood, he will visit to England.",
+      "correct": "When he reaches manhood, he will visit England.",
+      "explanation": "Reach and visit are transitive in these senses and do not take to: reach manhood, visit England.",
+      "category": "Preposition",
+      "sources": [
+        "CSS 2020"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2020-07",
+      "exam": "CSS",
+      "year": 2020,
+      "incorrect": "The new session commences from February 1st, 2020.",
+      "correct": "The new session commences on 1 February 2020.",
+      "explanation": "Events commence on a date, not from a date. From would be used for a starting point of a period (from February to June).",
+      "category": "Preposition",
+      "sources": [
+        "CSS 2020"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2020-08",
+      "exam": "CSS",
+      "year": 2020,
+      "incorrect": "Please send this letter on my address.",
+      "correct": "Please send this letter to my address.",
+      "explanation": "Send takes to for the destination: send something to an address, not on.",
+      "category": "Preposition",
+      "sources": [
+        "CSS 2020"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2021-01",
+      "exam": "CSS",
+      "year": 2021,
+      "incorrect": "They were lieing in the sun.",
+      "correct": "They were lying in the sun.",
+      "explanation": "The present participle of lie (to recline) is lying. Lieing is not a standard spelling. (Laying would also be wrong, because lay is transitive.)",
+      "category": "Word Choice",
+      "sources": [
+        "CSS 2021"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2021-02",
+      "exam": "CSS",
+      "year": 2021,
+      "incorrect": "He will not come without he is asked.",
+      "correct": "He will not come unless he is asked.",
+      "explanation": "Without cannot introduce a finite clause in this way. Use unless he is asked, or without being asked.",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2021"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2021-03",
+      "exam": "CSS",
+      "year": 2021,
+      "incorrect": "John as well as Harry bear witness to it.",
+      "correct": "John as well as Harry bears witness to it.",
+      "explanation": "When two subjects are joined by as well as, the verb agrees with the first subject: John… bears.",
+      "category": "Subject-Verb Agreement",
+      "sources": [
+        "CSS 2021"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2021-04",
+      "exam": "CSS",
+      "year": 2021,
+      "incorrect": "The crew was now on board and they soon busied themselves in preparing to meet the coming storm.",
+      "correct": "The crew were now on board and they soon busied themselves in preparing to meet the coming storm.",
+      "explanation": "The sentence mixes a singular verb (was) with a plural pronoun (they). Treat crew as plural throughout (were… they… themselves), which is the usual British choice when the members act individually.",
+      "category": "Subject-Verb Agreement",
+      "sources": [
+        "CSS 2021"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2021-05",
+      "exam": "CSS",
+      "year": 2021,
+      "incorrect": "Could I have piece of please?",
+      "correct": "Could I have a piece, please?",
+      "explanation": "The printed wording is incomplete and almost certainly missing a noun after of (very likely pie) as well as the article a and a comma before please. The conservative grammatical fix is Could I have a piece, please? If the intended noun is pie, the full correction is Could I have a piece of pie, please?",
+      "category": "Article",
+      "sources": [
+        "CSS 2021"
+      ],
+      "alreadyCorrect": false,
+      "caveat": "The paper prints the odd wording “piece of please,” which may be a typesetting omission of a noun such as pie. The article a and the comma before please are certainly required."
+    },
+    {
+      "id": "sc-css-2021-06",
+      "exam": "CSS",
+      "year": 2021,
+      "incorrect": "Is there a sport club near by?",
+      "correct": "Is there a sports club nearby?",
+      "explanation": "The usual compound is sports club (sports as a classifying noun), and nearby is written as one word when used as an adverb.",
+      "category": "Word Choice",
+      "sources": [
+        "CSS 2021"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2021-07",
+      "exam": "CSS",
+      "year": 2021,
+      "incorrect": "The coat is quite big.",
+      "correct": "The coat is quite big.",
+      "explanation": "There is no grammatical error. Quite big is standard English. In a “correct only five” set this sentence can be left unchanged. (Too big would change the meaning to excess rather than correct an error.)",
+      "category": "Already Correct",
+      "sources": [
+        "CSS 2021"
+      ],
+      "alreadyCorrect": true
+    },
+    {
+      "id": "sc-css-2021-08",
+      "exam": "CSS",
+      "year": 2021,
+      "incorrect": "It’s only a short travel by train.",
+      "correct": "It’s only a short journey by train.",
+      "explanation": "Travel is normally uncountable and is not used with a after short. The countable noun needed here is journey or trip.",
+      "category": "Word Choice",
+      "sources": [
+        "CSS 2021"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2022-01",
+      "exam": "CSS",
+      "year": 2022,
+      "incorrect": "I must walk two miles to school every morning when I was a child.",
+      "correct": "I had to walk two miles to school every morning when I was a child.",
+      "explanation": "Must walk is present obligation and clashes with when I was a child. Past necessity is expressed by had to walk (or simply walked).",
+      "category": "Tense",
+      "sources": [
+        "CSS 2022"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2022-02",
+      "exam": "CSS",
+      "year": 2022,
+      "incorrect": "After the storm, we had got to pick up some fallen branches..",
+      "correct": "After the storm, we had to pick up some fallen branches.",
+      "explanation": "Had got to is non-standard here; had to expresses past necessity. The paper also ends with a double period, which should be a single full stop.",
+      "category": "Tense",
+      "sources": [
+        "CSS 2022"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2022-03",
+      "exam": "CSS",
+      "year": 2022,
+      "incorrect": "Guitar is most popular instrument among teen age boys, but not girls.",
+      "correct": "The guitar is the most popular instrument among teenage boys, but not among girls.",
+      "explanation": "The definite article is needed both before guitar (the instrument as a class) and before most popular (superlative). Teen age should be the compound teenage, and the preposition among should be repeated for the second noun.",
+      "category": "Article",
+      "sources": [
+        "CSS 2022"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2022-04",
+      "exam": "CSS",
+      "year": 2022,
+      "incorrect": "You are not well and I wish you feel better soon.",
+      "correct": "You are not well, and I hope you feel better soon.",
+      "explanation": "Wish is not the idiomatic verb for a desired future recovery (I wish you feel is ungrammatical). Use I hope you feel / get better soon, and a comma before and is appropriate between the two clauses.",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2022"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2022-05",
+      "exam": "CSS",
+      "year": 2022,
+      "incorrect": "The grass not looking green now because it is not raining since last month.",
+      "correct": "The grass is not looking green now because it has not rained since last month.",
+      "explanation": "The main clause needs a finite verb (is not looking). Since last month requires the present perfect (has not rained / has not been raining), not the present continuous is not raining.",
+      "category": "Tense",
+      "sources": [
+        "CSS 2022"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2022-06",
+      "exam": "CSS",
+      "year": 2022,
+      "incorrect": "The cold air made me shiver a little when I was waiting for him.",
+      "correct": "The cold air made me shiver a little when I was waiting for him.",
+      "explanation": "The sentence is already grammatical. When I was waiting correctly sets the background time. In a “correct only five” set this item can be left unchanged. While I was waiting is an optional stylistic variant, not a required correction.",
+      "category": "Already Correct",
+      "sources": [
+        "CSS 2022"
+      ],
+      "alreadyCorrect": true
+    },
+    {
+      "id": "sc-css-2022-07",
+      "exam": "CSS",
+      "year": 2022,
+      "incorrect": "I offered my seat to an older woman who just smiled me.",
+      "correct": "I offered my seat to an older woman who just smiled at me.",
+      "explanation": "Smile is intransitive in this sense and takes the preposition at: smiled at me.",
+      "category": "Preposition",
+      "sources": [
+        "CSS 2022"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2022-08",
+      "exam": "CSS",
+      "year": 2022,
+      "incorrect": "She packed her bags, carried downstairs and put the back seat of her car.",
+      "correct": "She packed her bags, carried them downstairs and put them on the back seat of her car.",
+      "explanation": "The verbs carried and put need an object (them, referring to the bags), and put requires the preposition on before the back seat.",
+      "category": "Pronoun",
+      "sources": [
+        "CSS 2022"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2023-01",
+      "exam": "CSS",
+      "year": 2023,
+      "incorrect": "His knowledge of languages and international relations aid him in his work.",
+      "correct": "His knowledge of languages and international relations aids him in his work.",
+      "explanation": "The subject is knowledge (singular), not languages and international relations. The verb must be aids.",
+      "category": "Subject-Verb Agreement",
+      "sources": [
+        "CSS 2023"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2023-02",
+      "exam": "CSS",
+      "year": 2023,
+      "incorrect": "The ambassador, with his family and staff, invite you to a reception at the embassy on Tuesday afternoon.",
+      "correct": "The ambassador, with his family and staff, invites you to a reception at the embassy on Tuesday afternoon.",
+      "explanation": "Phrases beginning with with, together with or along with do not make the subject plural. The subject is the ambassador, so the verb is invites.",
+      "category": "Subject-Verb Agreement",
+      "sources": [
+        "CSS 2023"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2023-03",
+      "exam": "CSS",
+      "year": 2023,
+      "incorrect": "This year, he will sit in the CSS examination.",
+      "correct": "This year, he will sit for the CSS examination.",
+      "explanation": "The idiom is sit for an examination (or take / appear in an examination), not sit in.",
+      "category": "Preposition",
+      "sources": [
+        "CSS 2023"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2023-04",
+      "exam": "CSS",
+      "year": 2023,
+      "incorrect": "The Chief Executive will let us know whether or not he can attend the meeting.",
+      "correct": "The Chief Executive will let us know whether or not he can attend the meeting.",
+      "explanation": "This sentence is already grammatical. Whether or not is a standard and acceptable construction (whether alone would also be correct, but or not is not an error). In a “correct only five” set this item can be left unchanged.",
+      "category": "Already Correct",
+      "sources": [
+        "CSS 2023"
+      ],
+      "alreadyCorrect": true
+    },
+    {
+      "id": "sc-css-2023-05",
+      "exam": "CSS",
+      "year": 2023,
+      "incorrect": "When he came back from vacation, Aslam and me plan to look for another apartment.",
+      "correct": "When he comes back from vacation, Aslam and I plan to look for another apartment.",
+      "explanation": "Two errors: the pronoun after and in a subject position must be I, not me; and the when-clause should match the main-clause tense (comes… plan, or came… planned).",
+      "category": "Pronoun",
+      "sources": [
+        "CSS 2023"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2023-06",
+      "exam": "CSS",
+      "year": 2023,
+      "incorrect": "If some of you make a noise, they shall be punished.",
+      "correct": "If some of you make a noise, you shall be punished.",
+      "explanation": "The pronoun must agree with you (the people being addressed). They has no plural antecedent other than some of you, which is second person.",
+      "category": "Pronoun",
+      "sources": [
+        "CSS 2023"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2023-07",
+      "exam": "CSS",
+      "year": 2023,
+      "incorrect": "He came to me to enquire what is the salary attached to the appointment.",
+      "correct": "He came to me to enquire what salary was attached to the appointment.",
+      "explanation": "An embedded question uses statement word order (what the salary was / what salary was), not the inverted is the salary, and the tense is normally backshifted after a past reporting verb.",
+      "category": "Tense",
+      "sources": [
+        "CSS 2023"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2023-08",
+      "exam": "CSS",
+      "year": 2023,
+      "incorrect": "I am too tired that I do not hunt words and idioms in my English book.",
+      "correct": "I am too tired to hunt for words and idioms in my English book.",
+      "explanation": "Too is followed by an infinitive (too tired to…), not by that. So…that would be the alternative pattern: I am so tired that I cannot hunt…",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2023"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2024-01",
+      "exam": "CSS",
+      "year": 2024,
+      "incorrect": "Chewing slowly, the pepperoni pizza tasted delicious",
+      "correct": "Chewing slowly, I found the pepperoni pizza delicious.",
+      "explanation": "This is a dangling modifier: chewing slowly appears to modify the pizza. The chewer must be the grammatical subject, or the sentence should be recast (The pepperoni pizza tasted delicious as I chewed it slowly.). A full stop is also missing at the end of the printed sentence.",
+      "category": "Modifier",
+      "sources": [
+        "CSS 2024"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2024-02",
+      "exam": "CSS",
+      "year": 2024,
+      "incorrect": "Kicking and screaming, the exasperated father dragged his toddler out of the grocery store.",
+      "correct": "Kicking and screaming, the toddler was dragged out of the grocery store by his exasperated father.",
+      "explanation": "Kicking and screaming grammatically modifies the exasperated father, which is the wrong person. The participial phrase must be attached to the toddler (or the sentence recast: The exasperated father dragged his kicking and screaming toddler…).",
+      "category": "Modifier",
+      "sources": [
+        "CSS 2024"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2024-03",
+      "exam": "CSS",
+      "year": 2024,
+      "incorrect": "A young girl in the corner, holding a red balloon.",
+      "correct": "A young girl in the corner was holding a red balloon.",
+      "explanation": "This is a sentence fragment: it has no finite verb. Add was holding (or There was a young girl in the corner, holding a red balloon).",
+      "category": "Tense",
+      "sources": [
+        "CSS 2024"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2024-04",
+      "exam": "CSS",
+      "year": 2024,
+      "incorrect": "Whom do you like more?",
+      "correct": "Whom do you like more?",
+      "explanation": "The sentence is already correct. Whom is the object of like. In a “correct only five” set this item can be left unchanged. (Who do you like more? is informal but is not required.)",
+      "category": "Already Correct",
+      "sources": [
+        "CSS 2024"
+      ],
+      "alreadyCorrect": true
+    },
+    {
+      "id": "sc-css-2024-05",
+      "exam": "CSS",
+      "year": 2024,
+      "incorrect": "He ordered a meal from the restaurant that was high in protein.",
+      "correct": "He ordered a meal that was high in protein from the restaurant.",
+      "explanation": "The relative clause that was high in protein is misplaced and appears to modify the restaurant rather than the meal.",
+      "category": "Modifier",
+      "sources": [
+        "CSS 2024"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2024-06",
+      "exam": "CSS",
+      "year": 2024,
+      "incorrect": "My favorite pizza topping is mushrooms they are really tasty I also like pizza with olives.",
+      "correct": "My favourite pizza topping is mushrooms; they are really tasty. I also like pizza with olives.",
+      "explanation": "This is a run-on (two or three independent clauses jammed together). Use a semicolon or a full stop after mushrooms, and a full stop after tasty.",
+      "category": "Punctuation",
+      "sources": [
+        "CSS 2024"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2024-07",
+      "exam": "CSS",
+      "year": 2024,
+      "incorrect": "The group asked to hear the report that Shirley and me prepared.",
+      "correct": "The group asked to hear the report that Shirley and I prepared.",
+      "explanation": "Shirley and I is the subject of prepared, so the nominative I is required, not me. (Test: I prepared, not me prepared.)",
+      "category": "Pronoun",
+      "sources": [
+        "CSS 2024"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2024-08",
+      "exam": "CSS",
+      "year": 2024,
+      "incorrect": "I managed finishing the painting.",
+      "correct": "I managed to finish the painting.",
+      "explanation": "Manage takes a to-infinitive, not a gerund: managed to finish, not managed finishing. (Finish can itself take a gerund in other patterns, but not after manage.)",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2024"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2025-01",
+      "exam": "CSS",
+      "year": 2025,
+      "incorrect": "Having been perpetuated for centuries the systemic inequalities and discriminatory policies of the government which has been institutionalized, are a form of structural violence that affect marginalized communities.",
+      "correct": "Having been perpetuated for centuries, the systemic inequalities and discriminatory policies of the government, which have been institutionalized, are a form of structural violence that affects marginalized communities.",
+      "explanation": "A comma is needed after centuries. The relative clause refers to plural inequalities and policies, so have (not has) is required. The relative that refers to a form (singular), so affects is required.",
+      "category": "Subject-Verb Agreement",
+      "sources": [
+        "CSS 2025"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2025-02",
+      "exam": "CSS",
+      "year": 2025,
+      "incorrect": "We cleaned all the kitchen while our parents were out to dinner.",
+      "correct": "We cleaned the whole kitchen while our parents were out to dinner.",
+      "explanation": "All the kitchen is unidiomatic with a singular room/space; use the whole kitchen or all of the kitchen. Out to dinner is standard and does not need to be changed.",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2025"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2025-03",
+      "exam": "CSS",
+      "year": 2025,
+      "incorrect": "If I’m stressed out about something, I tend to have problem to fall asleep.",
+      "correct": "If I’m stressed out about something, I tend to have trouble falling asleep.",
+      "explanation": "Problem needs an article (a problem) or, more idiomatically, trouble/difficulty + gerund: have trouble falling asleep, not have problem to fall.",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2025"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2025-04",
+      "exam": "CSS",
+      "year": 2025,
+      "incorrect": "If I will be in Lahore, I will contact to you.",
+      "correct": "If I am in Lahore, I will contact you.",
+      "explanation": "A first-conditional if-clause takes the present simple (If I am), not will. Contact is transitive and does not take to: contact you, not contact to you.",
+      "category": "Tense",
+      "sources": [
+        "CSS 2025"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2025-05",
+      "exam": "CSS",
+      "year": 2025,
+      "incorrect": "The cultural globalization—it is a phenomenon that has been driven by technological advancements and economic integration—is a threat to local cultures.",
+      "correct": "Cultural globalization—a phenomenon that has been driven by technological advancements and economic integration—is a threat to local cultures.",
+      "explanation": "The construction The cultural globalization—it is a phenomenon… is a broken apposition (a pronoun stands where a noun phrase should). Drop the and the dummy it is, and use a proper appositive dash.",
+      "category": "Punctuation",
+      "sources": [
+        "CSS 2025"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2025-06",
+      "exam": "CSS",
+      "year": 2025,
+      "incorrect": "The impact of cybertechnology on modern society is being studied by researchers, who has found that it has both positive and negative effects.",
+      "correct": "The impact of cybertechnology on modern society is being studied by researchers, who have found that it has both positive and negative effects.",
+      "explanation": "The relative pronoun who refers to researchers (plural), so the verb is have found, not has found.",
+      "category": "Subject-Verb Agreement",
+      "sources": [
+        "CSS 2025"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2025-07",
+      "exam": "CSS",
+      "year": 2025,
+      "incorrect": "The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it will have been widely accepted by the time it is recognized as a masterpiece.",
+      "correct": "The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it will be widely accepted by the time it is recognized as a masterpiece.",
+      "explanation": "The future perfect will have been widely accepted is the wrong tense for a state that simply exists at a future point (by the time it is recognized). The simple future will be widely accepted is the natural form.",
+      "category": "Tense",
+      "sources": [
+        "CSS 2025"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2025-08",
+      "exam": "CSS",
+      "year": 2025,
+      "incorrect": "The honor killings that having been perpetuate by the societies are exacting a deadly toll on the vulnerable individuals which are exacerbating the excruciating norms more.",
+      "correct": "The honour killings that have been perpetuated by societies are exacting a deadly toll on vulnerable individuals and further exacerbating already harsh social norms.",
+      "explanation": "Several errors coincide: having been perpetuate is not a finite verb (use that have been perpetuated); the societies and the vulnerable individuals are over-determined; which has no clear grammatical antecedent for are exacerbating; and more at the end is empty. Recast with a finite relative clause and a clear second verb.",
+      "category": "Tense",
+      "sources": [
+        "CSS 2025"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2026-01",
+      "exam": "CSS",
+      "year": 2026,
+      "incorrect": "It is a fact that I almost drowned makes me very careful about water safety whenever I go swimming.",
+      "correct": "The fact that I almost drowned makes me very careful about water safety whenever I go swimming.",
+      "explanation": "It is a fact that… makes is a broken subject: a that-clause of fact needs The fact that… as the subject of makes (or recast as The fact that I almost drowned has made me…).",
+      "category": "Subject-Verb Agreement",
+      "sources": [
+        "CSS 2026"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2026-02",
+      "exam": "CSS",
+      "year": 2026,
+      "incorrect": "The amount they receive in wages is greater than twenty years ago.",
+      "correct": "The amount they receive in wages is greater than it was twenty years ago.",
+      "explanation": "A comparative than must compare like with like. Than twenty years ago compares an amount with a time. Add it was (or that of twenty years ago).",
+      "category": "Parallelism",
+      "sources": [
+        "CSS 2026"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2026-03",
+      "exam": "CSS",
+      "year": 2026,
+      "incorrect": "Playing a game regularly is better than to read books always.",
+      "correct": "Playing a game regularly is better than reading books all the time.",
+      "explanation": "The two sides of than must be parallel: a gerund (playing) should be compared with a gerund (reading), not with a to-infinitive. Always is also less natural than all the time in this contrast.",
+      "category": "Parallelism",
+      "sources": [
+        "CSS 2026"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2026-04",
+      "exam": "CSS",
+      "year": 2026,
+      "incorrect": "It is one of the best speeches that ever been made in the General Assembly.",
+      "correct": "It is one of the best speeches that have ever been made in the General Assembly.",
+      "explanation": "The relative clause needs a finite verb: that have ever been made. After one of the + plural noun, the relative clause agrees with the plural noun (speeches).",
+      "category": "Subject-Verb Agreement",
+      "sources": [
+        "CSS 2026"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2026-05",
+      "exam": "CSS",
+      "year": 2026,
+      "incorrect": "Ever since they had heard about the burglaries in neighbourhood they kept on the light all the time and close all the doors and the windows very carefully.",
+      "correct": "Ever since they heard about the burglaries in the neighbourhood, they have kept the light on all the time and closed all the doors and windows very carefully.",
+      "explanation": "Ever since requires the present perfect in the main clause (have kept / have closed), not a mixed past + present (kept… and close). Neighbourhood also needs the article the, and the idiom is keep the light on, not keep on the light.",
+      "category": "Tense",
+      "sources": [
+        "CSS 2026"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2026-06",
+      "exam": "CSS",
+      "year": 2026,
+      "incorrect": "When Susan realised that all of her bottles of the mail polish dries out she decides to keep them for decoration.",
+      "correct": "When Susan realised that all of her bottles of nail polish had dried out, she decided to keep them for decoration.",
+      "explanation": "The verbs must be consistent with the past realised: had dried out and decided, not dries / decides. Bottles of nail polish (no the) is the natural noun phrase. The paper prints “mail polish,” which is not a dictionary phrase and is almost certainly a typographical error for nail polish.",
+      "category": "Tense",
+      "sources": [
+        "CSS 2026"
+      ],
+      "alreadyCorrect": false,
+      "caveat": "The paper clearly prints “mail polish.” The intended noun is almost certainly nail polish, and the correction uses that reading."
+    },
+    {
+      "id": "sc-css-2026-07",
+      "exam": "CSS",
+      "year": 2026,
+      "incorrect": "It was late in night and a boy rode his bike along the path when suddenly he stopped in shock as his head lamp was not working anymore.",
+      "correct": "It was late at night, and a boy was riding his bike along the path when suddenly he stopped in shock, as his headlamp was not working anymore.",
+      "explanation": "The idiom is at night, not in night. The background action is better in the past continuous (was riding) before when suddenly he stopped. Headlamp is normally one word, and a comma after shock is helpful.",
+      "category": "Idiom/Usage",
+      "sources": [
+        "CSS 2026"
+      ],
+      "alreadyCorrect": false
+    },
+    {
+      "id": "sc-css-2026-08",
+      "exam": "CSS",
+      "year": 2026,
+      "incorrect": "The girl told the conductor that she lost her train ticket and knew not how she would get home.",
+      "correct": "The girl told the conductor that she had lost her train ticket and did not know how she would get home.",
+      "explanation": "After a past reporting verb, a prior loss is backshifted to the past perfect (had lost). Knew not is archaic; the modern form is did not know.",
+      "category": "Tense",
+      "sources": [
+        "CSS 2026"
+      ],
+      "alreadyCorrect": false
+    }
+  ]
+}

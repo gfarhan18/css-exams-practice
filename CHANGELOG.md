@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-11-29 — English Precis grammar practice banks (Sentence Correction, Punctuation, Voices, Prepositions)
+
+### Added
+- **Four new practice banks** under Objective › Practice bank (alongside Islamic Studies, Pakistan Affairs, and English Pair of Words):
+  - **✏️ Sentence Correction** — 88 CSS Precis items (2016–2026); reveal-answer study mode with “Got it” / “Review again”, optional attempt textarea, and **No change needed** for `alreadyCorrect` items.
+  - **❝ Punctuation** — 26 CSS items (8 paragraphs + 18 sentences); paragraph answers use readable `pre-line` layout.
+  - **🔁 Change of Voice** — 27 PMS English Precis items (2019–2024); CSS Precis has no voice questions in this range.
+  - **📍 English Prepositions** — 124 MCQs (CSS 2017–2026 + PMS 2019–2024) in the standard four-option quiz; shows completed sentence, sources, and caveat notes when present.
+- Source datasets in `data/sources/english-grammar/`; `scripts/import-precis-grammar.py` builds `data/practice/english-*`.
+- **`bankKind: study`** in `rebuild-data.py` and `practice-catalog.json`; year packs support **CSS** and **PMS** via `sources` arrays.
+- **Deep links**: `#practice/english-sentence-correction`, `#practice/english-punctuation`, `#practice/english-voices`, `#practice/english-prepositions`, plus per-year/topic/set packs.
+
+### Changed
+- **Practice UI**: study-bank home pages, sidebar counts, reset clears study marks; preposition MCQ feedback includes completed sentence and caveat.
+- **CSS**: study card, caveat, and source styles.
+
 ## 2026-11-10 — DMC (CSS 2026 detailed marks)
 
 ### Added

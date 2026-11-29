@@ -1,0 +1,79 @@
+{
+ "id": "english-punctuation-css-2018",
+ "name": "Punctuation: CSS 2018",
+ "title": "Punctuation: CSS 2018",
+ "subtitle": "5 items",
+ "bank": "english-punctuation",
+ "questions": [
+  {
+   "id": 7,
+   "srcId": "punct-css-2018-01",
+   "section": "CSS 2018",
+   "sources": [
+    "CSS 2018"
+   ],
+   "prompt": "There is a slavery that no legislation can abolish the slavery of caste",
+   "answer": "There is a slavery that no legislation can abolish: the slavery of caste.",
+   "explanation": "A colon (or a dash) introduces the explanatory appositive the slavery of caste. A full stop is also required at the end.\nSource: CSS 2018.",
+   "notes": "A colon (or a dash) introduces the explanatory appositive the slavery of caste. A full stop is also required at the end.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 8,
+   "srcId": "punct-css-2018-02",
+   "section": "CSS 2018",
+   "sources": [
+    "CSS 2018"
+   ],
+   "prompt": "All that I am all that I hope to be I owe to my angel mother.",
+   "answer": "All that I am, all that I hope to be, I owe to my angel mother.",
+   "explanation": "The two parallel noun clauses are parenthetical and should be set off with commas (All that I am, all that I hope to be, I owe…).\nSource: CSS 2018.",
+   "notes": "The two parallel noun clauses are parenthetical and should be set off with commas (All that I am, all that I hope to be, I owe…).",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 9,
+   "srcId": "punct-css-2018-03",
+   "section": "CSS 2018",
+   "sources": [
+    "CSS 2018"
+   ],
+   "prompt": "Take away that bauble said Cromwell pointing to the mace which lay upon the table.",
+   "answer": "“Take away that bauble,” said Cromwell, pointing to the mace which lay upon the table.",
+   "explanation": "Cromwell’s words need quotation marks and a comma before said. A comma also sets off the participial phrase pointing to the mace…\nSource: CSS 2018.",
+   "notes": "Cromwell’s words need quotation marks and a comma before said. A comma also sets off the participial phrase pointing to the mace…",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 10,
+   "srcId": "punct-css-2018-04",
+   "section": "CSS 2018",
+   "sources": [
+    "CSS 2018"
+   ],
+   "prompt": "There is only one cure for the evils which newly acquired freedom produces and that cure is freedom",
+   "answer": "There is only one cure for the evils which newly acquired freedom produces, and that cure is freedom.",
+   "explanation": "A comma is needed before and when it joins two independent clauses. A full stop is required at the end.\nSource: CSS 2018.",
+   "notes": "A comma is needed before and when it joins two independent clauses. A full stop is required at the end.",
+   "caveat": "",
+   "subkind": "sentence"
+  },
+  {
+   "id": 11,
+   "srcId": "punct-css-2018-05",
+   "section": "CSS 2018",
+   "sources": [
+    "CSS 2018"
+   ],
+   "prompt": "History it has been said is the essence of innumerable biographies.",
+   "answer": "History, it has been said, is the essence of innumerable biographies.",
+   "explanation": "The commenting clause it has been said is parenthetical and must be enclosed in commas.\nSource: CSS 2018.",
+   "notes": "The commenting clause it has been said is parenthetical and must be enclosed in commas.",
+   "caveat": "",
+   "subkind": "sentence"
+  }
+ ]
+}

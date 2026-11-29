@@ -1,0 +1,113 @@
+{
+ "id": "english-sentence-correction-css-2026",
+ "name": "Sentence Correction: CSS 2026",
+ "title": "Sentence Correction: CSS 2026",
+ "subtitle": "8 items",
+ "bank": "english-sentence-correction",
+ "questions": [
+  {
+   "id": 81,
+   "srcId": "sc-css-2026-01",
+   "section": "CSS 2026",
+   "sources": [
+    "CSS 2026"
+   ],
+   "prompt": "It is a fact that I almost drowned makes me very careful about water safety whenever I go swimming.",
+   "answer": "The fact that I almost drowned makes me very careful about water safety whenever I go swimming.",
+   "explanation": "It is a fact that… makes is a broken subject: a that-clause of fact needs The fact that… as the subject of makes (or recast as The fact that I almost drowned has made me…).\nSource: CSS 2026.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 82,
+   "srcId": "sc-css-2026-02",
+   "section": "CSS 2026",
+   "sources": [
+    "CSS 2026"
+   ],
+   "prompt": "The amount they receive in wages is greater than twenty years ago.",
+   "answer": "The amount they receive in wages is greater than it was twenty years ago.",
+   "explanation": "A comparative than must compare like with like. Than twenty years ago compares an amount with a time. Add it was (or that of twenty years ago).\nSource: CSS 2026.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 83,
+   "srcId": "sc-css-2026-03",
+   "section": "CSS 2026",
+   "sources": [
+    "CSS 2026"
+   ],
+   "prompt": "Playing a game regularly is better than to read books always.",
+   "answer": "Playing a game regularly is better than reading books all the time.",
+   "explanation": "The two sides of than must be parallel: a gerund (playing) should be compared with a gerund (reading), not with a to-infinitive. Always is also less natural than all the time in this contrast.\nSource: CSS 2026.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 84,
+   "srcId": "sc-css-2026-04",
+   "section": "CSS 2026",
+   "sources": [
+    "CSS 2026"
+   ],
+   "prompt": "It is one of the best speeches that ever been made in the General Assembly.",
+   "answer": "It is one of the best speeches that have ever been made in the General Assembly.",
+   "explanation": "The relative clause needs a finite verb: that have ever been made. After one of the + plural noun, the relative clause agrees with the plural noun (speeches).\nSource: CSS 2026.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 85,
+   "srcId": "sc-css-2026-05",
+   "section": "CSS 2026",
+   "sources": [
+    "CSS 2026"
+   ],
+   "prompt": "Ever since they had heard about the burglaries in neighbourhood they kept on the light all the time and close all the doors and the windows very carefully.",
+   "answer": "Ever since they heard about the burglaries in the neighbourhood, they have kept the light on all the time and closed all the doors and windows very carefully.",
+   "explanation": "Ever since requires the present perfect in the main clause (have kept / have closed), not a mixed past + present (kept… and close). Neighbourhood also needs the article the, and the idiom is keep the light on, not keep on the light.\nSource: CSS 2026.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 86,
+   "srcId": "sc-css-2026-06",
+   "section": "CSS 2026",
+   "sources": [
+    "CSS 2026"
+   ],
+   "prompt": "When Susan realised that all of her bottles of the mail polish dries out she decides to keep them for decoration.",
+   "answer": "When Susan realised that all of her bottles of nail polish had dried out, she decided to keep them for decoration.",
+   "explanation": "The verbs must be consistent with the past realised: had dried out and decided, not dries / decides. Bottles of nail polish (no the) is the natural noun phrase. The paper prints “mail polish,” which is not a dictionary phrase and is almost certainly a typographical error for nail polish.\nSource: CSS 2026.",
+   "caveat": "The paper clearly prints “mail polish.” The intended noun is almost certainly nail polish, and the correction uses that reading.",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 87,
+   "srcId": "sc-css-2026-07",
+   "section": "CSS 2026",
+   "sources": [
+    "CSS 2026"
+   ],
+   "prompt": "It was late in night and a boy rode his bike along the path when suddenly he stopped in shock as his head lamp was not working anymore.",
+   "answer": "It was late at night, and a boy was riding his bike along the path when suddenly he stopped in shock, as his headlamp was not working anymore.",
+   "explanation": "The idiom is at night, not in night. The background action is better in the past continuous (was riding) before when suddenly he stopped. Headlamp is normally one word, and a comma after shock is helpful.\nSource: CSS 2026.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 88,
+   "srcId": "sc-css-2026-08",
+   "section": "CSS 2026",
+   "sources": [
+    "CSS 2026"
+   ],
+   "prompt": "The girl told the conductor that she lost her train ticket and knew not how she would get home.",
+   "answer": "The girl told the conductor that she had lost her train ticket and did not know how she would get home.",
+   "explanation": "After a past reporting verb, a prior loss is backshifted to the past perfect (had lost). Knew not is archaic; the modern form is did not know.\nSource: CSS 2026.",
+   "caveat": "",
+   "alreadyCorrect": false
+  }
+ ]
+}

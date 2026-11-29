@@ -59,25 +59,58 @@ if os.path.exists(prcat_path):
         for i in range(n):
             m = base + (1 if i < extra else 0); out.append(idx[k:k + m]); k += m
         return out
+    def pack_sort_key(pid):
+        m = re.match(r"(css|pms)-(\d{4})", pid)
+        if not m: return (2, 0, pid)
+        return (0 if m.group(1) == "css" else 1, -int(m.group(2)), pid)
+
     for b in prcat["banks"]:
         doc = json.load(open(os.path.join(HERE, b["file"]), encoding="utf-8"))
         qs = doc["questions"]
-        for q in qs:
-            if q.get("answer") not in list("ABCD") or sorted(q.get("options", {})) != list("ABCD") or not q.get("text") \
-               or not all(str(v).strip() for v in q["options"].values()):
-                perr.append(f"{b['file']} Q{q.get('id')}: bad shape")
-        key = lambda q: json.dumps([q["text"], q["options"], q["answer"]], ensure_ascii=False)
+        bank_kind = b.get("bankKind", "mcq")
+        if bank_kind == "study":
+            for q in qs:
+                if "prompt" not in q:
+                    perr.append(f"{b['file']} Q{q.get('id')}: missing prompt")
+                elif "answer" not in q:
+                    perr.append(f"{b['file']} Q{q.get('id')}: missing answer")
+            key = lambda q: q.get("srcId") or json.dumps([q.get("prompt"), q.get("answer")], ensure_ascii=False)
+            mcq_qfields = ("id", "prompt", "answer", "explanation", "section", "sources", "caveat", "alreadyCorrect", "notes", "subkind", "direction", "srcId")
+        else:
+            for q in qs:
+                if q.get("answer") not in list("ABCD") or sorted(q.get("options", {})) != list("ABCD") or not q.get("text") \
+                   or not all(str(v).strip() for v in q["options"].values()):
+                    perr.append(f"{b['file']} Q{q.get('id')}: bad shape")
+            key = lambda q: q.get("srcId") or json.dumps([q["text"], q["options"], q["answer"]], ensure_ascii=False)
+            mcq_qfields = ("id", "text", "options", "answer", "explanation", "section", "sources", "completed", "caveat", "originalFormat", "srcId")
         pos = {key(q): i for i, q in enumerate(qs)}
         packs = []
-        # 1) real CSS papers: section tag ending "CSS <year>"
-        by_year = {}
+        # 1) year packs from sources (CSS YYYY / PMS YYYY); fall back to section suffix for older banks
+        by_year_pack = {}
         for i, q in enumerate(qs):
-            m = re.search(r"CSS (\d{4})\s*$", q.get("section", ""))
-            if m: by_year.setdefault(int(m.group(1)), []).append(i)
-        years = sorted(by_year, reverse=True)
-        for y in years:
-            packs.append({"id": f"css-{y}", "kind": "year", "group": str(y), "title": f"CSS {y} past-paper MCQs",
-                          "label": str(y), "q": by_year[y]})
+            sources = q.get("sources") if isinstance(q.get("sources"), list) else []
+            if not sources and q.get("section"):
+                sources = [s.strip() for s in re.split(r"\s*·\s*", q["section"]) if s.strip()]
+            placed = False
+            for src in sources:
+                m = re.match(r"(CSS|PMS)\s+(\d{4})", str(src).strip())
+                if m:
+                    pid = f"{m.group(1).lower()}-{m.group(2)}"
+                    by_year_pack.setdefault(pid, []).append(i)
+                    placed = True
+            if not placed:
+                m = re.search(r"CSS (\d{4})\s*$", q.get("section", ""))
+                if m:
+                    pid = f"css-{m.group(1)}"
+                    by_year_pack.setdefault(pid, []).append(i)
+        year_pack_ids = sorted(by_year_pack.keys(), key=pack_sort_key)
+        item_word = "items" if bank_kind == "study" else "MCQs"
+        for pid in year_pack_ids:
+            m = re.match(r"(css|pms)-(\d{4})", pid)
+            label = f"{m.group(1).upper()} {m.group(2)}" if m else pid
+            packs.append({"id": pid, "kind": "year", "group": m.group(2) if m else pid,
+                          "title": f"{label} past-paper {item_word}", "label": label, "q": by_year_pack[pid]})
+        years = sorted({int(re.search(r"-(\d{4})$", p).group(1)) for p in year_pack_ids if re.search(r"-(\d{4})$", p)}, reverse=True)
         # 2) topics, split into parts
         topics = []
         for t in b["topics"]:
@@ -105,11 +138,17 @@ if os.path.exists(prcat_path):
                           "label": f"Set {n}", "range": [part[0] + 1, part[-1] + 1], "q": part})
         covered = sorted({i for p in packs if p["kind"] == "topic" for i in p["q"]})
         if covered != list(range(len(qs))): perr.append(f"{b['id']}: topic packs cover {len(covered)}/{len(qs)} questions")
+        qout = []
+        for q in qs:
+            row = {k: q[k] for k in mcq_qfields if k in q}
+            if isinstance(q.get("sources"), list):
+                row["sources"] = q["sources"]
+            qout.append(row)
         banks.append({"id": b["id"], "name": b["name"], "shortName": b.get("shortName", b["name"]), "icon": b.get("icon", "📚"),
-                      "title": doc.get("title", b["name"]), "subtitle": doc.get("subtitle", ""), "rtl": bool(doc.get("rtl")),
+                      "bankKind": bank_kind, "title": doc.get("title", b["name"]), "subtitle": doc.get("subtitle", ""), "rtl": bool(doc.get("rtl")),
                       "answerKeyNote": doc.get("answerKeyNote", ""), "sources": doc.get("source", []), "sourceNotes": b.get("sourceNotes", ""), "setOrderNote": b.get("setOrderNote", ""),
-                      "total": len(qs), "years": years, "topics": topics, "sets": set_ids, "packs": packs,
-                      "questions": [{k: q[k] for k in ("id", "text", "options", "answer", "explanation", "section") if k in q} for q in qs]})
+                      "total": len(qs), "years": years, "yearPackIds": year_pack_ids, "topics": topics, "sets": set_ids, "packs": packs,
+                      "questions": qout})
     if perr:
         sys.exit("Practice data errors:\n" + "\n".join(perr))
     with open(os.path.join(HERE, "js", "practice-data.js"), "w", encoding="utf-8") as f:

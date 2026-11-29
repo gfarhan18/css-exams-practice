@@ -1,0 +1,23 @@
+{
+ "id": "english-punctuation-css-2021",
+ "name": "Punctuation: CSS 2021",
+ "title": "Punctuation: CSS 2021",
+ "subtitle": "1 items",
+ "bank": "english-punctuation",
+ "questions": [
+  {
+   "id": 14,
+   "srcId": "punct-css-2021-01",
+   "section": "CSS 2021",
+   "sources": [
+    "CSS 2021"
+   ],
+   "prompt": "That familiarity produces neglect has been long observed the effect of all external objects however great or splendid ceases with their novelty the courtier stands without emotion in the royal presence the music tramples under his foot the beauties of the spring with little attention to their fragrance and the inhabitant of the coast darts his eye upon the immense diffusion of waters without awe wonder or terror.",
+   "answer": "That familiarity produces neglect has been long observed. The effect of all external objects, however great or splendid, ceases with their novelty. The courtier stands without emotion in the royal presence; the music tramples under his foot the beauties of the spring, with little attention to their fragrance; and the inhabitant of the coast darts his eye upon the immense diffusion of waters, without awe, wonder or terror.",
+   "explanation": "The opening generalization is a complete sentence and needs a full stop after observed. The parenthetical however great or splendid is set off with commas. The three parallel illustrations are best joined by semicolons. Commas also precede the with / without adjuncts and separate the list awe, wonder or terror.\nSource: CSS 2021.",
+   "notes": "The opening generalization is a complete sentence and needs a full stop after observed. The parenthetical however great or splendid is set off with commas. The three parallel illustrations are best joined by semicolons. Commas also precede the with / without adjuncts and separate the list awe, wonder or terror.",
+   "caveat": "The paper prints “the music tramples under his foot the beauties of the spring.” The well-known Johnson source of this passage has “the rustic,” but the punctuated version keeps the paper’s wording (music) and only supplies punctuation.",
+   "subkind": "paragraph"
+  }
+ ]
+}

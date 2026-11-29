@@ -1,0 +1,113 @@
+{
+ "id": "english-sentence-correction-css-2022",
+ "name": "Sentence Correction: CSS 2022",
+ "title": "Sentence Correction: CSS 2022",
+ "subtitle": "8 items",
+ "bank": "english-sentence-correction",
+ "questions": [
+  {
+   "id": 49,
+   "srcId": "sc-css-2022-01",
+   "section": "CSS 2022",
+   "sources": [
+    "CSS 2022"
+   ],
+   "prompt": "I must walk two miles to school every morning when I was a child.",
+   "answer": "I had to walk two miles to school every morning when I was a child.",
+   "explanation": "Must walk is present obligation and clashes with when I was a child. Past necessity is expressed by had to walk (or simply walked).\nSource: CSS 2022.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 50,
+   "srcId": "sc-css-2022-02",
+   "section": "CSS 2022",
+   "sources": [
+    "CSS 2022"
+   ],
+   "prompt": "After the storm, we had got to pick up some fallen branches..",
+   "answer": "After the storm, we had to pick up some fallen branches.",
+   "explanation": "Had got to is non-standard here; had to expresses past necessity. The paper also ends with a double period, which should be a single full stop.\nSource: CSS 2022.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 51,
+   "srcId": "sc-css-2022-03",
+   "section": "CSS 2022",
+   "sources": [
+    "CSS 2022"
+   ],
+   "prompt": "Guitar is most popular instrument among teen age boys, but not girls.",
+   "answer": "The guitar is the most popular instrument among teenage boys, but not among girls.",
+   "explanation": "The definite article is needed both before guitar (the instrument as a class) and before most popular (superlative). Teen age should be the compound teenage, and the preposition among should be repeated for the second noun.\nSource: CSS 2022.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 52,
+   "srcId": "sc-css-2022-04",
+   "section": "CSS 2022",
+   "sources": [
+    "CSS 2022"
+   ],
+   "prompt": "You are not well and I wish you feel better soon.",
+   "answer": "You are not well, and I hope you feel better soon.",
+   "explanation": "Wish is not the idiomatic verb for a desired future recovery (I wish you feel is ungrammatical). Use I hope you feel / get better soon, and a comma before and is appropriate between the two clauses.\nSource: CSS 2022.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 53,
+   "srcId": "sc-css-2022-05",
+   "section": "CSS 2022",
+   "sources": [
+    "CSS 2022"
+   ],
+   "prompt": "The grass not looking green now because it is not raining since last month.",
+   "answer": "The grass is not looking green now because it has not rained since last month.",
+   "explanation": "The main clause needs a finite verb (is not looking). Since last month requires the present perfect (has not rained / has not been raining), not the present continuous is not raining.\nSource: CSS 2022.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 54,
+   "srcId": "sc-css-2022-06",
+   "section": "CSS 2022",
+   "sources": [
+    "CSS 2022"
+   ],
+   "prompt": "The cold air made me shiver a little when I was waiting for him.",
+   "answer": "The cold air made me shiver a little when I was waiting for him.",
+   "explanation": "The sentence is already grammatical. When I was waiting correctly sets the background time. In a “correct only five” set this item can be left unchanged. While I was waiting is an optional stylistic variant, not a required correction.\nSource: CSS 2022.",
+   "caveat": "",
+   "alreadyCorrect": true
+  },
+  {
+   "id": 55,
+   "srcId": "sc-css-2022-07",
+   "section": "CSS 2022",
+   "sources": [
+    "CSS 2022"
+   ],
+   "prompt": "I offered my seat to an older woman who just smiled me.",
+   "answer": "I offered my seat to an older woman who just smiled at me.",
+   "explanation": "Smile is intransitive in this sense and takes the preposition at: smiled at me.\nSource: CSS 2022.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 56,
+   "srcId": "sc-css-2022-08",
+   "section": "CSS 2022",
+   "sources": [
+    "CSS 2022"
+   ],
+   "prompt": "She packed her bags, carried downstairs and put the back seat of her car.",
+   "answer": "She packed her bags, carried them downstairs and put them on the back seat of her car.",
+   "explanation": "The verbs carried and put need an object (them, referring to the bags), and put requires the preposition on before the back seat.\nSource: CSS 2022.",
+   "caveat": "",
+   "alreadyCorrect": false
+  }
+ ]
+}

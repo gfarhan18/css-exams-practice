@@ -23,7 +23,20 @@
   function loadScores(y) { try { return JSON.parse(localStorage.getItem(storeKey(y || year))) || {}; } catch (e) { return {}; } }
   // Practice-bank scores live under their own key (cssMcqPractice.<bank>.scores.v1) so yearly scores are never touched.
   const practiceKey = b => "cssMcqPractice." + b + ".scores.v1";
+  const studyProgKey = b => "cssMcqPractice." + b + ".study.v1";
   function loadPracticeScores(b) { try { return JSON.parse(localStorage.getItem(practiceKey(b))) || {}; } catch (e) { return {}; } }
+  function loadStudyProgress(b) { try { return JSON.parse(localStorage.getItem(studyProgKey(b))) || {}; } catch (e) { return {}; } }
+  function saveStudyMark(b, qid, mark) {
+    let all = loadStudyProgress(b);
+    all[String(qid)] = mark;
+    try { localStorage.setItem(studyProgKey(b), JSON.stringify(all)); } catch (e) {}
+  }
+  function formatSources(sources) {
+    if (!sources) return "";
+    const arr = Array.isArray(sources) ? sources : [sources];
+    return arr.filter(Boolean).join(" · ");
+  }
+  function caveatHtml(c) { return c ? `<p class="caveat"><b>Note:</b> ${esc(c)}</p>` : ""; }
   function saveScore(id, score, total) {
     const k = state && state.practice ? practiceKey(state.practice.bank) : storeKey(year);
     let all = {}; try { all = JSON.parse(localStorage.getItem(k)) || {}; } catch (e) {}
@@ -51,7 +64,13 @@
     if (!opts || !opts.silent) { app.className = "container"; renderHome(); }
   }
   function confirmLeave() {
-    if (!state || !document.querySelector(".qcard")) return true;
+    if (!state) return true;
+    if (state.study) {
+      const n = state.i + 1;
+      const total = state.qidx.length;
+      return n <= 1 || n >= total || confirm("Leave this pack? Your marks (Got it / Review) are saved, but your place in this session will be lost.");
+    }
+    if (!document.querySelector(".qcard")) return true;
     const n = state.answers.filter(Boolean).length;
     return n === 0 || n === state.answers.length || confirm("Leave this subject? Progress in this attempt will be lost.");
   }
@@ -207,8 +226,12 @@
     });
     const fb = document.getElementById("fb");
     fb.className = "feedback show " + (ok ? "ok" : "bad");
-    fb.innerHTML = (ok ? "<bdi><b>Correct!</b></bdi>" : `<bdi><b>Not quite.</b> The answer is <b>${q.answer}</b>.</bdi>`) +
-      (q.explanation ? `<span class="exp">${esc(q.explanation)}</span>` : "");
+    let extra = "";
+    if (q.completed) extra += `<span class="exp completed-line"><b>Completed sentence:</b> ${esc(q.completed)}</span>`;
+    if (q.explanation) extra += `<span class="exp">${esc(q.explanation)}</span>`;
+    if (q.sources && q.sources.length) extra += `<span class="src-tag">Sources: ${esc(formatSources(q.sources))}</span>`;
+    extra += caveatHtml(q.caveat);
+    fb.innerHTML = (ok ? "<bdi><b>Correct!</b></bdi>" : `<bdi><b>Not quite.</b> The answer is <b>${q.answer}</b>.</bdi>`) + extra;
     if (announce) toast(ok ? "✓ Correct" : "✗ Wrong — answer is " + q.answer, ok ? "ok" : "bad");
   }
 
@@ -289,8 +312,11 @@
   document.getElementById("resetBtn").addEventListener("click", () => {
     if (pview) {
       const b = PBANK[pview];
-      if (confirm("Clear saved best scores for the " + b.name + " practice bank? Yearly paper scores are kept.")) {
-        try { localStorage.removeItem(practiceKey(b.id)); } catch (e) {}
+      const msg = b.bankKind === "study"
+        ? "Clear saved Got it / Review again marks for the " + b.name + " practice bank? Yearly paper scores are kept."
+        : "Clear saved best scores for the " + b.name + " practice bank? Yearly paper scores are kept.";
+      if (confirm(msg)) {
+        try { localStorage.removeItem(practiceKey(b.id)); localStorage.removeItem(studyProgKey(b.id)); } catch (e) {}
         renderSidebar(); if (!state) renderPracticeHome(b.id);
       }
       return;
@@ -301,6 +327,11 @@
     }
   });
   document.addEventListener("keydown", e => {
+    if (state && state.study && document.querySelector(".study-card")) {
+      if (e.key === "ArrowRight" || e.key === "Enter") { e.preventDefault(); studyNext(); }
+      else if (e.key === "ArrowLeft" && state.i > 0) { e.preventDefault(); state.i--; renderStudyCard(); }
+      return;
+    }
     if (!state || !document.querySelector(".qcard")) return;
     const k = e.key.toUpperCase();
     const map = { "1": "A", "2": "B", "3": "C", "4": "D" };
@@ -319,13 +350,28 @@
     const avg = tried.length ? Math.round(tried.reduce((a, p) => a + sc[p.id].best / sc[p.id].total, 0) / tried.length * 100) : null;
     return { sc, tried, avg };
   }
+  function studyMastered(b) {
+    const prog = loadStudyProgress(b.id);
+    return Object.values(prog).filter(v => v === "got").length;
+  }
+  function yearPackList(b) {
+    return (b.yearPackIds && b.yearPackIds.length) ? b.yearPackIds : (b.years || []).map(y => "css-" + y);
+  }
   function renderPracticeRail() {
     if (!practiceNav) return;
     practiceNav.innerHTML = PR.banks.map(b => {
-      const { tried, avg } = packStats(b), on = pview === b.id;
+      const on = pview === b.id;
+      let small;
+      if (b.bankKind === "study") {
+        const got = studyMastered(b);
+        small = `${b.total} items · ${got} mastered`;
+      } else {
+        const { tried, avg } = packStats(b);
+        small = `${b.total} MCQs · ${tried.length}/${b.packs.length} packs tried${avg === null ? "" : " · " + avg + "%"}`;
+      }
       return `<button class="bank-item ${on ? "active" : ""}" data-b="${b.id}" aria-pressed="${on}" aria-label="${esc(b.name)} practice bank">
         <span class="sub-ic" aria-hidden="true">${b.icon}</span>
-        <span class="sub-txt"><strong>${esc(b.name)}</strong><small>${b.total} MCQs · ${tried.length}/${b.packs.length} packs tried${avg === null ? "" : " · " + avg + "%"}</small></span>
+        <span class="sub-txt"><strong>${esc(b.name)}</strong><small>${small}</small></span>
       </button>`;
     }).join("");
     practiceNav.querySelectorAll(".bank-item").forEach(el => el.addEventListener("click", () => {
@@ -338,38 +384,47 @@
   const lvl = p => p === null ? "" : p >= 70 ? "hi" : p >= 50 ? "mid" : "lo";
   function packBtn(b, p, sc, cls, inner) {
     const r = sc[p.id], pc = pctOf(r);
-    return `<button class="${cls} ${lvl(pc)}" data-p="${p.id}" title="${esc(p.title)} · ${p.q.length} MCQs${r ? ` · best ${r.best}/${r.total}` : ""}" aria-label="Start ${esc(p.title)}">${inner(r, pc)}</button>`;
+    const unit = b.bankKind === "study" ? "items" : "MCQs";
+    return `<button class="${cls} ${lvl(pc)}" data-p="${p.id}" title="${esc(p.title)} · ${p.q.length} ${unit}${r ? ` · best ${r.best}/${r.total}` : ""}" aria-label="Start ${esc(p.title)}">${inner(r, pc)}</button>`;
   }
   function renderPracticeHome(bid) {
     const b = PBANK[bid];
+    const isStudy = b.bankKind === "study";
     state = null; pview = bid; setMode("objective");
     document.getElementById("brandTitle").textContent = "CSS Practice Bank";
-    document.getElementById("brandSub").textContent = b.name + " · " + b.total + " MCQs";
-    document.title = b.name + " practice bank · " + b.total + " CSS MCQs";
+    document.getElementById("brandSub").textContent = b.name + " · " + b.total + (isStudy ? " items" : " MCQs");
+    document.title = b.name + " practice bank · " + b.total + (isStudy ? " items" : " MCQs");
     if (location.hash.replace(/^#\/?/, "") !== "practice/" + bid) setHash("practice/" + bid);
     renderSidebar();
     const { sc, tried, avg } = packStats(b);
-    const yearPacks = b.years.map(y => b.packById["css-" + y]);
+    const yearPacks = yearPackList(b).map(id => b.packById[id]).filter(Boolean);
     const chip = (r, pc) => r ? `<em>${pc}%</em>` : "";
+    const mastered = isStudy ? studyMastered(b) : 0;
+    const heroBody = isStudy
+      ? `${b.total} past-paper ${esc(b.shortName.toLowerCase())} items in short packs. Read each prompt, try your own rewrite, then <b>Show answer</b> to compare. Mark <b>Got it</b> or <b>Review again</b> — progress saves on this device.`
+      : `Go beyond the 2024–2026 papers: ${b.total} checked MCQs, carved into short packs of about 20 so you can practise in one sitting.
+        Same quiz as the yearly papers — <b style="color:var(--green)">green</b> when you're right, <b style="color:var(--red)">red</b> plus the correct answer when you're not.`;
+    const overall = isStudy
+      ? `<span class="pill">Items: <b>${b.total}</b></span><span class="pill">Mastered: <b>${mastered}</b></span><span class="pill">To review: <b>${Object.values(loadStudyProgress(b.id)).filter(v => v === "review").length}</b></span>`
+      : `<span class="pill">MCQs: <b>${b.total}</b></span><span class="pill">Packs tried: <b>${tried.length}/${b.packs.length}</b></span><span class="pill">Average best: <b>${avg === null ? "—" : avg + "%"}</b></span><button class="pill pill-btn" id="randomBtn">🎲 Random 20</button>`;
+    const yearTitle = yearPacks.some(p => String(p.label).startsWith("PMS"))
+      ? "CSS & PMS past papers"
+      : "CSS past papers";
+    const yearSmall = isStudy ? "Items grouped by exam year from the past papers" : `Real Part-I ${esc(b.shortName)} MCQs from past papers`;
+    const keyLabel = isStudy ? "Practice keys — not official FPSC/PPSC keys." : "Practice answer key — not an official FPSC key.";
     app.className = "container";
     app.innerHTML = `
       <nav class="crumbs" aria-label="Breadcrumb"><a href="#objective">Objective</a><span>›</span><span>Practice bank</span><span>›</span><b>${esc(b.name)}</b></nav>
       <section class="hero compact">
         <h1><span aria-hidden="true">${b.icon}</span> ${esc(b.name)} — practice bank</h1>
-        <p>Go beyond the 2024–2026 papers: ${b.total} checked MCQs, carved into short packs of about 20 so you can practise in one sitting.
-        Same quiz as the yearly papers — <b style="color:var(--green)">green</b> when you're right, <b style="color:var(--red)">red</b> plus the correct answer when you're not.</p>
-        <div class="overall">
-          <span class="pill">MCQs: <b>${b.total}</b></span>
-          <span class="pill">Packs tried: <b>${tried.length}/${b.packs.length}</b></span>
-          <span class="pill">Average best: <b>${avg === null ? "—" : avg + "%"}</b></span>
-          <button class="pill pill-btn" id="randomBtn">🎲 Random 20</button>
-        </div>
+        <p>${heroBody}</p>
+        <div class="overall">${overall}</div>
       </section>
-      <div class="disclaimer" role="note"><b>Practice answer key — not an official FPSC key.</b> ${esc(keyNote(b))}</div>
+      <div class="disclaimer" role="note"><b>${keyLabel}</b> ${esc(keyNote(b))}</div>
 
-      <h2 class="sec-title">CSS past papers <small>Real Part-I ${esc(b.shortName)} MCQs, ${b.years[b.years.length - 1]}–${b.years[0]} (only the ones that survived checking)</small></h2>
+      <h2 class="sec-title">${yearTitle} <small>${yearSmall}</small></h2>
       <section class="pack-strip">
-        ${yearPacks.map(p => packBtn(b, p, sc, "pack-chip", (r, pc) => `<strong>${esc(p.label)}</strong><small>${p.q.length} MCQs</small>${chip(r, pc)}`)).join("")}
+        ${yearPacks.map(p => packBtn(b, p, sc, "pack-chip", (r, pc) => `<strong>${esc(p.label)}</strong><small>${p.q.length} ${isStudy ? "items" : "MCQs"}</small>${isStudy ? "" : chip(r, pc)}`)).join("")}
       </section>
 
       <h2 class="sec-title">By topic <small>${b.topics.length} topics · each split into parts of up to 20</small></h2>
@@ -379,24 +434,26 @@
           return `<div class="subject topic-card">
             <div class="icon" aria-hidden="true">${t.icon}</div>
             <h3>${esc(t.name)}</h3>
-            <p class="sub">${t.count} MCQs · ${t.packs.length} part${t.packs.length > 1 ? "s" : ""}${done ? ` · ${done} tried` : ""}</p>
+            <p class="sub">${t.count} ${isStudy ? "items" : "MCQs"} · ${t.packs.length} part${t.packs.length > 1 ? "s" : ""}${done && !isStudy ? ` · ${done} tried` : ""}</p>
             <div class="part-chips">${t.packs.map(id => packBtn(b, b.packById[id], sc, "part-chip", (r, pc) => `${t.packs.length > 1 ? esc(b.packById[id].label.replace("Part ", "P")) : "Start"}${r ? ` <em>${pc}%</em>` : ""}`)).join("")}</div>
           </div>`;
         }).join("")}
       </section>
 
-      <h2 class="sec-title">Mixed sets <small>All ${b.total} MCQs in ${b.sets.length} sets, in bank order${b.setOrderNote ? " (" + esc(b.setOrderNote) + ")" : ""}</small></h2>
+      <h2 class="sec-title">Mixed sets <small>All ${b.total} ${isStudy ? "items" : "MCQs"} in ${b.sets.length} sets, in bank order${b.setOrderNote ? " (" + esc(b.setOrderNote) + ")" : ""}</small></h2>
       <section class="set-grid">
         ${b.sets.map(id => { const p = b.packById[id]; return packBtn(b, p, sc, "set-card", (r, pc) => `<strong>${esc(p.label)}</strong><small>Q${p.range[0]}–${p.range[1]}</small><span class="set-best">${r ? `Best ${r.best}/${r.total}` : "Not tried"}</span>`); }).join("")}
       </section>
       <p class="help">${esc(b.sourceNotes)} Sources: ${(Array.isArray(b.sources) ? b.sources : (b.sources ? [b.sources] : [])).filter(u => /^https?:\/\//.test(String(u))).map(u => { const url = String(u).split(" ")[0]; let host = url; try { host = new URL(url).hostname; } catch (e) {} return `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(host)}</a>`; }).join(", ")}.
         Scores for this bank are saved separately from your yearly paper scores.</p>`;
     app.querySelectorAll("[data-p]").forEach(el => el.addEventListener("click", () => go("practice/" + bid + "/" + el.dataset.p)));
-    document.getElementById("randomBtn").addEventListener("click", () => go("practice/" + bid + "/random"));
+    const rnd = document.getElementById("randomBtn");
+    if (rnd) rnd.addEventListener("click", () => go("practice/" + bid + "/random"));
     window.scrollTo({ top: 0 });
   }
   function startPractice(bid, packId, reuse) {
     const b = PBANK[bid];
+    if (b.bankKind === "study") return startStudyPractice(bid, packId, reuse);
     let pack = b.packById[packId];
     if (packId === "random") {
       let idx = reuse;
@@ -422,7 +479,11 @@
     let nextId = null;
     if (pack.kind === "topic") { const t = b.topics.find(t => t.id === pack.group); nextId = t.packs[t.packs.indexOf(pack.id) + 1] || null; }
     else if (pack.kind === "set") nextId = b.sets[b.sets.indexOf(pack.id) + 1] || null;
-    else if (pack.kind === "year") { const y = b.years[b.years.indexOf(+pack.group) + 1]; nextId = y ? "css-" + y : null; }
+    else if (pack.kind === "year") {
+      const ids = yearPackList(b);
+      const ni = ids.indexOf(pack.id) + 1;
+      nextId = ni > 0 && ni < ids.length ? ids[ni] : null;
+    }
     else if (pack.kind === "random") nextId = "random";
     const nextLabel = nextId === "random" ? "another random 20" : nextId ? b.packById[nextId].title : "";
     state = { subj, year, tag: pack.kind === "year" ? "Past paper" : "Practice", practice: { bank: bid, pack: pack.id, qidx: pack.q, nextId, nextLabel }, i: 0, answers: new Array(subj.questions.length).fill(null) };
@@ -432,6 +493,159 @@
     renderQuestion();
     window.scrollTo({ top: 0 });
   }
+
+  function studyPackNextId(b, pack) {
+    let nextId = null;
+    if (pack.kind === "topic") {
+      const t = b.topics.find(t => t.id === pack.group);
+      nextId = t ? t.packs[t.packs.indexOf(pack.id) + 1] || null : null;
+    } else if (pack.kind === "set") nextId = b.sets[b.sets.indexOf(pack.id) + 1] || null;
+    else if (pack.kind === "year") {
+      const ids = yearPackList(b);
+      const ni = ids.indexOf(pack.id) + 1;
+      nextId = ni > 0 && ni < ids.length ? ids[ni] : null;
+    }
+    return nextId;
+  }
+
+  function startStudyPractice(bid, packId) {
+    const b = PBANK[bid];
+    const pack = b.packById[packId];
+    if (!pack) return renderPracticeHome(bid);
+    pview = bid; setMode("objective");
+    document.getElementById("brandTitle").textContent = "CSS Practice Bank";
+    document.getElementById("brandSub").textContent = b.name + " · study mode";
+    const nextId = studyPackNextId(b, pack);
+    const nextLabel = nextId ? b.packById[nextId].title : "";
+    state = {
+      study: true, bank: bid, pack: pack.id, qidx: pack.q.slice(), i: 0,
+      revealed: {}, attempt: {},
+      practice: { bank: bid, pack: pack.id, nextId, nextLabel },
+    };
+    document.title = b.shortName + " · " + pack.title + " · study";
+    setHash("practice/" + bid + "/" + pack.id);
+    renderSidebar();
+    renderStudyCard();
+    window.scrollTo({ top: 0 });
+  }
+
+  function studyQuestion() {
+    const b = PBANK[state.bank];
+    return b.questions[state.qidx[state.i]];
+  }
+
+  function renderStudyCard() {
+    const b = PBANK[state.bank];
+    const pack = b.packById[state.pack];
+    const q = studyQuestion();
+    const total = state.qidx.length;
+    const prog = loadStudyProgress(b.id);
+    const mark = prog[String(q.id)];
+    const revealed = !!state.revealed[state.i];
+    const para = q.subkind === "paragraph";
+    const promptCls = para ? "study-prompt study-para" : "study-prompt";
+    const ansCls = para ? "study-answer study-para" : "study-answer";
+    const noChange = q.alreadyCorrect;
+    const dir = q.direction ? `<span class="section-tag">${esc(q.direction)}</span>` : "";
+    const src = formatSources(q.sources || (q.section ? q.section.split("·").map(s => s.trim()) : []));
+    app.className = "container";
+    app.innerHTML = `
+      <div class="quiz-head">
+        <div><h2>${esc(b.shortName)} <span class="year-tag">${esc(pack.title)}</span></h2>
+        <div class="sub">${esc(b.subtitle)}</div></div>
+        <div class="counter">Item ${state.i + 1} / ${total}</div>
+      </div>
+      <div class="progress" aria-label="Progress"><span style="width:${(state.i + 1) / total * 100}%"></span></div>
+      <div class="dots">${state.qidx.map((qi, k) => {
+        const qq = b.questions[qi];
+        const m = prog[String(qq.id)];
+        const cls = m === "got" ? "ok" : m === "review" ? "bad" : "";
+        return `<button class="dot ${cls} ${k === state.i ? "current" : ""}" data-k="${k}" aria-label="Go to item ${k + 1}">${k + 1}</button>`;
+      }).join("")}</div>
+      <article class="qcard study-card">
+        ${q.section ? `<span class="section-tag">${esc(q.section)}</span>` : ""}
+        ${dir}
+        <p class="study-label">Prompt</p>
+        <motion-div class="${promptCls}"><bdi>${esc(q.prompt)}</bdi></motion-div>
+        <label class="study-label" for="studyAttempt">Your attempt <span class="muted">(optional)</span></label>
+        <textarea id="studyAttempt" class="study-attempt" rows="${para ? 5 : 3}" placeholder="Type your correction here, or try mentally before revealing the answer…">${esc(state.attempt[state.i] || "")}</textarea>
+        <div class="study-actions">
+          <button class="btn" id="revealBtn" ${revealed ? "disabled" : ""}>Show answer</button>
+          ${revealed ? `<button class="btn secondary" id="hideBtn">Hide answer</button>` : ""}
+        </div>
+        <div class="study-reveal ${revealed ? "show" : ""}" id="studyReveal">
+          ${noChange ? `<p class="no-change-pill">No change needed — already correct</p>` : ""}
+          <p class="study-label">Answer</p>
+          <div class="${ansCls}"><bdi>${esc(q.answer)}</bdi></div>
+          ${q.explanation ? `<div class="feedback show ok"><span class="exp">${esc(q.explanation)}</span></div>` : ""}
+          ${src ? `<p class="src-tag">Sources: ${esc(src)}</p>` : ""}
+          ${caveatHtml(q.caveat)}
+          <div class="study-mark">
+            <button class="btn ${mark === "got" ? "" : "secondary"}" data-mark="got">✓ Got it</button>
+            <button class="btn ${mark === "review" ? "" : "secondary"}" data-mark="review">↻ Review again</button>
+          </div>
+        </div>
+      </article>
+      <div class="actions">
+        <button class="btn secondary" id="quitBtn">← Practice bank</button>
+        <span class="live-score">Marked: <b>${Object.keys(prog).length}</b> · Mastered: <b>${studyMastered(b)}</b></span>
+        <div style="display:flex;gap:10px">
+          ${state.i > 0 ? `<button class="btn secondary" id="prevBtn">Back</button>` : ""}
+          <button class="btn" id="nextBtn">${state.i === total - 1 ? "Finish pack" : "Next →"}</button>
+        </div>
+      </div>
+      <p class="note">${esc(b.answerKeyNote || "Practice keys, not official FPSC/PPSC keys.")}</p>`;
+    // fix typo motion-div -> div
+    app.innerHTML = app.innerHTML.replace(/<motion-div/g, "<div").replace(/<\/motion-div>/g, "</div>");
+    const ta = document.getElementById("studyAttempt");
+    ta.addEventListener("input", () => { state.attempt[state.i] = ta.value; });
+    app.querySelectorAll(".dot").forEach(btn => btn.addEventListener("click", () => { state.i = +btn.dataset.k; renderStudyCard(); }));
+    document.getElementById("revealBtn").addEventListener("click", () => { state.revealed[state.i] = true; renderStudyCard(); });
+    const hide = document.getElementById("hideBtn");
+    if (hide) hide.addEventListener("click", () => { delete state.revealed[state.i]; renderStudyCard(); });
+    app.querySelectorAll("[data-mark]").forEach(btn => btn.addEventListener("click", () => {
+      saveStudyMark(b.id, q.id, btn.dataset.mark);
+      toast(btn.dataset.mark === "got" ? "Marked as Got it" : "Marked for review", btn.dataset.mark === "got" ? "ok" : "bad");
+      renderStudyCard();
+    }));
+    document.getElementById("nextBtn").addEventListener("click", studyNext);
+    document.getElementById("quitBtn").addEventListener("click", leaveQuiz);
+    const prev = document.getElementById("prevBtn");
+    if (prev) prev.addEventListener("click", () => { state.i--; renderStudyCard(); });
+  }
+
+  function studyNext() {
+    if (state.i < state.qidx.length - 1) { state.i++; renderStudyCard(); }
+    else renderStudyPackDone();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function renderStudyPackDone() {
+    const b = PBANK[state.bank];
+    const pack = b.packById[state.pack];
+    const prog = loadStudyProgress(b.id);
+    const inPack = state.qidx.map(i => b.questions[i]);
+    const got = inPack.filter(q => prog[String(q.id)] === "got").length;
+    const review = inPack.filter(q => prog[String(q.id)] === "review").length;
+    const nextId = state.practice.nextId;
+  app.className = "container";
+  app.innerHTML = `
+    <section class="result">
+      <h2>${esc(pack.title)} — pack complete</h2>
+      <p>You marked <b>${got}</b> as Got it and <b>${review}</b> for review in this pack (${inPack.length} items). Marks are saved on this device.</p>
+      <div class="row">
+        <button class="btn" id="retryBtn">↻ Go through again</button>
+        ${nextId ? `<button class="btn" id="nextPackBtn">Next: ${esc(state.practice.nextLabel)} →</button>` : ""}
+        <button class="btn secondary" id="backBtn">Back to practice bank</button>
+      </div>
+    </section>`;
+  document.getElementById("retryBtn").addEventListener("click", () => startStudyPractice(state.bank, state.pack));
+  document.getElementById("backBtn").addEventListener("click", leaveQuiz);
+  const np = document.getElementById("nextPackBtn");
+  if (np) np.addEventListener("click", () => { const bankId = b.id; state = null; go("practice/" + bankId + "/" + nextId); });
+    renderSidebar();
+  }
+
   function leaveQuiz() {
     const pr = state && state.practice;
     state = null;
@@ -927,7 +1141,8 @@
         setHash(state.practice ? "practice/" + state.practice.bank + "/" + state.practice.pack : year + "/" + state.subj.id); return;
       }
       if (target) {
-        if (state && state.practice && state.practice.bank === bid && state.practice.pack === target) return;
+        if (state && state.study && state.bank === bid && state.pack === target) return;
+        if (state && state.practice && state.practice.bank === bid && state.practice.pack === target && !state.study) return;
         return startPractice(bid, target);
       }
       state = null; return renderPracticeHome(bid);

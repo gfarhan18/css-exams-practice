@@ -1,0 +1,388 @@
+{
+  "papersScanned": {
+    "CSS English (Precis & Composition)": {
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "source": "https://cssaspirants.pk/css-past-papers/english-precis-and-composition/",
+      "localPdfs": "/workspace/css-mcqs-vercel/papers/english-precis-and-composition/YYYY.pdf",
+      "notes": "cssaspirants.pk publishes 2016–2026 only. CSS 2026 is a scanned image PDF; Q.4–Q.5 were read from the rendered page. CSS 2016–2023 PDFs on that site generally omit Part-I vocabulary MCQs and start at Part II; Part II is complete. No CSS Precis paper in this range sets a change-of-voice question."
+    },
+    "PMS English (Precis, Comprehension & Translation)": {
+      "years": [
+        2019,
+        2020,
+        2022,
+        2023,
+        2024
+      ],
+      "source": "PPSC past papers already fetched earlier (2019, 2020, 2022, 2023, 2024; no 2021 paper on the PPSC site).",
+      "localPdfs": "/workspace/pms-papers/pdfs/pms-english-precis-YYYY.pdf",
+      "notes": "All five papers were read from the scanned pages. They contain voice, prepositions and narration, but no sentence-correction set and no punctuation paragraph."
+    }
+  },
+  "gaps": [
+    "CSS Precis papers before 2016 are not published on cssaspirants.pk, so they are not included (same gap as the existing Pair of Words bank).",
+    "PMS 2021 English Precis is not on the PPSC site (already established when those papers were fetched).",
+    "CSS Part-I MCQs (synonyms/antonyms) in 2016–2023 are missing from the cssaspirants.pk PDFs; the 2024–2026 Part-I papers that are included are vocabulary only and contain no preposition, voice or sentence-correction MCQs.",
+    "CSS 2016 and CSS 2018 set a dialogue/narration rewrite, not a change-of-voice question; those narration items are not in voices.json.",
+    "CSS 2017 Q.4(b) items (v)–(viii) are mixed tense/vocabulary/agreement MCQs, not prepositions, and were left out of prepositions.json.",
+    "No PMS paper in 2019, 2020, 2022, 2023 or 2024 sets sentence correction or a punctuation paragraph.",
+    "PMS 2022 and PMS 2023 print the same seven voice sentences; they are stored once with sources [\"PMS 2022\", \"PMS 2023\"]."
+  ],
+  "sourceNote": "Every item was read from an actual CSS or PMS past-paper PDF or scanned page. Answers were checked against standard formal English; they are practice keys, not official FPSC/PPSC keys.",
+  "title": "Change of Voice — PMS English Precis, Comprehension & Translation",
+  "description": "Every “Change the voice” item from PMS English Precis papers 2019, 2020, 2022, 2023 and 2024. CSS Precis papers 2016–2026 do not set a change-of-voice question. PMS 2022 and 2023 share the same seven sentences (merged sources).",
+  "itemCount": 27,
+  "directionCounts": {
+    "Active to Passive": 24,
+    "Passive to Active": 2,
+    "Change the Voice": 1
+  },
+  "items": [
+    {
+      "id": "voice-pms-2019-01",
+      "exam": "PMS",
+      "year": 2019,
+      "direction": "Active to Passive",
+      "original": "Extreme weather causes high temperatures.",
+      "converted": "High temperatures are caused by extreme weather.",
+      "explanation": "Present simple active (causes) becomes present simple passive (are caused). The object high temperatures becomes the subject; the original subject is kept in a by-phrase.",
+      "sources": [
+        "PMS 2019"
+      ]
+    },
+    {
+      "id": "voice-pms-2019-02",
+      "exam": "PMS",
+      "year": 2019,
+      "direction": "Active to Passive",
+      "original": "This morning the police arrested burglar.",
+      "converted": "This morning a burglar was arrested by the police.",
+      "explanation": "Past simple arrested becomes was arrested. The paper prints arrested burglar with no article; the natural passive supplies a burglar. Time adverbial this morning stays at the front (or at the end).",
+      "sources": [
+        "PMS 2019"
+      ],
+      "caveat": "The paper has no article before burglar. The conversion adds a, which the passive sentence requires."
+    },
+    {
+      "id": "voice-pms-2019-03",
+      "exam": "PMS",
+      "year": 2019,
+      "direction": "Active to Passive",
+      "original": "British author George Orwell wrote the allegorical novel Animal Farm during World War II.",
+      "converted": "The allegorical novel Animal Farm was written by British author George Orwell during World War II.",
+      "explanation": "Past simple wrote becomes was written. The long object becomes the subject; the agent and the time phrase are retained.",
+      "sources": [
+        "PMS 2019"
+      ]
+    },
+    {
+      "id": "voice-pms-2019-04",
+      "exam": "PMS",
+      "year": 2019,
+      "direction": "Active to Passive",
+      "original": "Did the mechanic fix your car?",
+      "converted": "Was your car fixed by the mechanic?",
+      "explanation": "A past-simple yes/no question (Did… fix) becomes a past-simple passive question (Was… fixed). The object your car becomes the subject.",
+      "sources": [
+        "PMS 2019"
+      ]
+    },
+    {
+      "id": "voice-pms-2019-05",
+      "exam": "PMS",
+      "year": 2019,
+      "direction": "Active to Passive",
+      "original": "We will have eaten dinner by the time you get there.",
+      "converted": "Dinner will have been eaten by us by the time you get there.",
+      "explanation": "Future perfect active (will have eaten) becomes future perfect passive (will have been eaten). The time clause is unchanged.",
+      "sources": [
+        "PMS 2019"
+      ]
+    },
+    {
+      "id": "voice-pms-2019-06",
+      "exam": "PMS",
+      "year": 2019,
+      "direction": "Active to Passive",
+      "original": "Always speak the truth.",
+      "converted": "Let the truth always be spoken.",
+      "explanation": "An affirmative imperative is changed with let + object + be + past participle. Always is kept with the verb. (The truth should always be spoken is an acceptable modal alternative.)",
+      "sources": [
+        "PMS 2019"
+      ]
+    },
+    {
+      "id": "voice-pms-2019-07",
+      "exam": "PMS",
+      "year": 2019,
+      "direction": "Active to Passive",
+      "original": "Open the front door.",
+      "converted": "Let the front door be opened.",
+      "explanation": "A simple imperative with an object becomes Let + object + be + past participle.",
+      "sources": [
+        "PMS 2019"
+      ]
+    },
+    {
+      "id": "voice-pms-2020-01",
+      "exam": "PMS",
+      "year": 2020,
+      "direction": "Active to Passive",
+      "original": "He wrote a letter to his friend yesterday.",
+      "converted": "A letter was written to his friend by him yesterday.",
+      "explanation": "Past simple wrote becomes was written. The direct object a letter becomes the subject; the prepositional complement to his friend and the time adverb yesterday are kept.",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "voice-pms-2020-02",
+      "exam": "PMS",
+      "year": 2020,
+      "direction": "Active to Passive",
+      "original": "open the door of my car.",
+      "converted": "Let the door of my car be opened.",
+      "explanation": "An imperative with an object becomes Let + object + be + past participle. The paper prints the verb in lower case; the converted sentence is capitalised as a stand-alone sentence.",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "voice-pms-2020-03",
+      "exam": "PMS",
+      "year": 2020,
+      "direction": "Passive to Active",
+      "original": "The thief was arrested by the police.",
+      "converted": "The police arrested the thief.",
+      "explanation": "This sentence is already passive. Change of voice therefore means going back to the active: the agent the police becomes the subject, and was arrested becomes arrested.",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "voice-pms-2020-04",
+      "exam": "PMS",
+      "year": 2020,
+      "direction": "Active to Passive",
+      "original": "He broke the window pane.",
+      "converted": "The window pane was broken by him.",
+      "explanation": "Past simple broke becomes was broken. The object the window pane becomes the subject.",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "voice-pms-2020-05",
+      "exam": "PMS",
+      "year": 2020,
+      "direction": "Active to Passive",
+      "original": "We should support the needy.",
+      "converted": "The needy should be supported by us.",
+      "explanation": "A modal active (should support) becomes modal + be + past participle (should be supported). The needy is a plural-in-form noun phrase and keeps a plural reading.",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "voice-pms-2020-06",
+      "exam": "PMS",
+      "year": 2020,
+      "direction": "Active to Passive",
+      "original": "The king abdicated the throne.",
+      "converted": "The throne was abdicated by the king.",
+      "explanation": "Past simple abdicated becomes was abdicated. The throne becomes the subject.",
+      "sources": [
+        "PMS 2020"
+      ]
+    },
+    {
+      "id": "voice-pms-2020-07",
+      "exam": "PMS",
+      "year": 2020,
+      "direction": "Change the Voice",
+      "original": "The sun rises in the east.",
+      "converted": "This sentence cannot be changed into the passive voice.",
+      "explanation": "Rise is an intransitive verb here and has no direct object, so a true passive is not possible. Forms such as The east is risen in by the sun are not standard English and should not be used.",
+      "sources": [
+        "PMS 2020"
+      ],
+      "caveat": "Some cheap exam keys invent a passive for this sentence. There is no grammatical passive because rise has no object."
+    },
+    {
+      "id": "voice-pms-2022-01",
+      "exam": "PMS",
+      "year": 2022,
+      "direction": "Active to Passive",
+      "original": "Do not pay him anything.",
+      "converted": "Let him not be paid anything.",
+      "explanation": "A negative imperative with two objects is made passive with let + indirect object + not be + past participle (Let him not be paid anything). Let nothing be paid to him is also acceptable.",
+      "sources": [
+        "PMS 2022",
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "voice-pms-2022-02",
+      "exam": "PMS",
+      "year": 2022,
+      "direction": "Active to Passive",
+      "original": "They will have caught the thief",
+      "converted": "The thief will have been caught by them.",
+      "explanation": "Future perfect active (will have caught) becomes future perfect passive (will have been caught). The paper has no full stop; the converted sentence supplies one.",
+      "sources": [
+        "PMS 2022",
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "voice-pms-2022-03",
+      "exam": "PMS",
+      "year": 2022,
+      "direction": "Active to Passive",
+      "original": "I shall prove her innocence.",
+      "converted": "Her innocence shall be proved by me.",
+      "explanation": "Shall prove becomes shall be proved (proved is the usual British past participle; proven is also possible). The object her innocence becomes the subject.",
+      "sources": [
+        "PMS 2022",
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "voice-pms-2022-04",
+      "exam": "PMS",
+      "year": 2022,
+      "direction": "Active to Passive",
+      "original": "Lock the door.",
+      "converted": "Let the door be locked.",
+      "explanation": "A simple affirmative imperative becomes Let + object + be + past participle.",
+      "sources": [
+        "PMS 2022",
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "voice-pms-2022-05",
+      "exam": "PMS",
+      "year": 2022,
+      "direction": "Active to Passive",
+      "original": "I had rung the bell.",
+      "converted": "The bell had been rung by me.",
+      "explanation": "Past perfect active (had rung) becomes past perfect passive (had been rung).",
+      "sources": [
+        "PMS 2022",
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "voice-pms-2022-06",
+      "exam": "PMS",
+      "year": 2022,
+      "direction": "Active to Passive",
+      "original": "I bought two books.",
+      "converted": "Two books were bought by me.",
+      "explanation": "Past simple bought becomes were bought, agreeing with the plural subject two books.",
+      "sources": [
+        "PMS 2022",
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "voice-pms-2022-07",
+      "exam": "PMS",
+      "year": 2022,
+      "direction": "Active to Passive",
+      "original": "He issued three tickets to them.",
+      "converted": "Three tickets were issued to them by him.",
+      "explanation": "Past simple issued becomes were issued. The direct object three tickets becomes the subject; the prepositional complement to them is kept.",
+      "sources": [
+        "PMS 2022",
+        "PMS 2023"
+      ]
+    },
+    {
+      "id": "voice-pms-2024-01",
+      "exam": "PMS",
+      "year": 2024,
+      "direction": "Active to Passive",
+      "original": "No one will be pulling the strings from behind the scenes to reveal the truth, because the fancy words of the conspirators will be keeping the secret under lock and key, and they won't be spilling the beans anytime soon.",
+      "converted": "The strings will not be being pulled by anyone from behind the scenes to reveal the truth, because the secret will be being kept under lock and key by the fancy words of the conspirators, and the beans won't be being spilled by them anytime soon.",
+      "explanation": "Each verb is in the future continuous (will be pulling / will be keeping / won't be spilling). The matching passive is will be being + past participle (rarely used in real prose, but it is the grammatically complete tense-preserving conversion). Idioms (pull the strings, under lock and key, spill the beans) are kept intact as the new subjects or complements.",
+      "sources": [
+        "PMS 2024"
+      ],
+      "caveat": "Future continuous passives (will be being…) are grammatically valid but stylistically heavy. A simplified exam-style version uses will not be pulled / will be kept / will not be spilled, at the cost of changing the original tense."
+    },
+    {
+      "id": "voice-pms-2024-02",
+      "exam": "PMS",
+      "year": 2024,
+      "direction": "Active to Passive",
+      "original": "The clandestine operative is perpetually compromising the security protocols.",
+      "converted": "The security protocols are being perpetually compromised by the clandestine operative.",
+      "explanation": "Present continuous active (is compromising) becomes present continuous passive (are being compromised). Perpetually can stand before compromised or after being.",
+      "sources": [
+        "PMS 2024"
+      ]
+    },
+    {
+      "id": "voice-pms-2024-03",
+      "exam": "PMS",
+      "year": 2024,
+      "direction": "Active to Passive",
+      "original": "It is estimated that millions of people visit the site every year.",
+      "converted": "It is estimated that the site is visited by millions of people every year.",
+      "explanation": "The outer frame It is estimated that… is already passive and can stay. Change of voice applies to the inner clause: visit becomes is visited, and the site becomes the subject.",
+      "sources": [
+        "PMS 2024"
+      ]
+    },
+    {
+      "id": "voice-pms-2024-04",
+      "exam": "PMS",
+      "year": 2024,
+      "direction": "Active to Passive",
+      "original": "Where will she meet you?",
+      "converted": "Where will you be met by her?",
+      "explanation": "A future-simple question (will she meet) becomes will you be met. The object you becomes the subject; she is kept as a by-agent.",
+      "sources": [
+        "PMS 2024"
+      ]
+    },
+    {
+      "id": "voice-pms-2024-05",
+      "exam": "PMS",
+      "year": 2024,
+      "direction": "Passive to Active",
+      "original": "The chairs had to be carried upstairs by the old lady.",
+      "converted": "The old lady had to carry the chairs upstairs.",
+      "explanation": "This sentence is already passive (had to be carried). The agent the old lady becomes the subject, and had to be carried becomes had to carry.",
+      "sources": [
+        "PMS 2024"
+      ]
+    },
+    {
+      "id": "voice-pms-2024-06",
+      "exam": "PMS",
+      "year": 2024,
+      "direction": "Active to Passive",
+      "original": "Her smile is said to hide a secret.",
+      "converted": "A secret is said to be hidden by her smile.",
+      "explanation": "The reporting pattern is said to + infinitive is kept, and the inner infinitive hide becomes to be hidden. The object a secret becomes the new subject.",
+      "sources": [
+        "PMS 2024"
+      ]
+    }
+  ]
+}

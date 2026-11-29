@@ -1,0 +1,113 @@
+{
+ "id": "english-sentence-correction-css-2017",
+ "name": "Sentence Correction: CSS 2017",
+ "title": "Sentence Correction: CSS 2017",
+ "subtitle": "8 items",
+ "bank": "english-sentence-correction",
+ "questions": [
+  {
+   "id": 9,
+   "srcId": "sc-css-2017-01",
+   "section": "CSS 2017",
+   "sources": [
+    "CSS 2017"
+   ],
+   "prompt": "In the accident one of my arms was broken and my legs bruised.",
+   "answer": "In the accident one of my arms was broken and my legs were bruised.",
+   "explanation": "The second clause needs its own verb. Were cannot be omitted because the two subjects (one arm / my legs) do not share the same verb form in a way that allows ellipsis of was.\nSource: CSS 2017.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 10,
+   "srcId": "sc-css-2017-02",
+   "section": "CSS 2017",
+   "sources": [
+    "CSS 2017"
+   ],
+   "prompt": "The people who had been raising slogans against the government for many hours they wanted increase in their salaries.",
+   "answer": "The people who had been raising slogans against the government for many hours wanted an increase in their salaries.",
+   "explanation": "The relative clause already contains the subject (the people). The extra pronoun they is a double-subject error. Also add the article an before increase.\nSource: CSS 2017.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 11,
+   "srcId": "sc-css-2017-03",
+   "section": "CSS 2017",
+   "sources": [
+    "CSS 2017"
+   ],
+   "prompt": "You have been working very hard for the last two years. Isn’t it?",
+   "answer": "You have been working very hard for the last two years, haven’t you?",
+   "explanation": "A question tag must match the auxiliary and subject of the main clause: have been → haven’t you. Isn’t it? is not a valid tag here.\nSource: CSS 2017.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 12,
+   "srcId": "sc-css-2017-04",
+   "section": "CSS 2017",
+   "sources": [
+    "CSS 2017"
+   ],
+   "prompt": "John could hardly do no better than to have caught a bass of such dimensions.",
+   "answer": "John could hardly do better than catch a bass of such dimensions.",
+   "explanation": "Hardly is already negative, so no creates a double negative. Also, than is followed by the bare infinitive catch, not to have caught.\nSource: CSS 2017.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 13,
+   "srcId": "sc-css-2017-05",
+   "section": "CSS 2017",
+   "sources": [
+    "CSS 2017"
+   ],
+   "prompt": "I who have no chance to meet him would rather go with you instead of sitting at home.",
+   "answer": "I, who have no chance of meeting him, would rather go with you than sit at home.",
+   "explanation": "The relative clause should be set off with commas. The idiom is chance of meeting, and rather…than (not rather…instead of) is the parallel comparative structure.\nSource: CSS 2017.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 14,
+   "srcId": "sc-css-2017-06",
+   "section": "CSS 2017",
+   "sources": [
+    "CSS 2017"
+   ],
+   "prompt": "He not only comes there for swimming but also for coaching new swimmers.",
+   "answer": "He comes there not only for swimming but also for coaching new swimmers.",
+   "explanation": "Not only…but also must be placed immediately before the two parallel elements. Here the parallel items are the two prepositional phrases (for swimming / for coaching), not the verb comes.\nSource: CSS 2017.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 15,
+   "srcId": "sc-css-2017-07",
+   "section": "CSS 2017",
+   "sources": [
+    "CSS 2017"
+   ],
+   "prompt": "When he visited the fair last time, he bought no less than twenty school bags.",
+   "answer": "When he visited the fair last time, he bought no fewer than twenty school bags.",
+   "explanation": "Fewer is used with countable nouns (bags). Less is used with uncountable nouns.\nSource: CSS 2017.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 16,
+   "srcId": "sc-css-2017-08",
+   "section": "CSS 2017",
+   "sources": [
+    "CSS 2017"
+   ],
+   "prompt": "Ten cattles were grazing in the field.",
+   "answer": "Ten cattle were grazing in the field.",
+   "explanation": "Cattle is already a plural noun and has no singular or -s form in this sense. Ten cattle (or ten head of cattle) is correct.\nSource: CSS 2017.",
+   "caveat": "",
+   "alreadyCorrect": false
+  }
+ ]
+}

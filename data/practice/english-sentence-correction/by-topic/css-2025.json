@@ -1,0 +1,113 @@
+{
+ "id": "english-sentence-correction-css-2025",
+ "name": "Sentence Correction: CSS 2025",
+ "title": "Sentence Correction: CSS 2025",
+ "subtitle": "8 items",
+ "bank": "english-sentence-correction",
+ "questions": [
+  {
+   "id": 73,
+   "srcId": "sc-css-2025-01",
+   "section": "CSS 2025",
+   "sources": [
+    "CSS 2025"
+   ],
+   "prompt": "Having been perpetuated for centuries the systemic inequalities and discriminatory policies of the government which has been institutionalized, are a form of structural violence that affect marginalized communities.",
+   "answer": "Having been perpetuated for centuries, the systemic inequalities and discriminatory policies of the government, which have been institutionalized, are a form of structural violence that affects marginalized communities.",
+   "explanation": "A comma is needed after centuries. The relative clause refers to plural inequalities and policies, so have (not has) is required. The relative that refers to a form (singular), so affects is required.\nSource: CSS 2025.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 74,
+   "srcId": "sc-css-2025-02",
+   "section": "CSS 2025",
+   "sources": [
+    "CSS 2025"
+   ],
+   "prompt": "We cleaned all the kitchen while our parents were out to dinner.",
+   "answer": "We cleaned the whole kitchen while our parents were out to dinner.",
+   "explanation": "All the kitchen is unidiomatic with a singular room/space; use the whole kitchen or all of the kitchen. Out to dinner is standard and does not need to be changed.\nSource: CSS 2025.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 75,
+   "srcId": "sc-css-2025-03",
+   "section": "CSS 2025",
+   "sources": [
+    "CSS 2025"
+   ],
+   "prompt": "If I’m stressed out about something, I tend to have problem to fall asleep.",
+   "answer": "If I’m stressed out about something, I tend to have trouble falling asleep.",
+   "explanation": "Problem needs an article (a problem) or, more idiomatically, trouble/difficulty + gerund: have trouble falling asleep, not have problem to fall.\nSource: CSS 2025.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 76,
+   "srcId": "sc-css-2025-04",
+   "section": "CSS 2025",
+   "sources": [
+    "CSS 2025"
+   ],
+   "prompt": "If I will be in Lahore, I will contact to you.",
+   "answer": "If I am in Lahore, I will contact you.",
+   "explanation": "A first-conditional if-clause takes the present simple (If I am), not will. Contact is transitive and does not take to: contact you, not contact to you.\nSource: CSS 2025.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 77,
+   "srcId": "sc-css-2025-05",
+   "section": "CSS 2025",
+   "sources": [
+    "CSS 2025"
+   ],
+   "prompt": "The cultural globalization—it is a phenomenon that has been driven by technological advancements and economic integration—is a threat to local cultures.",
+   "answer": "Cultural globalization—a phenomenon that has been driven by technological advancements and economic integration—is a threat to local cultures.",
+   "explanation": "The construction The cultural globalization—it is a phenomenon… is a broken apposition (a pronoun stands where a noun phrase should). Drop the and the dummy it is, and use a proper appositive dash.\nSource: CSS 2025.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 78,
+   "srcId": "sc-css-2025-06",
+   "section": "CSS 2025",
+   "sources": [
+    "CSS 2025"
+   ],
+   "prompt": "The impact of cybertechnology on modern society is being studied by researchers, who has found that it has both positive and negative effects.",
+   "answer": "The impact of cybertechnology on modern society is being studied by researchers, who have found that it has both positive and negative effects.",
+   "explanation": "The relative pronoun who refers to researchers (plural), so the verb is have found, not has found.\nSource: CSS 2025.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 79,
+   "srcId": "sc-css-2025-07",
+   "section": "CSS 2025",
+   "sources": [
+    "CSS 2025"
+   ],
+   "prompt": "The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it will have been widely accepted by the time it is recognized as a masterpiece.",
+   "answer": "The experimental novel—which blends elements of poetry and prose—is a challenge to traditional notions of storytelling and narrative structure, but it will be widely accepted by the time it is recognized as a masterpiece.",
+   "explanation": "The future perfect will have been widely accepted is the wrong tense for a state that simply exists at a future point (by the time it is recognized). The simple future will be widely accepted is the natural form.\nSource: CSS 2025.",
+   "caveat": "",
+   "alreadyCorrect": false
+  },
+  {
+   "id": 80,
+   "srcId": "sc-css-2025-08",
+   "section": "CSS 2025",
+   "sources": [
+    "CSS 2025"
+   ],
+   "prompt": "The honor killings that having been perpetuate by the societies are exacting a deadly toll on the vulnerable individuals which are exacerbating the excruciating norms more.",
+   "answer": "The honour killings that have been perpetuated by societies are exacting a deadly toll on vulnerable individuals and further exacerbating already harsh social norms.",
+   "explanation": "Several errors coincide: having been perpetuate is not a finite verb (use that have been perpetuated); the societies and the vulnerable individuals are over-determined; which has no clear grammatical antecedent for are exacerbating; and more at the end is empty. Recast with a finite relative clause and a clear second verb.\nSource: CSS 2025.",
+   "caveat": "",
+   "alreadyCorrect": false
+  }
+ ]
+}

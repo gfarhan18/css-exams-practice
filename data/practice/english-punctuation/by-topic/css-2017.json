@@ -1,0 +1,23 @@
+{
+ "id": "english-punctuation-css-2017",
+ "name": "Punctuation: CSS 2017",
+ "title": "Punctuation: CSS 2017",
+ "subtitle": "1 items",
+ "bank": "english-punctuation",
+ "questions": [
+  {
+   "id": 6,
+   "srcId": "punct-css-2017-01",
+   "section": "CSS 2017",
+   "sources": [
+    "CSS 2017"
+   ],
+   "prompt": "a quaker was one day walking on country road he was suddenly met by a highwayman pointing a pistol the man exclaimed your money or your life my friend said the quaker I cannot deliver my money for i should be helping thee in evildoing however exchange is lawful and i will give thee my purse for the pistol the robber agree on receiving the purse the quaker at once held the pistol at the robbers head and said now friend my purse back or the weapon may go off fire said the robber there is no powder in the pistol",
+   "answer": "A Quaker was one day walking on a country road. He was suddenly met by a highwayman pointing a pistol. The man exclaimed, “Your money or your life!” “My friend,” said the Quaker, “I cannot deliver my money, for I should be helping thee in evildoing. However, exchange is lawful, and I will give thee my purse for the pistol.” The robber agreed. On receiving the purse, the Quaker at once held the pistol at the robber’s head and said, “Now, friend, my purse back, or the weapon may go off.” “Fire,” said the robber, “there is no powder in the pistol.”",
+   "explanation": "Capitalize the start of each sentence and the name Quaker. Add full stops, commas, question-free exclamation marks, and quotation marks around the spoken exchanges. An apostrophe is needed in robber’s. The vocatives my friend and friend are set off with commas. A comma follows introductory On receiving the purse.\nSource: CSS 2017.",
+   "notes": "Capitalize the start of each sentence and the name Quaker. Add full stops, commas, question-free exclamation marks, and quotation marks around the spoken exchanges. An apostrophe is needed in robber’s. The vocatives my friend and friend are set off with commas. A comma follows introductory On receiving the purse.",
+   "caveat": "The paper prints “the robber agree” (no -d). The punctuated version uses agreed, which is the only grammatical reading; the missing -d is treated as a typographical omission, not as a word that should be left uninflected.",
+   "subkind": "paragraph"
+  }
+ ]
+}
