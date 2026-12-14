@@ -142,6 +142,21 @@ def main():
     targets = sorted(queue_ids) if queue_ids else []
 
     # Also target items with type-mismatch distractors among all questions if not in queue
+    def polluted_wrong(opt, ans, question):
+        o, a, ql = str(opt).lower(), str(ans).lower(), str(question).lower()
+        sports_markers = ("psg", "saint-germain", "football", "fifa", "uefa", "ballon", "dembele", "dembélé", "bonmat")
+        geo_markers = ("peak", "mountain", "pass", "river", "lake", "capital", "country", "border", "range", "plateau")
+        if any(m in o for m in sports_markers) and (any(m in ql for m in geo_markers) or "pakistan" in ql):
+            return True
+        if "/" in opt and "/" not in ans and len(ans) < 30:
+            return True
+        ac = classify(ans)
+        if len(o) > 4 and o not in ql and a not in o and o not in a:
+            oc = classify(opt)
+            if ac in ("place", "name", "person") and oc == "phrase" and len(opt) > 25:
+                return True
+        return False
+
     def needs_upgrade(q):
         if q["id"] in queue_ids:
             return True
@@ -150,9 +165,12 @@ def main():
         for L in "ABCD":
             if L == q["answer"]:
                 continue
-            if classify(q["options"][L]) != ac and ac in ("year", "numeric", "date", "person", "place", "name"):
+            w = q["options"][L]
+            if classify(w) != ac and ac in ("year", "numeric", "date", "person", "place", "name"):
                 return True
-            if overlaps(q["options"][L], ans):
+            if overlaps(w, ans):
+                return True
+            if polluted_wrong(w, ans, q["text"]):
                 return True
         return False
 
@@ -191,6 +209,25 @@ def main():
                     break
                 if not any(overlaps(p, w) for w in new_wrong):
                     new_wrong.append(p)
+        if len(new_wrong) < 3:
+            topic_any = []
+            for (t, _), vals in pools.items():
+                if t == topic:
+                    topic_any.extend(vals)
+            topic_any = list(dict.fromkeys(x for x in topic_any if not overlaps(x, ans)))
+            for p in stable_pick(topic_any, key + "c", 12):
+                if len(new_wrong) >= 3:
+                    break
+                if not any(overlaps(p, w) for w in new_wrong):
+                    new_wrong.append(p)
+        if len(new_wrong) < 3:
+            global_any = list(dict.fromkeys(pools.get(("ALL", "other"), []) + pools.get(("ALL", "name"), []) + pools.get(("ALL", "place"), [])))
+            global_any = [x for x in global_any if not overlaps(x, ans)]
+            for p in stable_pick(global_any, key + "d", 15):
+                if len(new_wrong) >= 3:
+                    break
+                if not any(overlaps(p, w) for w in new_wrong):
+                    new_wrong.append(p)
 
         if len(new_wrong) < 3:
             continue
@@ -205,7 +242,6 @@ def main():
         upgraded += 1
 
     json.dump(doc, open(BANK_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    json.dump(doc, open(BANK_PATH + ".min", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
     # Resync topic files from main bank by srcId
     by_src = {q["srcId"]: q for q in qs}
