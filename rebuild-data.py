@@ -144,11 +144,18 @@ if os.path.exists(prcat_path):
             if isinstance(q.get("sources"), list):
                 row["sources"] = q["sources"]
             qout.append(row)
-        banks.append({"id": b["id"], "name": b["name"], "shortName": b.get("shortName", b["name"]), "icon": b.get("icon", "📚"),
-                      "bankKind": bank_kind, "title": doc.get("title", b["name"]), "subtitle": doc.get("subtitle", ""), "rtl": bool(doc.get("rtl")),
-                      "answerKeyNote": doc.get("answerKeyNote", ""), "sources": doc.get("source", []), "sourceNotes": b.get("sourceNotes", ""), "setOrderNote": b.get("setOrderNote", ""),
-                      "total": len(qs), "years": years, "yearPackIds": year_pack_ids, "topics": topics, "sets": set_ids, "packs": packs,
-                      "questions": qout})
+        lazy_load = bool(b.get("lazyLoad"))
+        bank_out = {"id": b["id"], "name": b["name"], "shortName": b.get("shortName", b["name"]), "icon": b.get("icon", "📚"),
+                    "bankKind": bank_kind, "title": doc.get("title", b["name"]), "subtitle": doc.get("subtitle", ""), "rtl": bool(doc.get("rtl")),
+                    "answerKeyNote": doc.get("answerKeyNote", ""), "sources": doc.get("source", []), "sourceNotes": b.get("sourceNotes", ""), "setOrderNote": b.get("setOrderNote", ""),
+                    "setSize": b.get("setSize", 20), "partSize": b.get("partSize", 20),
+                    "total": len(qs), "years": years, "yearPackIds": year_pack_ids, "topics": topics, "sets": set_ids, "packs": packs}
+        if lazy_load:
+            bank_out["lazyLoad"] = True
+            bank_out["dataUrl"] = b["file"]
+        else:
+            bank_out["questions"] = qout
+        banks.append(bank_out)
     if perr:
         sys.exit("Practice data errors:\n" + "\n".join(perr))
     with open(os.path.join(HERE, "js", "practice-data.js"), "w", encoding="utf-8") as f:

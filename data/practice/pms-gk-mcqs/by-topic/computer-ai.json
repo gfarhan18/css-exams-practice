@@ -1,0 +1,3148 @@
+{
+ "id": "computer-ai",
+ "name": "Computer & AI",
+ "title": "PMS GK MCQs · Computer & AI",
+ "bank": "pms-gk-mcqs",
+ "questions": [
+  {
+   "id": 3426,
+   "srcId": "pms-gk-3426",
+   "text": "Father of the computer?",
+   "options": {
+    "A": "Tim Berners-Lee",
+    "B": "Bill Gates",
+    "C": "Charles Babbage",
+    "D": "Vint Cerf"
+   },
+   "answer": "C",
+   "explanation": "He designed the Analytical Engine (1830s). Ada Lovelace wrote the first published program for it, so she is called the first programmer.\nSource: PMS GK PDF p.191.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.191"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3427,
+   "srcId": "pms-gk-3427",
+   "text": "First general-purpose electronic digital computer?",
+   "options": {
+    "A": "Acrophobia",
+    "B": "Al-Musnad",
+    "C": "Zanzibar",
+    "D": "ENIAC"
+   },
+   "answer": "D",
+   "explanation": "Full key: ENIAC (1946, USA). It used about 18,000 vacuum tubes. The computer generations are vacuum tubes (1st), transistors (2nd), integrated circuits (3rd), microprocessors (4th) and AI (5th).\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3428,
+   "srcId": "pms-gk-3428",
+   "text": "Which memory loses its data when power is off?",
+   "options": {
+    "A": "Sirius",
+    "B": "RAM",
+    "C": "Energy",
+    "D": "Bat"
+   },
+   "answer": "B",
+   "explanation": "Full key: RAM (volatile). ROM is non-volatile and holds firmware such as BIOS. Cache is the fastest memory, closest to the CPU.\n⚠ Catch: RAM = volatile. ROM = permanent.\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3429,
+   "srcId": "pms-gk-3429",
+   "text": "1 byte equals?",
+   "options": {
+    "A": "3 bits",
+    "B": "6 bits",
+    "C": "8 bits",
+    "D": "10 bits"
+   },
+   "answer": "C",
+   "explanation": "A nibble is 4 bits. 1 KB = 1,024 bytes (2¹⁰), followed by MB, GB, TB and PB.\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3430,
+   "srcId": "pms-gk-3430",
+   "text": "Number system used by computers internally?",
+   "options": {
+    "A": "Carbon-14",
+    "B": "Skin",
+    "C": "Tungsten",
+    "D": "Binary"
+   },
+   "answer": "D",
+   "explanation": "Full key: Binary (base 2). Octal is base 8 and hexadecimal base 16 (0–9 and A–F). Decimal 10 = binary 1010.\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3431,
+   "srcId": "pms-gk-3431",
+   "text": "Brain of the computer?",
+   "options": {
+    "A": "CPU",
+    "B": "Pahalgam",
+    "C": "Cambodia",
+    "D": "Defence"
+   },
+   "answer": "A",
+   "explanation": "Full key: CPU (Central Processing Unit). It has the ALU (arithmetic and logic), the Control Unit and registers. Clock speed is measured in GHz.\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3432,
+   "srcId": "pms-gk-3432",
+   "text": "Shortcut to undo / redo?",
+   "options": {
+    "A": "New Zealand",
+    "B": "Brussels, Belgium",
+    "C": "12",
+    "D": "Ctrl+Z / Ctrl+Y"
+   },
+   "answer": "D",
+   "explanation": "Other shortcuts: Ctrl+S save, Ctrl+P print, Ctrl+A select all, Ctrl+F find, Ctrl+H replace, Ctrl+K insert hyperlink.\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3433,
+   "srcId": "pms-gk-3433",
+   "text": "Key to start a PowerPoint slideshow from the beginning?",
+   "options": {
+    "A": "Nairobi",
+    "B": "F5",
+    "C": "Canada",
+    "D": "Beijing"
+   },
+   "answer": "B",
+   "explanation": "Shift+F5 starts from the current slide. F7 runs the spell check in Word and F12 opens 'Save As'.\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3434,
+   "srcId": "pms-gk-3434",
+   "text": "Every Excel formula begins with?",
+   "options": {
+    "A": "#",
+    "B": "%",
+    "C": "$",
+    "D": "="
+   },
+   "answer": "D",
+   "explanation": "Full key: = (equals sign). Example: =SUM(A1:A10). The meeting point of a row and column is a cell, and a sheet's file extension is.xlsx.\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3435,
+   "srcId": "pms-gk-3435",
+   "text": "Shortcut to open Task Manager directly in Windows?",
+   "options": {
+    "A": "Mehr-un-Nissa",
+    "B": "Abbottabad",
+    "C": "Plotter",
+    "D": "Ctrl+Shift+Esc"
+   },
+   "answer": "D",
+   "explanation": "Ctrl+Alt+Del opens a security screen, and Alt+F4 closes the active window.\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3436,
+   "srcId": "pms-gk-3436",
+   "text": "DNS is used to?",
+   "options": {
+    "A": "Board of Peace",
+    "B": "Translate domain names into IP addresses",
+    "C": "Mohammed bin Salman",
+    "D": "Mark Rutte"
+   },
+   "answer": "B",
+   "explanation": "For example, google.com becomes a numeric IP address. IPv4 addresses are 32-bit and IPv6 addresses are 128-bit.\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3437,
+   "srcId": "pms-gk-3437",
+   "text": "HTML is a?",
+   "options": {
+    "A": "Second Anglo-Afghan War",
+    "B": "10th",
+    "C": "Markup language",
+    "D": "8.8"
+   },
+   "answer": "C",
+   "explanation": "Full key: Markup language (not a programming language). It structures web pages, CSS styles them and JavaScript adds behaviour. HTTPS is HTTP encrypted with SSL/TLS.\n⚠ Catch: HTML is not a programming language.\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3438,
+   "srcId": "pms-gk-3438",
+   "text": "The World Wide Web was invented by?",
+   "options": {
+    "A": "HMS Beagle",
+    "B": "Voyager 1",
+    "C": "Tim Berners-Lee",
+    "D": "Sulphuric acid"
+   },
+   "answer": "C",
+   "explanation": "Full key: Tim Berners-Lee (1989, CERN). The internet began as ARPANET (1969). Email was created by Ray Tomlinson (1971), who introduced the @ sign.\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3439,
+   "srcId": "pms-gk-3439",
+   "text": "Malware that encrypts files and demands payment?",
+   "options": {
+    "A": "Falls",
+    "B": "Ransomware",
+    "C": "Bombay",
+    "D": "Germanwatch"
+   },
+   "answer": "B",
+   "explanation": "A virus needs a host file, a worm spreads by itself, and a Trojan disguises itself as useful software. Phishing uses fake emails to steal data.\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3440,
+   "srcId": "pms-gk-3440",
+   "text": "A firewall is used to?",
+   "options": {
+    "A": "Refraction of light",
+    "B": "Monitor and filter network traffic",
+    "C": "Inert gas",
+    "D": "Nervous system"
+   },
+   "answer": "B",
+   "explanation": "It can be hardware or software. An antivirus detects and removes malware.\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3441,
+   "srcId": "pms-gk-3441",
+   "text": "Linux was created by?",
+   "options": {
+    "A": "Liver; gallbladder",
+    "B": "Alfred Wegener",
+    "C": "About 1/6",
+    "D": "Linus Torvalds"
+   },
+   "answer": "D",
+   "explanation": "Full key: Linus Torvalds (1991). It is open-source. Android, made by Google, is built on the Linux kernel.\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3442,
+   "srcId": "pms-gk-3442",
+   "text": "Python was created by?",
+   "options": {
+    "A": "Hingol National Park",
+    "B": "6 years",
+    "C": "Guido van Rossum",
+    "D": "Jhelum River"
+   },
+   "answer": "C",
+   "explanation": "Full key: Guido van Rossum (1991). C was created by Dennis Ritchie (Bell Labs, 1972) and Java by James Gosling (Sun Microsystems, 1995).\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3443,
+   "srcId": "pms-gk-3443",
+   "text": "Google was founded by?",
+   "options": {
+    "A": "3/2 and −4",
+    "B": "Leaving without permission",
+    "C": "0.00006",
+    "D": "Larry Page and Sergey Brin"
+   },
+   "answer": "D",
+   "explanation": "Full key: Larry Page and Sergey Brin (1998). Facebook renamed itself Meta in 2021, and Twitter was rebranded as X in 2023.\nSource: PMS GK PDF p.192.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.192"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3444,
+   "srcId": "pms-gk-3444",
+   "text": "Bitcoin was introduced (2008–09) by?",
+   "options": {
+    "A": "Satoshi Nakamoto",
+    "B": "32-bit / 128-bit",
+    "C": "Blaise Pascal",
+    "D": "Rabat, Morocco"
+   },
+   "answer": "A",
+   "explanation": "Full key: Satoshi Nakamoto (pseudonym). It runs on blockchain, a distributed ledger that is very hard to tamper with.\nSource: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.193"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3445,
+   "srcId": "pms-gk-3445",
+   "text": "Moore's Law states that?",
+   "options": {
+    "A": "Forests and sustainable production and consumption",
+    "B": "No vaccine exists for Hep C, but it is curable with antivirals",
+    "C": "Transistors on a chip double about every two years",
+    "D": "Security cooperation and an action plan against drug trafficking"
+   },
+   "answer": "C",
+   "explanation": "Gordon Moore, an Intel co-founder, made the prediction in 1965.\nSource: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.193"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3446,
+   "srcId": "pms-gk-3446",
+   "text": "Basic unit of a quantum computer?",
+   "options": {
+    "A": "Forint",
+    "B": "Aristotle",
+    "C": "Qubit",
+    "D": "Al-Biruni"
+   },
+   "answer": "C",
+   "explanation": "Unlike a normal bit, a qubit can be in a superposition of 0 and 1.\nSource: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.193"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3447,
+   "srcId": "pms-gk-3447",
+   "text": "IoT stands for?",
+   "options": {
+    "A": "Tedros Adhanom Ghebreyesus",
+    "B": "Paetongtarn Shinawatra",
+    "C": "300",
+    "D": "Internet of Things"
+   },
+   "answer": "D",
+   "explanation": "Everyday devices, such as smart meters, connect to the internet and share data.\nSource: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.193"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3448,
+   "srcId": "pms-gk-3448",
+   "text": "Full form of URL?",
+   "options": {
+    "A": "Uniform Resource Locator",
+    "B": "175 years",
+    "C": "Deliberate / systematic",
+    "D": "Comedian / actor"
+   },
+   "answer": "A",
+   "explanation": "Other common full forms: USB is Universal Serial Bus, PDF is Portable Document Format and GUI is Graphical User Interface.\nSource: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.193"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3449,
+   "srcId": "pms-gk-3449",
+   "text": "Which device converts digital signals to analogue for telephone lines?",
+   "options": {
+    "A": "Basra",
+    "B": "Modem",
+    "C": "Hutch",
+    "D": "CPEC"
+   },
+   "answer": "B",
+   "explanation": "Full key: Modem (modulator–demodulator). A router connects networks, and a switch connects devices within a LAN.\nSource: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
+   "sources": [
+    "PMS GK PDF p.193"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3450,
+   "srcId": "pms-gk-3450",
+   "text": "The term 'Artificial Intelligence' was coined by?",
+   "options": {
+    "A": "Schleiden and Schwann",
+    "B": "Alan Turing",
+    "C": "John McCarthy",
+    "D": "Johannes Kepler"
+   },
+   "answer": "C",
+   "explanation": "Full key: John McCarthy (1956, Dartmouth Conference). 1956 is considered the birth year of AI as a field. McCarthy also created the LISP language.\nSource: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-2 · Artificial Intelligence",
+   "sources": [
+    "PMS GK PDF p.193"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3451,
+   "srcId": "pms-gk-3451",
+   "text": "The 'Turing Test' (1950) was proposed by?",
+   "options": {
+    "A": "Muhammad Ghori",
+    "B": "Syed Ameer Ali",
+    "C": "The Gambia",
+    "D": "Alan Turing"
+   },
+   "answer": "D",
+   "explanation": "It tests whether a machine's answers can be told apart from a human's. Turing also broke the Enigma code in WWII.\nSource: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-2 · Artificial Intelligence",
+   "sources": [
+    "PMS GK PDF p.193"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3452,
+   "srcId": "pms-gk-3452",
+   "text": "ChatGPT was launched by OpenAI in?",
+   "options": {
+    "A": "November 1,718.7",
+    "B": "November 2022",
+    "C": "November 2,264.64",
+    "D": "November 1,880.46"
+   },
+   "answer": "B",
+   "explanation": "It is a Large Language Model (LLM) chatbot. GPT stands for Generative Pre-trained Transformer.\nSource: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-2 · Artificial Intelligence",
+   "sources": [
+    "PMS GK PDF p.193"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3453,
+   "srcId": "pms-gk-3453",
+   "text": "The 'Transformer' architecture behind modern LLMs was introduced in 2017 by?",
+   "options": {
+    "A": "(4x + 3)²",
+    "B": "Army camp",
+    "C": "Google researchers",
+    "D": "−50"
+   },
+   "answer": "C",
+   "explanation": "Full key: Google researchers ('Attention Is All You Need'). Transformers use 'attention' to process text and power GPT, Gemini and Claude.\nSource: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-2 · Artificial Intelligence",
+   "sources": [
+    "PMS GK PDF p.193"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3454,
+   "srcId": "pms-gk-3454",
+   "text": "IBM's Deep Blue defeated world chess champion Garry Kasparov in?",
+   "options": {
+    "A": "1991",
+    "B": "1977",
+    "C": "1997",
+    "D": "1992"
+   },
+   "answer": "C",
+   "explanation": "In 2016 DeepMind's AlphaGo defeated Go champion Lee Sedol.\n⚠ Catch: Deep Blue = chess, IBM. AlphaGo = Go, DeepMind.\nSource: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-2 · Artificial Intelligence",
+   "sources": [
+    "PMS GK PDF p.193"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3455,
+   "srcId": "pms-gk-3455",
+   "text": "Nobel Physics 2024 went to John Hopfield and Geoffrey Hinton for?",
+   "options": {
+    "A": "Security Council recommends; General Assembly appoints",
+    "B": "W.A.J. Archbold, Principal of MAO College",
+    "C": "Binds haemoglobin far more strongly than oxygen",
+    "D": "Foundational work on artificial neural networks / machine learning"
+   },
+   "answer": "D",
+   "explanation": "Hinton is often called the 'Godfather of AI'.\nSource: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-2 · Artificial Intelligence",
+   "sources": [
+    "PMS GK PDF p.193"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3456,
+   "srcId": "pms-gk-3456",
+   "text": "Nobel Chemistry 2024 (half) went to Demis Hassabis and John Jumper for?",
+   "options": {
+    "A": "AlphaFold, AI that predicts protein structures",
+    "B": "Rapid Support Forces (RSF), led by Mohamed Hamdan Dagalo",
+    "C": "The Reconstruction of Religious Thought in Islam",
+    "D": "Genetic disorder of haemoglobin production"
+   },
+   "answer": "A",
+   "explanation": "David Baker shared the prize for computational protein design. Hassabis leads Google DeepMind.\nSource: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-2 · Artificial Intelligence",
+   "sources": [
+    "PMS GK PDF p.193"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3457,
+   "srcId": "pms-gk-3457",
+   "text": "Machine learning in which a model learns from labelled data?",
+   "options": {
+    "A": "Dadu, Sindh",
+    "B": "About 740 km",
+    "C": "Supervised learning",
+    "D": "Novelist / short-story writer"
+   },
+   "answer": "C",
+   "explanation": "Unsupervised learning finds patterns in unlabelled data, and reinforcement learning learns from rewards and penalties.\nSource: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-2 · Artificial Intelligence",
+   "sources": [
+    "PMS GK PDF p.193"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3458,
+   "srcId": "pms-gk-3458",
+   "text": "AI that creates new text, images or audio is called?",
+   "options": {
+    "A": "3x − 2",
+    "B": "About 700",
+    "C": "mare",
+    "D": "Generative AI"
+   },
+   "answer": "D",
+   "explanation": "Examples include ChatGPT and Gemini for text and DALL·E and Midjourney for images. Deepfakes are a misuse of it.\nSource: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-2 · Artificial Intelligence",
+   "sources": [
+    "PMS GK PDF p.193"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3459,
+   "srcId": "pms-gk-3459",
+   "text": "World's first comprehensive AI law?",
+   "options": {
+    "A": "African elephant",
+    "B": "Electrical energy into mechanical energy",
+    "C": "EU AI Act",
+    "D": "Living Indus Initiative"
+   },
+   "answer": "C",
+   "explanation": "Full key: EU AI Act (2024). It classifies AI systems by risk: unacceptable, high, limited and minimal.\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-2 · Artificial Intelligence",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3460,
+   "srcId": "pms-gk-3460",
+   "text": "Difference between compiler and interpreter?",
+   "options": {
+    "A": "A compiler translates the whole program at once; an interpreter translates line by line",
+    "B": "Official residence of the British Prime Minister",
+    "C": "Red light scatters least and travels farthest",
+    "D": "Health (life expectancy), education and income"
+   },
+   "answer": "A",
+   "explanation": "C and C++ are compiled. Python and JavaScript are usually interpreted.\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-3 · Computer Concepts",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3461,
+   "srcId": "pms-gk-3461",
+   "text": "A MAC address identifies?",
+   "options": {
+    "A": "To tempt with false promises",
+    "B": "Primary data",
+    "C": "Hazrat Mus'ab bin Umair",
+    "D": "Network hardware (NIC), permanently"
+   },
+   "answer": "D",
+   "explanation": "An IP address is a logical network address that can change. An IPv4 address has 4 numbers from 0 to 255.\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-3 · Computer Concepts",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3462,
+   "srcId": "pms-gk-3462",
+   "text": "Cloud service model where you use ready-made software online, such as Gmail?",
+   "options": {
+    "A": "Tin",
+    "B": "SaaS",
+    "C": "Nishan-e-Pakistan",
+    "D": "Greek"
+   },
+   "answer": "B",
+   "explanation": "Full key: SaaS (Software as a Service). PaaS provides a platform and IaaS provides infrastructure such as servers and storage.\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-3 · Computer Concepts",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3463,
+   "srcId": "pms-gk-3463",
+   "text": "Network covering a city is called?",
+   "options": {
+    "A": "PEMRA",
+    "B": "MAN",
+    "C": "Quetta–Sibi",
+    "D": "Measurement"
+   },
+   "answer": "B",
+   "explanation": "Full key: MAN (Metropolitan Area Network). A LAN covers a building and a WAN a country or the world. The internet is the largest WAN.\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-3 · Computer Concepts",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3464,
+   "srcId": "pms-gk-3464",
+   "text": "Small text files that websites store on your browser?",
+   "options": {
+    "A": "Cookies",
+    "B": "O₃",
+    "C": "Blood",
+    "D": "Semiconductor"
+   },
+   "answer": "A",
+   "explanation": "They remember logins and preferences, and some are used to track users.\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-3 · Computer Concepts",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3465,
+   "srcId": "pms-gk-3465",
+   "text": "ASCII uses how many bits per character (standard)?",
+   "options": {
+    "A": "13 bits",
+    "B": "1 bits",
+    "C": "9 bits",
+    "D": "7 bits"
+   },
+   "answer": "D",
+   "explanation": "Full key: 7 bits (128 characters). Unicode covers almost all world scripts, including Urdu and emoji. UTF-8 is its most common encoding.\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-3 · Computer Concepts",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3466,
+   "srcId": "pms-gk-3466",
+   "text": "Two-factor authentication (2FA) means?",
+   "options": {
+    "A": "Hazrat Muawiya (RA), in the Mediterranean",
+    "B": "A swarming grasshopper that damages crops",
+    "C": "Shandur Pass (Chitral–Gilgit), the world's highest polo ground",
+    "D": "Logging in with two different proofs, e.g. password + OTP"
+   },
+   "answer": "D",
+   "explanation": "It sharply reduces account hacking.\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-3 · Computer Concepts",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3467,
+   "srcId": "pms-gk-3467",
+   "text": "Excel function to calculate the arithmetic mean?",
+   "options": {
+    "A": "Coal",
+    "B": "Encrypted",
+    "C": "Baseball",
+    "D": "AVERAGE()"
+   },
+   "answer": "D",
+   "explanation": "Others: SUM adds, COUNT counts numbers, MAX and MIN find extremes, and VLOOKUP searches a column.\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-3 · Computer Concepts",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3468,
+   "srcId": "pms-gk-3468",
+   "text": "An SSD differs from an HDD because it?",
+   "options": {
+    "A": "Has no moving parts and is much faster",
+    "B": "Right to a fair trial",
+    "C": "Military courts for terrorism cases",
+    "D": "Article 184(3)"
+   },
+   "answer": "A",
+   "explanation": "Both are non-volatile secondary storage.\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-3 · Computer Concepts",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3469,
+   "srcId": "pms-gk-3469",
+   "text": "A step-by-step procedure to solve a problem?",
+   "options": {
+    "A": "PakSat-MM1",
+    "B": "Xerophytes",
+    "C": "Algorithm",
+    "D": "Rectifier"
+   },
+   "answer": "C",
+   "explanation": "A flowchart shows an algorithm with symbols: an oval for start/end, a diamond for decisions and a rectangle for processes.\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-3 · Computer Concepts",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3470,
+   "srcId": "pms-gk-3470",
+   "text": "Bandwidth/data speed is measured in?",
+   "options": {
+    "A": "25",
+    "B": "About 1,046 km",
+    "C": "Bits per second",
+    "D": "Indus and Jhelum rivers"
+   },
+   "answer": "C",
+   "explanation": "Full key: Bits per second (bps, Mbps). Storage is measured in bytes (MB, GB).\n⚠ Catch: Mbps (megabits per second) is not the same as MBps (megabytes per second).\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-3 · Computer Concepts",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3471,
+   "srcId": "pms-gk-3471",
+   "text": "Core part of an operating system managing hardware?",
+   "options": {
+    "A": "Percolation",
+    "B": "Herodotus",
+    "C": "Kernel",
+    "D": "Antiseptic"
+   },
+   "answer": "C",
+   "explanation": "The shell is the interface between the user and the kernel.\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-3 · Computer Concepts",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3472,
+   "srcId": "pms-gk-3472",
+   "text": "Unsolicited bulk email is called?",
+   "options": {
+    "A": "Lyon",
+    "B": "Myanmar",
+    "C": "Kathmandu",
+    "D": "Spam"
+   },
+   "answer": "D",
+   "explanation": "Phishing is spam meant to steal data, and spoofing fakes the sender's identity.\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-3 · Computer Concepts",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3473,
+   "srcId": "pms-gk-3473",
+   "text": "Difference between a web browser and a search engine?",
+   "options": {
+    "A": "Captain Karnal Sher Khan and Havaldar Lalak Jan",
+    "B": "A series of large ocean waves from undersea disturbances",
+    "C": "Article 58(2)(b) — presidential power to dissolve the National Assembly",
+    "D": "A browser (Chrome) opens websites; a search engine (Google) finds them"
+   },
+   "answer": "D",
+   "explanation": "Other browsers are Firefox, Safari and Edge.\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-3 · Computer Concepts",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3474,
+   "srcId": "pms-gk-3474",
+   "text": "First commercially successful computer with a mouse-driven GUI (1984)?",
+   "options": {
+    "A": "Dead Sea shore",
+    "B": "Liquefied natural gas",
+    "C": "Apple Macintosh",
+    "D": "Genetically Modified Organism"
+   },
+   "answer": "C",
+   "explanation": "The GUI idea came from Xerox PARC. Windows 1.0 came in 1985.\nSource: PMS GK PDF p.194.",
+   "section": "Computer & AI · F-4 · Computer History & File Types",
+   "sources": [
+    "PMS GK PDF p.194"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3475,
+   "srcId": "pms-gk-3475",
+   "text": "First spreadsheet program (1979)?",
+   "options": {
+    "A": "Khewra",
+    "B": "Aurangzeb",
+    "C": "VisiCalc",
+    "D": "Burushaski"
+   },
+   "answer": "C",
+   "explanation": "Lotus 1-2-3 followed, then Excel (1985).\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-4 · Computer History & File Types",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3476,
+   "srcId": "pms-gk-3476",
+   "text": "Apple's first iPhone was launched in?",
+   "options": {
+    "A": "2007",
+    "B": "2009",
+    "C": "1999",
+    "D": "2005"
+   },
+   "answer": "A",
+   "explanation": "The first Android phone (HTC Dream) came in 2008.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-4 · Computer History & File Types",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3477,
+   "srcId": "pms-gk-3477",
+   "text": "PDF format was created by?",
+   "options": {
+    "A": "Community",
+    "B": "Adobe",
+    "C": "Asad",
+    "D": "Rivers"
+   },
+   "answer": "B",
+   "explanation": "Full key: Adobe (1993). Common file types: JPEG and PNG are images, MP3 is audio, MP4 is video and ZIP is compressed.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-4 · Computer History & File Types",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3478,
+   "srcId": "pms-gk-3478",
+   "text": "Default ports for HTTP / HTTPS?",
+   "options": {
+    "A": "96 / 530",
+    "B": "80 / 443",
+    "C": "72 / 400",
+    "D": "64 / 350"
+   },
+   "answer": "B",
+   "explanation": "Others: FTP uses 21, SSH 22 and SMTP 25.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-4 · Computer History & File Types",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3479,
+   "srcId": "pms-gk-3479",
+   "text": "Firmware that starts the computer and checks hardware at boot?",
+   "options": {
+    "A": "Muhmal",
+    "B": "GLOF",
+    "C": "Gaggle",
+    "D": "BIOS"
+   },
+   "answer": "D",
+   "explanation": "Full key: BIOS (now UEFI). Booting loads the operating system into RAM.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-4 · Computer History & File Types",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3480,
+   "srcId": "pms-gk-3480",
+   "text": "Fastest memory, close to the CPU?",
+   "options": {
+    "A": "Kamila Shamsie",
+    "B": "Face something unpleasant bravely",
+    "C": "Short-lived / transient",
+    "D": "Cache memory"
+   },
+   "answer": "D",
+   "explanation": "Full key: Cache memory (SRAM). Main RAM is DRAM, which needs constant refreshing.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-4 · Computer History & File Types",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3481,
+   "srcId": "pms-gk-3481",
+   "text": "Pakistan's national IT body that runs the Digital Pakistan / IT parks programme?",
+   "options": {
+    "A": "Ministry of IT & Telecom",
+    "B": "Convict / blame",
+    "C": "Kind and generous",
+    "D": "Mir Amman Dehlvi"
+   },
+   "answer": "A",
+   "explanation": "Full key: Ministry of IT & Telecom (with PSEB, the Pakistan Software Export Board). Arfa Software Technology Park in Lahore is a major IT hub.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-4 · Computer History & File Types",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3482,
+   "srcId": "pms-gk-3482",
+   "text": "Network covering a building or campus?",
+   "options": {
+    "A": "LAN",
+    "B": "OpenAI",
+    "C": "Modem",
+    "D": "Burma"
+   },
+   "answer": "A",
+   "explanation": "Full key: LAN (Local Area Network). Sizes from small to large: PAN, LAN, MAN, WAN. The Internet is the largest WAN.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-5 · Networking & Cyber Security",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3483,
+   "srcId": "pms-gk-3483",
+   "text": "IPv4 address length / IPv6?",
+   "options": {
+    "A": "64-bit / 260-bit",
+    "B": "32-bit / 128-bit",
+    "C": "42-bit / 170-bit",
+    "D": "29-bit / 120-bit"
+   },
+   "answer": "B",
+   "explanation": "IPv4 offers about 4.3 billion addresses, which ran out, so IPv6 was introduced.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-5 · Networking & Cyber Security",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3484,
+   "srcId": "pms-gk-3484",
+   "text": "DNS translates?",
+   "options": {
+    "A": "Geneva, Switzerland",
+    "B": "Domain names into IP addresses",
+    "C": "Constitutional benches",
+    "D": "Article 25A"
+   },
+   "answer": "B",
+   "explanation": "It is often called the 'phonebook of the Internet'.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-5 · Networking & Cyber Security",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3485,
+   "srcId": "pms-gk-3485",
+   "text": "Default port for HTTPS / HTTP?",
+   "options": {
+    "A": "350 / 64",
+    "B": "443 / 80",
+    "C": "550 / 100",
+    "D": "310 / 56"
+   },
+   "answer": "B",
+   "explanation": "Other ports: FTP 21, SSH 22, SMTP 25 and DNS 53.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-5 · Networking & Cyber Security",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3486,
+   "srcId": "pms-gk-3486",
+   "text": "Device that connects different networks and routes packets?",
+   "options": {
+    "A": "Ashoka",
+    "B": "Metternich",
+    "C": "Kuwait",
+    "D": "Router"
+   },
+   "answer": "D",
+   "explanation": "A switch forwards data inside a LAN using MAC addresses.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-5 · Networking & Cyber Security",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3487,
+   "srcId": "pms-gk-3487",
+   "text": "MAC address is?",
+   "options": {
+    "A": "Binds haemoglobin far more strongly than oxygen",
+    "B": "Thriving Together: Advancing Human Development on a Shared Path for People and Nature",
+    "C": "A 48-bit hardware address of a network card",
+    "D": "Newton's third law / conservation of momentum"
+   },
+   "answer": "C",
+   "explanation": "An IP address is logical, while a MAC address is physical.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-5 · Networking & Cyber Security",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3488,
+   "srcId": "pms-gk-3488",
+   "text": "OSI model has how many layers?",
+   "options": {
+    "A": "7",
+    "B": "3",
+    "C": "8",
+    "D": "6"
+   },
+   "answer": "A",
+   "explanation": "The layers are Physical, Data Link, Network, Transport, Session, Presentation and Application. TCP/IP has 4 layers.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-5 · Networking & Cyber Security",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3489,
+   "srcId": "pms-gk-3489",
+   "text": "Firewall's function?",
+   "options": {
+    "A": "Supreme Court's original jurisdiction in matters of public importance",
+    "B": "Filtering network traffic by security rules",
+    "C": "Tricking people into giving sensitive information via fake messages",
+    "D": "A region of space with gravity so strong that not even light escapes"
+   },
+   "answer": "B",
+   "explanation": "It can be hardware or software.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-5 · Networking & Cyber Security",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3490,
+   "srcId": "pms-gk-3490",
+   "text": "Phishing is?",
+   "options": {
+    "A": "It tends to weaken it and bring drought and heat risk",
+    "B": "Compensating vulnerable countries for climate-related losses",
+    "C": "A low-pressure system with spiralling winds",
+    "D": "Fraudulent messages tricking users into revealing credentials"
+   },
+   "answer": "D",
+   "explanation": "Spear-phishing targets particular people.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-5 · Networking & Cyber Security",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3491,
+   "srcId": "pms-gk-3491",
+   "text": "Attack overwhelming a server with traffic from many machines?",
+   "options": {
+    "A": "Garrulous",
+    "B": "Coring",
+    "C": "Kushans",
+    "D": "DDoS"
+   },
+   "answer": "D",
+   "explanation": "Full key: DDoS (Distributed Denial of Service). These attacks usually use botnets.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-5 · Networking & Cyber Security",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3492,
+   "srcId": "pms-gk-3492",
+   "text": "Two-factor authentication combines?",
+   "options": {
+    "A": "Lando Norris",
+    "B": "Two different proofs",
+    "C": "Sir Garfield (Garry) Sobers",
+    "D": "Fatima Zahra"
+   },
+   "answer": "B",
+   "explanation": "Full key: Two different proofs (e.g., password + phone code). It reduces the risk from stolen passwords.\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-5 · Networking & Cyber Security",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3493,
+   "srcId": "pms-gk-3493",
+   "text": "Pakistan's cybercrime law?",
+   "options": {
+    "A": "Prevention of Electronic Crimes Act (PECA) 1,713.6",
+    "B": "Prevention of Electronic Crimes Act (PECA) 2,257.92",
+    "C": "Prevention of Electronic Crimes Act (PECA) 2016",
+    "D": "Prevention of Electronic Crimes Act (PECA) 1,874.88"
+   },
+   "answer": "C",
+   "explanation": "It was amended in 2025. The FIA's cyber wing became the National Cyber Crime Investigation Agency (NCCIA).\nSource: PMS GK PDF p.195.",
+   "section": "Computer & AI · F-5 · Networking & Cyber Security",
+   "sources": [
+    "PMS GK PDF p.195"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3494,
+   "srcId": "pms-gk-3494",
+   "text": "VPN stands for?",
+   "options": {
+    "A": "Kyrylo Budanov",
+    "B": "Virtual Private Network",
+    "C": "Gerd Faltings",
+    "D": "South Africa, Zimbabwe and Namibia"
+   },
+   "answer": "B",
+   "explanation": "It creates an encrypted tunnel over a public network.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-5 · Networking & Cyber Security",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3495,
+   "srcId": "pms-gk-3495",
+   "text": "Topology where all devices connect to a central hub?",
+   "options": {
+    "A": "Sir Cyril Radcliffe",
+    "B": "A.J. Wensinck",
+    "C": "Indus, Jhelum and Chenab",
+    "D": "Star topology"
+   },
+   "answer": "D",
+   "explanation": "The other topologies are bus, ring and mesh. Mesh is the most reliable.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-5 · Networking & Cyber Security",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3496,
+   "srcId": "pms-gk-3496",
+   "text": "Term 'Artificial Intelligence' was coined by?",
+   "options": {
+    "A": "Johannes Kepler",
+    "B": "Carl Linnaeus",
+    "C": "Alan Turing",
+    "D": "John McCarthy"
+   },
+   "answer": "D",
+   "explanation": "Full key: John McCarthy (Dartmouth Conference, 1956). Alan Turing proposed the 'Turing Test' in 1950.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3497,
+   "srcId": "pms-gk-3497",
+   "text": "The Turing Test evaluates?",
+   "options": {
+    "A": "Hydrogen produced by electrolysis using renewable electricity",
+    "B": "Socrates → Plato → Aristotle → Alexander the Great",
+    "C": "Whether a machine's conversation can pass as human",
+    "D": "Sufiyan Muqeem (Peshawar Zalmi), 22 wickets"
+   },
+   "answer": "C",
+   "explanation": "It comes from Turing's 1950 paper 'Computing Machinery and Intelligence'.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3498,
+   "srcId": "pms-gk-3498",
+   "text": "LLM stands for?",
+   "options": {
+    "A": "Large Language Model",
+    "B": "High pressure to low pressure",
+    "C": "Arooj Aftab",
+    "D": "Willis Carrier"
+   },
+   "answer": "A",
+   "explanation": "LLMs are trained on huge amounts of text.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3499,
+   "srcId": "pms-gk-3499",
+   "text": "Subset of AI where systems learn patterns from data?",
+   "options": {
+    "A": "About 20 million people",
+    "B": "7th NFC Award",
+    "C": "Machine learning",
+    "D": "Sir Abdul Rashid"
+   },
+   "answer": "C",
+   "explanation": "Deep learning is machine learning that uses multi-layer neural networks.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3500,
+   "srcId": "pms-gk-3500",
+   "text": "2024 Nobel Prize in Physics for foundations of machine learning (neural networks)?",
+   "options": {
+    "A": "Calcium oxalate",
+    "B": "X-linked recessive disorders",
+    "C": "John Hopfield and Geoffrey Hinton",
+    "D": "About 120/80 mmHg"
+   },
+   "answer": "C",
+   "explanation": "Hinton is called the 'Godfather of AI'.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3501,
+   "srcId": "pms-gk-3501",
+   "text": "2024 Nobel Prize in Chemistry for protein structure prediction (AlphaFold)?",
+   "options": {
+    "A": "Demis Hassabis & John Jumper",
+    "B": "Frances Arnold & George Smith",
+    "C": "Robert Hall and Michael Woodford",
+    "D": "Emmanuelle Charpentier and Jennifer Doudna"
+   },
+   "answer": "A",
+   "explanation": "Full key: Demis Hassabis & John Jumper (with David Baker). DeepMind is owned by Google.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3502,
+   "srcId": "pms-gk-3502",
+   "text": "IBM computer that beat Garry Kasparov at chess (1997)?",
+   "options": {
+    "A": "Deep Blue",
+    "B": "Persistent, holding firmly",
+    "C": "Mir Amman Dehlvi",
+    "D": "Imam al-Ghazali"
+   },
+   "answer": "A",
+   "explanation": "AlphaGo beat Lee Sedol at Go in 2016.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3503,
+   "srcId": "pms-gk-3503",
+   "text": "Early chatbot (1966) that simulated a psychotherapist?",
+   "options": {
+    "A": "ELIZA",
+    "B": "Yashar",
+    "C": "Trimmu",
+    "D": "Cadillac"
+   },
+   "answer": "A",
+   "explanation": "Joseph Weizenbaum created it at MIT.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3504,
+   "srcId": "pms-gk-3504",
+   "text": "Word 'robot' first appeared in?",
+   "options": {
+    "A": "The Gambia",
+    "B": "Battle of Badr",
+    "C": "White light",
+    "D": "Karel Čapek's play R.U.R"
+   },
+   "answer": "D",
+   "explanation": "Full key: Karel Čapek's play R.U.R. (1920). Isaac Asimov wrote the 'Three Laws of Robotics'.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3505,
+   "srcId": "pms-gk-3505",
+   "text": "First robot granted citizenship (Saudi Arabia, 2017)?",
+   "options": {
+    "A": "ICUBE-Q",
+    "B": "Sophia",
+    "C": "Xylem",
+    "D": "Ampere"
+   },
+   "answer": "B",
+   "explanation": "Hanson Robotics built it.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3506,
+   "srcId": "pms-gk-3506",
+   "text": "Pakistan's federal cabinet approved a National AI Policy in?",
+   "options": {
+    "A": "2005",
+    "B": "2021",
+    "C": "2026",
+    "D": "2025"
+   },
+   "answer": "D",
+   "explanation": "It aims to train AI talent.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3507,
+   "srcId": "pms-gk-3507",
+   "text": "Bitcoin was launched (2009) by the pseudonymous?",
+   "options": {
+    "A": "Roald Amundsen",
+    "B": "F.W. de Klerk",
+    "C": "Satoshi Nakamoto",
+    "D": "Australia and Papua New Guinea"
+   },
+   "answer": "C",
+   "explanation": "It runs on blockchain, a distributed ledger.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3508,
+   "srcId": "pms-gk-3508",
+   "text": "Basic unit of quantum information?",
+   "options": {
+    "A": "Qubit",
+    "B": "Solids",
+    "C": "Gobi",
+    "D": "Real"
+   },
+   "answer": "A",
+   "explanation": "It can be in a superposition of 0 and 1.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3509,
+   "srcId": "pms-gk-3509",
+   "text": "Network of everyday physical objects connected to the Internet?",
+   "options": {
+    "A": "About 70–100 mg/dL",
+    "B": "Internet of Things",
+    "C": "Blue whale",
+    "D": "Baghdad Pact"
+   },
+   "answer": "B",
+   "explanation": "Full key: Internet of Things (IoT). Examples are smart meters and wearables.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3510,
+   "srcId": "pms-gk-3510",
+   "text": "AI-generated fake video or audio impersonating a real person?",
+   "options": {
+    "A": "Coal",
+    "B": "Encrypted",
+    "C": "Deepfake",
+    "D": "Baseball"
+   },
+   "answer": "C",
+   "explanation": "It is a misinformation risk.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3511,
+   "srcId": "pms-gk-3511",
+   "text": "Moore's Law (1965) predicted?",
+   "options": {
+    "A": "Higher speed, lower latency, more connected devices",
+    "B": "Material with zero electrical resistance below a critical temperature",
+    "C": "The British defeated Mir Qasim, Shuja-ud-Daula and Shah Alam II",
+    "D": "Transistors on a chip roughly double every two years"
+   },
+   "answer": "D",
+   "explanation": "It was proposed by Gordon Moore, co-founder of Intel.\nSource: PMS GK PDF p.196.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.196"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3512,
+   "srcId": "pms-gk-3512",
+   "text": "World's largest contract chipmaker?",
+   "options": {
+    "A": "USSR",
+    "B": "TSMC",
+    "C": "Museum",
+    "D": "Brahui"
+   },
+   "answer": "B",
+   "explanation": "Full key: TSMC (Taiwan). Nvidia leads AI GPUs, with chips made by TSMC.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3513,
+   "srcId": "pms-gk-3513",
+   "text": "VR vs AR?",
+   "options": {
+    "A": "Institute for Economics and Peace (IEP), Sydney",
+    "B": "VR immerses in a virtual world; AR overlays digital content on the real world",
+    "C": "Lahore Fort (with Shalimar) and Rohtas Fort",
+    "D": "Violet, Indigo, Blue, Green, Yellow, Orange, Red"
+   },
+   "answer": "B",
+   "explanation": "Pokémon Go is an example of AR.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3514,
+   "srcId": "pms-gk-3514",
+   "text": "Delivering computing services over the Internet on demand?",
+   "options": {
+    "A": "168th",
+    "B": "Lahore Qalandars",
+    "C": "Lai Ching-te",
+    "D": "Cloud computing"
+   },
+   "answer": "D",
+   "explanation": "The service models are SaaS, PaaS and IaaS.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3515,
+   "srcId": "pms-gk-3515",
+   "text": "Processing data near its source rather than in a central cloud?",
+   "options": {
+    "A": "Edge computing",
+    "B": "21",
+    "C": "El Fasher",
+    "D": "South Africa"
+   },
+   "answer": "A",
+   "explanation": "It reduces delay.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3516,
+   "srcId": "pms-gk-3516",
+   "text": "Fifth-generation mobile networks are called?",
+   "options": {
+    "A": "11G",
+    "B": "5G",
+    "C": "7G",
+    "D": "4G"
+   },
+   "answer": "B",
+   "explanation": "5G offers low latency. Pakistan's 5G auction was planned for 2025–26.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3517,
+   "srcId": "pms-gk-3517",
+   "text": "Generative AI produces?",
+   "options": {
+    "A": "New content",
+    "B": "Daniyal Mueenuddin",
+    "C": "Very expensive",
+    "D": "Using very few words; concise"
+   },
+   "answer": "A",
+   "explanation": "Full key: New content (text, images, audio, code). Image generators such as DALL·E and Midjourney are examples.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3518,
+   "srcId": "pms-gk-3518",
+   "text": "Processor type that powers most AI training?",
+   "options": {
+    "A": "Thyroid",
+    "B": "Gold",
+    "C": "GPU",
+    "D": "Evaporation"
+   },
+   "answer": "C",
+   "explanation": "Full key: GPU (graphics processing unit). Google designs its own AI chips called TPUs.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3519,
+   "srcId": "pms-gk-3519",
+   "text": "NFT stands for?",
+   "options": {
+    "A": "Non-Fungible Token",
+    "B": "Mustansar Hussain Tarar",
+    "C": "Modest / unpretentious",
+    "D": "Clear and easy to understand"
+   },
+   "answer": "A",
+   "explanation": "An NFT is a unique digital asset on a blockchain.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3520,
+   "srcId": "pms-gk-3520",
+   "text": "ALU stands for?",
+   "options": {
+    "A": "Arithmetic Logic Unit",
+    "B": "Nadir / abyss",
+    "C": "Shah Abdul Aziz Dehlvi",
+    "D": "√32 = 4√2"
+   },
+   "answer": "A",
+   "explanation": "It is part of the CPU.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3521,
+   "srcId": "pms-gk-3521",
+   "text": "BIOS stands for?",
+   "options": {
+    "A": "Basic Input/Output System",
+    "B": "Hazrat Bilal",
+    "C": "Ural Mountains",
+    "D": "Copper and gold"
+   },
+   "answer": "A",
+   "explanation": "It is being replaced by UEFI.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3522,
+   "srcId": "pms-gk-3522",
+   "text": "URL stands for?",
+   "options": {
+    "A": "3",
+    "B": "Lightning rod",
+    "C": "Uniform Resource Locator",
+    "D": "About 2 years"
+   },
+   "answer": "C",
+   "explanation": "It is a web address.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3523,
+   "srcId": "pms-gk-3523",
+   "text": "FTP stands for?",
+   "options": {
+    "A": "Alfred Nobel",
+    "B": "Tidal locking",
+    "C": "Tin and lead",
+    "D": "File Transfer Protocol"
+   },
+   "answer": "D",
+   "explanation": "It uses port 21.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3524,
+   "srcId": "pms-gk-3524",
+   "text": "ISP stands for?",
+   "options": {
+    "A": "About 695,081 miles",
+    "B": "About 28.9%",
+    "C": "French Alps",
+    "D": "Internet Service Provider"
+   },
+   "answer": "D",
+   "explanation": "PTCL is an example.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3525,
+   "srcId": "pms-gk-3525",
+   "text": "PDF stands for?",
+   "options": {
+    "A": "Justice Ayesha Malik",
+    "B": "Portable Document Format",
+    "C": "1,045",
+    "D": "Michelle Bachelet"
+   },
+   "answer": "B",
+   "explanation": "Adobe created it in 1993.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3526,
+   "srcId": "pms-gk-3526",
+   "text": "GIF stands for?",
+   "options": {
+    "A": "Atacama Desert",
+    "B": "National Electric Vehicle Policy",
+    "C": "Graphics Interchange Format",
+    "D": "7.6"
+   },
+   "answer": "C",
+   "explanation": "It supports animation.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3527,
+   "srcId": "pms-gk-3527",
+   "text": "JPEG stands for?",
+   "options": {
+    "A": "Careful / precise",
+    "B": "Place side by side for comparison",
+    "C": "Banu Qaynuqa",
+    "D": "Joint Photographic Experts Group"
+   },
+   "answer": "D",
+   "explanation": "It uses lossy compression.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3528,
+   "srcId": "pms-gk-3528",
+   "text": "OCR stands for?",
+   "options": {
+    "A": "mare",
+    "B": "Optical Character Recognition",
+    "C": "Shamsur Rahman Faruqi",
+    "D": "George Bernard Shaw"
+   },
+   "answer": "B",
+   "explanation": "It turns scans into text.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3529,
+   "srcId": "pms-gk-3529",
+   "text": "Technology used to read cheques?",
+   "options": {
+    "A": "Mohenjo-daro",
+    "B": "Israel",
+    "C": "Fortnightly",
+    "D": "MICR"
+   },
+   "answer": "D",
+   "explanation": "Full key: MICR (Magnetic Ink Character Recognition). OMR reads answer sheets.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3530,
+   "srcId": "pms-gk-3530",
+   "text": "UPS stands for?",
+   "options": {
+    "A": "Uninterruptible Power Supply",
+    "B": "Gamal Abdel Nasser",
+    "C": "Isaac Newton",
+    "D": "Manila, Philippines"
+   },
+   "answer": "A",
+   "explanation": "It gives backup power.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3531,
+   "srcId": "pms-gk-3531",
+   "text": "GUI stands for?",
+   "options": {
+    "A": "Graphical User Interface",
+    "B": "Cave of Thawr",
+    "C": "New York Stock Exchange",
+    "D": "Second class"
+   },
+   "answer": "A",
+   "explanation": "A CLI is text-based.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3532,
+   "srcId": "pms-gk-3532",
+   "text": "ASCII stands for?",
+   "options": {
+    "A": "Supreme Court's original jurisdiction in matters of public importance",
+    "B": "Tricking people into giving sensitive information via fake messages",
+    "C": "A region of space with gravity so strong that not even light escapes",
+    "D": "American Standard Code for Information Interchange"
+   },
+   "answer": "D",
+   "explanation": "It is a 7-bit code. Unicode came later.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3533,
+   "srcId": "pms-gk-3533",
+   "text": "SIM stands for?",
+   "options": {
+    "A": "National language: Urdu",
+    "B": "Asghar Sodai",
+    "C": "Sustainable use of ocean resources",
+    "D": "Subscriber Identity Module"
+   },
+   "answer": "D",
+   "explanation": "eSIMs are now common.\nSource: PMS GK PDF p.197.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.197"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3534,
+   "srcId": "pms-gk-3534",
+   "text": "QR in 'QR code' stands for?",
+   "options": {
+    "A": "Quick Response",
+    "B": "Governor-General Ghulam Muhammad",
+    "C": "Article 260(3)",
+    "D": "Shehbaz Sharif"
+   },
+   "answer": "A",
+   "explanation": "It was invented by Denso Wave in 1994.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3535,
+   "srcId": "pms-gk-3535",
+   "text": "USB stands for?",
+   "options": {
+    "A": "Universal Serial Bus",
+    "B": "Nicolás Maduro",
+    "C": "The 'Student List'",
+    "D": "Delcy Rodríguez"
+   },
+   "answer": "A",
+   "explanation": "USB-C is the current standard.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3536,
+   "srcId": "pms-gk-3536",
+   "text": "CD-ROM stands for?",
+   "options": {
+    "A": "Émile Durkheim",
+    "B": "Compact Disc Read-Only Memory",
+    "C": "Oxygen and acetylene",
+    "D": "Waqar Younis"
+   },
+   "answer": "B",
+   "explanation": "A CD holds about 700 MB.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3537,
+   "srcId": "pms-gk-3537",
+   "text": "HTTP stands for?",
+   "options": {
+    "A": "Newton / Pascal / Joule / Watt",
+    "B": "HyperText Transfer Protocol",
+    "C": "Strait of Gibraltar",
+    "D": "Laika the dog"
+   },
+   "answer": "B",
+   "explanation": "It uses port 80.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3538,
+   "srcId": "pms-gk-3538",
+   "text": "What does 'LLM' stand for in AI?",
+   "options": {
+    "A": "9th Amendment",
+    "B": "Large Language Model",
+    "C": "About 2,640 km",
+    "D": "195"
+   },
+   "answer": "B",
+   "explanation": "It is trained on huge text datasets to predict and generate language.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3539,
+   "srcId": "pms-gk-3539",
+   "text": "What does 'GPT' stand for?",
+   "options": {
+    "A": "No atmosphere to scatter sunlight",
+    "B": "Generative Pre-trained Transformer",
+    "C": "Conduction, convection and radiation",
+    "D": "−18°C"
+   },
+   "answer": "B",
+   "explanation": "The transformer architecture came from Google's 2017 paper.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3540,
+   "srcId": "pms-gk-3540",
+   "text": "The 2017 paper that introduced the Transformer architecture is titled?",
+   "options": {
+    "A": "Gabriel García Márquez",
+    "B": "Attention Is All You Need",
+    "C": "Rouble / Lira",
+    "D": "1498"
+   },
+   "answer": "B",
+   "explanation": "It was written by Google researchers.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3541,
+   "srcId": "pms-gk-3541",
+   "text": "Which company created ChatGPT?",
+   "options": {
+    "A": "Tiangong",
+    "B": "OpenAI",
+    "C": "Adobe",
+    "D": "Painter"
+   },
+   "answer": "B",
+   "explanation": "It was released on 30 November 2022.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3542,
+   "srcId": "pms-gk-3542",
+   "text": "Which company created the Claude AI models?",
+   "options": {
+    "A": "Latin",
+    "B": "Jasmine",
+    "C": "Sifat-e-Tafzeeli",
+    "D": "Anthropic"
+   },
+   "answer": "D",
+   "explanation": "Founded in 2021.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3543,
+   "srcId": "pms-gk-3543",
+   "text": "Which company developed the Gemini AI models?",
+   "options": {
+    "A": "Google",
+    "B": "Genetics",
+    "C": "Hydropower",
+    "D": "Isoprene"
+   },
+   "answer": "A",
+   "explanation": "Full key: Google (Google DeepMind). Gemini replaced Bard in 2024.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3544,
+   "srcId": "pms-gk-3544",
+   "text": "Which company created the Llama models?",
+   "options": {
+    "A": "Ravi",
+    "B": "PET",
+    "C": "Cumulonimbus",
+    "D": "Meta"
+   },
+   "answer": "D",
+   "explanation": "The weights were released openly.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3545,
+   "srcId": "pms-gk-3545",
+   "text": "Which Chinese AI startup shook markets in January 2025 with its low-cost model?",
+   "options": {
+    "A": "Kazakhstan",
+    "B": "Potomac",
+    "C": "DeepSeek",
+    "D": "Pluto"
+   },
+   "answer": "C",
+   "explanation": "Its R1 model was released in January 2025.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3546,
+   "srcId": "pms-gk-3546",
+   "text": "What does 'machine learning' mean?",
+   "options": {
+    "A": "It is among the top 10 countries with acute food insecurity",
+    "B": "Systems learning patterns from data without explicit rules",
+    "C": "Hazrat Muawiya (RA), in the Mediterranean",
+    "D": "A swarming grasshopper that damages crops"
+   },
+   "answer": "B",
+   "explanation": "It is a subset of AI.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3547,
+   "srcId": "pms-gk-3547",
+   "text": "What is 'deep learning'?",
+   "options": {
+    "A": "10 (2 silver, 8 bronze), 29th on the table",
+    "B": "Machine learning using multi-layer neural networks",
+    "C": "Hazrat Umar (RA), commander Amr bin al-As",
+    "D": "Seasonal reversal of winds bringing heavy rain"
+   },
+   "answer": "B",
+   "explanation": "It powers image and speech recognition.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3548,
+   "srcId": "pms-gk-3548",
+   "text": "What is 'generative AI'?",
+   "options": {
+    "A": "AI that produces new text, images, audio or code",
+    "B": "Vibrating water molecules with microwaves",
+    "C": "The Security Council recommends; the General Assembly appoints",
+    "D": "Orangi Pilot Project (Karachi) and the Comilla model"
+   },
+   "answer": "A",
+   "explanation": "Examples: ChatGPT, Midjourney.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3549,
+   "srcId": "pms-gk-3549",
+   "text": "What is an AI 'hallucination'?",
+   "options": {
+    "A": "Diversion of the Amu Darya and Syr Darya for irrigation",
+    "B": "Binding greenhouse-gas cuts for developed countries",
+    "C": "A confident but false or made-up AI output",
+    "D": "Reid Wiseman, Victor Glover, Christina Koch (NASA) and Jeremy Hansen"
+   },
+   "answer": "C",
+   "explanation": "Users should verify AI claims.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3550,
+   "srcId": "pms-gk-3550",
+   "text": "What is 'prompt engineering'?",
+   "options": {
+    "A": "Rastriya Swatantra Party (RSP), led by Balendra 'Balen' Shah",
+    "B": "Karl Marx (and Engels), The Communist Manifesto",
+    "C": "Photochemical and particulate (PM2.5) pollution",
+    "D": "Crafting inputs to guide an AI model's output"
+   },
+   "answer": "D",
+   "explanation": "Clear context and examples improve answers.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3551,
+   "srcId": "pms-gk-3551",
+   "text": "What is 'NLP'?",
+   "options": {
+    "A": "Saadat Hasan Manto",
+    "B": "Ibn al-Nafis",
+    "C": "Natural Language Processing",
+    "D": "711 AD"
+   },
+   "answer": "C",
+   "explanation": "It deals with human language.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3552,
+   "srcId": "pms-gk-3552",
+   "text": "What is 'computer vision'?",
+   "options": {
+    "A": "Lose an opportunity",
+    "B": "Criteria / Phenomena",
+    "C": "Abdullah bin Jubair",
+    "D": "AI that interprets images and video"
+   },
+   "answer": "D",
+   "explanation": "Used in face recognition and medical imaging.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3553,
+   "srcId": "pms-gk-3553",
+   "text": "What does 'AGI' stand for?",
+   "options": {
+    "A": "Jansher Khan",
+    "B": "Qudratullah Shahab",
+    "C": "Former President Alberto Fujimori",
+    "D": "Artificial General Intelligence"
+   },
+   "answer": "D",
+   "explanation": "AI that can do any intellectual task a human can.\nSource: PMS GK PDF p.198.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.198"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3554,
+   "srcId": "pms-gk-3554",
+   "text": "Who is considered the 'father of AI' for coining the term in 1956?",
+   "options": {
+    "A": "−30",
+    "B": "Flash memory",
+    "C": "Accept / agree",
+    "D": "John McCarthy"
+   },
+   "answer": "D",
+   "explanation": "He coined 'artificial intelligence' for the Dartmouth Conference.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3555,
+   "srcId": "pms-gk-3555",
+   "text": "The 'Turing Test' was proposed by?",
+   "options": {
+    "A": "Tughril Beg",
+    "B": "Hazrat Lut",
+    "C": "2 AH",
+    "D": "Alan Turing"
+   },
+   "answer": "D",
+   "explanation": "Full key: Alan Turing (1950). It tests whether a machine can imitate a human in conversation.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3556,
+   "srcId": "pms-gk-3556",
+   "text": "Which computer defeated world chess champion Garry Kasparov in 1997?",
+   "options": {
+    "A": "IBM Deep Blue",
+    "B": "5G",
+    "C": "John McCarthy",
+    "D": "Cyrus the Great"
+   },
+   "answer": "A",
+   "explanation": "It was the first computer to beat a reigning champion in a match.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3557,
+   "srcId": "pms-gk-3557",
+   "text": "Which AI system defeated Go champion Lee Sedol in 2016?",
+   "options": {
+    "A": "Chinese",
+    "B": "Faisalabad",
+    "C": "Eritrea",
+    "D": "AlphaGo"
+   },
+   "answer": "D",
+   "explanation": "Full key: AlphaGo (DeepMind). It won 4–1.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3558,
+   "srcId": "pms-gk-3558",
+   "text": "Which AI system predicted protein structures and won a 2024 Nobel Prize (Chemistry) share?",
+   "options": {
+    "A": "Journalist",
+    "B": "Babur",
+    "C": "Kakul",
+    "D": "AlphaFold"
+   },
+   "answer": "D",
+   "explanation": "Demis Hassabis and John Jumper shared it with David Baker.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3559,
+   "srcId": "pms-gk-3559",
+   "text": "Who shared the 2024 Nobel Prize in Physics for work on neural networks?",
+   "options": {
+    "A": "Qasim, Abdullah (Tayyab/Tahir), Ibrahim",
+    "B": "622 AD",
+    "C": "Geoffrey Hinton and John Hopfield",
+    "D": "Hazrat Abu Ubaidah bin Jarrah"
+   },
+   "answer": "C",
+   "explanation": "Both worked on foundations of machine learning.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3560,
+   "srcId": "pms-gk-3560",
+   "text": "What is a 'chatbot'?",
+   "options": {
+    "A": "AlphaFold, AI that predicts protein structures",
+    "B": "A program that converses with users in natural language",
+    "C": "Emmanuelle Charpentier and Jennifer Doudna",
+    "D": "Complaints about interference with water supplies"
+   },
+   "answer": "B",
+   "explanation": "Early example: ELIZA (1966).\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3561,
+   "srcId": "pms-gk-3561",
+   "text": "What does 'IoT' stand for?",
+   "options": {
+    "A": "Pothohar Plateau",
+    "B": "Internet of Things",
+    "C": "Jammu & Kashmir",
+    "D": "R.H. Whittaker"
+   },
+   "answer": "B",
+   "explanation": "Everyday devices connected to the internet.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3562,
+   "srcId": "pms-gk-3562",
+   "text": "What is 'blockchain'?",
+   "options": {
+    "A": "Thriving Together: Advancing Human Development on a Shared Path for People and Nature",
+    "B": "Newton's third law / conservation of momentum",
+    "C": "A distributed, tamper-resistant ledger of linked blocks",
+    "D": "Refraction, reflection and dispersion in raindrops"
+   },
+   "answer": "C",
+   "explanation": "It underlies Bitcoin.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3563,
+   "srcId": "pms-gk-3563",
+   "text": "Who created Bitcoin (pseudonym)?",
+   "options": {
+    "A": "Satoshi Nakamoto",
+    "B": "New Zealand",
+    "C": "Brussels, Belgium",
+    "D": "12"
+   },
+   "answer": "A",
+   "explanation": "The white paper appeared in 2008.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3564,
+   "srcId": "pms-gk-3564",
+   "text": "What is 'cloud computing'?",
+   "options": {
+    "A": "Dissolves more substances than any other liquid",
+    "B": "Institute for Economics and Peace (IEP), Sydney",
+    "C": "Delivering computing services over the internet",
+    "D": "Lahore Fort (with Shalimar) and Rohtas Fort"
+   },
+   "answer": "C",
+   "explanation": "Examples: AWS, Azure, Google Cloud.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3565,
+   "srcId": "pms-gk-3565",
+   "text": "What does '5G' offer over 4G?",
+   "options": {
+    "A": "Higher speed, lower latency, more connected devices",
+    "B": "An informal, secret, non-binding Security Council vote",
+    "C": "Leonard D. White, 'Introduction to the Study of Public Administration'",
+    "D": "Temperature at which air becomes saturated and dew forms"
+   },
+   "answer": "A",
+   "explanation": "It supports smart cities and industrial automation.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3566,
+   "srcId": "pms-gk-3566",
+   "text": "What is 'quantum computing'?",
+   "options": {
+    "A": "A region of space with gravity so strong that not even light escapes",
+    "B": "Computing using qubits that can be in superposition",
+    "C": "International Year of Quantum Science and Technology",
+    "D": "Security Council recommends; General Assembly appoints"
+   },
+   "answer": "B",
+   "explanation": "It could break some current encryption.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3567,
+   "srcId": "pms-gk-3567",
+   "text": "What is a 'deepfake'?",
+   "options": {
+    "A": "AI-generated fake audio or video imitating real people",
+    "B": "Malware that encrypts files and demands payment",
+    "C": "National Technology Fund under the Ministry of IT",
+    "D": "Rangelands and Pastoralists; the Woman Farmer; Volunteers for Sustainable Development"
+   },
+   "answer": "A",
+   "explanation": "It raises misinformation concerns.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3568,
+   "srcId": "pms-gk-3568",
+   "text": "What is 'cybersecurity'?",
+   "options": {
+    "A": "Bilateral cooperative approaches and carbon trading",
+    "B": "Emily said that she might leave the next day",
+    "C": "Protection of systems and data from digital attacks",
+    "D": "Vibrating water molecules with microwaves"
+   },
+   "answer": "C",
+   "explanation": "Phishing, ransomware and malware are examples.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3569,
+   "srcId": "pms-gk-3569",
+   "text": "What is 'phishing'?",
+   "options": {
+    "A": "Something that distracts from the real issue",
+    "B": "International trade in endangered species of wild fauna and flora",
+    "C": "Tricking people into giving sensitive information via fake messages",
+    "D": "Crown Prince Mohammed bin Salman, President Erdoğan and PM Shehbaz Sharif"
+   },
+   "answer": "C",
+   "explanation": "Often by email or SMS.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3570,
+   "srcId": "pms-gk-3570",
+   "text": "What is 'ransomware'?",
+   "options": {
+    "A": "MetLife Stadium, East Rutherford, New Jersey",
+    "B": "Persians (Sassanids), under Sa'd bin Abi Waqqas",
+    "C": "Malware that encrypts files and demands payment",
+    "D": "Central and eastern tropical Pacific Ocean"
+   },
+   "answer": "C",
+   "explanation": "WannaCry (2017) was a major example.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3571,
+   "srcId": "pms-gk-3571",
+   "text": "What is 'a firewall'?",
+   "options": {
+    "A": "A security system that filters network traffic",
+    "B": "Persians (Sassanids), under Sa'd bin Abi Waqqas",
+    "C": "Central and eastern tropical Pacific Ocean",
+    "D": "The LDP won 315 seats, a two-thirds supermajority"
+   },
+   "answer": "A",
+   "explanation": "It can be hardware or software.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3572,
+   "srcId": "pms-gk-3572",
+   "text": "What is 'two-factor authentication'?",
+   "options": {
+    "A": "AlphaFold, AI that predicts protein structures",
+    "B": "Emmanuelle Charpentier and Jennifer Doudna",
+    "C": "Complaints about interference with water supplies",
+    "D": "Verifying identity with two separate proofs"
+   },
+   "answer": "D",
+   "explanation": "E.g. password plus an OTP.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3573,
+   "srcId": "pms-gk-3573",
+   "text": "What does 'VPN' stand for?",
+   "options": {
+    "A": "Siachen Glacier",
+    "B": "Article 58",
+    "C": "Thar, Lakhra, Sonda, Jhimpir",
+    "D": "Virtual Private Network"
+   },
+   "answer": "D",
+   "explanation": "It encrypts traffic and hides your IP address.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3574,
+   "srcId": "pms-gk-3574",
+   "text": "Pakistan's national AI policy was approved in?",
+   "options": {
+    "A": "2017",
+    "B": "2005",
+    "C": "2015",
+    "D": "2025"
+   },
+   "answer": "D",
+   "explanation": "Full key: 2025 (National AI Policy, July 2025). It aims to build an AI ecosystem and train talent.\nSource: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3575,
+   "srcId": "pms-gk-3575",
+   "text": "Which body regulates telecommunications in Pakistan?",
+   "options": {
+    "A": "Pakistan Telecommunication Authority",
+    "B": "New Jersey, USA",
+    "C": "Sharm el-Sheikh, Egypt",
+    "D": "Salahuddin Ayyubi defeated the Crusaders"
+   },
+   "answer": "A",
+   "explanation": "Full key: Pakistan Telecommunication Authority (PTA). It regulates telecoms and issues licences.\nSource: PMS GK PDF p.200.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.200"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3576,
+   "srcId": "pms-gk-3576",
+   "text": "Pakistan's first satellite launched into space (1990)?",
+   "options": {
+    "A": "SpaceX",
+    "B": "Zarb-e-Azb",
+    "C": "Khewra",
+    "D": "Badr-1"
+   },
+   "answer": "D",
+   "explanation": "It was launched from China on 16 July 1990.\nSource: PMS GK PDF p.200.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.200"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3577,
+   "srcId": "pms-gk-3577",
+   "text": "Pakistan's first remote-sensing satellite launched in 2018?",
+   "options": {
+    "A": "Pascal",
+    "B": "Saponification",
+    "C": "Mantle",
+    "D": "PRSS-1"
+   },
+   "answer": "D",
+   "explanation": "It was launched from China on 9 July 2018.\nSource: PMS GK PDF p.200.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.200"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3578,
+   "srcId": "pms-gk-3578",
+   "text": "Pakistan agreed in 2025 to send its first astronaut to which Chinese space station?",
+   "options": {
+    "A": "Decreases",
+    "B": "Tiangong",
+    "C": "SCO",
+    "D": "Mianwali"
+   },
+   "answer": "B",
+   "explanation": "The agreement with China was announced in 2025.\nSource: PMS GK PDF p.200.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.200"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3579,
+   "srcId": "pms-gk-3579",
+   "text": "Which Pakistani organisation oversees space activities?",
+   "options": {
+    "A": "SUPARCO",
+    "B": "M-3",
+    "C": "WikiLeaks",
+    "D": "Community"
+   },
+   "answer": "A",
+   "explanation": "Founded in 1961 as the Space and Upper Atmosphere Research Commission.\nSource: PMS GK PDF p.200.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.200"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3580,
+   "srcId": "pms-gk-3580",
+   "text": "What is 'e-Rozgar'?",
+   "options": {
+    "A": "President's power to promulgate ordinances",
+    "B": "Higher speed, lower latency, more connected devices",
+    "C": "A Punjab government programme for freelancing training",
+    "D": "A single layer of carbon atoms in a hexagonal lattice"
+   },
+   "answer": "C",
+   "explanation": "It trains youth in digital skills.\nSource: PMS GK PDF p.200.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.200"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3581,
+   "srcId": "pms-gk-3581",
+   "text": "What is 'Raast' in Pakistan?",
+   "options": {
+    "A": "Weight (kg) ÷ height (m)²",
+    "B": "State Bank's instant payment system",
+    "C": "Calcium and magnesium",
+    "D": "Beta cells of the islets of Langerhans"
+   },
+   "answer": "B",
+   "explanation": "Launched in January 2021.\nSource: PMS GK PDF p.200.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.200"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  },
+  {
+   "id": 3582,
+   "srcId": "pms-gk-3582",
+   "text": "Pakistan's digital identity system (NADRA) issues which ID?",
+   "options": {
+    "A": "K. B. Hedgewar",
+    "B": "Surah An-Naml",
+    "C": "Aziz Ahmad",
+    "D": "Computerised National Identity Card"
+   },
+   "answer": "D",
+   "explanation": "Full key: Computerised National Identity Card (CNIC). Also the smart 'NICOP' for overseas Pakistanis.\nSource: PMS GK PDF p.200.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.200"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI"
+  }
+ ]
+}
