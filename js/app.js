@@ -9,8 +9,31 @@
   const YEAR_STORE = "cssMcq.selectedYear";
   const PR = window.PRACTICE_DATA || { banks: [] };   // practice banks (js/practice-data.js)
   const PBANK = {};
-  PR.banks.forEach(b => { PBANK[b.id] = b; b.packById = {}; b.packs.forEach(p => (b.packById[p.id] = p)); });
+  PR.banks.forEach(b => {
+    PBANK[b.id] = b;
+    b.packById = {};
+    b.packs.forEach(p => (b.packById[p.id] = p));
+    if (b.lazyLoad && !b.questions) b.questions = [];
+  });
   let pview = null;                // id of the practice bank being shown (null = yearly papers)
+  const practiceBankLoads = {};
+  function ensurePracticeBankLoaded(bid) {
+    const b = PBANK[bid];
+    if (!b) return Promise.reject(new Error("unknown bank"));
+    if (!b.lazyLoad || (b.questions && b.questions.length >= b.total)) return Promise.resolve(b);
+    if (practiceBankLoads[bid]) return practiceBankLoads[bid];
+    practiceBankLoads[bid] = fetch(b.dataUrl).then(r => {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(doc => {
+      b.questions = doc.questions;
+      return b;
+    }).catch(err => {
+      delete practiceBankLoads[bid];
+      throw err;
+    });
+    return practiceBankLoads[bid];
+  }
 
   if (!DATA || !DATA.byYear) { app.innerHTML = "<p>Could not load js/quiz-data.js.</p>"; return; }
   const YEARS = DATA.years.map(String);
@@ -138,11 +161,18 @@
           </button>`;
         }).join("")}
       </section>
-      ${PR.banks.map(b => `<a class="bank-banner" href="#practice/${b.id}">
+      ${PR.banks.map(b => {
+        const packN = b.setSize || 20;
+        const yearLine = (b.years && b.years.length)
+          ? `CSS ${b.years[b.years.length - 1]}–${b.years[0]} papers, `
+          : "";
+        const label = b.bankKind === "study" ? "items" : "MCQs";
+        return `<a class="bank-banner" href="#practice/${b.id}">
         <span class="bank-ic" aria-hidden="true">${b.icon}</span>
         <span class="bank-txt"><strong>Want more ${esc(b.shortName)}? Open the ${esc(b.name)} practice bank</strong>
-        <small>${b.total} MCQs · CSS ${b.years[b.years.length - 1]}–${b.years[0]} papers, ${b.topics.length} topics and ${b.sets.length} mixed sets of ~20</small></span>
-        <span class="bank-go" aria-hidden="true">→</span></a>`).join("")}
+        <small>${b.total} ${label} · ${yearLine}${b.topics.length} topics and ${b.sets.length} mixed sets of ~${packN}</small></span>
+        <span class="bank-go" aria-hidden="true">→</span></a>`;
+      }).join("")}
       <p class="help">Only 2024, 2025 and 2026 are here: Part-I MCQs for 2016–2023 aren't published on the free source we used
         (those PDFs carry Part-II only), and 2006–2015 aren't on it at all. ${esc(DATA.keyNote || "Answer keys are practice keys, not official FPSC keys.")}</p>`;
     app.querySelectorAll(".subject").forEach(b => b.addEventListener("click", () => startQuiz(b.dataset.id)));
@@ -389,6 +419,15 @@
   }
   function renderPracticeHome(bid) {
     const b = PBANK[bid];
+    if (!b) return;
+    if (b.lazyLoad && (!b.questions || b.questions.length < b.total)) {
+      app.className = "container";
+      app.innerHTML = `<section class="hero compact"><h1><span aria-hidden="true">${b.icon}</span> ${esc(b.name)}</h1><p>Loading ${b.total} MCQs…</p></section>`;
+      ensurePracticeBankLoaded(bid).then(() => renderPracticeHome(bid)).catch(() => {
+        app.innerHTML = `<section class="hero compact"><h1>${esc(b.name)}</h1><p class="help">Could not load this practice bank. Check your connection and try again.</p></section>`;
+      });
+      return;
+    }
     const isStudy = b.bankKind === "study";
     state = null; pview = bid; setMode("objective");
     document.getElementById("brandTitle").textContent = "CSS Practice Bank";
@@ -406,7 +445,8 @@
         Same quiz as the yearly papers — <b style="color:var(--green)">green</b> when you're right, <b style="color:var(--red)">red</b> plus the correct answer when you're not.`;
     const overall = isStudy
       ? `<span class="pill">Items: <b>${b.total}</b></span><span class="pill">Mastered: <b>${mastered}</b></span><span class="pill">To review: <b>${Object.values(loadStudyProgress(b.id)).filter(v => v === "review").length}</b></span>`
-      : `<span class="pill">MCQs: <b>${b.total}</b></span><span class="pill">Packs tried: <b>${tried.length}/${b.packs.length}</b></span><span class="pill">Average best: <b>${avg === null ? "—" : avg + "%"}</b></span><button class="pill pill-btn" id="randomBtn">🎲 Random 20</button>`;
+      : `<span class="pill">MCQs: <b>${b.total}</b></span><span class="pill">Packs tried: <b>${tried.length}/${b.packs.length}</b></span><span class="pill">Average best: <b>${avg === null ? "—" : avg + "%"}</b></span><button class="pill pill-btn" id="randomBtn">🎲 Random ${Math.min(b.setSize || 20, b.total)}</button>`;
+    const partSz = b.partSize || 20;
     const yearTitle = yearPacks.some(p => String(p.label).startsWith("PMS"))
       ? "CSS & PMS past papers"
       : "CSS past papers";
@@ -422,12 +462,12 @@
       </section>
       <div class="disclaimer" role="note"><b>${keyLabel}</b> ${esc(keyNote(b))}</div>
 
-      <h2 class="sec-title">${yearTitle} <small>${yearSmall}</small></h2>
+      ${yearPacks.length ? `<h2 class="sec-title">${yearTitle} <small>${yearSmall}</small></h2>
       <section class="pack-strip">
         ${yearPacks.map(p => packBtn(b, p, sc, "pack-chip", (r, pc) => `<strong>${esc(p.label)}</strong><small>${p.q.length} ${isStudy ? "items" : "MCQs"}</small>${isStudy ? "" : chip(r, pc)}`)).join("")}
-      </section>
+      </section>` : ""}
 
-      <h2 class="sec-title">By topic <small>${b.topics.length} topics · each split into parts of up to 20</small></h2>
+      <h2 class="sec-title">By topic <small>${b.topics.length} topics · each split into parts of up to ${partSz}</small></h2>
       <section class="grid topic-grid">
         ${b.topics.map(t => {
           const done = t.packs.filter(id => sc[id]).length;
@@ -453,6 +493,15 @@
   }
   function startPractice(bid, packId, reuse) {
     const b = PBANK[bid];
+    if (!b) return;
+    if (b.lazyLoad && (!b.questions || b.questions.length < b.total)) {
+      app.className = "container";
+      app.innerHTML = `<section class="hero compact"><h1>${esc(b.name)}</h1><p>Loading questions…</p></section>`;
+      ensurePracticeBankLoaded(bid).then(() => startPractice(bid, packId, reuse)).catch(() => {
+        app.innerHTML = `<p class="help">Could not load questions for this pack.</p>`;
+      });
+      return;
+    }
     if (b.bankKind === "study") return startStudyPractice(bid, packId, reuse);
     let pack = b.packById[packId];
     if (packId === "random") {
@@ -460,9 +509,10 @@
       if (!idx) {
         idx = b.questions.map((_, i) => i);
         for (let i = idx.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [idx[i], idx[j]] = [idx[j], idx[i]]; }
-        idx = idx.slice(0, Math.min(20, idx.length));
+        idx = idx.slice(0, Math.min(b.setSize || 20, idx.length));
       }
-      pack = { id: "random", kind: "random", title: "Random 20", label: "Random", q: idx };
+      const rndN = idx ? idx.length : Math.min(b.setSize || 20, b.total);
+      pack = { id: "random", kind: "random", title: "Random " + rndN, label: "Random", q: idx };
     }
     if (!pack) return renderPracticeHome(bid);
     pview = bid; setMode("objective");
@@ -485,7 +535,8 @@
       nextId = ni > 0 && ni < ids.length ? ids[ni] : null;
     }
     else if (pack.kind === "random") nextId = "random";
-    const nextLabel = nextId === "random" ? "another random 20" : nextId ? b.packById[nextId].title : "";
+    const rndSize = b.setSize || 20;
+    const nextLabel = nextId === "random" ? "another random " + rndSize : nextId ? b.packById[nextId].title : "";
     state = { subj, year, tag: pack.kind === "year" ? "Past paper" : "Practice", practice: { bank: bid, pack: pack.id, qidx: pack.q, nextId, nextLabel }, i: 0, answers: new Array(subj.questions.length).fill(null) };
     document.title = subj.title + " · " + b.name + " practice";
     setHash("practice/" + bid + "/" + pack.id);

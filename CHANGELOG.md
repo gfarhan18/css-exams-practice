@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-14 — PMS GK MCQs practice bank (6,346 items)
+
+### Added
+- **PMS GK MCQs** practice bank (`#practice/pms-gk-mcqs`) with all **6,346** one-liner GK MCQs from the user-supplied PMS GK PDF: four options each, instant feedback, explanations, and PDF page sources.
+- Ten topic filters: Current Affairs, Pakistan Affairs, World GK, Everyday Science, Geography, Computer & AI, Islamiat, Urdu & English, General (Inventions/Units), and PMS/PPSC Past Papers; plus **254** mixed sets of 25 in bank order.
+- **Lazy-loaded** bank JSON (`data/practice/pms-gk-mcqs/…`) so `js/practice-data.js` stays small on other pages; questions load when you open the PMS GK section.
+- Scripts: `scripts/upgrade-pms-gk-distractors.py`, `scripts/verify-pms-gk-site.py` (and packaged upgrade queue JSON).
+
+### Changed
+- **Objective home** bank banners: skip the “CSS undefined–undefined papers” line when a bank has no CSS year packs; show pack size from catalog (`setSize` / `partSize`).
+- **Practice bank home** hides the empty “CSS past papers” strip when there are no year packs; random-pack size follows each bank’s `setSize`.
+
 ## 2026-11-29 — Sentence Correction & Change of Voice → MCQ mode
 
 ### Changed

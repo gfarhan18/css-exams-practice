@@ -269,6 +269,30 @@
       ],
       "sourceNotes": "Preposition MCQs from CSS Precis 2017–2026 and PMS English Precis 2019–2024. Printed four-option order preserved where the paper was an MCQ. Fill-in blanks given plausible distractors. Practice keys, not official FPSC/PPSC keys.",
       "setOrderNote": "CSS years then PMS years; topics = one exam year"
+    },
+    {
+      "id": "pms-gk-mcqs",
+      "name": "PMS GK MCQs",
+      "shortName": "PMS GK MCQs",
+      "icon": "🧠",
+      "lazyLoad": true,
+      "file": "data/practice/pms-gk-mcqs/pms-gk-mcqs-practice.json",
+      "setSize": 25,
+      "partSize": 25,
+      "topics": [
+        { "id": "current-affairs", "file": "data/practice/pms-gk-mcqs/by-topic/current-affairs.json", "icon": "📰" },
+        { "id": "pakistan-affairs", "file": "data/practice/pms-gk-mcqs/by-topic/pakistan-affairs.json", "icon": "🇵🇰" },
+        { "id": "world-gk", "file": "data/practice/pms-gk-mcqs/by-topic/world-gk.json", "icon": "🌍" },
+        { "id": "everyday-science", "file": "data/practice/pms-gk-mcqs/by-topic/everyday-science.json", "icon": "🔬" },
+        { "id": "geography", "file": "data/practice/pms-gk-mcqs/by-topic/geography.json", "icon": "🗺️" },
+        { "id": "computer-ai", "file": "data/practice/pms-gk-mcqs/by-topic/computer-ai.json", "icon": "💻" },
+        { "id": "islamiat", "file": "data/practice/pms-gk-mcqs/by-topic/islamiat.json", "icon": "🕌" },
+        { "id": "urdu-english", "file": "data/practice/pms-gk-mcqs/by-topic/urdu-english.json", "icon": "📝" },
+        { "id": "general-inventions-units", "file": "data/practice/pms-gk-mcqs/by-topic/general-inventions-units.json", "icon": "💡" },
+        { "id": "pms-ppsc-past-papers", "file": "data/practice/pms-gk-mcqs/by-topic/pms-ppsc-past-papers.json", "icon": "📄" }
+      ],
+      "sourceNotes": "6,346 one-liner GK MCQs from the user-supplied PMS GK PDF (340 pp., edition updated 12 Dec 2026). Answers follow the PDF key; three wrong options per item were generated and upgraded for plausibility. Not official PPSC keys.",
+      "setOrderNote": "Bank order (Parts A–J of the PDF)"
     }
   ]
 }
