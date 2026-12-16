@@ -7,34 +7,31 @@
       "id": 901,
       "subpoint": "a.ix",
       "options": {
-        "A": "First review of the EFF and inaugural review of the RSF",
+        "A": "Second review of the EFF and first review of the RSF",
         "B": "Third review of the EFF and second review of the RSF",
         "C": "Fourth review of the EFF and third review of the RSF",
-        "D": "Second review of the EFF only (no RSF review)"
-      },
-      "explanation": "Correct answer: Third review of the EFF and second review of the RSF. Gross reserves stood at $16 billion at end-December 2025."
+        "D": "Third review of the EFF and first review of the RSF"
+      }
     },
     {
       "id": 902,
       "subpoint": "a.ix",
       "options": {
         "A": "$14.5 billion",
-        "B": "$11.0 billion",
-        "C": "$12.8 billion",
-        "D": "$16.2 billion"
-      },
-      "explanation": "Correct answer: $14.5 billion. 5 billion. 5 billion. 5 billion. 5 billion. 5 billion. 5 billion. 5 billion. 5 billion. 5 billion. 5 billion. 5 billion. 5 billion. 5 billion. They rose to $16 billion by end-December 2025."
+        "B": "$9.4 billion",
+        "C": "$12.1 billion",
+        "D": "$17.8 billion"
+      }
     },
     {
       "id": 903,
       "subpoint": "a.ix",
       "options": {
         "A": "SDR 914 million",
-        "B": "SDR 500 million",
-        "C": "SDR 650 million",
-        "D": "SDR 820 million"
-      },
-      "explanation": "Correct answer: SDR 914 million. It was disbursed under the EFF and RSF."
+        "B": "SDR 760 million",
+        "C": "SDR 1,020 million",
+        "D": "SDR 530 million"
+      }
     },
     {
       "id": 904,
@@ -42,296 +39,269 @@
       "options": {
         "A": "Global Peace Index",
         "B": "Global Terrorism Index",
-        "C": "Global Innovation Index",
-        "D": "Corruption Perceptions Index"
-      },
-      "explanation": "Correct answer: Global Terrorism Index. Burkina Faso was 2nd."
+        "C": "Fragile States Index",
+        "D": "Global Hunger Index"
+      }
     },
     {
       "id": 905,
       "subpoint": "a.i",
       "options": {
-        "A": "Global Innovation Index",
+        "A": "Human Development Report",
         "B": "Global Hunger Index",
         "C": "Global Peace Index",
         "D": "WEF Global Gender Gap Report"
-      },
-      "explanation": "Correct answer: WEF Global Gender Gap Report. It was 148th out of 148 in 2025."
+      }
     },
     {
       "id": 906,
       "subpoint": "a.i",
       "options": {
-        "A": "Global Hunger Index",
-        "B": "Corruption Perceptions Index",
+        "A": "Global Competitiveness Index",
+        "B": "Global Peace Index",
         "C": "Global Innovation Index",
-        "D": "Global Peace Index"
-      },
-      "explanation": "Correct answer: Global Innovation Index. It was 99th in 2025."
+        "D": "Corruption Perceptions Index"
+      }
     },
     {
       "id": 907,
       "subpoint": "a.i",
       "options": {
-        "A": "Global Peace Index",
-        "B": "Global Innovation Index",
+        "A": "Global Food Security Index",
+        "B": "Multidimensional Poverty Index",
         "C": "Global Hunger Index",
-        "D": "WEF Global Gender Gap Report"
-      },
-      "explanation": "Correct answer: Global Hunger Index. The score was 25.5."
+        "D": "Global Peace Index"
+      }
     },
     {
       "id": 908,
       "subpoint": "a.i",
       "options": {
         "A": "Global Terrorism Index",
-        "B": "Henley Passport Index",
-        "C": "Global Hunger Index",
+        "B": "Fragile States Index",
+        "C": "Democracy Index",
         "D": "Global Peace Index"
-      },
-      "explanation": "Correct answer: Global Peace Index. It was 146th in 2025."
+      }
     },
     {
       "id": 909,
       "subpoint": "a.i",
       "options": {
-        "A": "UNDP Human Development Index 2024",
-        "B": "World Development Report 2026",
-        "C": "Human Development Report 2025",
+        "A": "Global Hunger Index 2026",
+        "B": "Climate Risk Index 2026",
+        "C": "World Happiness Report 2026",
         "D": "Human Development Report 2026"
-      },
-      "explanation": "Correct answer: Human Development Report 2026. It was 'low' in 2025."
+      }
     },
     {
       "id": 910,
       "subpoint": "a.i",
       "options": {
-        "A": "Global Terrorism Index",
-        "B": "WEF Global Gender Gap Report",
+        "A": "Democracy Index",
+        "B": "Global Peace Index",
         "C": "Corruption Perceptions Index",
-        "D": "Global Hunger Index"
-      },
-      "explanation": "Correct answer: Corruption Perceptions Index. Score 28."
+        "D": "World Press Freedom Index"
+      }
     },
     {
       "id": 911,
       "subpoint": "a.i",
       "options": {
-        "A": "Climate Risk Index 2025",
-        "B": "Climate Change Performance Index 2026",
-        "C": "Global Climate Risk Index 2024",
+        "A": "Global Hunger Index 2026",
+        "B": "Global Peace Index 2026",
+        "C": "Human Development Report 2026",
         "D": "Climate Risk Index 2026"
-      },
-      "explanation": "Correct answer: Climate Risk Index 2026. It was released at COP30."
+      }
     },
     {
       "id": 912,
       "subpoint": "a.viii",
       "options": {
-        "A": "Visa Restrictions Index",
-        "B": "Arton Capital Passport Index",
-        "C": "Nomad Passport Index",
+        "A": "Global Peace Index",
+        "B": "Global Innovation Index",
+        "C": "World Press Freedom Index",
         "D": "Henley Passport Index"
-      },
-      "explanation": "Correct answer: Henley Passport Index. The July 2026 update."
+      }
     },
     {
       "id": 913,
       "subpoint": "a.ix",
       "options": {
         "A": "WIPO",
-        "B": "World Bank",
-        "C": "UNESCO",
-        "D": "International Monetary Fund"
-      },
-      "explanation": "Correct answer: WIPO. (World Intellectual Property Organization). It is headquartered in Geneva."
+        "B": "WTO",
+        "C": "UNCTAD",
+        "D": "World Bank"
+      }
     },
     {
       "id": 914,
       "subpoint": "a.ix",
       "options": {
-        "A": "United Nations Development Programme",
+        "A": "UN Women",
         "B": "World Economic Forum",
-        "C": "International Labour Organization",
-        "D": "Organisation for Economic Co-operation and Development"
-      },
-      "explanation": "Correct answer: World Economic Forum. It measures four sub-indices."
+        "C": "World Bank",
+        "D": "International Labour Organization"
+      }
     },
     {
       "id": 915,
       "subpoint": "a.i",
       "options": {
-        "A": "Economic participation and opportunity, political empowerment, educational attainment, health",
+        "A": "Economic output, literacy, life expectancy, governance quality",
         "B": "Economic participation, educational attainment, health and survival, political empowerment",
-        "C": "Political empowerment, health and survival, educational attainment, economic participation",
-        "D": "Labour-force participation, wage equality, literacy, life expectancy"
-      },
-      "explanation": "Correct answer: Economic participation, educational attainment, health and survival, political empowerment. Pakistan's weakest is economic participation."
+        "C": "Employment, schooling, nutrition, legal rights",
+        "D": "Income equality, school enrolment, maternal mortality, voting rights"
+      }
     },
     {
       "id": 916,
       "subpoint": "a.i",
       "options": {
-        "A": "Nepal",
+        "A": "India",
         "B": "Bangladesh",
-        "C": "India",
-        "D": "Pakistan"
-      },
-      "explanation": "Correct answer: Bangladesh. It has had women leaders for decades."
+        "C": "Sri Lanka",
+        "D": "Nepal"
+      }
     },
     {
       "id": 917,
       "subpoint": "a.i",
       "options": {
         "A": "122",
-        "B": "160",
-        "C": "139",
-        "D": "117"
-      },
-      "explanation": "Correct answer: 122. Countries with low scores are not ranked."
+        "B": "116",
+        "C": "127",
+        "D": "136"
+      }
     },
     {
       "id": 918,
       "subpoint": "a.i",
       "options": {
-        "A": "35.0–49.9",
-        "B": "10.0–19.9",
+        "A": "10.0–19.9",
+        "B": "35.0–49.9",
         "C": "20.0–34.9",
-        "D": "50.0 or above"
-      },
-      "explanation": "Correct answer: 20.0–34.9. 0–34.9. 0–34.9. 0–34.9. 0–34.9. 0–34.9. 0–34.9. 0–34.9. 0–34.9. 0–34.9. 0–34.9. 0–34.9. 0–34.9. 0–34.9. Pakistan scored 25.5."
+        "D": "5.0–9.9"
+      }
     },
     {
       "id": 919,
       "subpoint": "a.i",
       "options": {
-        "A": "34.0",
+        "A": "28.7",
         "B": "36.2",
-        "C": "47.0",
-        "D": "31.8"
-      },
-      "explanation": "Correct answer: 36.2. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2. It has improved to 25.5 in 2026."
+        "C": "32.4",
+        "D": "41.9"
+      }
     },
     {
       "id": 920,
       "subpoint": "a.i",
       "options": {
         "A": "Afghanistan",
-        "B": "Yemen",
-        "C": "Somalia",
-        "D": "Sudan"
-      },
-      "explanation": "Correct answer: Afghanistan. Pakistan's 25.5 is next."
+        "B": "Bangladesh",
+        "C": "Nepal",
+        "D": "India"
+      }
     },
     {
       "id": 921,
       "subpoint": "a.i",
       "options": {
-        "A": "102nd",
-        "B": "95th",
+        "A": "88th",
+        "B": "105th",
         "C": "100th",
-        "D": "90th"
-      },
-      "explanation": "Correct answer: 100th. Bangladesh was 84th."
+        "D": "111th"
+      }
     },
     {
       "id": 922,
       "subpoint": "a.i",
       "options": {
-        "A": "29.5%",
-        "B": "39.7%",
+        "A": "24.8%",
+        "B": "29.2%",
         "C": "33.6%",
-        "D": "43.7%"
-      },
-      "explanation": "Correct answer: 33.6%. 6%. 6%. 6%. 6%. 6%. 6%. 6%. 6%. 6%. 6%. 6%. 6%. 6%. It is the highest dimension of concern."
+        "D": "38.1%"
+      }
     },
     {
       "id": 923,
       "subpoint": "a.i",
       "options": {
-        "A": "Global Happiness Report",
-        "B": "WEF Global Gender Gap Report",
-        "C": "World Competitiveness Ranking",
+        "A": "Freedom in the World",
+        "B": "Global Peace Index",
+        "C": "Rule of Law Index",
         "D": "Democracy Index"
-      },
-      "explanation": "Correct answer: Democracy Index. Norway usually leads."
+      }
     },
     {
       "id": 924,
       "subpoint": "a.i",
       "options": {
-        "A": "New Zealand",
-        "B": "Denmark",
-        "C": "Austria",
+        "A": "Denmark",
+        "B": "Norway",
+        "C": "New Zealand",
         "D": "Iceland"
-      },
-      "explanation": "Correct answer: Iceland. It has led since 2008."
+      }
     },
     {
       "id": 925,
       "subpoint": "a.i",
       "options": {
-        "A": "89",
+        "A": "62",
         "B": "99",
-        "C": "103",
-        "D": "102"
-      },
-      "explanation": "Correct answer: 99. It was a broad deterioration."
+        "C": "78",
+        "D": "121"
+      }
     },
     {
       "id": 926,
       "subpoint": "a.i",
       "options": {
-        "A": "67",
-        "B": "62",
-        "C": "51",
+        "A": "42",
+        "B": "53",
+        "C": "75",
         "D": "61"
-      },
-      "explanation": "Correct answer: 61. It was the highest since 1946."
+      }
     },
     {
       "id": 927,
       "subpoint": "a.i",
       "options": {
         "A": "8.574",
-        "B": "10.118",
-        "C": "11.147",
-        "D": "4.457"
-      },
-      "explanation": "Correct answer: 8.574. Burkina Faso was 8.324."
+        "B": "7.912",
+        "C": "8.213",
+        "D": "9.108"
+      }
     },
     {
       "id": 928,
       "subpoint": "a.i",
       "options": {
-        "A": "780",
-        "B": "630",
+        "A": "512",
+        "B": "820",
         "C": "1,045",
-        "D": "940"
-      },
-      "explanation": "Correct answer: 1,045. Deaths were 1,139."
+        "D": "1,380"
+      }
     },
     {
       "id": 929,
       "subpoint": "a.vi",
       "options": {
         "A": "280%",
-        "B": "310%",
-        "C": "340%",
-        "D": "420%"
-      },
-      "explanation": "Correct answer: 280%. Overall deaths still fell 28%."
+        "B": "35%",
+        "C": "120%",
+        "D": "410%"
+      }
     },
     {
       "id": 930,
-      "subpoint": "a.i",
+      "subpoint": "a.ix",
       "options": {
-        "A": "Abraham Lincoln",
-        "B": "North Sea and Baltic Sea",
-        "C": "Peace for all, dignity for all",
+        "A": "He served as Mossad director",
+        "B": "He served as Israel's Defence Minister",
+        "C": "He served as Shin Bet chief",
         "D": "He served as IDF Chief of Staff"
-      },
-      "explanation": "Correct answer: He served as IDF Chief of Staff. He is now Israel's Prime Minister (since 10 December 2026)."
+      }
     },
     {
       "id": 931,
@@ -339,10 +309,9 @@
       "options": {
         "A": "Yashar",
         "B": "Likud",
-        "C": "Yesh Atid",
-        "D": "National Unity"
-      },
-      "explanation": "Correct answer: Yashar. It won 21 seats in October 2026."
+        "C": "Blue and White",
+        "D": "Yesh Atid"
+      }
     },
     {
       "id": 932,
@@ -351,42 +320,38 @@
         "A": "Amir Ohana",
         "B": "Yariv Levin",
         "C": "Matan Kahana",
-        "D": "Yuli Edelstein"
-      },
-      "explanation": "Correct answer: Matan Kahana. He was chosen after the 26th Knesset convened."
+        "D": "Mickey Levy"
+      }
     },
     {
       "id": 933,
       "subpoint": "a.viii",
       "options": {
-        "A": "9",
+        "A": "10",
         "B": "19",
-        "C": "22",
-        "D": "21"
-      },
-      "explanation": "Correct answer: 19. They did not join either bloc."
+        "C": "14",
+        "D": "25"
+      }
     },
     {
       "id": 934,
       "subpoint": "a.i",
       "options": {
-        "A": "Eastern Ukraine",
+        "A": "Thailand and Cambodia",
         "B": "Pakistan and Afghanistan's Taliban government",
-        "C": "Yousaf Raza Gilani",
-        "D": "Saudi Arabia, Türkiye and Pakistan"
-      },
-      "explanation": "Correct answer: Pakistan and Afghanistan's Taliban government. Qatar and Türkiye mediated the talks."
+        "C": "India and Pakistan",
+        "D": "Armenia and Azerbaijan"
+      }
     },
     {
       "id": 935,
       "subpoint": "a.i",
       "options": {
-        "A": "Doha",
+        "A": "Ankara",
         "B": "Istanbul",
-        "C": "Abu Dhabi",
-        "D": "Tehran"
-      },
-      "explanation": "Correct answer: Istanbul. Türkiye and Qatar mediated."
+        "C": "Tashkent",
+        "D": "Riyadh"
+      }
     },
     {
       "id": 936,
@@ -394,274 +359,249 @@
       "options": {
         "A": "Saudi Arabia",
         "B": "Qatar",
-        "C": "United States",
-        "D": "China"
-      },
-      "explanation": "Correct answer: Qatar. It was announced in Doha."
+        "C": "Oman",
+        "D": "Iran"
+      }
     },
     {
       "id": 937,
       "subpoint": "a.ix",
       "options": {
         "A": "9 October 2026",
-        "B": "9 October 2025",
-        "C": "9 November 2026",
-        "D": "5 November 2025"
-      },
-      "explanation": "Correct answer: 9 October 2026. Navi Pillay won."
+        "B": "2 October 2026",
+        "C": "16 October 2026",
+        "D": "6 October 2026"
+      }
     },
     {
       "id": 938,
       "subpoint": "a.i",
       "options": {
         "A": "International Court of Justice",
-        "B": "Permanent Court of Arbitration",
+        "B": "International Tribunal for the Law of the Sea",
         "C": "International Criminal Court",
-        "D": "Special Tribunal for Lebanon"
-      },
-      "explanation": "Correct answer: International Criminal Court. She was also a judge at the Rwanda tribunal (ICTR)."
+        "D": "European Court of Human Rights"
+      }
     },
     {
       "id": 939,
       "subpoint": "a.ix",
       "options": {
         "A": "Navanethem (Navi) Pillay",
-        "B": "Desmond Tutu",
-        "C": "Nelson Mandela",
-        "D": "Kofi Annan"
-      },
-      "explanation": "Correct answer: Navanethem (Navi) Pillay. She was the UN High Commissioner for Human Rights (2008–14)."
+        "B": "Albie Sachs",
+        "C": "Desmond Tutu",
+        "D": "Thuli Madonsela"
+      }
     },
     {
       "id": 940,
       "subpoint": "a.xi",
       "options": {
-        "A": "360 Articles",
-        "B": "310 Articles",
+        "A": "212 Articles",
+        "B": "256 Articles",
         "C": "280 Articles",
-        "D": "420 Articles"
-      },
-      "explanation": "Correct answer: 280 Articles. Later amendments added lettered articles such as 25-A and 19-A without changing the count in the Preamble."
+        "D": "300 Articles"
+      }
     },
     {
       "id": 941,
       "subpoint": "a.xi",
       "options": {
         "A": "12 March 1949, Liaquat Ali Khan",
-        "B": "12 January 1950, Liaquat Ali Khan",
-        "C": "8 January 1948, Liaquat Ali Khan",
-        "D": "15 March 1949, Liaquat Ali Khan"
-      },
-      "explanation": "Correct answer: 12 March 1949, Liaquat Ali Khan. It was made a substantive part of the Constitution as Article 2-A by the 1985 Eighth Amendment."
+        "B": "23 March 1949, Liaquat Ali Khan",
+        "C": "12 March 1949, Khawaja Nazimuddin",
+        "D": "12 March 1950, Chaudhry Muhammad Ali"
+      }
     },
     {
       "id": 942,
       "subpoint": "a.xi",
       "options": {
-        "A": "23 May 1956",
-        "B": "18 March 1956",
-        "C": "25 May 1957",
+        "A": "14 August 1956",
+        "B": "1 March 1956",
+        "C": "8 June 1962",
         "D": "23 March 1956"
-      },
-      "explanation": "Correct answer: 23 March 1956. It declared Pakistan an 'Islamic Republic' and was abrogated in 1958 by Iskander Mirza and Ayub Khan."
+      }
     },
     {
       "id": 943,
       "subpoint": "a.xi",
       "options": {
-        "A": "Sindh",
-        "B": "Balochistan",
-        "C": "Gilgit-Baltistan",
+        "A": "Pakhtunkhwa",
+        "B": "Pukhtunistan",
+        "C": "Sarhad Province",
         "D": "Khyber Pakhtunkhwa"
-      },
-      "explanation": "Correct answer: Khyber Pakhtunkhwa. It also abolished the Concurrent List, strengthened the CCI and NFC, added Article 25-A and 19-A, and removed Article 58(2)(b)."
+      }
     },
     {
       "id": 944,
       "subpoint": "a.xi",
       "options": {
-        "A": "Free and compulsory education for children aged 4.25–16",
+        "A": "Free and compulsory education for children aged 6–14",
         "B": "Free and compulsory education for children aged 5–16",
-        "C": "Free and compulsory education for children aged 5.6–16",
-        "D": "Free and compulsory education for children aged 4.65–16"
-      },
-      "explanation": "Correct answer: Free and compulsory education for children aged 5–16. It was inserted by the 18th Amendment."
+        "C": "Free healthcare for children aged 5–16",
+        "D": "Free technical training for youth aged 16–25"
+      }
     },
     {
       "id": 945,
       "subpoint": "a.xi",
       "options": {
-        "A": "Freedom of religion",
-        "B": "Fundamental rights",
+        "A": "Fundamental rights",
+        "B": "Freedom of speech",
         "C": "High treason",
-        "D": "Right to information"
-      },
-      "explanation": "Correct answer: High treason. It covers abrogating or subverting the Constitution."
+        "D": "Right to property"
+      }
     },
     {
       "id": 946,
       "subpoint": "a.xi",
       "options": {
         "A": "25th Amendment",
-        "B": "22nd Amendment",
-        "C": "20th Amendment",
-        "D": "33rd Amendment"
-      },
-      "explanation": "Correct answer: 25th Amendment. After the merger, FATA's separate seats were abolished."
+        "B": "20th Amendment",
+        "C": "22nd Amendment",
+        "D": "26th Amendment"
+      }
     },
     {
       "id": 947,
       "subpoint": "a.xi",
       "options": {
-        "A": "24th Amendment",
+        "A": "19th Amendment",
         "B": "21st Amendment",
-        "C": "11th Amendment",
-        "D": "19th Amendment"
-      },
-      "explanation": "Correct answer: 21st Amendment. Military courts had a two-year sunset clause and were extended by the 23rd Amendment (2017)."
+        "C": "22nd Amendment",
+        "D": "23rd Amendment"
+      }
     },
     {
       "id": 948,
       "subpoint": "a.xi",
       "options": {
-        "A": "16th Amendment",
-        "B": "22nd Amendment",
-        "C": "21st Amendment",
+        "A": "8th Amendment",
+        "B": "17th Amendment",
+        "C": "19th Amendment",
         "D": "18th Amendment"
-      },
-      "explanation": "Correct answer: 18th Amendment. It was introduced by the 8th (1985), removed by the 13th (1997) and restored by the 17th (2003)."
+      }
     },
     {
       "id": 949,
       "subpoint": "a.xi",
       "options": {
-        "A": "Federal Public Service Commission",
+        "A": "Council of Common Interests",
         "B": "National Finance Commission",
-        "C": "Council of Common Interests",
-        "D": "Election Commission of Pakistan"
-      },
-      "explanation": "Correct answer: National Finance Commission. The NFC distributes federal revenue between the centre and provinces."
+        "C": "Election Commission of Pakistan",
+        "D": "Public Service Commission"
+      }
     },
     {
       "id": 950,
       "subpoint": "a.xi",
       "options": {
-        "A": "Article 97",
-        "B": "Article 50",
-        "C": "Article 51",
+        "A": "Article 148",
+        "B": "Article 168",
+        "C": "Article 175",
         "D": "Article 153"
-      },
-      "explanation": "Correct answer: Article 153. It is chaired by the Prime Minister, with the four provincial Chief Ministers and three federal ministers."
+      }
     },
     {
       "id": 951,
       "subpoint": "a.xi",
       "options": {
-        "A": "Provincial languages",
+        "A": "Islamic way of life",
         "B": "National language",
-        "C": "Official religion",
-        "D": "National anthem"
-      },
-      "explanation": "Correct answer: National language. It set a 15-year deadline (by 1988) for adopting Urdu for official purposes."
+        "C": "Emergency powers",
+        "D": "Jurisdiction of the Federal Shariat Court"
+      }
     },
     {
       "id": 952,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
-        "A": "53 years",
+        "A": "35 years",
         "B": "45 years",
         "C": "40 years",
-        "D": "48 years"
-      },
-      "explanation": "Correct answer: 45 years. For comparison, a member of the National Assembly must be 25 and a Senator 30."
+        "D": "50 years"
+      }
     },
     {
       "id": 953,
       "subpoint": "a.xi",
       "options": {
-        "A": "101",
-        "B": "90",
+        "A": "84",
+        "B": "100",
         "C": "96",
-        "D": "106"
-      },
-      "explanation": "Correct answer: 96. The Senate is based on equal provincial representation: 23 seats per province plus 4 for Islamabad."
+        "D": "104"
+      }
     },
     {
       "id": 954,
       "subpoint": "a.xi",
       "options": {
-        "A": "Advisory jurisdiction in constitutional matters",
-        "B": "Appellate jurisdiction in civil cases only",
-        "C": "Original jurisdiction in inter-governmental disputes",
+        "A": "Appellate jurisdiction over high court criminal cases",
+        "B": "Advisory jurisdiction on references by the President",
+        "C": "Power to review its own judgments",
         "D": "Original jurisdiction in matters of public importance and fundamental rights"
-      },
-      "explanation": "Correct answer: Original jurisdiction in matters of public importance and fundamental rights. The 26th Amendment moved some jurisdiction to constitutional benches."
+      }
     },
     {
       "id": 955,
       "subpoint": "a.xi",
       "options": {
         "A": "Local government",
-        "B": "Provincial emergency",
-        "C": "Federal legislative procedure",
-        "D": "Islamic provisions"
-      },
-      "explanation": "Correct answer: Local government. It was added by the 18th Amendment."
+        "B": "Emergency provisions",
+        "C": "Provincial finance",
+        "D": "Federal legislation"
+      }
     },
     {
       "id": 956,
       "subpoint": "a.xi",
       "options": {
-        "A": "1879",
-        "B": "1870",
+        "A": "1869",
+        "B": "1882",
         "C": "1875",
-        "D": "1872"
-      },
-      "explanation": "Correct answer: 1875. It is now Aligarh Muslim University."
+        "D": "1886"
+      }
     },
     {
       "id": 957,
       "subpoint": "a.xi",
       "options": {
-        "A": "The Loyal Mohammadans of India",
-        "B": "Tahdhib-ul-Akhlaq",
-        "C": "Cause of the Indian Revolt",
+        "A": "Aathar-us-Sanadid",
+        "B": "Tahzib-ul-Akhlaq",
+        "C": "Khutbat-e-Ahmadiya",
         "D": "Asbab-e-Baghawat-e-Hind"
-      },
-      "explanation": "Correct answer: Asbab-e-Baghawat-e-Hind. He argued Indians had no voice in the legislature."
+      }
     },
     {
       "id": 958,
       "subpoint": "a.xi",
       "options": {
-        "A": "1903 (Lord Curzon) / 1909",
+        "A": "1905 (Lord Curzon) / 1919",
         "B": "1905 (Lord Curzon) / 1911",
-        "C": "1907 (Lord Curzon) / 1912",
-        "D": "1911 (Lord Curzon) / 1915"
-      },
-      "explanation": "Correct answer: 1905 (Lord Curzon) / 1911. It created a Muslim-majority province, East Bengal and Assam."
+        "C": "1909 (Lord Minto) / 1911",
+        "D": "1905 (Lord Ripon) / 1915"
+      }
     },
     {
       "id": 959,
       "subpoint": "a.xi",
       "options": {
-        "A": "Sir Syed Ahmad Khan",
-        "B": "Nawab Viqar-ul-Mulk",
-        "C": "Nawab Salimullah",
+        "A": "Nawab Salimullah",
+        "B": "Nawab Mohsin-ul-Mulk",
+        "C": "Maulana Muhammad Ali Jauhar",
         "D": "Sir Aga Khan III"
-      },
-      "explanation": "Correct answer: Sir Aga Khan III. It met Viceroy Lord Minto and asked for separate electorates for Muslims."
+      }
     },
     {
       "id": 960,
       "subpoint": "a.xi",
       "options": {
         "A": "30 December 1906, Dhaka",
-        "B": "28 October 1907, Dhaka",
-        "C": "26 January 1905, Dhaka",
-        "D": "30 May 1906, Dhaka"
-      },
-      "explanation": "Correct answer: 30 December 1906, Dhaka. It was founded at the Muhammadan Educational Conference session presided over by Nawab Viqar-ul-Mulk."
+        "B": "30 December 1906, Lahore",
+        "C": "1 October 1906, Simla",
+        "D": "30 December 1905, Dhaka"
+      }
     },
     {
       "id": 961,
@@ -669,32 +609,29 @@
       "options": {
         "A": "Minto–Morley Reforms",
         "B": "Montagu–Chelmsford Reforms",
-        "C": "Simon Commission reforms",
-        "D": "Rowlatt Act"
-      },
-      "explanation": "Correct answer: Minto–Morley Reforms. This was the first constitutional recognition of Muslims as a separate political community in British India."
+        "C": "Wavell Plan",
+        "D": "Cripps Proposals"
+      }
     },
     {
       "id": 962,
       "subpoint": "a.xi",
       "options": {
-        "A": "Muslim League and the British Crown",
+        "A": "Muslim League and the British Government",
         "B": "Congress and the Muslim League",
-        "C": "Congress and the British",
-        "D": "AIML and Khilafat Committee"
-      },
-      "explanation": "Correct answer: Congress and the Muslim League. Congress accepted separate electorates."
+        "C": "Congress and the British Government",
+        "D": "Muslim League and the Khilafat Committee"
+      }
     },
     {
       "id": 963,
       "subpoint": "a.xi",
       "options": {
-        "A": "Gandhi and Nehru",
-        "B": "Jinnah and Iqbal",
-        "C": "Malik and Fazlul Haq",
+        "A": "Motilal Nehru and C. R. Das",
+        "B": "Chaudhry Khaliquzzaman and Liaquat Ali Khan",
+        "C": "Aga Khan and Nawab Salimullah",
         "D": "Ali Brothers"
-      },
-      "explanation": "Correct answer: Ali Brothers. (Maulana Muhammad Ali Jauhar & Shaukat Ali)."
+      }
     },
     {
       "id": 964,
@@ -703,119 +640,108 @@
         "A": "Lahore",
         "B": "Delhi",
         "C": "Amritsar",
-        "D": "Jallianwala"
-      },
-      "explanation": "Correct answer: Amritsar. General Dyer ordered troops to fire on a peaceful crowd protesting the Rowlatt Act."
+        "D": "Lucknow"
+      }
     },
     {
       "id": 965,
       "subpoint": "a.xi",
       "options": {
-        "A": "It recommended partition",
-        "B": "It granted dominion status immediately",
+        "A": "It proposed Dominion status within one year",
+        "B": "It was formed by the Viceroy's Executive Council alone",
         "C": "It had no Indian member",
-        "D": "It was headed by an Indian"
-      },
-      "explanation": "Correct answer: It had no Indian member. Its slogan was 'Simon Go Back'."
+        "D": "It recommended the partition of Bengal"
+      }
     },
     {
       "id": 966,
       "subpoint": "a.xi",
       "options": {
         "A": "March 1927",
-        "B": "March 1928",
+        "B": "March 1931",
         "C": "March 1929",
-        "D": "March 1930"
-      },
-      "explanation": "Correct answer: March 1929. They were his response to the Nehru Report, demanding federation, provincial autonomy, separate electorates and one-third Muslim seats."
+        "D": "December 1930"
+      }
     },
     {
       "id": 967,
       "subpoint": "a.xi",
       "options": {
         "A": "29 December 1930",
-        "B": "29 May 1930",
-        "C": "29 February 1930",
-        "D": "25 November 1930"
-      },
-      "explanation": "Correct answer: 29 December 1930. He proposed a separate Muslim state in north-west India."
+        "B": "29 December 1932",
+        "C": "23 March 1930",
+        "D": "29 December 1928"
+      }
     },
     {
       "id": 968,
       "subpoint": "a.xi",
       "options": {
-        "A": "Allama Iqbal, 'Allahabad Address'",
-        "B": "Jogendra Nath Mandal",
-        "C": "The Hindu press",
+        "A": "Allama Iqbal, 'Reconstruction of Religious Thought'",
+        "B": "Sir Syed Ahmad Khan, 'Asbab-e-Baghawat-e-Hind'",
+        "C": "Maulana Muhammad Ali Jauhar, 'Comrade'",
         "D": "Chaudhry Rahmat Ali, 'Now or Never'"
-      },
-      "explanation": "Correct answer: Chaudhry Rahmat Ali, 'Now or Never'. He wrote it in Cambridge."
+      }
     },
     {
       "id": 969,
       "subpoint": "a.xi",
       "options": {
-        "A": "Paris",
-        "B": "Geneva",
+        "A": "Delhi",
+        "B": "Simla",
         "C": "London",
-        "D": "Washington"
-      },
-      "explanation": "Correct answer: London. Gandhi attended only the second conference."
+        "D": "Lahore"
+      }
     },
     {
       "id": 970,
       "subpoint": "a.xi",
       "options": {
-        "A": "Dyarchy at the centre",
+        "A": "Dyarchy in the provinces",
         "B": "Provincial autonomy",
-        "C": "Partition of Bengal",
-        "D": "Separate electorates only"
-      },
-      "explanation": "Correct answer: Provincial autonomy. It became the interim constitution of Pakistan until 1956, with changes."
+        "C": "Separate electorates for Muslims",
+        "D": "Universal adult franchise"
+      }
     },
     {
       "id": 971,
       "subpoint": "a.xi",
       "options": {
-        "A": "24 February 1939",
-        "B": "22 February 1939",
-        "C": "22 October 1939",
+        "A": "22 December 1938",
+        "B": "3 September 1939",
+        "C": "22 November 1939",
         "D": "22 December 1939"
-      },
-      "explanation": "Correct answer: 22 December 1939. It marked the resignation of the Congress ministries (1937–39)."
+      }
     },
     {
       "id": 972,
       "subpoint": "a.xi",
       "options": {
         "A": "23 March 1940",
-        "B": "28 January 1940",
-        "C": "23 June 1940",
-        "D": "21 March 1940"
-      },
-      "explanation": "Correct answer: 23 March 1940. It was moved by A.K. Fazlul Haq at Minto Park (now Iqbal Park), with Jinnah presiding."
+        "B": "23 March 1941",
+        "C": "14 August 1940",
+        "D": "29 March 1940"
+      }
     },
     {
       "id": 973,
       "subpoint": "a.xi",
       "options": {
-        "A": "1932",
-        "B": "1946",
+        "A": "1940",
+        "B": "1944",
         "C": "1942",
-        "D": "1948"
-      },
-      "explanation": "Correct answer: 1942. It offered dominion status after the war, with a provincial option to opt out."
+        "D": "1946"
+      }
     },
     {
       "id": 974,
       "subpoint": "a.xi",
       "options": {
-        "A": "Delhi",
-        "B": "Calcutta",
+        "A": "Calcutta",
+        "B": "Simla",
         "C": "Bombay",
-        "D": "Simla"
-      },
-      "explanation": "Correct answer: Bombay. Gandhi accepted the principle of separation only after independence and only as an arrangement between two sovereign states."
+        "D": "Delhi"
+      }
     },
     {
       "id": 975,
@@ -824,108 +750,98 @@
         "A": "Lord Wavell",
         "B": "Lord Mountbatten",
         "C": "Lord Linlithgow",
-        "D": "Lord Curzon"
-      },
-      "explanation": "Correct answer: Lord Wavell. It failed because Jinnah insisted the League alone would nominate all Muslim members of the Executive Council."
+        "D": "Lord Willingdon"
+      }
     },
     {
       "id": 976,
       "subpoint": "a.xi",
       "options": {
-        "A": "25 of 30",
-        "B": "28 of 30",
-        "C": "27 of 30",
+        "A": "27 of 30",
+        "B": "25 of 30",
+        "C": "22 of 30",
         "D": "All 30"
-      },
-      "explanation": "Correct answer: All 30. This proved the League represented Muslims and strengthened the demand for Pakistan."
+      }
     },
     {
       "id": 977,
       "subpoint": "a.xi",
       "options": {
-        "A": "A device converting sunlight directly to electricity",
-        "B": "Bill Gates & Paul Allen / Steve Jobs & Steve Wozniak",
+        "A": "Pethick-Lawrence, Lord Wavell, Clement Attlee",
+        "B": "Stafford Cripps, Winston Churchill, A.V. Alexander",
         "C": "Pethick-Lawrence, Stafford Cripps, A.V. Alexander",
-        "D": "Peace for all, dignity for all"
-      },
-      "explanation": "Correct answer: Pethick-Lawrence, Stafford Cripps, A.V. Alexander."
+        "D": "Lord Mountbatten, Stafford Cripps, Herbert Morrison"
+      }
     },
     {
       "id": 978,
       "subpoint": "a.xi",
       "options": {
-        "A": "22 June 1946",
+        "A": "16 June 1946",
         "B": "16 August 1946",
-        "C": "7 August 1946",
-        "D": "19 August 1946"
-      },
-      "explanation": "Correct answer: 16 August 1946. It was called by the Muslim League after the Cabinet Mission Plan collapsed."
+        "C": "16 August 1947",
+        "D": "3 June 1946"
+      }
     },
     {
       "id": 979,
       "subpoint": "a.xi",
       "options": {
-        "A": "Clement Attlee",
+        "A": "Lord Wavell",
         "B": "Lord Mountbatten",
-        "C": "Sir Stafford Cripps",
-        "D": "Lord Wavell"
-      },
-      "explanation": "Correct answer: Lord Mountbatten. The Indian Independence Act was passed by the British Parliament on 18 July 1947."
+        "C": "Lord Linlithgow",
+        "D": "Sir Cyril Radcliffe"
+      }
     },
     {
       "id": 980,
       "subpoint": "a.xi",
       "options": {
-        "A": "Olaf Scholz",
-        "B": "Qualifications and disqualifications of MPs",
-        "C": "Crafting inputs to guide an AI model's output",
+        "A": "Quaid-e-Azam M.A. Jinnah / Khawaja Nazimuddin",
+        "B": "Liaquat Ali Khan / Quaid-e-Azam M.A. Jinnah",
+        "C": "Khawaja Nazimuddin / Liaquat Ali Khan",
         "D": "Quaid-e-Azam M.A. Jinnah / Liaquat Ali Khan"
-      },
-      "explanation": "Correct answer: Quaid-e-Azam M.A. Jinnah / Liaquat Ali Khan."
+      }
     },
     {
       "id": 981,
       "subpoint": "a.xi",
       "options": {
-        "A": "Amiruddin Kidwai",
+        "A": "Mian Iftikharuddin",
         "B": "Syed Amiruddin Kidwai",
         "C": "Liaquat Ali Khan",
         "D": "Chaudhry Khaliquzzaman"
-      },
-      "explanation": "Correct answer: Syed Amiruddin Kidwai. It was adopted on 11 August 1947."
+      }
     },
     {
       "id": 982,
       "subpoint": "a.xi",
       "options": {
-        "A": "7 October 1948",
+        "A": "14 August 1948",
         "B": "11 September 1948",
-        "C": "9 October 1948",
-        "D": "11 August 1948"
-      },
-      "explanation": "Correct answer: 11 September 1948. His mausoleum, Mazar-e-Quaid, is in Karachi."
+        "C": "11 September 1947",
+        "D": "25 December 1948"
+      }
     },
     {
       "id": 983,
       "subpoint": "a.xi",
       "options": {
-        "A": "11 October 1950, Company Bagh, Rawalpindi",
-        "B": "12 September 1952, Company Bagh, Rawalpindi",
-        "C": "20 November 1952, Company Bagh, Rawalpindi",
+        "A": "16 October 1951, Minto Park, Lahore",
+        "B": "16 October 1952, Company Bagh, Rawalpindi",
+        "C": "11 September 1951, Jinnah Park, Karachi",
         "D": "16 October 1951, Company Bagh, Rawalpindi"
-      },
-      "explanation": "Correct answer: 16 October 1951, Company Bagh, Rawalpindi. The park was renamed Liaquat Bagh."
+      }
     },
     {
       "id": 984,
       "subpoint": "a.xi",
       "options": {
-        "A": "United Kingdom",
-        "B": "Soviet Union",
+        "A": "Soviet Union",
+        "B": "United Kingdom",
         "C": "USA",
         "D": "China"
-      },
-      "explanation": "Correct answer: USA. He accepted Washington's invitation instead of Moscow's, signalling Pakistan's pro-Western alignment."
+      }
     },
     {
       "id": 985,
@@ -934,53 +850,48 @@
         "A": "Ghulam Muhammad",
         "B": "Ayub Khan",
         "C": "Iskander Mirza",
-        "D": "Khawaja Nazimuddin"
-      },
-      "explanation": "Correct answer: Iskander Mirza. He imposed the first martial law on 7 October 1958 and was ousted by Ayub Khan weeks later."
+        "D": "Chaudhry Muhammad Ali"
+      }
     },
     {
       "id": 986,
       "subpoint": "a.xi",
       "options": {
-        "A": "1950 / 1965",
-        "B": "1954 / 1969",
-        "C": "1949 / 1964",
+        "A": "1954 / 1971",
+        "B": "1958 / 1969",
+        "C": "1955 / 1973",
         "D": "1955 / 1970"
-      },
-      "explanation": "Correct answer: 1955 / 1970. It merged West Pakistan's provinces into one unit."
+      }
     },
     {
       "id": 987,
       "subpoint": "a.xi",
       "options": {
-        "A": "Rawalpindi",
-        "B": "Karachi",
+        "A": "Lahore",
+        "B": "Murree",
         "C": "Islamabad",
-        "D": "Lahore"
-      },
-      "explanation": "Correct answer: Islamabad. (Rawalpindi interim, 1959; Islamabad 1967)."
+        "D": "Peshawar"
+      }
     },
     {
       "id": 988,
       "subpoint": "a.xi",
       "options": {
-        "A": "1961",
+        "A": "1947",
         "B": "1958",
-        "C": "1973",
-        "D": "1963"
-      },
-      "explanation": "Correct answer: 1958. It was bought during Feroz Khan Noon's premiership."
+        "C": "1962",
+        "D": "1971"
+      }
     },
     {
       "id": 989,
       "subpoint": "a.xi",
       "options": {
-        "A": "1971 war with India",
-        "B": "1975 war with India",
-        "C": "1962 war with China",
+        "A": "1948 war with India",
+        "B": "1971 war with India",
+        "C": "Kargil conflict of 1999",
         "D": "1965 war with India"
-      },
-      "explanation": "Correct answer: 1965 war with India. The war ended with the Tashkent Declaration (10 January 1966), mediated by the USSR."
+      }
     },
     {
       "id": 990,
@@ -989,207 +900,188 @@
         "A": "Ayub Khan and Lal Bahadur Shastri",
         "B": "Z.A. Bhutto and Indira Gandhi",
         "C": "Yahya Khan and Indira Gandhi",
-        "D": "Zia-ul-Haq and Rajiv Gandhi"
-      },
-      "explanation": "Correct answer: Z.A. Bhutto and Indira Gandhi."
+        "D": "Z.A. Bhutto and Morarji Desai"
+      }
     },
     {
       "id": 991,
       "subpoint": "a.xi",
       "options": {
-        "A": "1969",
-        "B": "1978",
+        "A": "1962",
+        "B": "1965",
         "C": "1970",
-        "D": "1973"
-      },
-      "explanation": "Correct answer: 1970. The Awami League won a majority."
+        "D": "1977"
+      }
     },
     {
       "id": 992,
       "subpoint": "a.xi",
       "options": {
-        "A": "23 May 1998 (Chagai), plus 30 May",
-        "B": "28 July 1999 (Chagai), plus 30 May",
+        "A": "11 May 1998 (Pokhran), plus 13 May",
+        "B": "28 May 1999 (Chagai), plus 30 May",
         "C": "28 May 1998 (Chagai), plus 30 May",
-        "D": "28 February 1997 (Chagai), plus 30 May"
-      },
-      "explanation": "Correct answer: 28 May 1998 (Chagai), plus 30 May. Pakistan became the 7th declared nuclear power and the first Muslim one."
+        "D": "30 May 1998 (Kahuta), plus 1 June"
+      }
     },
     {
       "id": 993,
       "subpoint": "a.xi",
       "options": {
-        "A": "21 August 1951",
+        "A": "21 May 1949",
         "B": "21 May 1951",
-        "C": "23 May 1951",
-        "D": "26 May 1951"
-      },
-      "explanation": "Correct answer: 21 May 1951. Pakistan was among the first countries to recognise the People's Republic of China."
+        "C": "1 October 1949",
+        "D": "5 February 1950"
+      }
     },
     {
       "id": 994,
       "subpoint": "a.xi",
       "options": {
-        "A": "1962 and 1963",
+        "A": "1950 and 1952",
         "B": "1954 and 1955",
-        "C": "1956 and 1957",
-        "D": "1946 and 1947"
-      },
-      "explanation": "Correct answer: 1954 and 1955. It left SEATO in 1972 and CENTO in 1979."
+        "C": "1955 and 1958",
+        "D": "1956 and 1959"
+      }
     },
     {
       "id": 995,
-      "subpoint": "a.iii",
+      "subpoint": "a.ix",
       "options": {
         "A": "Benazir Bhutto",
-        "B": "United Arab Emirates",
-        "C": "Olaf Scholz",
-        "D": "Khalilur Rahman"
-      },
-      "explanation": "Correct answer: Benazir Bhutto. Other firsts: Fehmida Mirza was the first woman NA Speaker (2008) and Shamshad Akhtar the first woman SBP Governor (2006)."
+        "B": "Fatima Jinnah",
+        "C": "Begum Raana Liaquat Ali Khan",
+        "D": "Nusrat Bhutto"
+      }
     },
     {
       "id": 996,
-      "subpoint": "a.xi",
+      "subpoint": "a.ix",
       "options": {
-        "A": "Justice Fakhr-un-Nisa Khokhar",
+        "A": "Justice Tahira Safdar",
         "B": "Justice Ayesha Malik",
-        "C": "Nigar Johar",
-        "D": "Justice Tahira Safdar"
-      },
-      "explanation": "Correct answer: Justice Ayesha Malik. She was sworn in in January 2022."
+        "C": "Justice Nasira Javed Iqbal",
+        "D": "Justice Majida Rizvi"
+      }
     },
     {
       "id": 997,
-      "subpoint": "a.xi",
+      "subpoint": "a.ix",
       "options": {
-        "A": "Naheed Afridi",
+        "A": "Naila Kiani",
         "B": "Samina Baig",
-        "C": "Nazir Sabir",
-        "D": "Ashraf Aman"
-      },
-      "explanation": "Correct answer: Samina Baig. She later climbed K2 (2022)."
+        "C": "Samar Khan",
+        "D": "Fakhra Rafiq"
+      }
     },
     {
       "id": 998,
       "subpoint": "a.xi",
       "options": {
         "A": "1 July 1948",
-        "B": "1 December 1948",
-        "C": "1 May 1948",
-        "D": "1 December 1947"
-      },
-      "explanation": "Correct answer: 1 July 1948. Its first Governor was Zahid Hussain."
+        "B": "14 August 1947",
+        "C": "1 July 1949",
+        "D": "11 September 1948"
+      }
     },
     {
       "id": 999,
       "subpoint": "a.xi",
       "options": {
         "A": "1951 / 2023",
-        "B": "1953 / 2025",
-        "C": "1941 / 2013",
-        "D": "1946 / 2018"
-      },
-      "explanation": "Correct answer: 1951 / 2023. The 2023 census counted about 241.5 million people."
+        "B": "1947 / 2017",
+        "C": "1961 / 2023",
+        "D": "1951 / 2017"
+      }
     },
     {
       "id": 1000,
       "subpoint": "a.v",
       "options": {
-        "A": "2009",
+        "A": "2013",
         "B": "2015",
-        "C": "2013",
-        "D": "2018"
-      },
-      "explanation": "Correct answer: 2015. The MoU was signed in 2013."
+        "C": "2017",
+        "D": "2019"
+      }
     },
     {
       "id": 1001,
       "subpoint": "a.v",
       "options": {
-        "A": "Lahore and Rawalpindi",
-        "B": "Karachi and Multan",
+        "A": "Lahore and Islamabad",
+        "B": "Quetta and Gwadar",
         "C": "Karachi and Peshawar",
-        "D": "Islamabad and Quetta"
-      },
-      "explanation": "Correct answer: Karachi and Peshawar. It is Pakistan's main railway line."
+        "D": "Karachi and Gwadar"
+      }
     },
     {
       "id": 1002,
       "subpoint": "a.i",
       "options": {
         "A": "Lahore and Islamabad",
-        "B": "Green Line",
-        "C": "Lewis Waterman",
-        "D": "Peace for all, dignity for all"
-      },
-      "explanation": "Correct answer: Lahore and Islamabad. It was built by South Korea's Daewoo."
+        "B": "Lahore and Karachi",
+        "C": "Islamabad and Peshawar",
+        "D": "Karachi and Hyderabad"
+      }
     },
     {
       "id": 1003,
       "subpoint": "a.i",
       "options": {
-        "A": "Babusar Pass",
-        "B": "Lowari Tunnel",
-        "C": "Mintaka Pass",
+        "A": "Khyber Pass",
+        "B": "Babusar Pass",
+        "C": "Lowari Pass",
         "D": "Khunjerab Pass"
-      },
-      "explanation": "Correct answer: Khunjerab Pass. Built jointly from 1959 to 1979, it is often called the 'Eighth Wonder of the World'."
+      }
     },
     {
       "id": 1004,
       "subpoint": "a.i",
       "options": {
         "A": "Rice",
-        "B": "Sports goods",
-        "C": "Surgical instruments",
+        "B": "Leather",
+        "C": "Sports goods",
         "D": "Textiles"
-      },
-      "explanation": "Correct answer: Textiles. The single largest export market is the USA."
+      }
     },
     {
       "id": 1005,
       "subpoint": "a.i",
       "options": {
         "A": "United Arab Emirates",
-        "B": "United Kingdom",
-        "C": "United States",
+        "B": "United States",
+        "C": "United Kingdom",
         "D": "Saudi Arabia"
-      },
-      "explanation": "Correct answer: Saudi Arabia. Remittances reached a record of about $38bn in FY2024-25."
+      }
     },
     {
       "id": 1006,
       "subpoint": "a.i",
       "options": {
-        "A": "Olaf Scholz",
-        "B": "Objectives Resolution",
-        "C": "Justice Ayesha Malik",
+        "A": "Air India",
+        "B": "Imperial Airways",
+        "C": "Burma Airways",
         "D": "Orient Airways"
-      },
-      "explanation": "Correct answer: Orient Airways. Jinnah encouraged its founding."
+      }
     },
     {
       "id": 1007,
       "subpoint": "a.i",
       "options": {
-        "A": "2014–15",
-        "B": "2018–19",
+        "A": "2021–22",
+        "B": "2022–23",
         "C": "2024–25",
-        "D": "2019–20"
-      },
-      "explanation": "Correct answer: 2024–25. It is Pakistan's largest airport by area and part of CPEC."
+        "D": "2026–27"
+      }
     },
     {
       "id": 1008,
       "subpoint": "a.i",
       "options": {
-        "A": "Pakistan Stock Exchange (PSX), 2014",
-        "B": "Pakistan Stock Exchange (PSX), 2019",
-        "C": "Pakistan Stock Exchange (PSX), 2011",
+        "A": "Karachi Mercantile Exchange (KMEX), 2016",
+        "B": "Pakistan Stock Exchange (PSX), 2008",
+        "C": "Lahore Stock Exchange (LSE), 2012",
         "D": "Pakistan Stock Exchange (PSX), 2016"
-      },
-      "explanation": "Correct answer: Pakistan Stock Exchange (PSX), 2016. The Karachi, Lahore and Islamabad exchanges were merged."
+      }
     },
     {
       "id": 1009,
@@ -1199,19 +1091,17 @@
         "B": "6",
         "C": "8",
         "D": "10"
-      },
-      "explanation": "Correct answer: 6. They include Mohenjo-daro, Taxila, Takht-i-Bahi, Lahore Fort and Shalimar Gardens, Makli Necropolis and Rohtas Fort."
+      }
     },
     {
       "id": 1010,
       "subpoint": "a.i",
       "options": {
         "A": "Larkana, Sindh",
-        "B": "Thatta, Sindh",
-        "C": "Hyderabad, Sindh",
-        "D": "Sukkur, Sindh"
-      },
-      "explanation": "Correct answer: Larkana, Sindh. It is a city of the Indus Valley Civilisation (about 2500 BC)."
+        "B": "Sukkur, Sindh",
+        "C": "Jacobabad, Sindh",
+        "D": "Dadu, Sindh"
+      }
     },
     {
       "id": 1011,
@@ -1219,21 +1109,19 @@
       "options": {
         "A": "Harappa",
         "B": "Mehrgarh",
-        "C": "Kot Diji",
-        "D": "Rehman Dheri"
-      },
-      "explanation": "Correct answer: Mehrgarh. It shows some of the earliest farming and herding in South Asia."
+        "C": "Taxila",
+        "D": "Kot Diji"
+      }
     },
     {
       "id": 1012,
       "subpoint": "a.i",
       "options": {
-        "A": "Akbar the Great",
-        "B": "Babur",
+        "A": "Akbar",
+        "B": "Shah Jahan",
         "C": "Humayun",
         "D": "Sher Shah Suri"
-      },
-      "explanation": "Correct answer: Sher Shah Suri. It is near Jhelum and was built to block the return of the Mughal emperor Humayun."
+      }
     },
     {
       "id": 1013,
@@ -1243,74 +1131,67 @@
         "B": "Shah Jahan",
         "C": "Jahangir",
         "D": "Akbar"
-      },
-      "explanation": "Correct answer: Aurangzeb Alamgir. The Wazir Khan Mosque dates from Shah Jahan's era."
+      }
     },
     {
       "id": 1014,
       "subpoint": "a.i",
       "options": {
         "A": "Vedat Dalokay",
-        "B": "Arif Masood",
-        "C": "Nasreddin Murat-Khan",
-        "D": "Yahya Merchant"
-      },
-      "explanation": "Correct answer: Vedat Dalokay. It was funded by King Faisal of Saudi Arabia and completed in 1986."
+        "B": "Nasreddin Murat-Khan",
+        "C": "Yahya Merchant",
+        "D": "Kenzo Tange"
+      }
     },
     {
       "id": 1015,
-      "subpoint": "a.i",
+      "subpoint": "a.xii",
       "options": {
         "A": "Shandur Pass (Chitral–Gilgit), the world's highest polo ground",
-        "B": "National Technology Fund under the Ministry of IT",
-        "C": "Dispersion, refraction and internal reflection in droplets",
-        "D": "The report that replaced Ease of Doing Business to assess business environments"
-      },
-      "explanation": "Correct answer: Shandur Pass (Chitral–Gilgit), the world's highest polo ground."
+        "B": "Gilgit Polo Ground, the world's oldest polo ground",
+        "C": "Skardu Polo Ground, the world's second-highest polo ground",
+        "D": "Hunza Polo Ground, the world's largest polo ground"
+      }
     },
     {
       "id": 1016,
       "subpoint": "a.i",
       "options": {
-        "A": "Snow leopard",
-        "B": "Asiatic black bear",
+        "A": "Markhor",
+        "B": "Marco Polo sheep",
         "C": "Himalayan brown bear",
-        "D": "Markhor"
-      },
-      "explanation": "Correct answer: Himalayan brown bear. Deosai is in Gilgit-Baltistan and is one of the world's highest plateaus."
+        "D": "Indus river dolphin"
+      }
     },
     {
       "id": 1017,
       "subpoint": "a.i",
       "options": {
-        "A": "1989",
-        "B": "2015",
-        "C": "2005",
+        "A": "2004",
+        "B": "2012",
+        "C": "2018",
         "D": "2009"
-      },
-      "explanation": "Correct answer: 2009. It has an elected Assembly and a Chief Minister, but it is not a constitutional province."
+      }
     },
     {
       "id": 1018,
       "subpoint": "a.i",
       "options": {
         "A": "Urdu",
-        "B": "Sindhi",
+        "B": "Pashto",
         "C": "Punjabi",
-        "D": "Pashto"
-      },
-      "explanation": "Correct answer: Punjabi. Urdu is the national language but the mother tongue of only about 9% of Pakistanis."
+        "D": "Sindhi"
+      }
     },
     {
       "id": 1019,
       "subpoint": "a.i",
       "options": {
-        "A": "1959",
-        "B": "1962",
-        "C": "1958",
+        "A": "1950",
+        "B": "1952",
+        "C": "1957",
         "D": "1954"
-      },
-      "explanation": "Correct answer: 1954. The music was composed in 1950 and the lyrics by Hafeez Jalandhari were approved in 1954."
+      }
     },
     {
       "id": 1020,
@@ -1318,32 +1199,29 @@
       "options": {
         "A": "Multan",
         "B": "Uch Sharif",
-        "C": "Bahawalpur",
-        "D": "Karachi"
-      },
-      "explanation": "Correct answer: Multan. Multan is called the 'City of Saints'."
+        "C": "Lahore",
+        "D": "Pakpattan"
+      }
     },
     {
       "id": 1021,
       "subpoint": "a.xi",
       "options": {
-        "A": "21 December 1876, Karachi",
-        "B": "28 December 1876, Karachi",
+        "A": "25 December 1875, Karachi",
+        "B": "25 December 1876, Lahore",
         "C": "25 December 1876, Karachi",
-        "D": "23 December 1876, Karachi"
-      },
-      "explanation": "Correct answer: 25 December 1876, Karachi. He qualified as a barrister at Lincoln's Inn, London (1896)."
+        "D": "14 August 1876, Karachi"
+      }
     },
     {
       "id": 1022,
       "subpoint": "a.xi",
       "options": {
-        "A": "9 January 1877 (Sialkot) / 21 April 1938",
+        "A": "9 November 1877 (Lahore) / 21 April 1938",
         "B": "9 November 1877 (Sialkot) / 21 April 1938",
-        "C": "6 November 1877 (Sialkot) / 21 April 1938",
-        "D": "9 October 1877 (Sialkot) / 21 April 1938"
-      },
-      "explanation": "Correct answer: 9 November 1877 (Sialkot) / 21 April 1938. He was knighted in 1922."
+        "C": "9 November 1878 (Sialkot) / 21 April 1940",
+        "D": "9 November 1875 (Sialkot) / 21 April 1937"
+      }
     },
     {
       "id": 1023,
@@ -1353,107 +1231,97 @@
         "B": "Bengal Assembly",
         "C": "Sindh Assembly",
         "D": "NWFP Assembly"
-      },
-      "explanation": "Correct answer: Sindh Assembly. It was moved by G.M. Syed on 3 March 1943."
+      }
     },
     {
       "id": 1024,
       "subpoint": "a.xi",
       "options": {
-        "A": "Plebiscite",
-        "B": "Legislative vote",
-        "C": "Accession instrument only",
+        "A": "Provincial assembly vote",
+        "B": "Decision of the Governor",
+        "C": "Jirga of tribal elders",
         "D": "Referendum"
-      },
-      "explanation": "Correct answer: Referendum. Sylhet (Assam) also voted by referendum to join East Pakistan."
+      }
     },
     {
       "id": 1025,
       "subpoint": "a.xi",
       "options": {
-        "A": "Swat",
+        "A": "Kalat",
         "B": "Bahawalpur",
-        "C": "Kalat",
-        "D": "Chitral"
-      },
-      "explanation": "Correct answer: Bahawalpur. Its Nawab gave Pakistan generous financial help in 1947."
+        "C": "Swat",
+        "D": "Hunza"
+      }
     },
     {
       "id": 1026,
       "subpoint": "a.xi",
       "options": {
-        "A": "28 May 1948",
-        "B": "28 May 1949",
-        "C": "28 April 1948",
+        "A": "27 March 1947",
+        "B": "15 August 1947",
+        "C": "27 February 1948",
         "D": "27 March 1948"
-      },
-      "explanation": "Correct answer: 27 March 1948. Kharan, Makran and Las Bela had acceded earlier, and Kalat followed."
+      }
     },
     {
       "id": 1027,
       "subpoint": "a.xi",
       "options": {
-        "A": "Merged with Pakistan peacefully",
+        "A": "Merged with Pakistan after a plebiscite",
         "B": "Annexed by India",
-        "C": "Remained independent",
-        "D": "Joined Indian Union after plebiscite"
-      },
-      "explanation": "Correct answer: Annexed by India. India also annexed Hyderabad Deccan in 1948 through 'Operation Polo'."
+        "C": "Turned into a UN trust territory",
+        "D": "Divided between Pakistan and India"
+      }
     },
     {
       "id": 1028,
       "subpoint": "a.xi",
       "options": {
-        "A": "Grievances of Muslims under Congress ministries",
-        "B": "Whether a machine's conversation can pass as human",
-        "C": "Peace for all, dignity for all",
+        "A": "Division of the Indus waters",
+        "B": "Exchange of prisoners of war",
+        "C": "Settlement of Kashmir through plebiscite",
         "D": "Protection of minorities in both countries"
-      },
-      "explanation": "Correct answer: Protection of minorities in both countries. It was signed in Delhi after communal riots in Bengal."
+      }
     },
     {
       "id": 1029,
       "subpoint": "a.xi",
       "options": {
         "A": "1 April 1948",
-        "B": "8 April 1948",
-        "C": "1 February 1948",
-        "D": "5 March 1949"
-      },
-      "explanation": "Correct answer: 1 April 1948. The cut-off led to the Indus Waters Treaty (1960)."
+        "B": "1 April 1949",
+        "C": "14 August 1947",
+        "D": "15 June 1948"
+      }
     },
     {
       "id": 1030,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
         "A": "Ghulam Muhammad",
-        "B": "Malik Ghulam Muhammad",
-        "C": "Chaudhry Muhammad Ali",
-        "D": "Muhammad Ali Bogra"
-      },
-      "explanation": "Correct answer: Ghulam Muhammad. He later became Governor-General (1951–55)."
+        "B": "Chaudhry Muhammad Ali",
+        "C": "Mohammad Ali Bogra",
+        "D": "Malik Feroz Khan Noon"
+      }
     },
     {
       "id": 1031,
       "subpoint": "a.xi",
       "options": {
-        "A": "Sir Zafrullah Khan",
-        "B": "Muhammad Ali Bogra",
-        "C": "Zulfikar Ali Bhutto",
+        "A": "Liaquat Ali Khan",
+        "B": "Huseyn Shaheed Suhrawardy",
+        "C": "Hamidul Huq Choudhury",
         "D": "Sir Muhammad Zafarullah Khan"
-      },
-      "explanation": "Correct answer: Sir Muhammad Zafarullah Khan. He later served as President of the ICJ (1970–73)."
+      }
     },
     {
       "id": 1032,
       "subpoint": "a.xi",
       "options": {
-        "A": "Arif Masood",
+        "A": "Vedat Dalokay",
         "B": "Yahya Merchant",
         "C": "Nasreddin Murat-Khan",
-        "D": "Vedat Dalokay"
-      },
-      "explanation": "Correct answer: Nasreddin Murat-Khan. It was completed in 1968 at Iqbal Park, Lahore."
+        "D": "Kenzo Tange"
+      }
     },
     {
       "id": 1033,
@@ -1461,65 +1329,59 @@
       "options": {
         "A": "Nasreddin Murat-Khan",
         "B": "Yahya Merchant",
-        "C": "Arif Masood",
-        "D": "Vedat Dalokay"
-      },
-      "explanation": "Correct answer: Yahya Merchant. It was completed in 1970 and also holds the graves of Fatima Jinnah and Liaquat Ali Khan."
+        "C": "Vedat Dalokay",
+        "D": "Edward Durell Stone"
+      }
     },
     {
       "id": 1034,
       "subpoint": "a.xi",
       "options": {
         "A": "A crescent and star",
-        "B": "A minaret",
-        "C": "Four converging petals of granite",
+        "B": "An open book",
+        "C": "A minaret",
         "D": "A blooming flower"
-      },
-      "explanation": "Correct answer: A blooming flower. (four large petals for the four provinces)."
+      }
     },
     {
       "id": 1035,
       "subpoint": "a.xi",
       "options": {
-        "A": "2004",
-        "B": "1993",
+        "A": "1985",
+        "B": "1991",
         "C": "1989",
-        "D": "1981"
-      },
-      "explanation": "Correct answer: 1989. It left when Bangladesh was recognised by Commonwealth members."
+        "D": "1995"
+      }
     },
     {
       "id": 1036,
       "subpoint": "a.xi",
       "options": {
-        "A": "CHASNUPP",
-        "B": "KANUP",
+        "A": "Chashma Nuclear Power Plant",
+        "B": "Mangla Power Station",
         "C": "KANUPP",
-        "D": "CHASHNUPP"
-      },
-      "explanation": "Correct answer: KANUPP. Later plants are Chashma C-1 to C-4 and K-2 and K-3 (Karachi)."
+        "D": "Guddu Power Station"
+      }
     },
     {
       "id": 1037,
       "subpoint": "a.xi",
       "options": {
-        "A": "1972 and 1981",
+        "A": "1960 and 1970",
         "B": "1967 and 1976",
-        "C": "1973 and 1982",
-        "D": "1966 and 1975"
-      },
-      "explanation": "Correct answer: 1967 and 1976. The project was funded through the Indus Basin Development Fund."
+        "C": "1976 and 1967",
+        "D": "1972 and 1980"
+      }
     },
     {
       "id": 1038,
       "subpoint": "a.xi",
       "options": {
         "A": "Night of 13–14 August 1947",
-        "B": "Night of 14–15 August 1947 only",
-        "C": "14 August 1947 at noon",
-        "D": "15 August 1947 at midnight"
-      },
-      "explanation": "Correct answer: Night of 13–14 August 1947. It was announced by Mustafa Ali Hamdani in Urdu."
+        "B": "Night of 14–15 August 1947",
+        "C": "Afternoon of 14 August 1947",
+        "D": "Morning of 15 August 1947"
+      }
     },
     {
       "id": 1039,
@@ -1527,131 +1389,119 @@
       "options": {
         "A": "Physician",
         "B": "Dentist",
-        "C": "Barrister",
-        "D": "Teacher"
-      },
-      "explanation": "Correct answer: Dentist. She studied at Dr. R. Ahmed Dental College, Calcutta."
+        "C": "Lawyer",
+        "D": "Barrister"
+      }
     },
     {
       "id": 1040,
       "subpoint": "a.xi",
       "options": {
-        "A": "Karnal (East Punjab, now Haryana, India), 1893",
-        "B": "Amritsar, 1895",
+        "A": "Lucknow (United Provinces), 1895",
+        "B": "Karnal (East Punjab, now Haryana, India), 1905",
         "C": "Karnal (East Punjab, now Haryana, India), 1895",
-        "D": "Delhi, 1895"
-      },
-      "explanation": "Correct answer: Karnal (East Punjab, now Haryana, India), 1895. He was the first Prime Minister of Pakistan."
+        "D": "Ambala (East Punjab), 1892"
+      }
     },
     {
       "id": 1041,
       "subpoint": "a.xi",
       "options": {
         "A": "A presidential system with indirect election via Basic Democrats",
-        "B": "A parliamentary system with universal suffrage",
-        "C": "A confederal arrangement with provinces",
-        "D": "Direct presidential elections"
-      },
-      "explanation": "Correct answer: A presidential system with indirect election via Basic Democrats. It came into force on 8 June 1962."
+        "B": "A parliamentary system with a ceremonial President",
+        "C": "A presidential system with direct adult franchise",
+        "D": "A unicameral parliamentary system with joint electorates"
+      }
     },
     {
       "id": 1042,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
-        "A": "1941",
+        "A": "1956",
         "B": "1961",
         "C": "1965",
-        "D": "1971"
-      },
-      "explanation": "Correct answer: 1961. It requires a union council's permission for a second marriage."
+        "D": "1973"
+      }
     },
     {
       "id": 1043,
       "subpoint": "a.vii",
       "options": {
         "A": "Operation Grand Slam",
-        "B": "Operation Tupac",
+        "B": "Operation Desert Hawk",
         "C": "Operation Gibraltar",
-        "D": "Operation Searchlight"
-      },
-      "explanation": "Correct answer: Operation Gibraltar. It led to the September 1965 war."
+        "D": "Operation Dwarka"
+      }
     },
     {
       "id": 1044,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Inseparable friends",
-        "B": "Join two rails",
-        "C": "Peace for all, dignity for all",
+        "A": "Kargil Review Committee",
+        "B": "Abbottabad Commission",
+        "C": "Munir Commission",
         "D": "Hamoodur Rahman Commission"
-      },
-      "explanation": "Correct answer: Hamoodur Rahman Commission. It was headed by Chief Justice Hamoodur Rahman."
+      }
     },
     {
       "id": 1045,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
         "A": "1972–74",
-        "B": "1969–71",
-        "C": "1962–64",
-        "D": "1968–70"
-      },
-      "explanation": "Correct answer: 1972–74. Banks were nationalised in 1974."
+        "B": "1958–60",
+        "C": "1977–79",
+        "D": "1985–87"
+      }
     },
     {
       "id": 1046,
       "subpoint": "a.xi",
       "options": {
-        "A": "Abolition of privy purses",
-        "B": "Federal–provincial powers",
-        "C": "Islamic provisions",
+        "A": "Abolition of provincial autonomy",
+        "B": "Declaring Urdu the national language",
+        "C": "Creation of the Senate",
         "D": "Definition of a Muslim"
-      },
-      "explanation": "Correct answer: Definition of a Muslim. It was passed unanimously by the National Assembly on 7 September 1974."
+      }
     },
     {
       "id": 1047,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
-        "A": "23 September 1988, near Bahawalpur",
-        "B": "21 September 1988, near Bahawalpur",
-        "C": "17 June 1988, near Bahawalpur",
+        "A": "17 August 1988, near Multan",
+        "B": "17 August 1989, near Bahawalpur",
+        "C": "5 July 1988, near Rawalpindi",
         "D": "17 August 1988, near Bahawalpur"
-      },
-      "explanation": "Correct answer: 17 August 1988, near Bahawalpur. His C-130 also carried US Ambassador Arnold Raphel."
+      }
     },
     {
       "id": 1048,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Federal Cabinet",
-        "B": "National Assembly",
+        "A": "Federal Council",
+        "B": "Basic Democracies Council",
         "C": "Majlis-e-Shoora",
-        "D": "Senate"
-      },
-      "explanation": "Correct answer: Majlis-e-Shoora. He also held a referendum (December 1984) and non-party elections (February 1985)."
+        "D": "National Security Council"
+      }
     },
     {
       "id": 1049,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Tehsil councils with Nazims",
-        "B": "Provincial assemblies with speakers",
-        "C": "Union councils only",
+        "A": "Divisional governments with Commissioners",
+        "B": "Tribal councils with Maliks",
+        "C": "Municipal committees with Chairmen",
         "D": "District governments with Nazims"
-      },
-      "explanation": "Correct answer: District governments with Nazims. It was designed by the National Reconstruction Bureau (NRB)."
+      }
     },
     {
       "id": 1050,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Operation Sunrise",
-        "B": "Operation Clean-up",
-        "C": "Operation Thunder",
+        "A": "Operation Rah-e-Rast",
+        "B": "Operation Sunrise",
+        "C": "Operation Black Thunderstorm",
         "D": "Operation Silence"
-      },
-      "explanation": "Correct answer: Operation Silence. Its aftermath contributed to the rise of the TTP (formed December 2007)."
+      }
     }
   ]
 }
