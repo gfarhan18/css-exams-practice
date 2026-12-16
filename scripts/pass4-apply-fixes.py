@@ -47,7 +47,7 @@ FIXES = {
     2773: {"B": "Poikilotherms (ectotherms)", "A": "Homeotherms", "D": "Endotherms"},
     2796: {"A": "International trade in endangered species", "B": "Marine fisheries quotas", "D": "Ozone-depleting chemicals"},
     2429: {"C": "Clay, feldspar, and water only", "A": "Iron ore and coke", "B": "Portland cement and gravel"},
-    4695: {"B": "Mikhail Gorbachev", "A": "Leonid Brezhnev", "D": "Nikita Khrushchev"},
+    4695: {"B": "Yuri Andropov", "A": "Leonid Brezhnev", "D": "Nikita Khrushchev"},
     3291: {"B": "Karakoram range, Gilgit-Baltistan", "A": "Himalayas near Kashmir", "D": "Hindu Kush, Afghanistan"},
     3554: {"B": "Marvin Minsky", "A": "Alan Turing", "C": "John von Neumann"},
     4497: {"B": "Medellín", "C": "Cali", "D": "Cartagena"},
