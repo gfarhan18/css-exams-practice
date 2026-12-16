@@ -9,13 +9,13 @@ window.PMS_GK_SYLLABUS = {
   {
    "id": "a",
    "title": "Current Affairs",
-   "count": 3954,
+   "count": 3913,
    "dataUrl": "data/practice/pms-gk-syllabus/section-a.json",
    "subPoints": [
     {
      "id": "i",
      "label": "Pakistan's economic, social and political issues, regional disparities, water scarcity, Cyber laws",
-     "count": 391,
+     "count": 665,
      "packs": [
       {
        "id": "a-i-set-1",
@@ -47,7 +47,7 @@ window.PMS_GK_SYLLABUS = {
         22,
         23,
         24,
-        28
+        26
        ]
       },
       {
@@ -56,6 +56,10 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 2",
        "count": 25,
        "questionIds": [
+        27,
+        28,
+        29,
+        30,
         31,
         32,
         33,
@@ -69,18 +73,14 @@ window.PMS_GK_SYLLABUS = {
         41,
         75,
         76,
-        153,
-        154,
-        155,
-        178,
-        179,
-        180,
-        181,
-        182,
-        183,
-        206,
-        207,
-        208
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        105,
+        153
        ]
       },
       {
@@ -89,10 +89,45 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 3",
        "count": 25,
        "questionIds": [
+        154,
+        155,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        189,
+        190,
+        191,
+        192,
+        206,
+        207,
+        208,
+        210,
+        211,
+        212,
+        213,
+        214,
+        216,
+        217,
+        226,
+        227,
+        228
+       ]
+      },
+      {
+       "id": "a-i-set-4",
+       "title": "Set 4",
+       "label": "Set 4",
+       "count": 25,
+       "questionIds": [
+        257,
         291,
         292,
         293,
         296,
+        297,
         298,
         299,
         300,
@@ -106,22 +141,24 @@ window.PMS_GK_SYLLABUS = {
         315,
         316,
         317,
+        332,
+        333,
         338,
         339,
         343,
-        349,
-        350,
-        351,
-        364,
-        365
+        349
        ]
       },
       {
-       "id": "a-i-set-4",
-       "title": "Set 4",
-       "label": "Set 4",
+       "id": "a-i-set-5",
+       "title": "Set 5",
+       "label": "Set 5",
        "count": 25,
        "questionIds": [
+        350,
+        351,
+        364,
+        365,
         366,
         367,
         368,
@@ -142,20 +179,123 @@ window.PMS_GK_SYLLABUS = {
         413,
         420,
         421,
-        422,
-        423,
-        426,
-        427,
-        592
+        422
        ]
       },
       {
-       "id": "a-i-set-5",
-       "title": "Set 5",
-       "label": "Set 5",
+       "id": "a-i-set-6",
+       "title": "Set 6",
+       "label": "Set 6",
        "count": 25,
        "questionIds": [
+        423,
+        426,
+        427,
+        444,
+        445,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        487,
+        488,
+        490,
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500,
+        501
+       ]
+      },
+      {
+       "id": "a-i-set-7",
+       "title": "Set 7",
+       "label": "Set 7",
+       "count": 25,
+       "questionIds": [
+        543,
+        544,
+        546,
+        547,
+        548,
+        549,
+        550,
+        551,
+        552,
+        553,
+        555,
+        557,
+        558,
+        559,
+        560,
+        561,
+        562,
+        563,
+        566,
+        575,
+        587,
+        588,
+        589,
+        590,
+        591
+       ]
+      },
+      {
+       "id": "a-i-set-8",
+       "title": "Set 8",
+       "label": "Set 8",
+       "count": 25,
+       "questionIds": [
+        592,
+        593,
+        603,
         605,
+        625,
+        626,
+        627,
+        628,
+        629,
+        630,
+        631,
+        632,
+        633,
+        637,
+        638,
+        639,
+        640,
+        641,
+        642,
+        643,
+        645,
+        646,
+        647,
+        648,
+        649
+       ]
+      },
+      {
+       "id": "a-i-set-9",
+       "title": "Set 9",
+       "label": "Set 9",
+       "count": 25,
+       "questionIds": [
+        650,
+        653,
+        654,
+        655,
+        657,
+        658,
+        659,
+        660,
+        661,
         695,
         696,
         697,
@@ -171,7 +311,15 @@ window.PMS_GK_SYLLABUS = {
         707,
         708,
         709,
-        710,
+        710
+       ]
+      },
+      {
+       "id": "a-i-set-10",
+       "title": "Set 10",
+       "label": "Set 10",
+       "count": 25,
+       "questionIds": [
         711,
         712,
         713,
@@ -179,15 +327,7 @@ window.PMS_GK_SYLLABUS = {
         744,
         745,
         746,
-        747
-       ]
-      },
-      {
-       "id": "a-i-set-6",
-       "title": "Set 6",
-       "label": "Set 6",
-       "count": 25,
-       "questionIds": [
+        747,
         748,
         749,
         750,
@@ -204,7 +344,15 @@ window.PMS_GK_SYLLABUS = {
         763,
         764,
         765,
-        767,
+        767
+       ]
+      },
+      {
+       "id": "a-i-set-11",
+       "title": "Set 11",
+       "label": "Set 11",
+       "count": 25,
+       "questionIds": [
         768,
         769,
         770,
@@ -212,15 +360,7 @@ window.PMS_GK_SYLLABUS = {
         772,
         773,
         774,
-        776
-       ]
-      },
-      {
-       "id": "a-i-set-7",
-       "title": "Set 7",
-       "label": "Set 7",
-       "count": 25,
-       "questionIds": [
+        776,
         777,
         778,
         779,
@@ -234,9 +374,18 @@ window.PMS_GK_SYLLABUS = {
         787,
         788,
         789,
+        791,
         792,
         793,
-        794,
+        794
+       ]
+      },
+      {
+       "id": "a-i-set-12",
+       "title": "Set 12",
+       "label": "Set 12",
+       "count": 25,
+       "questionIds": [
         795,
         796,
         797,
@@ -245,15 +394,7 @@ window.PMS_GK_SYLLABUS = {
         801,
         802,
         803,
-        904
-       ]
-      },
-      {
-       "id": "a-i-set-8",
-       "title": "Set 8",
-       "label": "Set 8",
-       "count": 25,
-       "questionIds": [
+        904,
         905,
         906,
         907,
@@ -269,24 +410,23 @@ window.PMS_GK_SYLLABUS = {
         920,
         921,
         922,
-        923,
+        923
+       ]
+      },
+      {
+       "id": "a-i-set-13",
+       "title": "Set 13",
+       "label": "Set 13",
+       "count": 25,
+       "questionIds": [
         924,
         925,
         926,
         927,
         928,
-        930,
         934,
         935,
-        936
-       ]
-      },
-      {
-       "id": "a-i-set-9",
-       "title": "Set 9",
-       "label": "Set 9",
-       "count": 25,
-       "questionIds": [
+        936,
         938,
         1002,
         1003,
@@ -303,25 +443,17 @@ window.PMS_GK_SYLLABUS = {
         1014,
         1016,
         1017,
-        1018,
-        1019,
-        1020,
-        1030,
-        1042,
-        1044,
-        1045,
-        1047,
-        1048
+        1018
        ]
       },
       {
-       "id": "a-i-set-10",
-       "title": "Set 10",
-       "label": "Set 10",
+       "id": "a-i-set-14",
+       "title": "Set 14",
+       "label": "Set 14",
        "count": 25,
        "questionIds": [
-        1049,
-        1050,
+        1019,
+        1020,
         1052,
         1053,
         1054,
@@ -348,9 +480,9 @@ window.PMS_GK_SYLLABUS = {
        ]
       },
       {
-       "id": "a-i-set-11",
-       "title": "Set 11",
-       "label": "Set 11",
+       "id": "a-i-set-15",
+       "title": "Set 15",
+       "label": "Set 15",
        "count": 25,
        "questionIds": [
         1115,
@@ -381,9 +513,9 @@ window.PMS_GK_SYLLABUS = {
        ]
       },
       {
-       "id": "a-i-set-12",
-       "title": "Set 12",
-       "label": "Set 12",
+       "id": "a-i-set-16",
+       "title": "Set 16",
+       "label": "Set 16",
        "count": 25,
        "questionIds": [
         1276,
@@ -414,9 +546,9 @@ window.PMS_GK_SYLLABUS = {
        ]
       },
       {
-       "id": "a-i-set-13",
-       "title": "Set 13",
-       "label": "Set 13",
+       "id": "a-i-set-17",
+       "title": "Set 17",
+       "label": "Set 17",
        "count": 25,
        "questionIds": [
         1301,
@@ -447,9 +579,9 @@ window.PMS_GK_SYLLABUS = {
        ]
       },
       {
-       "id": "a-i-set-14",
-       "title": "Set 14",
-       "label": "Set 14",
+       "id": "a-i-set-18",
+       "title": "Set 18",
+       "label": "Set 18",
        "count": 25,
        "questionIds": [
         1363,
@@ -480,9 +612,9 @@ window.PMS_GK_SYLLABUS = {
        ]
       },
       {
-       "id": "a-i-set-15",
-       "title": "Set 15",
-       "label": "Set 15",
+       "id": "a-i-set-19",
+       "title": "Set 19",
+       "label": "Set 19",
        "count": 25,
        "questionIds": [
         1389,
@@ -513,27 +645,257 @@ window.PMS_GK_SYLLABUS = {
        ]
       },
       {
-       "id": "a-i-set-16",
-       "title": "Set 16",
-       "label": "Set 16",
-       "count": 16,
+       "id": "a-i-set-20",
+       "title": "Set 20",
+       "label": "Set 20",
+       "count": 25,
        "questionIds": [
         1500,
         1501,
+        1784,
+        2019,
+        2020,
+        2022,
+        2145,
+        4065,
+        4067,
+        4072,
+        4074,
+        4076,
+        4078,
+        4085,
+        4086,
+        4112,
+        4123,
+        4125,
+        4128,
+        4134,
+        4174,
+        4178,
+        4185,
+        4192,
+        4221
+       ]
+      },
+      {
+       "id": "a-i-set-21",
+       "title": "Set 21",
+       "label": "Set 21",
+       "count": 25,
+       "questionIds": [
+        4223,
+        4225,
+        4230,
+        4231,
+        4277,
+        4278,
+        4281,
+        4292,
+        4301,
+        4340,
+        4345,
+        4347,
+        4348,
+        4366,
+        4388,
+        4389,
+        4390,
+        4393,
+        4397,
+        4445,
+        4449,
         4452,
-        4630,
+        4460,
+        4490,
+        4491
+       ]
+      },
+      {
+       "id": "a-i-set-22",
+       "title": "Set 22",
+       "label": "Set 22",
+       "count": 25,
+       "questionIds": [
+        4494,
+        4495,
+        4535,
+        4536,
+        4541,
+        4543,
+        4631,
+        4632,
+        4634,
         4709,
-        4970,
-        5378,
-        5411,
+        4718,
+        4720,
+        4722,
+        4723,
+        4794,
+        4807,
+        4853,
+        4854,
+        4864,
+        4902,
+        4906,
+        4919,
+        4950,
+        4951,
+        4960
+       ]
+      },
+      {
+       "id": "a-i-set-23",
+       "title": "Set 23",
+       "label": "Set 23",
+       "count": 25,
+       "questionIds": [
+        4964,
+        5020,
+        5058,
+        5060,
+        5063,
+        5070,
+        5123,
+        5126,
+        5129,
+        5131,
+        5135,
+        5177,
+        5178,
+        5179,
+        5181,
+        5184,
+        5186,
+        5226,
+        5257,
+        5297,
+        5299,
+        5332,
+        5333,
+        5335,
+        5378
+       ]
+      },
+      {
+       "id": "a-i-set-24",
+       "title": "Set 24",
+       "label": "Set 24",
+       "count": 25,
+       "questionIds": [
+        5403,
+        5405,
+        5412,
+        5413,
+        5416,
+        5417,
+        5424,
+        5462,
+        5469,
+        5471,
+        5472,
+        5473,
+        5474,
+        5477,
         5483,
-        5542,
-        5819,
+        5533,
+        5534,
+        5536,
+        5570,
+        5574,
+        5579,
+        5615,
+        5695,
+        5696,
+        5744
+       ]
+      },
+      {
+       "id": "a-i-set-25",
+       "title": "Set 25",
+       "label": "Set 25",
+       "count": 25,
+       "questionIds": [
+        5745,
+        5777,
+        5789,
+        5792,
+        5793,
+        5794,
+        5817,
+        5818,
+        5826,
+        5833,
+        5852,
         5856,
+        5861,
+        5876,
+        5890,
+        5895,
+        5898,
+        5899,
+        5903,
+        5904,
+        5906,
+        5938,
+        5940,
+        5945,
+        5957
+       ]
+      },
+      {
+       "id": "a-i-set-26",
+       "title": "Set 26",
+       "label": "Set 26",
+       "count": 25,
+       "questionIds": [
+        5969,
+        5970,
+        5971,
+        5972,
+        5973,
+        5983,
+        5992,
+        5994,
+        6019,
+        6021,
+        6038,
+        6045,
+        6046,
+        6063,
+        6088,
         6091,
+        6097,
+        6100,
         6116,
         6119,
-        6143
+        6121,
+        6191,
+        6200,
+        6201,
+        6204
+       ]
+      },
+      {
+       "id": "a-i-set-27",
+       "title": "Set 27",
+       "label": "Set 27",
+       "count": 15,
+       "questionIds": [
+        6216,
+        6218,
+        6223,
+        6224,
+        6225,
+        6226,
+        6230,
+        6238,
+        6242,
+        6243,
+        6244,
+        6250,
+        6253,
+        6280,
+        6324
        ]
       }
      ]
@@ -591,7 +953,7 @@ window.PMS_GK_SYLLABUS = {
     {
      "id": "iv",
      "label": "Pakistan and the UN, European Union and regional organizations (ECO, SAARC, SCO, ASEAN and ARF)",
-     "count": 166,
+     "count": 182,
      "packs": [
       {
        "id": "a-iv-set-1",
@@ -600,16 +962,40 @@ window.PMS_GK_SYLLABUS = {
        "count": 25,
        "questionIds": [
         51,
+        104,
+        193,
+        215,
         253,
         446,
+        489,
+        556,
+        644,
+        662,
+        663,
         1160,
         1161,
         1162,
+        1421,
+        1465,
+        1469,
         1637,
         1638,
         1639,
         1640,
         1642,
+        1648,
+        1653,
+        1656
+       ]
+      },
+      {
+       "id": "a-iv-set-2",
+       "title": "Set 2",
+       "label": "Set 2",
+       "count": 25,
+       "questionIds": [
+        1657,
+        1658,
         1665,
         1666,
         1667,
@@ -623,15 +1009,7 @@ window.PMS_GK_SYLLABUS = {
         1675,
         1676,
         1677,
-        1678
-       ]
-      },
-      {
-       "id": "a-iv-set-2",
-       "title": "Set 2",
-       "label": "Set 2",
-       "count": 25,
-       "questionIds": [
+        1678,
         1679,
         1680,
         1681,
@@ -640,7 +1018,15 @@ window.PMS_GK_SYLLABUS = {
         1684,
         1883,
         1884,
-        1885,
+        1885
+       ]
+      },
+      {
+       "id": "a-iv-set-3",
+       "title": "Set 3",
+       "label": "Set 3",
+       "count": 25,
+       "questionIds": [
         1886,
         1887,
         1888,
@@ -656,15 +1042,7 @@ window.PMS_GK_SYLLABUS = {
         1898,
         1899,
         1900,
-        1901
-       ]
-      },
-      {
-       "id": "a-iv-set-3",
-       "title": "Set 3",
-       "label": "Set 3",
-       "count": 25,
-       "questionIds": [
+        1901,
         1902,
         1903,
         1904,
@@ -673,7 +1051,15 @@ window.PMS_GK_SYLLABUS = {
         1907,
         1908,
         1909,
-        1910,
+        1910
+       ]
+      },
+      {
+       "id": "a-iv-set-4",
+       "title": "Set 4",
+       "label": "Set 4",
+       "count": 25,
+       "questionIds": [
         1911,
         1912,
         1913,
@@ -689,15 +1075,7 @@ window.PMS_GK_SYLLABUS = {
         2152,
         2153,
         2154,
-        2155
-       ]
-      },
-      {
-       "id": "a-iv-set-4",
-       "title": "Set 4",
-       "label": "Set 4",
-       "count": 25,
-       "questionIds": [
+        2155,
         2156,
         2157,
         2158,
@@ -706,7 +1084,15 @@ window.PMS_GK_SYLLABUS = {
         2161,
         2162,
         2163,
-        2164,
+        2164
+       ]
+      },
+      {
+       "id": "a-iv-set-5",
+       "title": "Set 5",
+       "label": "Set 5",
+       "count": 25,
+       "questionIds": [
         2165,
         2166,
         2167,
@@ -722,15 +1108,7 @@ window.PMS_GK_SYLLABUS = {
         2177,
         2178,
         2179,
-        2180
-       ]
-      },
-      {
-       "id": "a-iv-set-5",
-       "title": "Set 5",
-       "label": "Set 5",
-       "count": 25,
-       "questionIds": [
+        2180,
         2181,
         2182,
         2183,
@@ -739,7 +1117,15 @@ window.PMS_GK_SYLLABUS = {
         2186,
         2187,
         2188,
-        2189,
+        2189
+       ]
+      },
+      {
+       "id": "a-iv-set-6",
+       "title": "Set 6",
+       "label": "Set 6",
+       "count": 25,
+       "questionIds": [
         2190,
         2191,
         2192,
@@ -755,15 +1141,7 @@ window.PMS_GK_SYLLABUS = {
         2202,
         2203,
         2204,
-        2205
-       ]
-      },
-      {
-       "id": "a-iv-set-6",
-       "title": "Set 6",
-       "label": "Set 6",
-       "count": 25,
-       "questionIds": [
+        2205,
         4777,
         4846,
         4860,
@@ -772,7 +1150,15 @@ window.PMS_GK_SYLLABUS = {
         5015,
         5048,
         5051,
-        5056,
+        5056
+       ]
+      },
+      {
+       "id": "a-iv-set-7",
+       "title": "Set 7",
+       "label": "Set 7",
+       "count": 25,
+       "questionIds": [
         5059,
         5079,
         5093,
@@ -788,15 +1174,7 @@ window.PMS_GK_SYLLABUS = {
         5652,
         5731,
         5734,
-        5854
-       ]
-      },
-      {
-       "id": "a-iv-set-7",
-       "title": "Set 7",
-       "label": "Set 7",
-       "count": 16,
-       "questionIds": [
+        5854,
         5917,
         5933,
         6034,
@@ -805,7 +1183,15 @@ window.PMS_GK_SYLLABUS = {
         6166,
         6206,
         6219,
-        6221,
+        6221
+       ]
+      },
+      {
+       "id": "a-iv-set-8",
+       "title": "Set 8",
+       "label": "Set 8",
+       "count": 7,
+       "questionIds": [
         6239,
         6256,
         6292,
@@ -820,7 +1206,7 @@ window.PMS_GK_SYLLABUS = {
     {
      "id": "v",
      "label": "Pakistan's relations with the US, China, EU and Russia",
-     "count": 51,
+     "count": 52,
      "packs": [
       {
        "id": "a-v-set-1",
@@ -869,6 +1255,7 @@ window.PMS_GK_SYLLABUS = {
         581,
         582,
         583,
+        634,
         1000,
         1001,
         1152,
@@ -884,16 +1271,16 @@ window.PMS_GK_SYLLABUS = {
         1268,
         1385,
         4124,
-        4965,
-        5470
+        4965
        ]
       },
       {
        "id": "a-v-set-3",
        "title": "Set 3",
        "label": "Set 3",
-       "count": 1,
+       "count": 2,
        "questionIds": [
+        5470,
         6263
        ]
       }
@@ -902,7 +1289,7 @@ window.PMS_GK_SYLLABUS = {
     {
      "id": "vi",
      "label": "Global issues: UN/peace & security, climate, trade, nuclear, terrorism, SDGs, migration, AI, human rights, etc.",
-     "count": 103,
+     "count": 82,
      "packs": [
       {
        "id": "a-vi-set-1",
@@ -910,31 +1297,31 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 1",
        "count": 25,
        "questionIds": [
-        72,
+        25,
+        52,
         79,
         80,
         81,
         82,
         84,
-        170,
-        172,
-        173,
-        174,
-        176,
+        85,
         184,
         185,
         188,
         218,
-        238,
-        239,
         240,
         241,
         242,
         243,
+        294,
         320,
         330,
         428,
-        429
+        429,
+        430,
+        431,
+        432,
+        577
        ]
       },
       {
@@ -943,14 +1330,7 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 2",
        "count": 25,
        "questionIds": [
-        430,
-        431,
-        432,
-        577,
         602,
-        608,
-        609,
-        611,
         613,
         614,
         615,
@@ -958,16 +1338,23 @@ window.PMS_GK_SYLLABUS = {
         619,
         676,
         677,
+        738,
+        740,
         741,
         742,
         743,
-        929,
+        790,
         1170,
-        1437,
-        1481,
         1513,
+        1647,
         1981,
-        1983
+        1983,
+        1984,
+        1986,
+        1991,
+        1992,
+        1993,
+        1994
        ]
       },
       {
@@ -976,15 +1363,6 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 3",
        "count": 25,
        "questionIds": [
-        1984,
-        1985,
-        1986,
-        1988,
-        1989,
-        1991,
-        1992,
-        1993,
-        1994,
         1996,
         1997,
         2000,
@@ -992,7 +1370,6 @@ window.PMS_GK_SYLLABUS = {
         2002,
         2003,
         2004,
-        2005,
         2006,
         2007,
         2008,
@@ -1000,50 +1377,31 @@ window.PMS_GK_SYLLABUS = {
         2011,
         2293,
         3204,
-        3205
-       ]
-      },
-      {
-       "id": "a-vi-set-4",
-       "title": "Set 4",
-       "label": "Set 4",
-       "count": 25,
-       "questionIds": [
+        3205,
         3206,
         3207,
         3208,
         3209,
         3210,
         3211,
-        3212,
         4048,
-        4116,
-        4268,
-        4445,
         4532,
         4705,
-        4707,
-        4780,
-        4786,
-        4850,
-        5002,
-        5187,
-        5331,
-        5616,
-        5996,
-        6059,
-        6067,
-        6123
+        4786
        ]
       },
       {
-       "id": "a-vi-set-5",
-       "title": "Set 5",
-       "label": "Set 5",
-       "count": 3,
+       "id": "a-vi-set-4",
+       "title": "Set 4",
+       "label": "Set 4",
+       "count": 7,
        "questionIds": [
-        6124,
-        6189,
+        4850,
+        5002,
+        5187,
+        5853,
+        5897,
+        6059,
         6199
        ]
       }
@@ -1101,7 +1459,7 @@ window.PMS_GK_SYLLABUS = {
     {
      "id": "viii",
      "label": "Issues relating to the Middle East and Southwest Asia",
-     "count": 160,
+     "count": 169,
      "packs": [
       {
        "id": "a-viii-set-1",
@@ -1192,14 +1550,14 @@ window.PMS_GK_SYLLABUS = {
         477,
         478,
         479,
+        564,
         565,
         584,
         585,
         586,
-        715,
-        716,
-        717,
-        718
+        652,
+        656,
+        715
        ]
       },
       {
@@ -1208,6 +1566,9 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 4",
        "count": 25,
        "questionIds": [
+        716,
+        717,
+        718,
         719,
         720,
         721,
@@ -1229,10 +1590,7 @@ window.PMS_GK_SYLLABUS = {
         805,
         806,
         807,
-        808,
-        809,
-        810,
-        811
+        808
        ]
       },
       {
@@ -1241,6 +1599,9 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 5",
        "count": 25,
        "questionIds": [
+        809,
+        810,
+        811,
         812,
         813,
         814,
@@ -1262,10 +1623,7 @@ window.PMS_GK_SYLLABUS = {
         830,
         831,
         832,
-        833,
-        834,
-        835,
-        836
+        833
        ]
       },
       {
@@ -1274,6 +1632,9 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 6",
        "count": 25,
        "questionIds": [
+        834,
+        835,
+        836,
         837,
         838,
         839,
@@ -1295,18 +1656,24 @@ window.PMS_GK_SYLLABUS = {
         932,
         933,
         1165,
-        3505,
-        3691,
-        4165,
-        4343
+        1588
        ]
       },
       {
        "id": "a-viii-set-7",
        "title": "Set 7",
        "label": "Set 7",
-       "count": 10,
+       "count": 19,
        "questionIds": [
+        1693,
+        1695,
+        2048,
+        2050,
+        2115,
+        3505,
+        3691,
+        4165,
+        4343,
         4431,
         4531,
         4717,
@@ -1464,8 +1831,12 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 5",
        "count": 25,
        "questionIds": [
+        930,
         937,
         939,
+        995,
+        996,
+        997,
         1171,
         1172,
         1173,
@@ -1474,6 +1845,7 @@ window.PMS_GK_SYLLABUS = {
         1176,
         1177,
         1178,
+        1179,
         1180,
         1181,
         1182,
@@ -1483,12 +1855,7 @@ window.PMS_GK_SYLLABUS = {
         1186,
         1187,
         1188,
-        1189,
-        1190,
-        1313,
-        1314,
-        1315,
-        1316
+        1189
        ]
       },
       {
@@ -1497,6 +1864,11 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 6",
        "count": 25,
        "questionIds": [
+        1190,
+        1313,
+        1314,
+        1315,
+        1316,
         1318,
         1319,
         1320,
@@ -1516,12 +1888,7 @@ window.PMS_GK_SYLLABUS = {
         1336,
         1337,
         1338,
-        1339,
-        1340,
-        1341,
-        1342,
-        1343,
-        1344
+        1339
        ]
       },
       {
@@ -1530,6 +1897,11 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 7",
        "count": 25,
        "questionIds": [
+        1340,
+        1341,
+        1342,
+        1343,
+        1344,
         1345,
         1346,
         1347,
@@ -1549,12 +1921,7 @@ window.PMS_GK_SYLLABUS = {
         1523,
         1524,
         1525,
-        1526,
-        1527,
-        1528,
-        1529,
-        1530,
-        1531
+        1526
        ]
       },
       {
@@ -1563,6 +1930,11 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 8",
        "count": 25,
        "questionIds": [
+        1527,
+        1528,
+        1529,
+        1530,
+        1531,
         1532,
         1533,
         1534,
@@ -1582,12 +1954,7 @@ window.PMS_GK_SYLLABUS = {
         1575,
         1576,
         1577,
-        1578,
-        1579,
-        1580,
-        1581,
-        1582,
-        1583
+        1578
        ]
       },
       {
@@ -1596,6 +1963,11 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 9",
        "count": 25,
        "questionIds": [
+        1579,
+        1580,
+        1581,
+        1582,
+        1583,
         1584,
         1586,
         1621,
@@ -1609,18 +1981,13 @@ window.PMS_GK_SYLLABUS = {
         1630,
         1631,
         1632,
+        1646,
         1833,
         1834,
         1835,
         1836,
         1837,
-        1838,
-        1839,
-        1840,
-        1841,
-        1842,
-        1843,
-        1844
+        1838
        ]
       },
       {
@@ -1629,6 +1996,12 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 10",
        "count": 25,
        "questionIds": [
+        1839,
+        1840,
+        1841,
+        1842,
+        1843,
+        1844,
         1845,
         1846,
         1847,
@@ -1647,13 +2020,7 @@ window.PMS_GK_SYLLABUS = {
         1860,
         1861,
         1862,
-        1863,
-        1864,
-        1865,
-        1866,
-        1867,
-        1868,
-        1869
+        1863
        ]
       },
       {
@@ -1662,6 +2029,12 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 11",
        "count": 25,
        "questionIds": [
+        1864,
+        1865,
+        1866,
+        1867,
+        1868,
+        1869,
         1870,
         1871,
         1872,
@@ -1675,18 +2048,12 @@ window.PMS_GK_SYLLABUS = {
         1880,
         1881,
         1882,
-        2023,
         2362,
         3443,
         4028,
         4040,
         4041,
-        4044,
-        4047,
-        4130,
-        4222,
-        4276,
-        4318
+        4044
        ]
       },
       {
@@ -1695,6 +2062,11 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 12",
        "count": 25,
        "questionIds": [
+        4047,
+        4130,
+        4222,
+        4276,
+        4318,
         4332,
         4334,
         4379,
@@ -1705,7 +2077,6 @@ window.PMS_GK_SYLLABUS = {
         4577,
         4592,
         4626,
-        4721,
         4856,
         4899,
         5112,
@@ -1715,11 +2086,7 @@ window.PMS_GK_SYLLABUS = {
         5419,
         5422,
         5487,
-        5493,
-        5552,
-        5564,
-        5655,
-        5704
+        5493
        ]
       },
       {
@@ -1728,15 +2095,15 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 13",
        "count": 9,
        "questionIds": [
-        5769,
+        5552,
+        5564,
+        5655,
+        5704,
         5939,
-        5944,
         6157,
         6261,
         6278,
-        6315,
-        6322,
-        6337
+        6315
        ]
       }
      ]
@@ -1759,8 +2126,8 @@ window.PMS_GK_SYLLABUS = {
     },
     {
      "id": "xi",
-     "label": "Pakistan & world events, history & polity",
-     "count": 665,
+     "label": "Pakistan history, polity & world countries & facts",
+     "count": 2063,
      "packs": [
       {
        "id": "a-xi-set-1",
@@ -1768,21 +2135,77 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 1",
        "count": 25,
        "questionIds": [
-        25,
-        26,
-        27,
-        29,
         42,
         43,
         44,
         45,
         46,
-        52,
-        226,
-        227,
-        228,
-        294,
+        70,
+        71,
+        72,
+        74,
+        77,
+        83,
+        86,
+        157,
+        158,
+        159,
+        160,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        186
+       ]
+      },
+      {
+       "id": "a-xi-set-2",
+       "title": "Set 2",
+       "label": "Set 2",
+       "count": 25,
+       "questionIds": [
+        187,
+        229,
+        230,
+        231,
+        232,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        244,
+        245,
+        246,
+        247,
+        248,
+        318,
+        319,
+        321,
+        322,
+        323,
+        329,
+        335,
+        336,
+        337
+       ]
+      },
+      {
+       "id": "a-xi-set-3",
+       "title": "Set 3",
+       "label": "Set 3",
+       "count": 25,
+       "questionIds": [
         354,
+        414,
+        415,
+        416,
+        417,
         433,
         434,
         435,
@@ -1792,15 +2215,7 @@ window.PMS_GK_SYLLABUS = {
         439,
         440,
         441,
-        442
-       ]
-      },
-      {
-       "id": "a-xi-set-2",
-       "title": "Set 2",
-       "label": "Set 2",
-       "count": 25,
-       "questionIds": [
+        442,
         443,
         448,
         449,
@@ -1810,14 +2225,52 @@ window.PMS_GK_SYLLABUS = {
         453,
         454,
         455,
+        486
+       ]
+      },
+      {
+       "id": "a-xi-set-4",
+       "title": "Set 4",
+       "label": "Set 4",
+       "count": 25,
+       "questionIds": [
+        545,
+        554,
         571,
         572,
-        575,
-        591,
-        594,
-        738,
-        790,
-        791,
+        595,
+        596,
+        597,
+        598,
+        599,
+        600,
+        601,
+        604,
+        606,
+        607,
+        608,
+        609,
+        611,
+        612,
+        617,
+        618,
+        620,
+        622,
+        623,
+        635,
+        636
+       ]
+      },
+      {
+       "id": "a-xi-set-5",
+       "title": "Set 5",
+       "label": "Set 5",
+       "count": 25,
+       "questionIds": [
+        651,
+        664,
+        679,
+        929,
         940,
         941,
         942,
@@ -1825,19 +2278,12 @@ window.PMS_GK_SYLLABUS = {
         944,
         945,
         946,
-        947
-       ]
-      },
-      {
-       "id": "a-xi-set-3",
-       "title": "Set 3",
-       "label": "Set 3",
-       "count": 25,
-       "questionIds": [
+        947,
         948,
         949,
         950,
         951,
+        952,
         953,
         954,
         955,
@@ -1845,7 +2291,15 @@ window.PMS_GK_SYLLABUS = {
         957,
         958,
         959,
-        960,
+        960
+       ]
+      },
+      {
+       "id": "a-xi-set-6",
+       "title": "Set 6",
+       "label": "Set 6",
+       "count": 25,
+       "questionIds": [
         961,
         962,
         963,
@@ -1858,15 +2312,7 @@ window.PMS_GK_SYLLABUS = {
         970,
         971,
         972,
-        973
-       ]
-      },
-      {
-       "id": "a-xi-set-4",
-       "title": "Set 4",
-       "label": "Set 4",
-       "count": 25,
-       "questionIds": [
+        973,
         974,
         975,
         976,
@@ -1878,7 +2324,15 @@ window.PMS_GK_SYLLABUS = {
         982,
         983,
         984,
-        985,
+        985
+       ]
+      },
+      {
+       "id": "a-xi-set-7",
+       "title": "Set 7",
+       "label": "Set 7",
+       "count": 25,
+       "questionIds": [
         986,
         987,
         988,
@@ -1888,18 +2342,8 @@ window.PMS_GK_SYLLABUS = {
         992,
         993,
         994,
-        996,
-        997,
         998,
-        999
-       ]
-      },
-      {
-       "id": "a-xi-set-5",
-       "title": "Set 5",
-       "label": "Set 5",
-       "count": 25,
-       "questionIds": [
+        999,
         1021,
         1022,
         1023,
@@ -1909,10 +2353,19 @@ window.PMS_GK_SYLLABUS = {
         1027,
         1028,
         1029,
+        1030,
         1031,
         1032,
         1033,
-        1034,
+        1034
+       ]
+      },
+      {
+       "id": "a-xi-set-8",
+       "title": "Set 8",
+       "label": "Set 8",
+       "count": 25,
+       "questionIds": [
         1035,
         1036,
         1037,
@@ -1920,25 +2373,32 @@ window.PMS_GK_SYLLABUS = {
         1039,
         1040,
         1041,
+        1042,
+        1044,
+        1045,
         1046,
+        1047,
+        1048,
+        1049,
+        1050,
         1051,
         1070,
         1071,
-        1072
-       ]
-      },
-      {
-       "id": "a-xi-set-6",
-       "title": "Set 6",
-       "label": "Set 6",
-       "count": 25,
-       "questionIds": [
+        1072,
         1073,
         1074,
         1075,
         1076,
         1077,
-        1078,
+        1078
+       ]
+      },
+      {
+       "id": "a-xi-set-9",
+       "title": "Set 9",
+       "label": "Set 9",
+       "count": 25,
+       "questionIds": [
         1079,
         1080,
         1081,
@@ -1957,21 +2417,21 @@ window.PMS_GK_SYLLABUS = {
         1094,
         1095,
         1120,
-        1121
-       ]
-      },
-      {
-       "id": "a-xi-set-7",
-       "title": "Set 7",
-       "label": "Set 7",
-       "count": 25,
-       "questionIds": [
+        1121,
         1122,
         1123,
         1124,
         1125,
         1126,
-        1127,
+        1127
+       ]
+      },
+      {
+       "id": "a-xi-set-10",
+       "title": "Set 10",
+       "label": "Set 10",
+       "count": 25,
+       "questionIds": [
         1128,
         1129,
         1130,
@@ -1990,21 +2450,21 @@ window.PMS_GK_SYLLABUS = {
         1143,
         1144,
         1145,
-        1146
-       ]
-      },
-      {
-       "id": "a-xi-set-8",
-       "title": "Set 8",
-       "label": "Set 8",
-       "count": 25,
-       "questionIds": [
+        1146,
         1147,
         1148,
         1149,
         1150,
         1211,
-        1212,
+        1212
+       ]
+      },
+      {
+       "id": "a-xi-set-11",
+       "title": "Set 11",
+       "label": "Set 11",
+       "count": 25,
+       "questionIds": [
         1213,
         1214,
         1215,
@@ -2023,21 +2483,21 @@ window.PMS_GK_SYLLABUS = {
         1228,
         1229,
         1230,
-        1231
-       ]
-      },
-      {
-       "id": "a-xi-set-9",
-       "title": "Set 9",
-       "label": "Set 9",
-       "count": 25,
-       "questionIds": [
+        1231,
         1232,
         1233,
         1234,
         1235,
         1236,
-        1237,
+        1237
+       ]
+      },
+      {
+       "id": "a-xi-set-12",
+       "title": "Set 12",
+       "label": "Set 12",
+       "count": 25,
+       "questionIds": [
         1238,
         1239,
         1240,
@@ -2056,21 +2516,21 @@ window.PMS_GK_SYLLABUS = {
         1253,
         1254,
         1255,
-        1257
-       ]
-      },
-      {
-       "id": "a-xi-set-10",
-       "title": "Set 10",
-       "label": "Set 10",
-       "count": 25,
-       "questionIds": [
+        1257,
         1258,
         1259,
         1260,
         1261,
         1262,
-        1263,
+        1263
+       ]
+      },
+      {
+       "id": "a-xi-set-13",
+       "title": "Set 13",
+       "label": "Set 13",
+       "count": 25,
+       "questionIds": [
         1264,
         1265,
         1266,
@@ -2081,6 +2541,8 @@ window.PMS_GK_SYLLABUS = {
         1273,
         1274,
         1275,
+        1317,
+        1326,
         1328,
         1399,
         1400,
@@ -2089,19 +2551,19 @@ window.PMS_GK_SYLLABUS = {
         1403,
         1404,
         1405,
-        1406
-       ]
-      },
-      {
-       "id": "a-xi-set-11",
-       "title": "Set 11",
-       "label": "Set 11",
-       "count": 25,
-       "questionIds": [
+        1406,
         1407,
         1408,
         1409,
-        1410,
+        1410
+       ]
+      },
+      {
+       "id": "a-xi-set-14",
+       "title": "Set 14",
+       "label": "Set 14",
+       "count": 25,
+       "questionIds": [
         1411,
         1412,
         1413,
@@ -2122,19 +2584,20 @@ window.PMS_GK_SYLLABUS = {
         1429,
         1430,
         1431,
-        1432
-       ]
-      },
-      {
-       "id": "a-xi-set-12",
-       "title": "Set 12",
-       "label": "Set 12",
-       "count": 25,
-       "questionIds": [
+        1432,
         1433,
         1434,
         1435,
-        1436,
+        1436
+       ]
+      },
+      {
+       "id": "a-xi-set-15",
+       "title": "Set 15",
+       "label": "Set 15",
+       "count": 25,
+       "questionIds": [
+        1437,
         1438,
         1439,
         1440,
@@ -2155,18 +2618,18 @@ window.PMS_GK_SYLLABUS = {
         1455,
         1456,
         1457,
-        1458
+        1458,
+        1459,
+        1460,
+        1461
        ]
       },
       {
-       "id": "a-xi-set-13",
-       "title": "Set 13",
-       "label": "Set 13",
+       "id": "a-xi-set-16",
+       "title": "Set 16",
+       "label": "Set 16",
        "count": 25,
        "questionIds": [
-        1459,
-        1460,
-        1461,
         1462,
         1463,
         1464,
@@ -2183,36 +2646,105 @@ window.PMS_GK_SYLLABUS = {
         1478,
         1479,
         1480,
+        1481,
         1482,
         1483,
         1484,
         1502,
         1503,
-        1504
+        1504,
+        1505,
+        1506
        ]
       },
       {
-       "id": "a-xi-set-14",
-       "title": "Set 14",
-       "label": "Set 14",
+       "id": "a-xi-set-17",
+       "title": "Set 17",
+       "label": "Set 17",
        "count": 25,
        "questionIds": [
-        1505,
-        1506,
         1507,
         1508,
         1509,
+        1516,
+        1585,
+        1587,
+        1589,
+        1590,
+        1591,
+        1592,
+        1593,
+        1594,
+        1595,
+        1596,
+        1597,
+        1598,
+        1599,
+        1600,
+        1601,
+        1602,
+        1603,
+        1604,
+        1605,
         1606,
-        1607,
+        1607
+       ]
+      },
+      {
+       "id": "a-xi-set-18",
+       "title": "Set 18",
+       "label": "Set 18",
+       "count": 25,
+       "questionIds": [
         1608,
+        1609,
         1610,
         1611,
         1613,
         1614,
+        1615,
+        1616,
+        1617,
+        1618,
+        1619,
+        1620,
+        1633,
         1634,
         1635,
         1636,
+        1641,
         1643,
+        1651,
+        1652,
+        1654,
+        1655,
+        1659,
+        1660,
+        1661
+       ]
+      },
+      {
+       "id": "a-xi-set-19",
+       "title": "Set 19",
+       "label": "Set 19",
+       "count": 25,
+       "questionIds": [
+        1662,
+        1663,
+        1664,
+        1685,
+        1686,
+        1687,
+        1688,
+        1689,
+        1690,
+        1691,
+        1692,
+        1694,
+        1696,
+        1697,
+        1698,
+        1699,
         1700,
         1701,
         1702,
@@ -2225,9 +2757,9 @@ window.PMS_GK_SYLLABUS = {
        ]
       },
       {
-       "id": "a-xi-set-15",
-       "title": "Set 15",
-       "label": "Set 15",
+       "id": "a-xi-set-20",
+       "title": "Set 20",
+       "label": "Set 20",
        "count": 25,
        "questionIds": [
         1709,
@@ -2258,742 +2790,14 @@ window.PMS_GK_SYLLABUS = {
        ]
       },
       {
-       "id": "a-xi-set-16",
-       "title": "Set 16",
-       "label": "Set 16",
-       "count": 25,
-       "questionIds": [
-        1734,
-        1735,
-        1736,
-        1805,
-        1806,
-        1807,
-        1808,
-        1809,
-        1810,
-        1811,
-        1812,
-        1813,
-        1814,
-        1815,
-        1816,
-        1817,
-        1818,
-        1819,
-        1820,
-        1821,
-        1822,
-        1823,
-        1824,
-        1825,
-        1826
-       ]
-      },
-      {
-       "id": "a-xi-set-17",
-       "title": "Set 17",
-       "label": "Set 17",
-       "count": 25,
-       "questionIds": [
-        1827,
-        1828,
-        1829,
-        1830,
-        1831,
-        1832,
-        1918,
-        1919,
-        1920,
-        1921,
-        1922,
-        1923,
-        1924,
-        1925,
-        1926,
-        1927,
-        1928,
-        1929,
-        1930,
-        1931,
-        1932,
-        1933,
-        1934,
-        1935,
-        1936
-       ]
-      },
-      {
-       "id": "a-xi-set-18",
-       "title": "Set 18",
-       "label": "Set 18",
-       "count": 25,
-       "questionIds": [
-        1937,
-        1938,
-        1939,
-        1940,
-        1941,
-        1942,
-        1943,
-        1944,
-        1945,
-        1946,
-        1947,
-        1948,
-        1949,
-        1950,
-        1951,
-        1952,
-        1953,
-        1954,
-        1955,
-        1956,
-        1957,
-        1958,
-        1959,
-        1960,
-        1961
-       ]
-      },
-      {
-       "id": "a-xi-set-19",
-       "title": "Set 19",
-       "label": "Set 19",
-       "count": 25,
-       "questionIds": [
-        1962,
-        1963,
-        1964,
-        1965,
-        1966,
-        1967,
-        1968,
-        1969,
-        1970,
-        1971,
-        1972,
-        1973,
-        1974,
-        1975,
-        1976,
-        1977,
-        1978,
-        1979,
-        1980,
-        2020,
-        4054,
-        4067,
-        4076,
-        4077,
-        4086
-       ]
-      },
-      {
-       "id": "a-xi-set-20",
-       "title": "Set 20",
-       "label": "Set 20",
-       "count": 25,
-       "questionIds": [
-        4088,
-        4164,
-        4170,
-        4178,
-        4181,
-        4186,
-        4225,
-        4226,
-        4230,
-        4263,
-        4275,
-        4277,
-        4279,
-        4281,
-        4282,
-        4286,
-        4290,
-        4301,
-        4339,
-        4388,
-        4390,
-        4397,
-        4487,
-        4490,
-        4491
-       ]
-      },
-      {
        "id": "a-xi-set-21",
        "title": "Set 21",
        "label": "Set 21",
        "count": 25,
        "questionIds": [
-        4524,
-        4542,
-        4544,
-        4545,
-        4583,
-        4585,
-        4587,
-        4590,
-        4591,
-        4619,
-        4680,
-        4695,
-        4719,
-        4720,
-        4723,
-        4724,
-        4726,
-        4790,
-        4796,
-        4798,
-        4803,
-        4804,
-        4805,
-        4806,
-        4808
-       ]
-      },
-      {
-       "id": "a-xi-set-22",
-       "title": "Set 22",
-       "label": "Set 22",
-       "count": 25,
-       "questionIds": [
-        4853,
-        4855,
-        4857,
-        4858,
-        4864,
-        4866,
-        4906,
-        4912,
-        4950,
-        4951,
-        4953,
-        4955,
-        4956,
-        4961,
-        4962,
-        4966,
-        4967,
-        4994,
-        5017,
-        5020,
-        5022,
-        5063,
-        5064,
-        5066,
-        5067
-       ]
-      },
-      {
-       "id": "a-xi-set-23",
-       "title": "Set 23",
-       "label": "Set 23",
-       "count": 25,
-       "questionIds": [
-        5070,
-        5110,
-        5119,
-        5122,
-        5124,
-        5126,
-        5135,
-        5175,
-        5178,
-        5179,
-        5221,
-        5226,
-        5256,
-        5257,
-        5297,
-        5299,
-        5328,
-        5332,
-        5373,
-        5379,
-        5380,
-        5383,
-        5403,
-        5412,
-        5413
-       ]
-      },
-      {
-       "id": "a-xi-set-24",
-       "title": "Set 24",
-       "label": "Set 24",
-       "count": 25,
-       "questionIds": [
-        5416,
-        5462,
-        5474,
-        5477,
-        5532,
-        5533,
-        5535,
-        5568,
-        5570,
-        5571,
-        5572,
-        5573,
-        5575,
-        5579,
-        5607,
-        5618,
-        5620,
-        5688,
-        5744,
-        5756,
-        5757,
-        5763,
-        5767,
-        5777,
-        5818
-       ]
-      },
-      {
-       "id": "a-xi-set-25",
-       "title": "Set 25",
-       "label": "Set 25",
-       "count": 25,
-       "questionIds": [
-        5826,
-        5833,
-        5857,
-        5861,
-        5862,
-        5877,
-        5881,
-        5890,
-        5895,
-        5897,
-        5898,
-        5903,
-        5908,
-        5914,
-        5929,
-        5940,
-        5941,
-        5955,
-        5956,
-        5958,
-        5970,
-        5972,
-        5992,
-        5997,
-        5998
-       ]
-      },
-      {
-       "id": "a-xi-set-26",
-       "title": "Set 26",
-       "label": "Set 26",
-       "count": 25,
-       "questionIds": [
-        6000,
-        6021,
-        6022,
-        6041,
-        6046,
-        6058,
-        6060,
-        6062,
-        6072,
-        6076,
-        6086,
-        6087,
-        6097,
-        6099,
-        6114,
-        6121,
-        6133,
-        6173,
-        6174,
-        6178,
-        6200,
-        6204,
-        6207,
-        6218,
-        6223
-       ]
-      },
-      {
-       "id": "a-xi-set-27",
-       "title": "Set 27",
-       "label": "Set 27",
-       "count": 15,
-       "questionIds": [
-        6225,
-        6226,
-        6228,
-        6231,
-        6238,
-        6240,
-        6243,
-        6253,
-        6257,
-        6281,
-        6286,
-        6295,
-        6311,
-        6320,
-        6344
-       ]
-      }
-     ]
-    },
-    {
-     "id": "xif",
-     "label": "World countries: capitals, currencies, leaders & facts",
-     "count": 1799,
-     "packs": [
-      {
-       "id": "a-xif-set-1",
-       "title": "Set 1",
-       "label": "Set 1",
-       "count": 25,
-       "questionIds": [
-        30,
-        70,
-        71,
-        73,
-        74,
-        77,
-        83,
-        85,
-        86,
-        98,
-        99,
-        100,
-        101,
-        102,
-        103,
-        104,
-        105,
-        157,
-        158,
-        159,
-        160,
-        171,
-        175,
-        177,
-        186
-       ]
-      },
-      {
-       "id": "a-xif-set-2",
-       "title": "Set 2",
-       "label": "Set 2",
-       "count": 25,
-       "questionIds": [
-        187,
-        189,
-        190,
-        191,
-        192,
-        193,
-        210,
-        211,
-        212,
-        213,
-        214,
-        215,
-        216,
-        217,
-        229,
-        230,
-        231,
-        232,
-        233,
-        234,
-        235,
-        236,
-        237,
-        244,
-        245
-       ]
-      },
-      {
-       "id": "a-xif-set-3",
-       "title": "Set 3",
-       "label": "Set 3",
-       "count": 25,
-       "questionIds": [
-        246,
-        247,
-        248,
-        257,
-        297,
-        318,
-        319,
-        321,
-        322,
-        323,
-        329,
-        331,
-        332,
-        333,
-        335,
-        336,
-        337,
-        414,
-        415,
-        416,
-        417,
-        444,
-        445,
-        480,
-        481
-       ]
-      },
-      {
-       "id": "a-xif-set-4",
-       "title": "Set 4",
-       "label": "Set 4",
-       "count": 25,
-       "questionIds": [
-        482,
-        483,
-        484,
-        485,
-        486,
-        487,
-        488,
-        489,
-        490,
-        491,
-        492,
-        493,
-        494,
-        495,
-        496,
-        497,
-        498,
-        499,
-        500,
-        501,
-        543,
-        544,
-        545,
-        546,
-        547
-       ]
-      },
-      {
-       "id": "a-xif-set-5",
-       "title": "Set 5",
-       "label": "Set 5",
-       "count": 25,
-       "questionIds": [
-        548,
-        549,
-        550,
-        551,
-        552,
-        553,
-        554,
-        555,
-        556,
-        557,
-        558,
-        559,
-        560,
-        561,
-        562,
-        563,
-        564,
-        566,
-        587,
-        588,
-        589,
-        590,
-        593,
-        595,
-        596
-       ]
-      },
-      {
-       "id": "a-xif-set-6",
-       "title": "Set 6",
-       "label": "Set 6",
-       "count": 25,
-       "questionIds": [
-        597,
-        598,
-        599,
-        600,
-        601,
-        603,
-        604,
-        606,
-        607,
-        610,
-        612,
-        617,
-        618,
-        620,
-        622,
-        623,
-        625,
-        626,
-        627,
-        628,
-        629,
-        630,
-        631,
-        632,
-        633
-       ]
-      },
-      {
-       "id": "a-xif-set-7",
-       "title": "Set 7",
-       "label": "Set 7",
-       "count": 25,
-       "questionIds": [
-        634,
-        635,
-        636,
-        637,
-        638,
-        639,
-        640,
-        641,
-        642,
-        643,
-        644,
-        645,
-        646,
-        647,
-        648,
-        649,
-        650,
-        651,
-        652,
-        653,
-        654,
-        655,
-        656,
-        657,
-        658
-       ]
-      },
-      {
-       "id": "a-xif-set-8",
-       "title": "Set 8",
-       "label": "Set 8",
-       "count": 25,
-       "questionIds": [
-        659,
-        660,
-        661,
-        662,
-        663,
-        664,
-        679,
-        740,
-        952,
-        995,
-        1179,
-        1317,
-        1326,
-        1421,
-        1465,
-        1469,
-        1516,
-        1585,
-        1587,
-        1588,
-        1589,
-        1590,
-        1591,
-        1592,
-        1593
-       ]
-      },
-      {
-       "id": "a-xif-set-9",
-       "title": "Set 9",
-       "label": "Set 9",
-       "count": 25,
-       "questionIds": [
-        1594,
-        1595,
-        1596,
-        1597,
-        1598,
-        1599,
-        1600,
-        1601,
-        1602,
-        1603,
-        1604,
-        1605,
-        1609,
-        1612,
-        1615,
-        1616,
-        1617,
-        1618,
-        1619,
-        1620,
-        1633,
-        1641,
-        1644,
-        1645,
-        1646
-       ]
-      },
-      {
-       "id": "a-xif-set-10",
-       "title": "Set 10",
-       "label": "Set 10",
-       "count": 25,
-       "questionIds": [
-        1647,
-        1648,
-        1649,
-        1650,
-        1651,
-        1652,
-        1653,
-        1654,
-        1655,
-        1656,
-        1657,
-        1658,
-        1659,
-        1660,
-        1661,
-        1662,
-        1663,
-        1664,
-        1685,
-        1686,
-        1687,
-        1688,
-        1689,
-        1690,
-        1691
-       ]
-      },
-      {
-       "id": "a-xif-set-11",
-       "title": "Set 11",
-       "label": "Set 11",
-       "count": 25,
-       "questionIds": [
-        1692,
-        1693,
-        1694,
-        1695,
-        1696,
-        1697,
-        1698,
-        1699,
+        1734,
+        1735,
+        1736,
         1765,
         1766,
         1767,
@@ -3010,21 +2814,20 @@ window.PMS_GK_SYLLABUS = {
         1778,
         1779,
         1780,
-        1781
+        1781,
+        1782,
+        1783,
+        1785,
+        1786,
+        1787
        ]
       },
       {
-       "id": "a-xif-set-12",
-       "title": "Set 12",
-       "label": "Set 12",
+       "id": "a-xi-set-22",
+       "title": "Set 22",
+       "label": "Set 22",
        "count": 25,
        "questionIds": [
-        1782,
-        1783,
-        1784,
-        1785,
-        1786,
-        1787,
         1788,
         1789,
         1790,
@@ -3042,20 +2845,138 @@ window.PMS_GK_SYLLABUS = {
         1802,
         1803,
         1804,
-        1982,
-        1987
+        1805,
+        1806,
+        1807,
+        1808,
+        1809,
+        1810,
+        1811,
+        1812
        ]
       },
       {
-       "id": "a-xif-set-13",
-       "title": "Set 13",
-       "label": "Set 13",
+       "id": "a-xi-set-23",
+       "title": "Set 23",
+       "label": "Set 23",
        "count": 25,
        "questionIds": [
+        1813,
+        1814,
+        1815,
+        1816,
+        1817,
+        1818,
+        1819,
+        1820,
+        1821,
+        1822,
+        1823,
+        1824,
+        1825,
+        1826,
+        1827,
+        1828,
+        1829,
+        1830,
+        1831,
+        1832,
+        1918,
+        1919,
+        1920,
+        1921,
+        1922
+       ]
+      },
+      {
+       "id": "a-xi-set-24",
+       "title": "Set 24",
+       "label": "Set 24",
+       "count": 25,
+       "questionIds": [
+        1923,
+        1924,
+        1925,
+        1926,
+        1927,
+        1928,
+        1929,
+        1930,
+        1931,
+        1932,
+        1933,
+        1934,
+        1935,
+        1936,
+        1937,
+        1938,
+        1939,
+        1940,
+        1941,
+        1942,
+        1943,
+        1944,
+        1945,
+        1946,
+        1947
+       ]
+      },
+      {
+       "id": "a-xi-set-25",
+       "title": "Set 25",
+       "label": "Set 25",
+       "count": 25,
+       "questionIds": [
+        1948,
+        1949,
+        1950,
+        1951,
+        1952,
+        1953,
+        1954,
+        1955,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972
+       ]
+      },
+      {
+       "id": "a-xi-set-26",
+       "title": "Set 26",
+       "label": "Set 26",
+       "count": 25,
+       "questionIds": [
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1982,
+        1985,
+        1987,
+        1989,
         1990,
         1995,
         1998,
         1999,
+        2005,
         2009,
         2012,
         2013,
@@ -3063,10 +2984,16 @@ window.PMS_GK_SYLLABUS = {
         2015,
         2016,
         2017,
-        2018,
-        2019,
-        2021,
-        2022,
+        2021
+       ]
+      },
+      {
+       "id": "a-xi-set-27",
+       "title": "Set 27",
+       "label": "Set 27",
+       "count": 25,
+       "questionIds": [
+        2023,
         2024,
         2025,
         2026,
@@ -3076,15 +3003,7 @@ window.PMS_GK_SYLLABUS = {
         2030,
         2031,
         2032,
-        2033
-       ]
-      },
-      {
-       "id": "a-xif-set-14",
-       "title": "Set 14",
-       "label": "Set 14",
-       "count": 25,
-       "questionIds": [
+        2033,
         2034,
         2035,
         2036,
@@ -3098,10 +3017,16 @@ window.PMS_GK_SYLLABUS = {
         2044,
         2045,
         2046,
-        2047,
-        2048,
+        2047
+       ]
+      },
+      {
+       "id": "a-xi-set-28",
+       "title": "Set 28",
+       "label": "Set 28",
+       "count": 25,
+       "questionIds": [
         2049,
-        2050,
         2051,
         2052,
         2053,
@@ -3109,15 +3034,7 @@ window.PMS_GK_SYLLABUS = {
         2055,
         2056,
         2057,
-        2058
-       ]
-      },
-      {
-       "id": "a-xif-set-15",
-       "title": "Set 15",
-       "label": "Set 15",
-       "count": 25,
-       "questionIds": [
+        2058,
         2059,
         2060,
         2061,
@@ -3133,7 +3050,15 @@ window.PMS_GK_SYLLABUS = {
         2071,
         2072,
         2073,
-        2074,
+        2074
+       ]
+      },
+      {
+       "id": "a-xi-set-29",
+       "title": "Set 29",
+       "label": "Set 29",
+       "count": 25,
+       "questionIds": [
         2075,
         2076,
         2077,
@@ -3142,19 +3067,7 @@ window.PMS_GK_SYLLABUS = {
         2080,
         2081,
         2082,
-        2083
-       ]
-      },
-      {
-       "id": "a-xif-set-16",
-       "title": "Set 16",
-       "label": "Set 16",
-       "count": 25,
-       "questionIds": [
         2084,
-        2085,
-        2086,
-        2087,
         2088,
         2089,
         2090,
@@ -3170,28 +3083,17 @@ window.PMS_GK_SYLLABUS = {
         2100,
         2101,
         2102,
-        2103,
-        2104,
-        2105,
-        2106,
-        2107,
-        2108
+        2104
        ]
       },
       {
-       "id": "a-xif-set-17",
-       "title": "Set 17",
-       "label": "Set 17",
+       "id": "a-xi-set-30",
+       "title": "Set 30",
+       "label": "Set 30",
        "count": 25,
        "questionIds": [
-        2109,
-        2110,
-        2111,
-        2112,
         2113,
         2114,
-        2115,
-        2116,
         2117,
         2118,
         2119,
@@ -3208,118 +3110,101 @@ window.PMS_GK_SYLLABUS = {
         2130,
         2131,
         2132,
-        2133
-       ]
-      },
-      {
-       "id": "a-xif-set-18",
-       "title": "Set 18",
-       "label": "Set 18",
-       "count": 25,
-       "questionIds": [
+        2133,
         2134,
         2135,
         2136,
         2137,
         2138,
-        2139,
+        2139
+       ]
+      },
+      {
+       "id": "a-xi-set-31",
+       "title": "Set 31",
+       "label": "Set 31",
+       "count": 25,
+       "questionIds": [
         2140,
         2141,
         2142,
         2143,
         2144,
-        2145,
         2146,
+        3212,
         3333,
         3348,
         4051,
         4052,
         4053,
+        4054,
         4055,
         4056,
         4058,
         4060,
         4061,
         4062,
-        4063
-       ]
-      },
-      {
-       "id": "a-xif-set-19",
-       "title": "Set 19",
-       "label": "Set 19",
-       "count": 25,
-       "questionIds": [
+        4063,
         4064,
-        4065,
         4066,
         4068,
         4069,
-        4071,
-        4072,
-        4073,
-        4074,
-        4075,
-        4078,
+        4073
+       ]
+      },
+      {
+       "id": "a-xi-set-32",
+       "title": "Set 32",
+       "label": "Set 32",
+       "count": 25,
+       "questionIds": [
+        4077,
         4079,
         4080,
         4082,
-        4083,
         4084,
-        4085,
         4087,
+        4088,
         4090,
         4091,
         4092,
         4093,
         4097,
         4098,
-        4100
-       ]
-      },
-      {
-       "id": "a-xif-set-20",
-       "title": "Set 20",
-       "label": "Set 20",
-       "count": 25,
-       "questionIds": [
+        4100,
         4103,
         4104,
         4106,
         4107,
         4110,
         4111,
-        4112,
         4113,
-        4114,
+        4116,
         4117,
         4118,
-        4119,
+        4119
+       ]
+      },
+      {
+       "id": "a-xi-set-33",
+       "title": "Set 33",
+       "label": "Set 33",
+       "count": 25,
+       "questionIds": [
         4120,
         4122,
-        4123,
-        4125,
-        4128,
         4129,
         4131,
-        4134,
         4135,
         4138,
         4139,
         4140,
-        4141
-       ]
-      },
-      {
-       "id": "a-xif-set-21",
-       "title": "Set 21",
-       "label": "Set 21",
-       "count": 25,
-       "questionIds": [
+        4141,
         4142,
         4143,
         4144,
         4145,
+        4148,
         4149,
         4150,
         4152,
@@ -3329,133 +3214,129 @@ window.PMS_GK_SYLLABUS = {
         4160,
         4162,
         4163,
-        4166,
-        4167,
-        4168,
-        4169,
-        4171,
-        4172,
-        4173,
-        4174,
-        4177,
-        4179,
-        4180,
-        4182
+        4164,
+        4166
        ]
       },
       {
-       "id": "a-xif-set-22",
-       "title": "Set 22",
-       "label": "Set 22",
+       "id": "a-xi-set-34",
+       "title": "Set 34",
+       "label": "Set 34",
        "count": 25,
        "questionIds": [
+        4167,
+        4168,
+        4169,
+        4170,
+        4171,
+        4172,
+        4173,
+        4177,
+        4179,
+        4180,
+        4181,
         4183,
         4184,
-        4185,
+        4186,
         4187,
         4189,
         4190,
-        4192,
         4193,
         4194,
         4197,
         4199,
         4201,
-        4202,
         4203,
-        4204,
         4205,
-        4206,
-        4207,
+        4207
+       ]
+      },
+      {
+       "id": "a-xi-set-35",
+       "title": "Set 35",
+       "label": "Set 35",
+       "count": 25,
+       "questionIds": [
         4209,
         4211,
         4212,
         4214,
         4215,
         4216,
-        4217
-       ]
-      },
-      {
-       "id": "a-xif-set-23",
-       "title": "Set 23",
-       "label": "Set 23",
-       "count": 25,
-       "questionIds": [
+        4217,
         4218,
-        4219,
         4220,
-        4221,
-        4223,
         4224,
+        4226,
         4227,
         4228,
         4229,
-        4231,
         4232,
         4233,
         4234,
         4235,
         4238,
         4239,
-        4242,
         4246,
         4247,
         4248,
         4249,
-        4250,
-        4252,
-        4253,
-        4254
+        4250
        ]
       },
       {
-       "id": "a-xif-set-24",
-       "title": "Set 24",
-       "label": "Set 24",
+       "id": "a-xi-set-36",
+       "title": "Set 36",
+       "label": "Set 36",
        "count": 25,
        "questionIds": [
+        4252,
+        4253,
+        4254,
         4259,
         4261,
         4262,
+        4263,
         4264,
         4265,
         4266,
         4267,
+        4268,
         4269,
         4270,
         4271,
-        4272,
         4273,
         4274,
-        4278,
+        4275,
+        4279,
         4280,
+        4282,
         4283,
         4284,
         4285,
-        4287,
-        4288,
-        4289,
-        4292,
-        4295,
-        4298,
-        4300
+        4286
        ]
       },
       {
-       "id": "a-xif-set-25",
-       "title": "Set 25",
-       "label": "Set 25",
+       "id": "a-xi-set-37",
+       "title": "Set 37",
+       "label": "Set 37",
        "count": 25,
        "questionIds": [
+        4287,
+        4288,
+        4289,
+        4290,
+        4295,
+        4298,
+        4300,
         4302,
-        4303,
         4304,
         4305,
         4306,
-        4307,
+        4309,
         4311,
-        4313,
+        4312,
         4314,
         4315,
         4316,
@@ -3465,28 +3346,25 @@ window.PMS_GK_SYLLABUS = {
         4322,
         4323,
         4324,
-        4326,
         4327,
-        4328,
+        4328
+       ]
+      },
+      {
+       "id": "a-xi-set-38",
+       "title": "Set 38",
+       "label": "Set 38",
+       "count": 25,
+       "questionIds": [
         4329,
         4330,
         4331,
         4333,
-        4340
-       ]
-      },
-      {
-       "id": "a-xif-set-26",
-       "title": "Set 26",
-       "label": "Set 26",
-       "count": 25,
-       "questionIds": [
+        4335,
+        4339,
         4342,
         4344,
-        4345,
         4346,
-        4347,
-        4348,
         4349,
         4350,
         4352,
@@ -3496,35 +3374,28 @@ window.PMS_GK_SYLLABUS = {
         4357,
         4360,
         4363,
-        4364,
-        4366,
         4367,
         4373,
         4374,
         4375,
         4376,
         4377,
-        4378,
-        4380
+        4378
        ]
       },
       {
-       "id": "a-xif-set-27",
-       "title": "Set 27",
-       "label": "Set 27",
+       "id": "a-xi-set-39",
+       "title": "Set 39",
+       "label": "Set 39",
        "count": 25,
        "questionIds": [
+        4380,
         4381,
         4382,
         4383,
         4384,
         4385,
-        4386,
-        4387,
-        4389,
         4391,
-        4392,
-        4393,
         4395,
         4398,
         4402,
@@ -3538,19 +3409,19 @@ window.PMS_GK_SYLLABUS = {
         4415,
         4418,
         4420,
-        4424
-       ]
-      },
-      {
-       "id": "a-xif-set-28",
-       "title": "Set 28",
-       "label": "Set 28",
-       "count": 25,
-       "questionIds": [
+        4424,
         4425,
         4426,
         4427,
-        4428,
+        4428
+       ]
+      },
+      {
+       "id": "a-xi-set-40",
+       "title": "Set 40",
+       "label": "Set 40",
+       "count": 25,
+       "questionIds": [
         4429,
         4430,
         4432,
@@ -3560,7 +3431,6 @@ window.PMS_GK_SYLLABUS = {
         4436,
         4437,
         4438,
-        4439,
         4440,
         4441,
         4442,
@@ -3568,25 +3438,23 @@ window.PMS_GK_SYLLABUS = {
         4444,
         4446,
         4447,
-        4449,
         4451,
         4453,
-        4454
-       ]
-      },
-      {
-       "id": "a-xif-set-29",
-       "title": "Set 29",
-       "label": "Set 29",
-       "count": 25,
-       "questionIds": [
+        4454,
         4455,
         4456,
         4457,
         4458,
         4459,
-        4460,
-        4462,
+        4462
+       ]
+      },
+      {
+       "id": "a-xi-set-41",
+       "title": "Set 41",
+       "label": "Set 41",
+       "count": 25,
+       "questionIds": [
         4463,
         4464,
         4465,
@@ -3603,61 +3471,56 @@ window.PMS_GK_SYLLABUS = {
         4483,
         4484,
         4485,
-        4486,
-        4488
-       ]
-      },
-      {
-       "id": "a-xif-set-30",
-       "title": "Set 30",
-       "label": "Set 30",
-       "count": 25,
-       "questionIds": [
+        4487,
+        4488,
         4492,
-        4494,
-        4495,
         4496,
         4497,
         4498,
         4499,
         4501,
-        4505,
+        4505
+       ]
+      },
+      {
+       "id": "a-xi-set-42",
+       "title": "Set 42",
+       "label": "Set 42",
+       "count": 25,
+       "questionIds": [
         4507,
         4508,
         4514,
         4516,
         4517,
-        4518,
         4519,
         4522,
+        4524,
         4528,
         4529,
         4530,
-        4533,
         4534,
-        4535,
-        4536,
-        4537
-       ]
-      },
-      {
-       "id": "a-xif-set-31",
-       "title": "Set 31",
-       "label": "Set 31",
-       "count": 25,
-       "questionIds": [
         4538,
         4539,
         4540,
-        4541,
-        4543,
+        4542,
+        4544,
+        4545,
         4546,
         4548,
         4551,
         4552,
         4553,
         4554,
-        4555,
+        4555
+       ]
+      },
+      {
+       "id": "a-xi-set-43",
+       "title": "Set 43",
+       "label": "Set 43",
+       "count": 25,
+       "questionIds": [
         4556,
         4557,
         4558,
@@ -3668,23 +3531,29 @@ window.PMS_GK_SYLLABUS = {
         4568,
         4569,
         4571,
+        4574,
         4575,
         4576,
-        4578
-       ]
-      },
-      {
-       "id": "a-xif-set-32",
-       "title": "Set 32",
-       "label": "Set 32",
-       "count": 25,
-       "questionIds": [
+        4578,
         4579,
         4580,
         4582,
+        4583,
         4584,
+        4585,
         4586,
+        4587,
         4588,
+        4590,
+        4591
+       ]
+      },
+      {
+       "id": "a-xi-set-44",
+       "title": "Set 44",
+       "label": "Set 44",
+       "count": 25,
+       "questionIds": [
         4593,
         4596,
         4599,
@@ -3692,36 +3561,32 @@ window.PMS_GK_SYLLABUS = {
         4603,
         4607,
         4608,
-        4609,
-        4610,
         4612,
         4615,
         4617,
         4618,
+        4619,
         4620,
         4621,
         4622,
         4623,
         4624,
-        4625
-       ]
-      },
-      {
-       "id": "a-xif-set-33",
-       "title": "Set 33",
-       "label": "Set 33",
-       "count": 25,
-       "questionIds": [
         4627,
         4628,
         4629,
-        4631,
-        4632,
+        4630,
         4633,
-        4634,
         4635,
         4638,
-        4640,
+        4640
+       ]
+      },
+      {
+       "id": "a-xi-set-45",
+       "title": "Set 45",
+       "label": "Set 45",
+       "count": 25,
+       "questionIds": [
         4641,
         4642,
         4643,
@@ -3736,25 +3601,25 @@ window.PMS_GK_SYLLABUS = {
         4663,
         4664,
         4665,
-        4666
-       ]
-      },
-      {
-       "id": "a-xif-set-34",
-       "title": "Set 34",
-       "label": "Set 34",
-       "count": 25,
-       "questionIds": [
+        4666,
         4668,
         4669,
         4670,
         4672,
         4676,
         4677,
+        4680,
         4681,
         4682,
-        4683,
-        4684,
+        4683
+       ]
+      },
+      {
+       "id": "a-xi-set-46",
+       "title": "Set 46",
+       "label": "Set 46",
+       "count": 25,
+       "questionIds": [
         4685,
         4686,
         4687,
@@ -3764,33 +3629,36 @@ window.PMS_GK_SYLLABUS = {
         4692,
         4693,
         4694,
+        4695,
         4696,
         4697,
         4698,
         4699,
         4700,
-        4702
-       ]
-      },
-      {
-       "id": "a-xif-set-35",
-       "title": "Set 35",
-       "label": "Set 35",
-       "count": 25,
-       "questionIds": [
-        4703,
+        4702,
         4704,
         4706,
+        4707,
         4708,
         4710,
         4711,
         4712,
         4713,
-        4714,
+        4714
+       ]
+      },
+      {
+       "id": "a-xi-set-47",
+       "title": "Set 47",
+       "label": "Set 47",
+       "count": 25,
+       "questionIds": [
         4715,
-        4718,
-        4722,
+        4719,
+        4721,
+        4724,
         4725,
+        4726,
         4727,
         4730,
         4733,
@@ -3798,19 +3666,9 @@ window.PMS_GK_SYLLABUS = {
         4740,
         4742,
         4745,
-        4748,
         4749,
-        4750,
         4751,
-        4753
-       ]
-      },
-      {
-       "id": "a-xif-set-36",
-       "title": "Set 36",
-       "label": "Set 36",
-       "count": 25,
-       "questionIds": [
+        4753,
         4754,
         4755,
         4756,
@@ -3818,9 +3676,16 @@ window.PMS_GK_SYLLABUS = {
         4762,
         4765,
         4766,
-        4767,
         4768,
-        4769,
+        4769
+       ]
+      },
+      {
+       "id": "a-xi-set-48",
+       "title": "Set 48",
+       "label": "Set 48",
+       "count": 25,
+       "questionIds": [
         4770,
         4771,
         4772,
@@ -3829,33 +3694,39 @@ window.PMS_GK_SYLLABUS = {
         4776,
         4778,
         4779,
+        4780,
         4781,
         4782,
         4783,
         4784,
-        4785,
         4787,
-        4788
-       ]
-      },
-      {
-       "id": "a-xif-set-37",
-       "title": "Set 37",
-       "label": "Set 37",
-       "count": 25,
-       "questionIds": [
+        4788,
         4789,
+        4790,
         4791,
         4792,
         4793,
-        4794,
         4795,
+        4796,
         4797,
-        4799,
+        4798,
+        4799
+       ]
+      },
+      {
+       "id": "a-xi-set-49",
+       "title": "Set 49",
+       "label": "Set 49",
+       "count": 25,
+       "questionIds": [
         4800,
         4801,
         4802,
-        4807,
+        4803,
+        4804,
+        4805,
+        4806,
+        4808,
         4809,
         4811,
         4816,
@@ -3867,29 +3738,30 @@ window.PMS_GK_SYLLABUS = {
         4826,
         4832,
         4833,
-        4836,
-        4841
-       ]
-      },
-      {
-       "id": "a-xif-set-38",
-       "title": "Set 38",
-       "label": "Set 38",
-       "count": 25,
-       "questionIds": [
+        4838,
+        4841,
         4842,
         4844,
         4845,
-        4847,
+        4847
+       ]
+      },
+      {
+       "id": "a-xi-set-50",
+       "title": "Set 50",
+       "label": "Set 50",
+       "count": 25,
+       "questionIds": [
         4848,
         4849,
         4852,
-        4854,
+        4855,
+        4858,
         4859,
         4861,
         4863,
         4865,
-        4867,
+        4866,
         4869,
         4872,
         4873,
@@ -3899,65 +3771,64 @@ window.PMS_GK_SYLLABUS = {
         4879,
         4884,
         4887,
+        4888,
         4889,
         4891,
-        4892
+        4892,
+        4895,
+        4896
        ]
       },
       {
-       "id": "a-xif-set-39",
-       "title": "Set 39",
-       "label": "Set 39",
+       "id": "a-xi-set-51",
+       "title": "Set 51",
+       "label": "Set 51",
        "count": 25,
        "questionIds": [
-        4894,
-        4895,
-        4896,
-        4897,
         4900,
         4901,
-        4902,
         4903,
         4904,
-        4907,
         4908,
         4909,
         4910,
         4911,
+        4912,
+        4913,
         4914,
         4916,
         4917,
         4918,
-        4919,
         4922,
         4925,
         4926,
-        4927,
         4932,
-        4934
+        4937,
+        4940,
+        4947,
+        4949,
+        4952,
+        4953,
+        4954
        ]
       },
       {
-       "id": "a-xif-set-40",
-       "title": "Set 40",
-       "label": "Set 40",
+       "id": "a-xi-set-52",
+       "title": "Set 52",
+       "label": "Set 52",
        "count": 25,
        "questionIds": [
-        4937,
-        4945,
-        4946,
-        4947,
-        4948,
-        4949,
-        4952,
-        4954,
+        4955,
+        4956,
         4957,
-        4959,
-        4960,
+        4961,
+        4962,
         4963,
-        4964,
+        4966,
+        4967,
         4968,
         4969,
+        4970,
         4971,
         4973,
         4974,
@@ -3967,18 +3838,19 @@ window.PMS_GK_SYLLABUS = {
         4982,
         4985,
         4987,
-        4989
+        4989,
+        4991,
+        4992,
+        4994,
+        4998
        ]
       },
       {
-       "id": "a-xif-set-41",
-       "title": "Set 41",
-       "label": "Set 41",
+       "id": "a-xi-set-53",
+       "title": "Set 53",
+       "label": "Set 53",
        "count": 25,
        "questionIds": [
-        4991,
-        4992,
-        4998,
         5000,
         5001,
         5003,
@@ -3991,95 +3863,93 @@ window.PMS_GK_SYLLABUS = {
         5012,
         5013,
         5016,
+        5017,
         5018,
         5019,
         5021,
+        5022,
         5023,
         5024,
         5025,
         5027,
-        5028,
         5029,
-        5030
+        5030,
+        5031,
+        5032
        ]
       },
       {
-       "id": "a-xif-set-42",
-       "title": "Set 42",
-       "label": "Set 42",
+       "id": "a-xi-set-54",
+       "title": "Set 54",
+       "label": "Set 54",
        "count": 25,
        "questionIds": [
-        5031,
-        5032,
         5034,
         5037,
         5038,
-        5042,
         5043,
-        5044,
-        5047,
         5052,
         5053,
         5054,
         5055,
         5057,
-        5058,
-        5060,
         5061,
         5062,
+        5064,
         5065,
+        5066,
+        5067,
         5069,
         5073,
         5075,
         5076,
         5078,
-        5081
-       ]
-      },
-      {
-       "id": "a-xif-set-43",
-       "title": "Set 43",
-       "label": "Set 43",
-       "count": 25,
-       "questionIds": [
+        5081,
         5083,
         5085,
         5087,
-        5088,
-        5090,
+        5090
+       ]
+      },
+      {
+       "id": "a-xi-set-55",
+       "title": "Set 55",
+       "label": "Set 55",
+       "count": 25,
+       "questionIds": [
         5092,
-        5094,
         5095,
         5096,
         5097,
         5100,
+        5105,
         5106,
         5107,
         5108,
         5109,
+        5110,
         5111,
         5113,
-        5115,
         5116,
         5118,
+        5119,
         5120,
         5121,
-        5123,
+        5122,
+        5124,
         5127,
-        5128
+        5128,
+        5130,
+        5133,
+        5136
        ]
       },
       {
-       "id": "a-xif-set-44",
-       "title": "Set 44",
-       "label": "Set 44",
+       "id": "a-xi-set-56",
+       "title": "Set 56",
+       "label": "Set 56",
        "count": 25,
        "questionIds": [
-        5129,
-        5130,
-        5131,
-        5133,
-        5136,
         5137,
         5139,
         5140,
@@ -4093,33 +3963,30 @@ window.PMS_GK_SYLLABUS = {
         5152,
         5153,
         5156,
+        5160,
         5161,
         5162,
         5163,
         5164,
         5165,
         5166,
-        5167
+        5167,
+        5168,
+        5171,
+        5172,
+        5175
        ]
       },
       {
-       "id": "a-xif-set-45",
-       "title": "Set 45",
-       "label": "Set 45",
+       "id": "a-xi-set-57",
+       "title": "Set 57",
+       "label": "Set 57",
        "count": 25,
        "questionIds": [
-        5168,
-        5170,
-        5171,
-        5172,
         5176,
-        5177,
         5180,
-        5181,
         5182,
         5183,
-        5184,
-        5186,
         5189,
         5191,
         5192,
@@ -4131,25 +3998,24 @@ window.PMS_GK_SYLLABUS = {
         5200,
         5201,
         5203,
-        5204,
-        5206
-       ]
-      },
-      {
-       "id": "a-xif-set-46",
-       "title": "Set 46",
-       "label": "Set 46",
-       "count": 25,
-       "questionIds": [
+        5206,
         5214,
-        5215,
         5216,
         5219,
         5220,
+        5221,
         5223,
         5224,
         5227,
-        5228,
+        5228
+       ]
+      },
+      {
+       "id": "a-xi-set-58",
+       "title": "Set 58",
+       "label": "Set 58",
+       "count": 25,
+       "questionIds": [
         5229,
         5231,
         5233,
@@ -4163,17 +4029,10 @@ window.PMS_GK_SYLLABUS = {
         5245,
         5247,
         5249,
+        5256,
         5258,
         5259,
-        5260
-       ]
-      },
-      {
-       "id": "a-xif-set-47",
-       "title": "Set 47",
-       "label": "Set 47",
-       "count": 25,
-       "questionIds": [
+        5260,
         5261,
         5262,
         5263,
@@ -4181,10 +4040,17 @@ window.PMS_GK_SYLLABUS = {
         5267,
         5268,
         5269,
-        5271,
+        5271
+       ]
+      },
+      {
+       "id": "a-xi-set-59",
+       "title": "Set 59",
+       "label": "Set 59",
+       "count": 25,
+       "questionIds": [
         5272,
         5273,
-        5274,
         5277,
         5278,
         5279,
@@ -4198,15 +4064,7 @@ window.PMS_GK_SYLLABUS = {
         5290,
         5295,
         5298,
-        5301
-       ]
-      },
-      {
-       "id": "a-xif-set-48",
-       "title": "Set 48",
-       "label": "Set 48",
-       "count": 25,
-       "questionIds": [
+        5301,
         5302,
         5304,
         5307,
@@ -4215,7 +4073,15 @@ window.PMS_GK_SYLLABUS = {
         5310,
         5311,
         5312,
-        5314,
+        5314
+       ]
+      },
+      {
+       "id": "a-xi-set-60",
+       "title": "Set 60",
+       "label": "Set 60",
+       "count": 25,
+       "questionIds": [
         5316,
         5318,
         5319,
@@ -4224,32 +4090,31 @@ window.PMS_GK_SYLLABUS = {
         5322,
         5326,
         5327,
+        5328,
         5330,
-        5333,
+        5331,
         5334,
-        5335,
         5336,
         5338,
         5340,
-        5344
-       ]
-      },
-      {
-       "id": "a-xif-set-49",
-       "title": "Set 49",
-       "label": "Set 49",
-       "count": 25,
-       "questionIds": [
+        5344,
         5345,
         5346,
         5347,
         5349,
         5352,
-        5353,
         5356,
         5358,
         5360,
-        5361,
+        5361
+       ]
+      },
+      {
+       "id": "a-xi-set-61",
+       "title": "Set 61",
+       "label": "Set 61",
+       "count": 25,
+       "questionIds": [
         5362,
         5363,
         5365,
@@ -4260,36 +4125,37 @@ window.PMS_GK_SYLLABUS = {
         5370,
         5371,
         5372,
+        5373,
         5375,
-        5376,
         5377,
+        5379,
+        5380,
         5381,
-        5382
-       ]
-      },
-      {
-       "id": "a-xif-set-50",
-       "title": "Set 50",
-       "label": "Set 50",
-       "count": 25,
-       "questionIds": [
+        5382,
+        5383,
         5387,
         5388,
         5389,
         5390,
         5391,
         5394,
-        5397,
+        5397
+       ]
+      },
+      {
+       "id": "a-xi-set-62",
+       "title": "Set 62",
+       "label": "Set 62",
+       "count": 25,
+       "questionIds": [
         5401,
-        5405,
         5406,
         5407,
         5409,
         5410,
+        5411,
         5414,
-        5417,
         5423,
-        5424,
         5425,
         5427,
         5428,
@@ -4297,25 +4163,24 @@ window.PMS_GK_SYLLABUS = {
         5432,
         5433,
         5437,
-        5439
-       ]
-      },
-      {
-       "id": "a-xif-set-51",
-       "title": "Set 51",
-       "label": "Set 51",
-       "count": 25,
-       "questionIds": [
+        5439,
+        5440,
         5441,
-        5443,
         5445,
         5446,
-        5449,
         5450,
         5451,
         5452,
         5454,
-        5455,
+        5455
+       ]
+      },
+      {
+       "id": "a-xi-set-63",
+       "title": "Set 63",
+       "label": "Set 63",
+       "count": 25,
+       "questionIds": [
         5457,
         5458,
         5460,
@@ -4325,20 +4190,8 @@ window.PMS_GK_SYLLABUS = {
         5465,
         5467,
         5468,
-        5469,
-        5471,
-        5472,
-        5473,
         5475,
-        5476
-       ]
-      },
-      {
-       "id": "a-xif-set-52",
-       "title": "Set 52",
-       "label": "Set 52",
-       "count": 25,
-       "questionIds": [
+        5476,
         5478,
         5479,
         5480,
@@ -4348,13 +4201,19 @@ window.PMS_GK_SYLLABUS = {
         5485,
         5486,
         5488,
-        5489,
         5490,
         5491,
         5492,
-        5494,
         5497,
-        5498,
+        5498
+       ]
+      },
+      {
+       "id": "a-xi-set-64",
+       "title": "Set 64",
+       "label": "Set 64",
+       "count": 25,
+       "questionIds": [
         5500,
         5501,
         5503,
@@ -4363,48 +4222,38 @@ window.PMS_GK_SYLLABUS = {
         5509,
         5510,
         5512,
-        5513
-       ]
-      },
-      {
-       "id": "a-xif-set-53",
-       "title": "Set 53",
-       "label": "Set 53",
-       "count": 25,
-       "questionIds": [
+        5513,
         5517,
         5519,
         5520,
-        5521,
         5522,
         5523,
         5525,
         5526,
         5527,
-        5528,
         5529,
         5531,
-        5534,
-        5536,
+        5532,
         5537,
         5538,
         5539,
         5540,
-        5541,
+        5541
+       ]
+      },
+      {
+       "id": "a-xi-set-65",
+       "title": "Set 65",
+       "label": "Set 65",
+       "count": 25,
+       "questionIds": [
+        5542,
         5544,
         5546,
         5548,
         5549,
         5550,
-        5554
-       ]
-      },
-      {
-       "id": "a-xif-set-54",
-       "title": "Set 54",
-       "label": "Set 54",
-       "count": 25,
-       "questionIds": [
+        5554,
         5556,
         5557,
         5558,
@@ -4414,10 +4263,23 @@ window.PMS_GK_SYLLABUS = {
         5565,
         5566,
         5567,
+        5568,
         5569,
-        5574,
+        5571,
+        5572,
+        5573,
+        5575,
         5576,
         5577,
+        5578
+       ]
+      },
+      {
+       "id": "a-xi-set-66",
+       "title": "Set 66",
+       "label": "Set 66",
+       "count": 25,
+       "questionIds": [
         5580,
         5581,
         5582,
@@ -4429,28 +4291,28 @@ window.PMS_GK_SYLLABUS = {
         5594,
         5596,
         5599,
-        5600
+        5600,
+        5601,
+        5606,
+        5607,
+        5608,
+        5609,
+        5613,
+        5614,
+        5616,
+        5617,
+        5618,
+        5619,
+        5620,
+        5621
        ]
       },
       {
-       "id": "a-xif-set-55",
-       "title": "Set 55",
-       "label": "Set 55",
+       "id": "a-xi-set-67",
+       "title": "Set 67",
+       "label": "Set 67",
        "count": 25,
        "questionIds": [
-        5601,
-        5606,
-        5608,
-        5609,
-        5611,
-        5612,
-        5613,
-        5614,
-        5615,
-        5617,
-        5619,
-        5621,
-        5622,
         5623,
         5624,
         5625,
@@ -4462,17 +4324,7 @@ window.PMS_GK_SYLLABUS = {
         5637,
         5638,
         5640,
-        5642
-       ]
-      },
-      {
-       "id": "a-xif-set-56",
-       "title": "Set 56",
-       "label": "Set 56",
-       "count": 25,
-       "questionIds": [
-        5644,
-        5645,
+        5642,
         5646,
         5647,
         5648,
@@ -4485,7 +4337,15 @@ window.PMS_GK_SYLLABUS = {
         5657,
         5658,
         5659,
-        5660,
+        5660
+       ]
+      },
+      {
+       "id": "a-xi-set-68",
+       "title": "Set 68",
+       "label": "Set 68",
+       "count": 25,
+       "questionIds": [
         5661,
         5662,
         5663,
@@ -4495,48 +4355,38 @@ window.PMS_GK_SYLLABUS = {
         5668,
         5669,
         5670,
-        5671
-       ]
-      },
-      {
-       "id": "a-xif-set-57",
-       "title": "Set 57",
-       "label": "Set 57",
-       "count": 25,
-       "questionIds": [
+        5671,
         5672,
         5673,
         5676,
         5678,
         5680,
-        5681,
         5684,
         5685,
         5686,
         5687,
+        5688,
         5689,
         5690,
         5691,
         5692,
-        5693,
+        5693
+       ]
+      },
+      {
+       "id": "a-xi-set-69",
+       "title": "Set 69",
+       "label": "Set 69",
+       "count": 25,
+       "questionIds": [
         5694,
-        5695,
-        5696,
         5697,
         5698,
         5699,
         5701,
         5702,
         5707,
-        5708
-       ]
-      },
-      {
-       "id": "a-xif-set-58",
-       "title": "Set 58",
-       "label": "Set 58",
-       "count": 25,
-       "questionIds": [
+        5708,
         5712,
         5713,
         5714,
@@ -4547,66 +4397,64 @@ window.PMS_GK_SYLLABUS = {
         5741,
         5742,
         5743,
-        5745,
         5747,
         5753,
         5755,
+        5756,
+        5757,
         5759,
-        5761,
-        5762,
-        5764,
-        5765,
-        5766,
-        5768,
-        5770,
-        5771,
-        5773,
-        5776
+        5761
        ]
       },
       {
-       "id": "a-xif-set-59",
-       "title": "Set 59",
-       "label": "Set 59",
+       "id": "a-xi-set-70",
+       "title": "Set 70",
+       "label": "Set 70",
        "count": 25,
        "questionIds": [
+        5762,
+        5763,
+        5764,
+        5765,
+        5766,
+        5767,
+        5768,
+        5769,
+        5770,
+        5771,
+        5773,
+        5776,
         5778,
         5780,
         5782,
         5784,
         5785,
-        5786,
         5787,
         5788,
-        5789,
         5791,
-        5792,
-        5793,
-        5794,
         5795,
         5797,
         5798,
         5799,
-        5802,
+        5802
+       ]
+      },
+      {
+       "id": "a-xi-set-71",
+       "title": "Set 71",
+       "label": "Set 71",
+       "count": 25,
+       "questionIds": [
         5803,
         5805,
         5811,
         5812,
         5813,
         5815,
-        5817
-       ]
-      },
-      {
-       "id": "a-xif-set-60",
-       "title": "Set 60",
-       "label": "Set 60",
-       "count": 25,
-       "questionIds": [
+        5819,
         5820,
         5822,
         5823,
-        5824,
         5827,
         5828,
         5832,
@@ -4618,130 +4466,119 @@ window.PMS_GK_SYLLABUS = {
         5849,
         5850,
         5851,
-        5852,
-        5853,
         5855,
-        5858,
+        5857,
         5859,
-        5860,
-        5863,
-        5865,
-        5867,
-        5872
+        5860
        ]
       },
       {
-       "id": "a-xif-set-61",
-       "title": "Set 61",
-       "label": "Set 61",
+       "id": "a-xi-set-72",
+       "title": "Set 72",
+       "label": "Set 72",
        "count": 25,
        "questionIds": [
+        5862,
+        5863,
+        5865,
+        5867,
+        5872,
         5873,
         5874,
-        5875,
-        5876,
+        5877,
         5878,
         5879,
         5880,
+        5881,
         5883,
         5885,
         5886,
         5887,
-        5888,
         5889,
         5891,
-        5892,
         5893,
         5894,
         5896,
-        5899,
         5901,
-        5904,
         5905,
-        5906,
         5907,
-        5910
+        5908
        ]
       },
       {
-       "id": "a-xif-set-62",
-       "title": "Set 62",
-       "label": "Set 62",
+       "id": "a-xi-set-73",
+       "title": "Set 73",
+       "label": "Set 73",
        "count": 25,
        "questionIds": [
+        5910,
         5911,
         5912,
-        5913,
+        5914,
         5915,
         5916,
         5918,
         5919,
-        5920,
-        5921,
-        5922,
         5923,
         5924,
         5925,
-        5927,
-        5928,
+        5929,
         5930,
         5932,
         5934,
         5935,
         5936,
         5937,
-        5938,
+        5941,
         5942,
-        5943,
-        5945
+        5944,
+        5947,
+        5948,
+        5952,
+        5953
        ]
       },
       {
-       "id": "a-xif-set-63",
-       "title": "Set 63",
-       "label": "Set 63",
+       "id": "a-xi-set-74",
+       "title": "Set 74",
+       "label": "Set 74",
        "count": 25,
        "questionIds": [
-        5947,
-        5948,
-        5951,
-        5952,
-        5953,
         5954,
-        5957,
+        5955,
+        5956,
+        5958,
         5959,
         5961,
         5963,
         5964,
         5968,
-        5969,
-        5971,
-        5973,
         5974,
         5975,
         5978,
         5979,
         5980,
-        5982,
-        5983,
         5985,
         5986,
-        5987
-       ]
-      },
-      {
-       "id": "a-xif-set-64",
-       "title": "Set 64",
-       "label": "Set 64",
-       "count": 25,
-       "questionIds": [
+        5987,
         5988,
         5989,
         5990,
         5991,
-        5994,
         5995,
+        5996,
+        5997,
+        5998
+       ]
+      },
+      {
+       "id": "a-xi-set-75",
+       "title": "Set 75",
+       "label": "Set 75",
+       "count": 25,
+       "questionIds": [
         5999,
+        6000,
         6001,
         6005,
         6006,
@@ -4752,71 +4589,70 @@ window.PMS_GK_SYLLABUS = {
         6011,
         6012,
         6013,
-        6015,
         6017,
         6018,
-        6019,
         6020,
+        6022,
         6023,
         6025,
-        6026
-       ]
-      },
-      {
-       "id": "a-xif-set-65",
-       "title": "Set 65",
-       "label": "Set 65",
-       "count": 25,
-       "questionIds": [
+        6026,
         6028,
         6029,
         6030,
         6031,
         6032,
-        6033,
-        6035,
-        6036,
+        6036
+       ]
+      },
+      {
+       "id": "a-xi-set-76",
+       "title": "Set 76",
+       "label": "Set 76",
+       "count": 25,
+       "questionIds": [
         6037,
-        6038,
-        6040,
+        6041,
         6042,
         6043,
         6044,
-        6045,
         6047,
         6051,
         6054,
         6057,
+        6058,
+        6060,
         6061,
-        6063,
+        6062,
         6064,
+        6067,
         6069,
         6070,
-        6073
-       ]
-      },
-      {
-       "id": "a-xif-set-66",
-       "title": "Set 66",
-       "label": "Set 66",
-       "count": 25,
-       "questionIds": [
-        6075,
+        6072,
+        6073,
+        6076,
         6077,
         6078,
         6079,
         6080,
-        6081,
+        6081
+       ]
+      },
+      {
+       "id": "a-xi-set-77",
+       "title": "Set 77",
+       "label": "Set 77",
+       "count": 25,
+       "questionIds": [
         6082,
         6083,
         6084,
         6085,
-        6088,
+        6086,
+        6087,
         6089,
-        6093,
         6094,
         6098,
-        6100,
+        6099,
         6101,
         6102,
         6103,
@@ -4825,20 +4661,23 @@ window.PMS_GK_SYLLABUS = {
         6108,
         6109,
         6110,
-        6111
+        6111,
+        6112,
+        6113,
+        6114,
+        6115,
+        6118,
+        6120
        ]
       },
       {
-       "id": "a-xif-set-67",
-       "title": "Set 67",
-       "label": "Set 67",
+       "id": "a-xi-set-78",
+       "title": "Set 78",
+       "label": "Set 78",
        "count": 25,
        "questionIds": [
-        6112,
-        6113,
-        6115,
-        6118,
-        6120,
+        6123,
+        6124,
         6126,
         6127,
         6128,
@@ -4846,6 +4685,7 @@ window.PMS_GK_SYLLABUS = {
         6130,
         6131,
         6132,
+        6133,
         6134,
         6136,
         6137,
@@ -4854,21 +4694,21 @@ window.PMS_GK_SYLLABUS = {
         6140,
         6141,
         6142,
+        6143,
         6144,
         6145,
         6146,
         6149,
-        6150
+        6150,
+        6156
        ]
       },
       {
-       "id": "a-xif-set-68",
-       "title": "Set 68",
-       "label": "Set 68",
+       "id": "a-xi-set-79",
+       "title": "Set 79",
+       "label": "Set 79",
        "count": 25,
        "questionIds": [
-        6155,
-        6156,
         6158,
         6160,
         6162,
@@ -4880,34 +4720,34 @@ window.PMS_GK_SYLLABUS = {
         6170,
         6171,
         6172,
+        6173,
+        6174,
         6175,
         6176,
         6177,
+        6178,
         6181,
         6182,
         6184,
         6185,
         6186,
-        6188,
-        6190,
-        6191,
-        6194
+        6194,
+        6195,
+        6196
        ]
       },
       {
-       "id": "a-xif-set-69",
-       "title": "Set 69",
-       "label": "Set 69",
+       "id": "a-xi-set-80",
+       "title": "Set 80",
+       "label": "Set 80",
        "count": 25,
        "questionIds": [
-        6195,
-        6196,
         6197,
         6198,
-        6201,
         6202,
         6203,
         6205,
+        6207,
         6208,
         6209,
         6210,
@@ -4916,34 +4756,29 @@ window.PMS_GK_SYLLABUS = {
         6213,
         6214,
         6215,
-        6216,
-        6217,
         6222,
-        6224,
-        6227,
+        6228,
         6229,
-        6230,
+        6231,
         6233,
-        6234
+        6234,
+        6235,
+        6236,
+        6240,
+        6247,
+        6251
        ]
       },
       {
-       "id": "a-xif-set-70",
-       "title": "Set 70",
-       "label": "Set 70",
+       "id": "a-xi-set-81",
+       "title": "Set 81",
+       "label": "Set 81",
        "count": 25,
        "questionIds": [
-        6235,
-        6236,
-        6242,
-        6244,
-        6245,
-        6247,
-        6250,
-        6251,
         6252,
         6254,
         6255,
+        6257,
         6258,
         6260,
         6262,
@@ -4957,71 +4792,67 @@ window.PMS_GK_SYLLABUS = {
         6272,
         6273,
         6274,
-        6275
-       ]
-      },
-      {
-       "id": "a-xif-set-71",
-       "title": "Set 71",
-       "label": "Set 71",
-       "count": 25,
-       "questionIds": [
         6276,
         6277,
         6279,
-        6280,
+        6281,
         6282,
         6283,
         6284,
-        6285,
+        6285
+       ]
+      },
+      {
+       "id": "a-xi-set-82",
+       "title": "Set 82",
+       "label": "Set 82",
+       "count": 25,
+       "questionIds": [
+        6286,
         6287,
         6289,
         6291,
         6293,
         6294,
+        6295,
         6297,
-        6298,
-        6299,
-        6300,
         6301,
         6302,
         6304,
         6305,
         6306,
         6309,
+        6311,
         6312,
-        6313
-       ]
-      },
-      {
-       "id": "a-xif-set-72",
-       "title": "Set 72",
-       "label": "Set 72",
-       "count": 24,
-       "questionIds": [
+        6313,
         6314,
         6318,
-        6319,
-        6321,
+        6320,
         6323,
-        6324,
         6325,
         6326,
         6327,
-        6328,
+        6328
+       ]
+      },
+      {
+       "id": "a-xi-set-83",
+       "title": "Set 83",
+       "label": "Set 83",
+       "count": 13,
+       "questionIds": [
         6329,
         6330,
         6331,
         6332,
         6333,
         6334,
-        6335,
-        6336,
+        6337,
         6338,
         6339,
-        6340,
         6341,
         6342,
+        6344,
         6345
        ]
       }
@@ -5030,7 +4861,7 @@ window.PMS_GK_SYLLABUS = {
     {
      "id": "xii",
      "label": "Sports, Music, Culture, Literature",
-     "count": 263,
+     "count": 344,
      "packs": [
       {
        "id": "a-xii-set-1",
@@ -5354,33 +5185,138 @@ window.PMS_GK_SYLLABUS = {
         1762,
         1763,
         1764,
+        1988,
+        3912,
         4049,
         4050,
-        4127,
-        4133,
-        4176,
-        4325
+        4071,
+        4075
        ]
       },
       {
        "id": "a-xii-set-11",
        "title": "Set 11",
        "label": "Set 11",
-       "count": 13,
+       "count": 25,
        "questionIds": [
+        4083,
+        4114,
+        4127,
+        4133,
+        4176,
+        4182,
+        4202,
+        4204,
+        4206,
+        4219,
+        4303,
+        4307,
+        4325,
+        4326,
+        4364,
+        4387,
+        4392,
+        4439,
+        4486,
+        4518,
+        4533,
+        4609,
+        4625,
         4636,
+        4684
+       ]
+      },
+      {
+       "id": "a-xii-set-12",
+       "title": "Set 12",
+       "label": "Set 12",
+       "count": 25,
+       "questionIds": [
         4701,
+        4703,
         4716,
+        4748,
+        4750,
+        4767,
+        4785,
         4810,
+        4836,
+        4857,
+        4867,
+        4894,
+        4897,
+        4907,
+        4927,
+        4934,
+        4945,
+        4946,
+        4948,
+        5042,
+        5044,
+        5047,
+        5094,
+        5115,
+        5170
+       ]
+      },
+      {
+       "id": "a-xii-set-13",
+       "title": "Set 13",
+       "label": "Set 13",
+       "count": 25,
+       "questionIds": [
+        5215,
+        5353,
+        5376,
+        5443,
+        5521,
+        5528,
+        5535,
         5610,
+        5611,
+        5622,
+        5645,
+        5681,
         5683,
+        5786,
         5816,
         5900,
+        5913,
+        5920,
+        5922,
+        5927,
+        5928,
         5931,
+        5951,
+        5982,
+        6033
+       ]
+      },
+      {
+       "id": "a-xii-set-14",
+       "title": "Set 14",
+       "label": "Set 14",
+       "count": 19,
+       "questionIds": [
+        6035,
+        6040,
+        6075,
+        6093,
         6179,
         6180,
+        6188,
+        6189,
+        6190,
         6192,
-        6220
+        6217,
+        6220,
+        6227,
+        6275,
+        6298,
+        6299,
+        6319,
+        6321,
+        6336
        ]
       }
      ]
@@ -5481,9 +5417,9 @@ window.PMS_GK_SYLLABUS = {
       70,
       71,
       72,
-      73,
       74,
-      75
+      75,
+      76
      ]
     },
     {
@@ -5492,7 +5428,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 4",
      "count": 25,
      "questionIds": [
-      76,
       77,
       78,
       79,
@@ -5516,7 +5451,8 @@ window.PMS_GK_SYLLABUS = {
       97,
       98,
       99,
-      100
+      100,
+      101
      ]
     },
     {
@@ -5525,7 +5461,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 5",
      "count": 25,
      "questionIds": [
-      101,
       102,
       103,
       104,
@@ -5549,7 +5484,8 @@ window.PMS_GK_SYLLABUS = {
       122,
       123,
       124,
-      125
+      125,
+      126
      ]
     },
     {
@@ -5558,7 +5494,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 6",
      "count": 25,
      "questionIds": [
-      126,
       127,
       128,
       129,
@@ -5582,7 +5517,8 @@ window.PMS_GK_SYLLABUS = {
       147,
       148,
       149,
-      150
+      150,
+      151
      ]
     },
     {
@@ -5591,7 +5527,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 7",
      "count": 25,
      "questionIds": [
-      151,
       152,
       153,
       154,
@@ -5615,7 +5550,8 @@ window.PMS_GK_SYLLABUS = {
       172,
       173,
       174,
-      175
+      175,
+      176
      ]
     },
     {
@@ -5624,7 +5560,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 8",
      "count": 25,
      "questionIds": [
-      176,
       177,
       178,
       179,
@@ -5648,7 +5583,8 @@ window.PMS_GK_SYLLABUS = {
       197,
       198,
       199,
-      200
+      200,
+      201
      ]
     },
     {
@@ -5657,7 +5593,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 9",
      "count": 25,
      "questionIds": [
-      201,
       202,
       203,
       204,
@@ -5681,7 +5616,8 @@ window.PMS_GK_SYLLABUS = {
       222,
       223,
       224,
-      225
+      225,
+      226
      ]
     },
     {
@@ -5690,14 +5626,12 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 10",
      "count": 25,
      "questionIds": [
-      226,
       227,
       228,
       229,
       230,
       231,
       232,
-      233,
       234,
       235,
       236,
@@ -5714,7 +5648,9 @@ window.PMS_GK_SYLLABUS = {
       247,
       248,
       249,
-      250
+      250,
+      251,
+      252
      ]
     },
     {
@@ -5723,8 +5659,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 11",
      "count": 25,
      "questionIds": [
-      251,
-      252,
       253,
       254,
       255,
@@ -5747,7 +5681,9 @@ window.PMS_GK_SYLLABUS = {
       272,
       273,
       274,
-      275
+      275,
+      276,
+      277
      ]
     },
     {
@@ -5756,8 +5692,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 12",
      "count": 25,
      "questionIds": [
-      276,
-      277,
       278,
       279,
       280,
@@ -5780,7 +5714,9 @@ window.PMS_GK_SYLLABUS = {
       297,
       298,
       299,
-      300
+      300,
+      301,
+      302
      ]
     },
     {
@@ -5789,8 +5725,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 13",
      "count": 25,
      "questionIds": [
-      301,
-      302,
       303,
       304,
       305,
@@ -5813,7 +5747,9 @@ window.PMS_GK_SYLLABUS = {
       322,
       323,
       324,
-      325
+      325,
+      326,
+      327
      ]
     },
     {
@@ -5822,12 +5758,9 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 14",
      "count": 25,
      "questionIds": [
-      326,
-      327,
       328,
       329,
       330,
-      331,
       332,
       333,
       334,
@@ -5846,7 +5779,10 @@ window.PMS_GK_SYLLABUS = {
       347,
       348,
       349,
-      350
+      350,
+      351,
+      352,
+      353
      ]
     },
     {
@@ -5855,9 +5791,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 15",
      "count": 25,
      "questionIds": [
-      351,
-      352,
-      353,
       354,
       355,
       356,
@@ -5879,7 +5812,10 @@ window.PMS_GK_SYLLABUS = {
       372,
       373,
       374,
-      375
+      375,
+      376,
+      377,
+      378
      ]
     },
     {
@@ -5888,9 +5824,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 16",
      "count": 25,
      "questionIds": [
-      376,
-      377,
-      378,
       379,
       380,
       381,
@@ -5912,7 +5845,10 @@ window.PMS_GK_SYLLABUS = {
       397,
       398,
       399,
-      400
+      400,
+      401,
+      402,
+      403
      ]
     },
     {
@@ -5921,9 +5857,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 17",
      "count": 25,
      "questionIds": [
-      401,
-      402,
-      403,
       404,
       405,
       406,
@@ -5945,7 +5878,10 @@ window.PMS_GK_SYLLABUS = {
       422,
       423,
       424,
-      425
+      425,
+      426,
+      427,
+      428
      ]
     },
     {
@@ -5954,9 +5890,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 18",
      "count": 25,
      "questionIds": [
-      426,
-      427,
-      428,
       429,
       430,
       431,
@@ -5978,7 +5911,10 @@ window.PMS_GK_SYLLABUS = {
       447,
       448,
       449,
-      450
+      450,
+      451,
+      452,
+      453
      ]
     },
     {
@@ -5987,9 +5923,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 19",
      "count": 25,
      "questionIds": [
-      451,
-      452,
-      453,
       454,
       455,
       456,
@@ -6011,7 +5944,10 @@ window.PMS_GK_SYLLABUS = {
       472,
       473,
       474,
-      475
+      475,
+      476,
+      477,
+      478
      ]
     },
     {
@@ -6020,9 +5956,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 20",
      "count": 25,
      "questionIds": [
-      476,
-      477,
-      478,
       479,
       480,
       481,
@@ -6044,7 +5977,10 @@ window.PMS_GK_SYLLABUS = {
       497,
       498,
       499,
-      500
+      500,
+      501,
+      502,
+      503
      ]
     },
     {
@@ -6053,9 +5989,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 21",
      "count": 25,
      "questionIds": [
-      501,
-      502,
-      503,
       504,
       505,
       506,
@@ -6077,7 +6010,10 @@ window.PMS_GK_SYLLABUS = {
       522,
       523,
       524,
-      525
+      525,
+      526,
+      527,
+      528
      ]
     },
     {
@@ -6086,9 +6022,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 22",
      "count": 25,
      "questionIds": [
-      526,
-      527,
-      528,
       529,
       530,
       531,
@@ -6110,7 +6043,10 @@ window.PMS_GK_SYLLABUS = {
       547,
       548,
       549,
-      550
+      550,
+      551,
+      552,
+      553
      ]
     },
     {
@@ -6119,9 +6055,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 23",
      "count": 25,
      "questionIds": [
-      551,
-      552,
-      553,
       554,
       555,
       556,
@@ -6143,7 +6076,10 @@ window.PMS_GK_SYLLABUS = {
       572,
       573,
       574,
-      575
+      575,
+      576,
+      577,
+      578
      ]
     },
     {
@@ -6152,9 +6088,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 24",
      "count": 25,
      "questionIds": [
-      576,
-      577,
-      578,
       579,
       580,
       581,
@@ -6170,13 +6103,16 @@ window.PMS_GK_SYLLABUS = {
       591,
       592,
       593,
-      594,
       595,
       596,
       597,
       598,
       599,
-      600
+      600,
+      601,
+      602,
+      603,
+      604
      ]
     },
     {
@@ -6185,16 +6121,11 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 25",
      "count": 25,
      "questionIds": [
-      601,
-      602,
-      603,
-      604,
       605,
       606,
       607,
       608,
       609,
-      610,
       611,
       612,
       613,
@@ -6209,7 +6140,12 @@ window.PMS_GK_SYLLABUS = {
       622,
       623,
       624,
-      625
+      625,
+      626,
+      627,
+      628,
+      629,
+      630
      ]
     },
     {
@@ -6218,11 +6154,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 26",
      "count": 25,
      "questionIds": [
-      626,
-      627,
-      628,
-      629,
-      630,
       631,
       632,
       633,
@@ -6242,7 +6173,12 @@ window.PMS_GK_SYLLABUS = {
       647,
       648,
       649,
-      650
+      650,
+      651,
+      652,
+      653,
+      654,
+      655
      ]
     },
     {
@@ -6251,11 +6187,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 27",
      "count": 25,
      "questionIds": [
-      651,
-      652,
-      653,
-      654,
-      655,
       656,
       657,
       658,
@@ -6275,7 +6206,12 @@ window.PMS_GK_SYLLABUS = {
       672,
       673,
       674,
-      675
+      675,
+      676,
+      677,
+      678,
+      679,
+      680
      ]
     },
     {
@@ -6284,11 +6220,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 28",
      "count": 25,
      "questionIds": [
-      676,
-      677,
-      678,
-      679,
-      680,
       681,
       682,
       683,
@@ -6308,7 +6239,12 @@ window.PMS_GK_SYLLABUS = {
       697,
       698,
       699,
-      700
+      700,
+      701,
+      702,
+      703,
+      704,
+      705
      ]
     },
     {
@@ -6317,11 +6253,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 29",
      "count": 25,
      "questionIds": [
-      701,
-      702,
-      703,
-      704,
-      705,
       706,
       707,
       708,
@@ -6341,7 +6272,12 @@ window.PMS_GK_SYLLABUS = {
       722,
       723,
       724,
-      725
+      725,
+      726,
+      727,
+      728,
+      729,
+      730
      ]
     },
     {
@@ -6350,11 +6286,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 30",
      "count": 25,
      "questionIds": [
-      726,
-      727,
-      728,
-      729,
-      730,
       731,
       732,
       733,
@@ -6374,7 +6305,12 @@ window.PMS_GK_SYLLABUS = {
       747,
       748,
       749,
-      750
+      750,
+      751,
+      752,
+      753,
+      754,
+      755
      ]
     },
     {
@@ -6383,11 +6319,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 31",
      "count": 25,
      "questionIds": [
-      751,
-      752,
-      753,
-      754,
-      755,
       756,
       757,
       758,
@@ -6407,7 +6338,12 @@ window.PMS_GK_SYLLABUS = {
       772,
       773,
       774,
-      775
+      775,
+      776,
+      777,
+      778,
+      779,
+      780
      ]
     },
     {
@@ -6416,11 +6352,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 32",
      "count": 25,
      "questionIds": [
-      776,
-      777,
-      778,
-      779,
-      780,
       781,
       782,
       783,
@@ -6440,7 +6371,12 @@ window.PMS_GK_SYLLABUS = {
       797,
       798,
       799,
-      800
+      800,
+      801,
+      802,
+      803,
+      804,
+      805
      ]
     },
     {
@@ -6449,11 +6385,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 33",
      "count": 25,
      "questionIds": [
-      801,
-      802,
-      803,
-      804,
-      805,
       806,
       807,
       808,
@@ -6473,7 +6404,12 @@ window.PMS_GK_SYLLABUS = {
       822,
       823,
       824,
-      825
+      825,
+      826,
+      827,
+      828,
+      829,
+      830
      ]
     },
     {
@@ -6482,11 +6418,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 34",
      "count": 25,
      "questionIds": [
-      826,
-      827,
-      828,
-      829,
-      830,
       831,
       832,
       833,
@@ -6506,7 +6437,12 @@ window.PMS_GK_SYLLABUS = {
       847,
       848,
       849,
-      850
+      850,
+      851,
+      852,
+      853,
+      854,
+      855
      ]
     },
     {
@@ -6515,11 +6451,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 35",
      "count": 25,
      "questionIds": [
-      851,
-      852,
-      853,
-      854,
-      855,
       856,
       857,
       858,
@@ -6539,7 +6470,12 @@ window.PMS_GK_SYLLABUS = {
       872,
       873,
       874,
-      875
+      875,
+      876,
+      877,
+      878,
+      879,
+      880
      ]
     },
     {
@@ -6548,11 +6484,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 36",
      "count": 25,
      "questionIds": [
-      876,
-      877,
-      878,
-      879,
-      880,
       881,
       882,
       883,
@@ -6572,7 +6503,12 @@ window.PMS_GK_SYLLABUS = {
       897,
       898,
       899,
-      900
+      900,
+      901,
+      902,
+      903,
+      904,
+      905
      ]
     },
     {
@@ -6581,11 +6517,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 37",
      "count": 25,
      "questionIds": [
-      901,
-      902,
-      903,
-      904,
-      905,
       906,
       907,
       908,
@@ -6605,7 +6536,12 @@ window.PMS_GK_SYLLABUS = {
       922,
       923,
       924,
-      925
+      925,
+      926,
+      927,
+      928,
+      929,
+      930
      ]
     },
     {
@@ -6614,11 +6550,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 38",
      "count": 25,
      "questionIds": [
-      926,
-      927,
-      928,
-      929,
-      930,
       931,
       932,
       933,
@@ -6638,7 +6569,12 @@ window.PMS_GK_SYLLABUS = {
       947,
       948,
       949,
-      950
+      950,
+      951,
+      952,
+      953,
+      954,
+      955
      ]
     },
     {
@@ -6647,11 +6583,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 39",
      "count": 25,
      "questionIds": [
-      951,
-      952,
-      953,
-      954,
-      955,
       956,
       957,
       958,
@@ -6671,7 +6602,12 @@ window.PMS_GK_SYLLABUS = {
       972,
       973,
       974,
-      975
+      975,
+      976,
+      977,
+      978,
+      979,
+      980
      ]
     },
     {
@@ -6680,11 +6616,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 40",
      "count": 25,
      "questionIds": [
-      976,
-      977,
-      978,
-      979,
-      980,
       981,
       982,
       983,
@@ -6704,7 +6635,12 @@ window.PMS_GK_SYLLABUS = {
       997,
       998,
       999,
-      1000
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005
      ]
     },
     {
@@ -6713,11 +6649,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 41",
      "count": 25,
      "questionIds": [
-      1001,
-      1002,
-      1003,
-      1004,
-      1005,
       1006,
       1007,
       1008,
@@ -6737,7 +6668,12 @@ window.PMS_GK_SYLLABUS = {
       1022,
       1023,
       1024,
-      1025
+      1025,
+      1026,
+      1027,
+      1028,
+      1029,
+      1030
      ]
     },
     {
@@ -6746,11 +6682,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 42",
      "count": 25,
      "questionIds": [
-      1026,
-      1027,
-      1028,
-      1029,
-      1030,
       1031,
       1032,
       1033,
@@ -6770,7 +6701,12 @@ window.PMS_GK_SYLLABUS = {
       1047,
       1048,
       1049,
-      1050
+      1050,
+      1051,
+      1052,
+      1053,
+      1054,
+      1055
      ]
     },
     {
@@ -6779,11 +6715,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 43",
      "count": 25,
      "questionIds": [
-      1051,
-      1052,
-      1053,
-      1054,
-      1055,
       1056,
       1057,
       1058,
@@ -6803,7 +6734,12 @@ window.PMS_GK_SYLLABUS = {
       1072,
       1073,
       1074,
-      1075
+      1075,
+      1076,
+      1077,
+      1078,
+      1079,
+      1080
      ]
     },
     {
@@ -6812,11 +6748,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 44",
      "count": 25,
      "questionIds": [
-      1076,
-      1077,
-      1078,
-      1079,
-      1080,
       1081,
       1082,
       1083,
@@ -6836,7 +6767,12 @@ window.PMS_GK_SYLLABUS = {
       1097,
       1098,
       1099,
-      1100
+      1100,
+      1101,
+      1102,
+      1103,
+      1104,
+      1105
      ]
     },
     {
@@ -6845,11 +6781,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 45",
      "count": 25,
      "questionIds": [
-      1101,
-      1102,
-      1103,
-      1104,
-      1105,
       1106,
       1107,
       1108,
@@ -6869,7 +6800,12 @@ window.PMS_GK_SYLLABUS = {
       1123,
       1124,
       1125,
-      1126
+      1126,
+      1127,
+      1128,
+      1129,
+      1130,
+      1131
      ]
     },
     {
@@ -6878,11 +6814,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 46",
      "count": 25,
      "questionIds": [
-      1127,
-      1128,
-      1129,
-      1130,
-      1131,
       1132,
       1133,
       1134,
@@ -6902,7 +6833,12 @@ window.PMS_GK_SYLLABUS = {
       1148,
       1149,
       1150,
-      1151
+      1151,
+      1152,
+      1153,
+      1154,
+      1155,
+      1156
      ]
     },
     {
@@ -6911,11 +6847,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 47",
      "count": 25,
      "questionIds": [
-      1152,
-      1153,
-      1154,
-      1155,
-      1156,
       1157,
       1158,
       1159,
@@ -6935,7 +6866,12 @@ window.PMS_GK_SYLLABUS = {
       1173,
       1174,
       1175,
-      1176
+      1176,
+      1177,
+      1178,
+      1179,
+      1180,
+      1181
      ]
     },
     {
@@ -6944,11 +6880,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 48",
      "count": 25,
      "questionIds": [
-      1177,
-      1178,
-      1179,
-      1180,
-      1181,
       1182,
       1183,
       1184,
@@ -6968,7 +6899,12 @@ window.PMS_GK_SYLLABUS = {
       1198,
       1199,
       1200,
-      1201
+      1201,
+      1202,
+      1203,
+      1204,
+      1205,
+      1206
      ]
     },
     {
@@ -6977,11 +6913,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 49",
      "count": 25,
      "questionIds": [
-      1202,
-      1203,
-      1204,
-      1205,
-      1206,
       1207,
       1208,
       1209,
@@ -7001,7 +6932,12 @@ window.PMS_GK_SYLLABUS = {
       1223,
       1224,
       1225,
-      1226
+      1226,
+      1227,
+      1228,
+      1229,
+      1230,
+      1231
      ]
     },
     {
@@ -7010,11 +6946,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 50",
      "count": 25,
      "questionIds": [
-      1227,
-      1228,
-      1229,
-      1230,
-      1231,
       1232,
       1233,
       1234,
@@ -7034,7 +6965,12 @@ window.PMS_GK_SYLLABUS = {
       1248,
       1249,
       1250,
-      1251
+      1251,
+      1252,
+      1253,
+      1254,
+      1255,
+      1256
      ]
     },
     {
@@ -7043,11 +6979,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 51",
      "count": 25,
      "questionIds": [
-      1252,
-      1253,
-      1254,
-      1255,
-      1256,
       1257,
       1258,
       1259,
@@ -7067,7 +6998,12 @@ window.PMS_GK_SYLLABUS = {
       1273,
       1274,
       1275,
-      1276
+      1276,
+      1277,
+      1278,
+      1279,
+      1280,
+      1281
      ]
     },
     {
@@ -7076,11 +7012,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 52",
      "count": 25,
      "questionIds": [
-      1277,
-      1278,
-      1279,
-      1280,
-      1281,
       1282,
       1283,
       1284,
@@ -7100,7 +7031,12 @@ window.PMS_GK_SYLLABUS = {
       1298,
       1299,
       1300,
-      1301
+      1301,
+      1302,
+      1303,
+      1304,
+      1305,
+      1306
      ]
     },
     {
@@ -7109,11 +7045,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 53",
      "count": 25,
      "questionIds": [
-      1302,
-      1303,
-      1304,
-      1305,
-      1306,
       1307,
       1308,
       1309,
@@ -7133,7 +7064,12 @@ window.PMS_GK_SYLLABUS = {
       1323,
       1324,
       1325,
-      1326
+      1326,
+      1327,
+      1328,
+      1329,
+      1330,
+      1331
      ]
     },
     {
@@ -7142,11 +7078,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 54",
      "count": 25,
      "questionIds": [
-      1327,
-      1328,
-      1329,
-      1330,
-      1331,
       1332,
       1333,
       1334,
@@ -7166,7 +7097,12 @@ window.PMS_GK_SYLLABUS = {
       1348,
       1349,
       1350,
-      1351
+      1351,
+      1352,
+      1353,
+      1354,
+      1355,
+      1356
      ]
     },
     {
@@ -7175,11 +7111,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 55",
      "count": 25,
      "questionIds": [
-      1352,
-      1353,
-      1354,
-      1355,
-      1356,
       1357,
       1358,
       1359,
@@ -7199,7 +7130,12 @@ window.PMS_GK_SYLLABUS = {
       1373,
       1374,
       1375,
-      1376
+      1376,
+      1377,
+      1378,
+      1379,
+      1380,
+      1381
      ]
     },
     {
@@ -7208,11 +7144,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 56",
      "count": 25,
      "questionIds": [
-      1377,
-      1378,
-      1379,
-      1380,
-      1381,
       1382,
       1383,
       1384,
@@ -7232,7 +7163,12 @@ window.PMS_GK_SYLLABUS = {
       1398,
       1399,
       1400,
-      1401
+      1401,
+      1402,
+      1403,
+      1404,
+      1405,
+      1406
      ]
     },
     {
@@ -7241,11 +7177,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 57",
      "count": 25,
      "questionIds": [
-      1402,
-      1403,
-      1404,
-      1405,
-      1406,
       1407,
       1408,
       1409,
@@ -7265,7 +7196,12 @@ window.PMS_GK_SYLLABUS = {
       1423,
       1424,
       1425,
-      1426
+      1426,
+      1427,
+      1428,
+      1429,
+      1430,
+      1431
      ]
     },
     {
@@ -7274,11 +7210,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 58",
      "count": 25,
      "questionIds": [
-      1427,
-      1428,
-      1429,
-      1430,
-      1431,
       1432,
       1433,
       1434,
@@ -7298,7 +7229,12 @@ window.PMS_GK_SYLLABUS = {
       1448,
       1449,
       1450,
-      1451
+      1451,
+      1452,
+      1453,
+      1454,
+      1455,
+      1456
      ]
     },
     {
@@ -7307,11 +7243,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 59",
      "count": 25,
      "questionIds": [
-      1452,
-      1453,
-      1454,
-      1455,
-      1456,
       1457,
       1458,
       1459,
@@ -7331,7 +7262,12 @@ window.PMS_GK_SYLLABUS = {
       1473,
       1474,
       1475,
-      1476
+      1476,
+      1477,
+      1478,
+      1479,
+      1480,
+      1481
      ]
     },
     {
@@ -7340,11 +7276,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 60",
      "count": 25,
      "questionIds": [
-      1477,
-      1478,
-      1479,
-      1480,
-      1481,
       1482,
       1483,
       1484,
@@ -7364,7 +7295,12 @@ window.PMS_GK_SYLLABUS = {
       1498,
       1499,
       1500,
-      1501
+      1501,
+      1502,
+      1503,
+      1504,
+      1505,
+      1506
      ]
     },
     {
@@ -7373,11 +7309,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 61",
      "count": 25,
      "questionIds": [
-      1502,
-      1503,
-      1504,
-      1505,
-      1506,
       1507,
       1508,
       1509,
@@ -7397,7 +7328,12 @@ window.PMS_GK_SYLLABUS = {
       1523,
       1524,
       1525,
-      1526
+      1526,
+      1527,
+      1528,
+      1529,
+      1530,
+      1531
      ]
     },
     {
@@ -7406,11 +7342,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 62",
      "count": 25,
      "questionIds": [
-      1527,
-      1528,
-      1529,
-      1530,
-      1531,
       1532,
       1533,
       1534,
@@ -7430,7 +7361,12 @@ window.PMS_GK_SYLLABUS = {
       1548,
       1549,
       1550,
-      1551
+      1551,
+      1552,
+      1553,
+      1554,
+      1555,
+      1556
      ]
     },
     {
@@ -7439,11 +7375,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 63",
      "count": 25,
      "questionIds": [
-      1552,
-      1553,
-      1554,
-      1555,
-      1556,
       1557,
       1558,
       1559,
@@ -7463,7 +7394,12 @@ window.PMS_GK_SYLLABUS = {
       1573,
       1574,
       1575,
-      1576
+      1576,
+      1577,
+      1578,
+      1579,
+      1580,
+      1581
      ]
     },
     {
@@ -7472,11 +7408,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 64",
      "count": 25,
      "questionIds": [
-      1577,
-      1578,
-      1579,
-      1580,
-      1581,
       1582,
       1583,
       1584,
@@ -7496,7 +7427,12 @@ window.PMS_GK_SYLLABUS = {
       1598,
       1599,
       1600,
-      1601
+      1601,
+      1602,
+      1603,
+      1604,
+      1605,
+      1606
      ]
     },
     {
@@ -7505,17 +7441,11 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 65",
      "count": 25,
      "questionIds": [
-      1602,
-      1603,
-      1604,
-      1605,
-      1606,
       1607,
       1608,
       1609,
       1610,
       1611,
-      1612,
       1613,
       1614,
       1615,
@@ -7529,7 +7459,13 @@ window.PMS_GK_SYLLABUS = {
       1624,
       1625,
       1626,
-      1627
+      1627,
+      1628,
+      1629,
+      1630,
+      1631,
+      1632,
+      1633
      ]
     },
     {
@@ -7538,12 +7474,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 66",
      "count": 25,
      "questionIds": [
-      1628,
-      1629,
-      1630,
-      1631,
-      1632,
-      1633,
       1634,
       1635,
       1636,
@@ -7554,23 +7484,11 @@ window.PMS_GK_SYLLABUS = {
       1641,
       1642,
       1643,
-      1644,
-      1645,
       1646,
       1647,
       1648,
-      1649,
-      1650,
       1651,
-      1652
-     ]
-    },
-    {
-     "id": "a-section-set-67",
-     "title": "Section A · Set 67",
-     "label": "Set 67",
-     "count": 25,
-     "questionIds": [
+      1652,
       1653,
       1654,
       1655,
@@ -7580,7 +7498,15 @@ window.PMS_GK_SYLLABUS = {
       1659,
       1660,
       1661,
-      1662,
+      1662
+     ]
+    },
+    {
+     "id": "a-section-set-67",
+     "title": "Section A · Set 67",
+     "label": "Set 67",
+     "count": 25,
+     "questionIds": [
       1663,
       1664,
       1665,
@@ -7595,15 +7521,7 @@ window.PMS_GK_SYLLABUS = {
       1674,
       1675,
       1676,
-      1677
-     ]
-    },
-    {
-     "id": "a-section-set-68",
-     "title": "Section A · Set 68",
-     "label": "Set 68",
-     "count": 25,
-     "questionIds": [
+      1677,
       1678,
       1679,
       1680,
@@ -7613,7 +7531,15 @@ window.PMS_GK_SYLLABUS = {
       1684,
       1685,
       1686,
-      1687,
+      1687
+     ]
+    },
+    {
+     "id": "a-section-set-68",
+     "title": "Section A · Set 68",
+     "label": "Set 68",
+     "count": 25,
+     "questionIds": [
       1688,
       1689,
       1690,
@@ -7628,15 +7554,7 @@ window.PMS_GK_SYLLABUS = {
       1699,
       1700,
       1701,
-      1702
-     ]
-    },
-    {
-     "id": "a-section-set-69",
-     "title": "Section A · Set 69",
-     "label": "Set 69",
-     "count": 25,
-     "questionIds": [
+      1702,
       1703,
       1704,
       1705,
@@ -7646,7 +7564,15 @@ window.PMS_GK_SYLLABUS = {
       1709,
       1710,
       1711,
-      1712,
+      1712
+     ]
+    },
+    {
+     "id": "a-section-set-69",
+     "title": "Section A · Set 69",
+     "label": "Set 69",
+     "count": 25,
+     "questionIds": [
       1713,
       1714,
       1715,
@@ -7661,15 +7587,7 @@ window.PMS_GK_SYLLABUS = {
       1724,
       1725,
       1726,
-      1727
-     ]
-    },
-    {
-     "id": "a-section-set-70",
-     "title": "Section A · Set 70",
-     "label": "Set 70",
-     "count": 25,
-     "questionIds": [
+      1727,
       1728,
       1729,
       1730,
@@ -7679,7 +7597,15 @@ window.PMS_GK_SYLLABUS = {
       1734,
       1735,
       1736,
-      1737,
+      1737
+     ]
+    },
+    {
+     "id": "a-section-set-70",
+     "title": "Section A · Set 70",
+     "label": "Set 70",
+     "count": 25,
+     "questionIds": [
       1738,
       1739,
       1740,
@@ -7694,15 +7620,7 @@ window.PMS_GK_SYLLABUS = {
       1749,
       1750,
       1751,
-      1752
-     ]
-    },
-    {
-     "id": "a-section-set-71",
-     "title": "Section A · Set 71",
-     "label": "Set 71",
-     "count": 25,
-     "questionIds": [
+      1752,
       1753,
       1754,
       1755,
@@ -7712,7 +7630,15 @@ window.PMS_GK_SYLLABUS = {
       1759,
       1760,
       1761,
-      1762,
+      1762
+     ]
+    },
+    {
+     "id": "a-section-set-71",
+     "title": "Section A · Set 71",
+     "label": "Set 71",
+     "count": 25,
+     "questionIds": [
       1763,
       1764,
       1765,
@@ -7727,15 +7653,7 @@ window.PMS_GK_SYLLABUS = {
       1774,
       1775,
       1776,
-      1777
-     ]
-    },
-    {
-     "id": "a-section-set-72",
-     "title": "Section A · Set 72",
-     "label": "Set 72",
-     "count": 25,
-     "questionIds": [
+      1777,
       1778,
       1779,
       1780,
@@ -7745,7 +7663,15 @@ window.PMS_GK_SYLLABUS = {
       1784,
       1785,
       1786,
-      1787,
+      1787
+     ]
+    },
+    {
+     "id": "a-section-set-72",
+     "title": "Section A · Set 72",
+     "label": "Set 72",
+     "count": 25,
+     "questionIds": [
       1788,
       1789,
       1790,
@@ -7760,15 +7686,7 @@ window.PMS_GK_SYLLABUS = {
       1799,
       1800,
       1801,
-      1802
-     ]
-    },
-    {
-     "id": "a-section-set-73",
-     "title": "Section A · Set 73",
-     "label": "Set 73",
-     "count": 25,
-     "questionIds": [
+      1802,
       1803,
       1804,
       1805,
@@ -7778,7 +7696,15 @@ window.PMS_GK_SYLLABUS = {
       1809,
       1810,
       1811,
-      1812,
+      1812
+     ]
+    },
+    {
+     "id": "a-section-set-73",
+     "title": "Section A · Set 73",
+     "label": "Set 73",
+     "count": 25,
+     "questionIds": [
       1813,
       1814,
       1815,
@@ -7793,15 +7719,7 @@ window.PMS_GK_SYLLABUS = {
       1824,
       1825,
       1826,
-      1827
-     ]
-    },
-    {
-     "id": "a-section-set-74",
-     "title": "Section A · Set 74",
-     "label": "Set 74",
-     "count": 25,
-     "questionIds": [
+      1827,
       1828,
       1829,
       1830,
@@ -7811,7 +7729,15 @@ window.PMS_GK_SYLLABUS = {
       1834,
       1835,
       1836,
-      1837,
+      1837
+     ]
+    },
+    {
+     "id": "a-section-set-74",
+     "title": "Section A · Set 74",
+     "label": "Set 74",
+     "count": 25,
+     "questionIds": [
       1838,
       1839,
       1840,
@@ -7826,15 +7752,7 @@ window.PMS_GK_SYLLABUS = {
       1849,
       1850,
       1851,
-      1852
-     ]
-    },
-    {
-     "id": "a-section-set-75",
-     "title": "Section A · Set 75",
-     "label": "Set 75",
-     "count": 25,
-     "questionIds": [
+      1852,
       1853,
       1854,
       1855,
@@ -7844,7 +7762,15 @@ window.PMS_GK_SYLLABUS = {
       1859,
       1860,
       1861,
-      1862,
+      1862
+     ]
+    },
+    {
+     "id": "a-section-set-75",
+     "title": "Section A · Set 75",
+     "label": "Set 75",
+     "count": 25,
+     "questionIds": [
       1863,
       1864,
       1865,
@@ -7859,15 +7785,7 @@ window.PMS_GK_SYLLABUS = {
       1874,
       1875,
       1876,
-      1877
-     ]
-    },
-    {
-     "id": "a-section-set-76",
-     "title": "Section A · Set 76",
-     "label": "Set 76",
-     "count": 25,
-     "questionIds": [
+      1877,
       1878,
       1879,
       1880,
@@ -7877,7 +7795,15 @@ window.PMS_GK_SYLLABUS = {
       1884,
       1885,
       1886,
-      1887,
+      1887
+     ]
+    },
+    {
+     "id": "a-section-set-76",
+     "title": "Section A · Set 76",
+     "label": "Set 76",
+     "count": 25,
+     "questionIds": [
       1888,
       1889,
       1890,
@@ -7892,15 +7818,7 @@ window.PMS_GK_SYLLABUS = {
       1899,
       1900,
       1901,
-      1902
-     ]
-    },
-    {
-     "id": "a-section-set-77",
-     "title": "Section A · Set 77",
-     "label": "Set 77",
-     "count": 25,
-     "questionIds": [
+      1902,
       1903,
       1904,
       1905,
@@ -7910,7 +7828,15 @@ window.PMS_GK_SYLLABUS = {
       1909,
       1910,
       1911,
-      1912,
+      1912
+     ]
+    },
+    {
+     "id": "a-section-set-77",
+     "title": "Section A · Set 77",
+     "label": "Set 77",
+     "count": 25,
+     "questionIds": [
       1913,
       1914,
       1915,
@@ -7925,15 +7851,7 @@ window.PMS_GK_SYLLABUS = {
       1924,
       1925,
       1926,
-      1927
-     ]
-    },
-    {
-     "id": "a-section-set-78",
-     "title": "Section A · Set 78",
-     "label": "Set 78",
-     "count": 25,
-     "questionIds": [
+      1927,
       1928,
       1929,
       1930,
@@ -7943,7 +7861,15 @@ window.PMS_GK_SYLLABUS = {
       1934,
       1935,
       1936,
-      1937,
+      1937
+     ]
+    },
+    {
+     "id": "a-section-set-78",
+     "title": "Section A · Set 78",
+     "label": "Set 78",
+     "count": 25,
+     "questionIds": [
       1938,
       1939,
       1940,
@@ -7958,15 +7884,7 @@ window.PMS_GK_SYLLABUS = {
       1949,
       1950,
       1951,
-      1952
-     ]
-    },
-    {
-     "id": "a-section-set-79",
-     "title": "Section A · Set 79",
-     "label": "Set 79",
-     "count": 25,
-     "questionIds": [
+      1952,
       1953,
       1954,
       1955,
@@ -7976,7 +7894,15 @@ window.PMS_GK_SYLLABUS = {
       1959,
       1960,
       1961,
-      1962,
+      1962
+     ]
+    },
+    {
+     "id": "a-section-set-79",
+     "title": "Section A · Set 79",
+     "label": "Set 79",
+     "count": 25,
+     "questionIds": [
       1963,
       1964,
       1965,
@@ -7991,15 +7917,7 @@ window.PMS_GK_SYLLABUS = {
       1974,
       1975,
       1976,
-      1977
-     ]
-    },
-    {
-     "id": "a-section-set-80",
-     "title": "Section A · Set 80",
-     "label": "Set 80",
-     "count": 25,
-     "questionIds": [
+      1977,
       1978,
       1979,
       1980,
@@ -8009,7 +7927,15 @@ window.PMS_GK_SYLLABUS = {
       1984,
       1985,
       1986,
-      1987,
+      1987
+     ]
+    },
+    {
+     "id": "a-section-set-80",
+     "title": "Section A · Set 80",
+     "label": "Set 80",
+     "count": 25,
+     "questionIds": [
       1988,
       1989,
       1990,
@@ -8024,15 +7950,7 @@ window.PMS_GK_SYLLABUS = {
       1999,
       2000,
       2001,
-      2002
-     ]
-    },
-    {
-     "id": "a-section-set-81",
-     "title": "Section A · Set 81",
-     "label": "Set 81",
-     "count": 25,
-     "questionIds": [
+      2002,
       2003,
       2004,
       2005,
@@ -8042,13 +7960,20 @@ window.PMS_GK_SYLLABUS = {
       2009,
       2010,
       2011,
-      2012,
+      2012
+     ]
+    },
+    {
+     "id": "a-section-set-81",
+     "title": "Section A · Set 81",
+     "label": "Set 81",
+     "count": 25,
+     "questionIds": [
       2013,
       2014,
       2015,
       2016,
       2017,
-      2018,
       2019,
       2020,
       2021,
@@ -8057,15 +7982,7 @@ window.PMS_GK_SYLLABUS = {
       2024,
       2025,
       2026,
-      2027
-     ]
-    },
-    {
-     "id": "a-section-set-82",
-     "title": "Section A · Set 82",
-     "label": "Set 82",
-     "count": 25,
-     "questionIds": [
+      2027,
       2028,
       2029,
       2030,
@@ -8076,7 +7993,15 @@ window.PMS_GK_SYLLABUS = {
       2035,
       2036,
       2037,
-      2038,
+      2038
+     ]
+    },
+    {
+     "id": "a-section-set-82",
+     "title": "Section A · Set 82",
+     "label": "Set 82",
+     "count": 25,
+     "questionIds": [
       2039,
       2040,
       2041,
@@ -8090,15 +8015,7 @@ window.PMS_GK_SYLLABUS = {
       2049,
       2050,
       2051,
-      2052
-     ]
-    },
-    {
-     "id": "a-section-set-83",
-     "title": "Section A · Set 83",
-     "label": "Set 83",
-     "count": 25,
-     "questionIds": [
+      2052,
       2053,
       2054,
       2055,
@@ -8109,7 +8026,15 @@ window.PMS_GK_SYLLABUS = {
       2060,
       2061,
       2062,
-      2063,
+      2063
+     ]
+    },
+    {
+     "id": "a-section-set-83",
+     "title": "Section A · Set 83",
+     "label": "Set 83",
+     "count": 25,
+     "questionIds": [
       2064,
       2065,
       2066,
@@ -8123,7 +8048,18 @@ window.PMS_GK_SYLLABUS = {
       2074,
       2075,
       2076,
-      2077
+      2077,
+      2078,
+      2079,
+      2080,
+      2081,
+      2082,
+      2084,
+      2088,
+      2089,
+      2090,
+      2091,
+      2092
      ]
     },
     {
@@ -8132,21 +8068,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 84",
      "count": 25,
      "questionIds": [
-      2078,
-      2079,
-      2080,
-      2081,
-      2082,
-      2083,
-      2084,
-      2085,
-      2086,
-      2087,
-      2088,
-      2089,
-      2090,
-      2091,
-      2092,
       2093,
       2094,
       2095,
@@ -8156,29 +8077,11 @@ window.PMS_GK_SYLLABUS = {
       2099,
       2100,
       2101,
-      2102
-     ]
-    },
-    {
-     "id": "a-section-set-85",
-     "title": "Section A · Set 85",
-     "label": "Set 85",
-     "count": 25,
-     "questionIds": [
-      2103,
+      2102,
       2104,
-      2105,
-      2106,
-      2107,
-      2108,
-      2109,
-      2110,
-      2111,
-      2112,
       2113,
       2114,
       2115,
-      2116,
       2117,
       2118,
       2119,
@@ -8193,9 +8096,9 @@ window.PMS_GK_SYLLABUS = {
      ]
     },
     {
-     "id": "a-section-set-86",
-     "title": "Section A · Set 86",
-     "label": "Set 86",
+     "id": "a-section-set-85",
+     "title": "Section A · Set 85",
+     "label": "Set 85",
      "count": 25,
      "questionIds": [
       2128,
@@ -8226,9 +8129,9 @@ window.PMS_GK_SYLLABUS = {
      ]
     },
     {
-     "id": "a-section-set-87",
-     "title": "Section A · Set 87",
-     "label": "Set 87",
+     "id": "a-section-set-86",
+     "title": "Section A · Set 86",
+     "label": "Set 86",
      "count": 25,
      "questionIds": [
       2153,
@@ -8259,9 +8162,9 @@ window.PMS_GK_SYLLABUS = {
      ]
     },
     {
-     "id": "a-section-set-88",
-     "title": "Section A · Set 88",
-     "label": "Set 88",
+     "id": "a-section-set-87",
+     "title": "Section A · Set 87",
+     "label": "Set 87",
      "count": 25,
      "questionIds": [
       2178,
@@ -8292,9 +8195,9 @@ window.PMS_GK_SYLLABUS = {
      ]
     },
     {
-     "id": "a-section-set-89",
-     "title": "Section A · Set 89",
-     "label": "Set 89",
+     "id": "a-section-set-88",
+     "title": "Section A · Set 88",
+     "label": "Set 88",
      "count": 25,
      "questionIds": [
       2203,
@@ -8317,19 +8220,20 @@ window.PMS_GK_SYLLABUS = {
       3443,
       3505,
       3691,
+      3912,
       4028,
       4040,
       4041,
-      4044,
-      4047
+      4044
      ]
     },
     {
-     "id": "a-section-set-90",
-     "title": "Section A · Set 90",
-     "label": "Set 90",
+     "id": "a-section-set-89",
+     "title": "Section A · Set 89",
+     "label": "Set 89",
      "count": 25,
      "questionIds": [
+      4047,
       4048,
       4049,
       4050,
@@ -8353,16 +8257,16 @@ window.PMS_GK_SYLLABUS = {
       4069,
       4070,
       4071,
-      4072,
-      4073
+      4072
      ]
     },
     {
-     "id": "a-section-set-91",
-     "title": "Section A · Set 91",
-     "label": "Set 91",
+     "id": "a-section-set-90",
+     "title": "Section A · Set 90",
+     "label": "Set 90",
      "count": 25,
      "questionIds": [
+      4073,
       4074,
       4075,
       4076,
@@ -8386,16 +8290,16 @@ window.PMS_GK_SYLLABUS = {
       4097,
       4098,
       4100,
-      4103,
-      4104
+      4103
      ]
     },
     {
-     "id": "a-section-set-92",
-     "title": "Section A · Set 92",
-     "label": "Set 92",
+     "id": "a-section-set-91",
+     "title": "Section A · Set 91",
+     "label": "Set 91",
      "count": 25,
      "questionIds": [
+      4104,
       4106,
       4107,
       4110,
@@ -8419,16 +8323,16 @@ window.PMS_GK_SYLLABUS = {
       4131,
       4133,
       4134,
-      4135,
-      4138
+      4135
      ]
     },
     {
-     "id": "a-section-set-93",
-     "title": "Section A · Set 93",
-     "label": "Set 93",
+     "id": "a-section-set-92",
+     "title": "Section A · Set 92",
+     "label": "Set 92",
      "count": 25,
      "questionIds": [
+      4138,
       4139,
       4140,
       4141,
@@ -8436,6 +8340,7 @@ window.PMS_GK_SYLLABUS = {
       4143,
       4144,
       4145,
+      4148,
       4149,
       4150,
       4152,
@@ -8451,17 +8356,17 @@ window.PMS_GK_SYLLABUS = {
       4167,
       4168,
       4169,
-      4170,
-      4171,
-      4172
+      4170
      ]
     },
     {
-     "id": "a-section-set-94",
-     "title": "Section A · Set 94",
-     "label": "Set 94",
+     "id": "a-section-set-93",
+     "title": "Section A · Set 93",
+     "label": "Set 93",
      "count": 25,
      "questionIds": [
+      4171,
+      4172,
       4173,
       4174,
       4175,
@@ -8484,17 +8389,17 @@ window.PMS_GK_SYLLABUS = {
       4194,
       4197,
       4199,
-      4201,
-      4202,
-      4203
+      4201
      ]
     },
     {
-     "id": "a-section-set-95",
-     "title": "Section A · Set 95",
-     "label": "Set 95",
+     "id": "a-section-set-94",
+     "title": "Section A · Set 94",
+     "label": "Set 94",
      "count": 25,
      "questionIds": [
+      4202,
+      4203,
       4204,
       4205,
       4206,
@@ -8517,24 +8422,23 @@ window.PMS_GK_SYLLABUS = {
       4226,
       4227,
       4228,
-      4229,
-      4230,
-      4231
+      4229
      ]
     },
     {
-     "id": "a-section-set-96",
-     "title": "Section A · Set 96",
-     "label": "Set 96",
+     "id": "a-section-set-95",
+     "title": "Section A · Set 95",
+     "label": "Set 95",
      "count": 25,
      "questionIds": [
+      4230,
+      4231,
       4232,
       4233,
       4234,
       4235,
       4238,
       4239,
-      4242,
       4246,
       4247,
       4248,
@@ -8551,19 +8455,18 @@ window.PMS_GK_SYLLABUS = {
       4265,
       4266,
       4267,
-      4268,
-      4269
+      4268
      ]
     },
     {
-     "id": "a-section-set-97",
-     "title": "Section A · Set 97",
-     "label": "Set 97",
+     "id": "a-section-set-96",
+     "title": "Section A · Set 96",
+     "label": "Set 96",
      "count": 25,
      "questionIds": [
+      4269,
       4270,
       4271,
-      4272,
       4273,
       4274,
       4275,
@@ -8589,9 +8492,9 @@ window.PMS_GK_SYLLABUS = {
      ]
     },
     {
-     "id": "a-section-set-98",
-     "title": "Section A · Set 98",
-     "label": "Set 98",
+     "id": "a-section-set-97",
+     "title": "Section A · Set 97",
+     "label": "Set 97",
      "count": 25,
      "questionIds": [
       4301,
@@ -8601,8 +8504,9 @@ window.PMS_GK_SYLLABUS = {
       4305,
       4306,
       4307,
+      4309,
       4311,
-      4313,
+      4312,
       4314,
       4315,
       4316,
@@ -8617,20 +8521,21 @@ window.PMS_GK_SYLLABUS = {
       4326,
       4327,
       4328,
-      4329,
-      4330
+      4329
      ]
     },
     {
-     "id": "a-section-set-99",
-     "title": "Section A · Set 99",
-     "label": "Set 99",
+     "id": "a-section-set-98",
+     "title": "Section A · Set 98",
+     "label": "Set 98",
      "count": 25,
      "questionIds": [
+      4330,
       4331,
       4332,
       4333,
       4334,
+      4335,
       4336,
       4337,
       4339,
@@ -8649,17 +8554,17 @@ window.PMS_GK_SYLLABUS = {
       4354,
       4355,
       4357,
-      4360,
-      4363,
-      4364
+      4360
      ]
     },
     {
-     "id": "a-section-set-100",
-     "title": "Section A · Set 100",
-     "label": "Set 100",
+     "id": "a-section-set-99",
+     "title": "Section A · Set 99",
+     "label": "Set 99",
      "count": 25,
      "questionIds": [
+      4363,
+      4364,
       4365,
       4366,
       4367,
@@ -8676,23 +8581,22 @@ window.PMS_GK_SYLLABUS = {
       4383,
       4384,
       4385,
-      4386,
       4387,
       4388,
       4389,
       4390,
       4391,
       4392,
-      4393,
-      4395
+      4393
      ]
     },
     {
-     "id": "a-section-set-101",
-     "title": "Section A · Set 101",
-     "label": "Set 101",
+     "id": "a-section-set-100",
+     "title": "Section A · Set 100",
+     "label": "Set 100",
      "count": 25,
      "questionIds": [
+      4395,
       4396,
       4397,
       4398,
@@ -8716,16 +8620,16 @@ window.PMS_GK_SYLLABUS = {
       4430,
       4431,
       4432,
-      4433,
-      4434
+      4433
      ]
     },
     {
-     "id": "a-section-set-102",
-     "title": "Section A · Set 102",
-     "label": "Set 102",
+     "id": "a-section-set-101",
+     "title": "Section A · Set 101",
+     "label": "Set 101",
      "count": 25,
      "questionIds": [
+      4434,
       4435,
       4436,
       4437,
@@ -8749,16 +8653,16 @@ window.PMS_GK_SYLLABUS = {
       4455,
       4456,
       4457,
-      4458,
-      4459
+      4458
      ]
     },
     {
-     "id": "a-section-set-103",
-     "title": "Section A · Set 103",
-     "label": "Set 103",
+     "id": "a-section-set-102",
+     "title": "Section A · Set 102",
+     "label": "Set 102",
      "count": 25,
      "questionIds": [
+      4459,
       4460,
       4462,
       4463,
@@ -8782,16 +8686,16 @@ window.PMS_GK_SYLLABUS = {
       4487,
       4488,
       4489,
-      4490,
-      4491
+      4490
      ]
     },
     {
-     "id": "a-section-set-104",
-     "title": "Section A · Set 104",
-     "label": "Set 104",
+     "id": "a-section-set-103",
+     "title": "Section A · Set 103",
+     "label": "Set 103",
      "count": 25,
      "questionIds": [
+      4491,
       4492,
       4494,
       4495,
@@ -8815,19 +8719,18 @@ window.PMS_GK_SYLLABUS = {
       4530,
       4531,
       4532,
-      4533,
-      4534
+      4533
      ]
     },
     {
-     "id": "a-section-set-105",
-     "title": "Section A · Set 105",
-     "label": "Set 105",
+     "id": "a-section-set-104",
+     "title": "Section A · Set 104",
+     "label": "Set 104",
      "count": 25,
      "questionIds": [
+      4534,
       4535,
       4536,
-      4537,
       4538,
       4539,
       4540,
@@ -8853,14 +8756,15 @@ window.PMS_GK_SYLLABUS = {
      ]
     },
     {
-     "id": "a-section-set-106",
-     "title": "Section A · Set 106",
-     "label": "Set 106",
+     "id": "a-section-set-105",
+     "title": "Section A · Set 105",
+     "label": "Set 105",
      "count": 25,
      "questionIds": [
       4568,
       4569,
       4571,
+      4574,
       4575,
       4576,
       4577,
@@ -8881,19 +8785,18 @@ window.PMS_GK_SYLLABUS = {
       4596,
       4599,
       4600,
-      4603,
-      4607
+      4603
      ]
     },
     {
-     "id": "a-section-set-107",
-     "title": "Section A · Set 107",
-     "label": "Set 107",
+     "id": "a-section-set-106",
+     "title": "Section A · Set 106",
+     "label": "Set 106",
      "count": 25,
      "questionIds": [
+      4607,
       4608,
       4609,
-      4610,
       4612,
       4615,
       4617,
@@ -8919,9 +8822,9 @@ window.PMS_GK_SYLLABUS = {
      ]
     },
     {
-     "id": "a-section-set-108",
-     "title": "Section A · Set 108",
-     "label": "Set 108",
+     "id": "a-section-set-107",
+     "title": "Section A · Set 107",
+     "label": "Set 107",
      "count": 25,
      "questionIds": [
       4638,
@@ -8952,9 +8855,9 @@ window.PMS_GK_SYLLABUS = {
      ]
     },
     {
-     "id": "a-section-set-109",
-     "title": "Section A · Set 109",
-     "label": "Set 109",
+     "id": "a-section-set-108",
+     "title": "Section A · Set 108",
+     "label": "Set 108",
      "count": 25,
      "questionIds": [
       4682,
@@ -8985,9 +8888,9 @@ window.PMS_GK_SYLLABUS = {
      ]
     },
     {
-     "id": "a-section-set-110",
-     "title": "Section A · Set 110",
-     "label": "Set 110",
+     "id": "a-section-set-109",
+     "title": "Section A · Set 109",
+     "label": "Set 109",
      "count": 25,
      "questionIds": [
       4708,
@@ -9018,9 +8921,9 @@ window.PMS_GK_SYLLABUS = {
      ]
     },
     {
-     "id": "a-section-set-111",
-     "title": "Section A · Set 111",
-     "label": "Set 111",
+     "id": "a-section-set-110",
+     "title": "Section A · Set 110",
+     "label": "Set 110",
      "count": 25,
      "questionIds": [
       4745,
@@ -9051,9 +8954,9 @@ window.PMS_GK_SYLLABUS = {
      ]
     },
     {
-     "id": "a-section-set-112",
-     "title": "Section A · Set 112",
-     "label": "Set 112",
+     "id": "a-section-set-111",
+     "title": "Section A · Set 111",
+     "label": "Set 111",
      "count": 25,
      "questionIds": [
       4780,
@@ -9084,9 +8987,9 @@ window.PMS_GK_SYLLABUS = {
      ]
     },
     {
-     "id": "a-section-set-113",
-     "title": "Section A · Set 113",
-     "label": "Set 113",
+     "id": "a-section-set-112",
+     "title": "Section A · Set 112",
+     "label": "Set 112",
      "count": 25,
      "questionIds": [
       4805,
@@ -9106,22 +9009,23 @@ window.PMS_GK_SYLLABUS = {
       4832,
       4833,
       4836,
+      4838,
       4841,
       4842,
       4844,
       4845,
       4846,
       4847,
-      4848,
-      4849
+      4848
      ]
     },
     {
-     "id": "a-section-set-114",
-     "title": "Section A · Set 114",
-     "label": "Set 114",
+     "id": "a-section-set-113",
+     "title": "Section A · Set 113",
+     "label": "Set 113",
      "count": 25,
      "questionIds": [
+      4849,
       4850,
       4852,
       4853,
@@ -9145,18 +9049,19 @@ window.PMS_GK_SYLLABUS = {
       4873,
       4875,
       4877,
-      4878,
-      4879
+      4878
      ]
     },
     {
-     "id": "a-section-set-115",
-     "title": "Section A · Set 115",
-     "label": "Set 115",
+     "id": "a-section-set-114",
+     "title": "Section A · Set 114",
+     "label": "Set 114",
      "count": 25,
      "questionIds": [
+      4879,
       4884,
       4887,
+      4888,
       4889,
       4891,
       4892,
@@ -9177,17 +9082,18 @@ window.PMS_GK_SYLLABUS = {
       4910,
       4911,
       4912,
-      4914,
-      4916,
-      4917
+      4913
      ]
     },
     {
-     "id": "a-section-set-116",
-     "title": "Section A · Set 116",
-     "label": "Set 116",
+     "id": "a-section-set-115",
+     "title": "Section A · Set 115",
+     "label": "Set 115",
      "count": 25,
      "questionIds": [
+      4914,
+      4916,
+      4917,
       4918,
       4919,
       4922,
@@ -9197,6 +9103,7 @@ window.PMS_GK_SYLLABUS = {
       4932,
       4934,
       4937,
+      4940,
       4945,
       4946,
       4947,
@@ -9208,19 +9115,18 @@ window.PMS_GK_SYLLABUS = {
       4953,
       4954,
       4955,
-      4956,
-      4957,
-      4958,
-      4959,
-      4960
+      4956
      ]
     },
     {
-     "id": "a-section-set-117",
-     "title": "Section A · Set 117",
-     "label": "Set 117",
+     "id": "a-section-set-116",
+     "title": "Section A · Set 116",
+     "label": "Set 116",
      "count": 25,
      "questionIds": [
+      4957,
+      4958,
+      4960,
       4961,
       4962,
       4963,
@@ -9242,18 +9148,18 @@ window.PMS_GK_SYLLABUS = {
       4987,
       4989,
       4991,
-      4992,
-      4994,
-      4998,
-      5000
+      4992
      ]
     },
     {
-     "id": "a-section-set-118",
-     "title": "Section A · Set 118",
-     "label": "Set 118",
+     "id": "a-section-set-117",
+     "title": "Section A · Set 117",
+     "label": "Set 117",
      "count": 25,
      "questionIds": [
+      4994,
+      4998,
+      5000,
       5001,
       5002,
       5003,
@@ -9275,19 +9181,18 @@ window.PMS_GK_SYLLABUS = {
       5020,
       5021,
       5022,
-      5023,
-      5024,
-      5025,
-      5027
+      5023
      ]
     },
     {
-     "id": "a-section-set-119",
-     "title": "Section A · Set 119",
-     "label": "Set 119",
+     "id": "a-section-set-118",
+     "title": "Section A · Set 118",
+     "label": "Set 118",
      "count": 25,
      "questionIds": [
-      5028,
+      5024,
+      5025,
+      5027,
       5029,
       5030,
       5031,
@@ -9309,17 +9214,17 @@ window.PMS_GK_SYLLABUS = {
       5057,
       5058,
       5059,
-      5060,
-      5061,
-      5062
+      5060
      ]
     },
     {
-     "id": "a-section-set-120",
-     "title": "Section A · Set 120",
-     "label": "Set 120",
+     "id": "a-section-set-119",
+     "title": "Section A · Set 119",
+     "label": "Set 119",
      "count": 25,
      "questionIds": [
+      5061,
+      5062,
       5063,
       5064,
       5065,
@@ -9337,23 +9242,23 @@ window.PMS_GK_SYLLABUS = {
       5083,
       5085,
       5087,
-      5088,
       5090,
       5092,
       5093,
       5094,
       5095,
-      5096,
-      5097
+      5096
      ]
     },
     {
-     "id": "a-section-set-121",
-     "title": "Section A · Set 121",
-     "label": "Set 121",
+     "id": "a-section-set-120",
+     "title": "Section A · Set 120",
+     "label": "Set 120",
      "count": 25,
      "questionIds": [
+      5097,
       5100,
+      5105,
       5106,
       5107,
       5108,
@@ -9375,17 +9280,17 @@ window.PMS_GK_SYLLABUS = {
       5126,
       5127,
       5128,
-      5129,
-      5130,
-      5131
+      5129
      ]
     },
     {
-     "id": "a-section-set-122",
-     "title": "Section A · Set 122",
-     "label": "Set 122",
+     "id": "a-section-set-121",
+     "title": "Section A · Set 121",
+     "label": "Set 121",
      "count": 25,
      "questionIds": [
+      5130,
+      5131,
       5133,
       5135,
       5136,
@@ -9402,23 +9307,24 @@ window.PMS_GK_SYLLABUS = {
       5152,
       5153,
       5156,
+      5160,
       5161,
       5162,
       5163,
       5164,
       5165,
-      5166,
-      5167,
-      5168,
-      5169
+      5166
      ]
     },
     {
-     "id": "a-section-set-123",
-     "title": "Section A · Set 123",
-     "label": "Set 123",
+     "id": "a-section-set-122",
+     "title": "Section A · Set 122",
+     "label": "Set 122",
      "count": 25,
      "questionIds": [
+      5167,
+      5168,
+      5169,
       5170,
       5171,
       5172,
@@ -9440,22 +9346,21 @@ window.PMS_GK_SYLLABUS = {
       5191,
       5192,
       5193,
-      5194,
-      5196,
-      5198,
-      5199
+      5194
      ]
     },
     {
-     "id": "a-section-set-124",
-     "title": "Section A · Set 124",
-     "label": "Set 124",
+     "id": "a-section-set-123",
+     "title": "Section A · Set 123",
+     "label": "Set 123",
      "count": 25,
      "questionIds": [
+      5196,
+      5198,
+      5199,
       5200,
       5201,
       5203,
-      5204,
       5206,
       5209,
       5214,
@@ -9474,17 +9379,17 @@ window.PMS_GK_SYLLABUS = {
       5231,
       5233,
       5235,
-      5236,
-      5237,
-      5238
+      5236
      ]
     },
     {
-     "id": "a-section-set-125",
-     "title": "Section A · Set 125",
-     "label": "Set 125",
+     "id": "a-section-set-124",
+     "title": "Section A · Set 124",
+     "label": "Set 124",
      "count": 25,
      "questionIds": [
+      5237,
+      5238,
       5239,
       5241,
       5243,
@@ -9506,18 +9411,17 @@ window.PMS_GK_SYLLABUS = {
       5271,
       5272,
       5273,
-      5274,
       5277,
-      5278,
-      5279
+      5278
      ]
     },
     {
-     "id": "a-section-set-126",
-     "title": "Section A · Set 126",
-     "label": "Set 126",
+     "id": "a-section-set-125",
+     "title": "Section A · Set 125",
+     "label": "Set 125",
      "count": 25,
      "questionIds": [
+      5279,
       5280,
       5281,
       5282,
@@ -9541,16 +9445,16 @@ window.PMS_GK_SYLLABUS = {
       5311,
       5312,
       5314,
-      5316,
-      5318
+      5316
      ]
     },
     {
-     "id": "a-section-set-127",
-     "title": "Section A · Set 127",
-     "label": "Set 127",
+     "id": "a-section-set-126",
+     "title": "Section A · Set 126",
+     "label": "Set 126",
      "count": 25,
      "questionIds": [
+      5318,
       5319,
       5320,
       5321,
@@ -9574,16 +9478,16 @@ window.PMS_GK_SYLLABUS = {
       5347,
       5349,
       5352,
-      5353,
-      5356
+      5353
      ]
     },
     {
-     "id": "a-section-set-128",
-     "title": "Section A · Set 128",
-     "label": "Set 128",
+     "id": "a-section-set-127",
+     "title": "Section A · Set 127",
+     "label": "Set 127",
      "count": 25,
      "questionIds": [
+      5356,
       5358,
       5360,
       5361,
@@ -9607,16 +9511,16 @@ window.PMS_GK_SYLLABUS = {
       5380,
       5381,
       5382,
-      5383,
-      5387
+      5383
      ]
     },
     {
-     "id": "a-section-set-129",
-     "title": "Section A · Set 129",
-     "label": "Set 129",
+     "id": "a-section-set-128",
+     "title": "Section A · Set 128",
+     "label": "Set 128",
      "count": 25,
      "questionIds": [
+      5387,
       5388,
       5389,
       5390,
@@ -9640,16 +9544,16 @@ window.PMS_GK_SYLLABUS = {
       5418,
       5419,
       5420,
-      5422,
-      5423
+      5422
      ]
     },
     {
-     "id": "a-section-set-130",
-     "title": "Section A · Set 130",
-     "label": "Set 130",
+     "id": "a-section-set-129",
+     "title": "Section A · Set 129",
+     "label": "Set 129",
      "count": 25,
      "questionIds": [
+      5423,
       5424,
       5425,
       5427,
@@ -9659,12 +9563,12 @@ window.PMS_GK_SYLLABUS = {
       5433,
       5437,
       5439,
+      5440,
       5441,
       5443,
       5444,
       5445,
       5446,
-      5449,
       5450,
       5451,
       5452,
@@ -9673,16 +9577,16 @@ window.PMS_GK_SYLLABUS = {
       5457,
       5458,
       5460,
-      5461,
-      5462
+      5461
      ]
     },
     {
-     "id": "a-section-set-131",
-     "title": "Section A · Set 131",
-     "label": "Set 131",
+     "id": "a-section-set-130",
+     "title": "Section A · Set 130",
+     "label": "Set 130",
      "count": 25,
      "questionIds": [
+      5462,
       5463,
       5464,
       5465,
@@ -9706,22 +9610,20 @@ window.PMS_GK_SYLLABUS = {
       5484,
       5485,
       5486,
-      5487,
-      5488
+      5487
      ]
     },
     {
-     "id": "a-section-set-132",
-     "title": "Section A · Set 132",
-     "label": "Set 132",
+     "id": "a-section-set-131",
+     "title": "Section A · Set 131",
+     "label": "Set 131",
      "count": 25,
      "questionIds": [
-      5489,
+      5488,
       5490,
       5491,
       5492,
       5493,
-      5494,
       5496,
       5497,
       5498,
@@ -9740,16 +9642,16 @@ window.PMS_GK_SYLLABUS = {
       5521,
       5522,
       5523,
-      5525
+      5525,
+      5526
      ]
     },
     {
-     "id": "a-section-set-133",
-     "title": "Section A · Set 133",
-     "label": "Set 133",
+     "id": "a-section-set-132",
+     "title": "Section A · Set 132",
+     "label": "Set 132",
      "count": 25,
      "questionIds": [
-      5526,
       5527,
       5528,
       5529,
@@ -9773,16 +9675,16 @@ window.PMS_GK_SYLLABUS = {
       5550,
       5552,
       5554,
-      5556
+      5556,
+      5557
      ]
     },
     {
-     "id": "a-section-set-134",
-     "title": "Section A · Set 134",
-     "label": "Set 134",
+     "id": "a-section-set-133",
+     "title": "Section A · Set 133",
+     "label": "Set 133",
      "count": 25,
      "questionIds": [
-      5557,
       5558,
       5560,
       5562,
@@ -9801,6 +9703,7 @@ window.PMS_GK_SYLLABUS = {
       5575,
       5576,
       5577,
+      5578,
       5579,
       5580,
       5581,
@@ -9810,9 +9713,9 @@ window.PMS_GK_SYLLABUS = {
      ]
     },
     {
-     "id": "a-section-set-135",
-     "title": "Section A · Set 135",
-     "label": "Set 135",
+     "id": "a-section-set-134",
+     "title": "Section A · Set 134",
+     "label": "Set 134",
      "count": 25,
      "questionIds": [
       5588,
@@ -9829,7 +9732,6 @@ window.PMS_GK_SYLLABUS = {
       5609,
       5610,
       5611,
-      5612,
       5613,
       5614,
       5615,
@@ -9839,16 +9741,16 @@ window.PMS_GK_SYLLABUS = {
       5619,
       5620,
       5621,
-      5622
+      5622,
+      5623
      ]
     },
     {
-     "id": "a-section-set-136",
-     "title": "Section A · Set 136",
-     "label": "Set 136",
+     "id": "a-section-set-135",
+     "title": "Section A · Set 135",
+     "label": "Set 135",
      "count": 25,
      "questionIds": [
-      5623,
       5624,
       5625,
       5627,
@@ -9861,7 +9763,6 @@ window.PMS_GK_SYLLABUS = {
       5639,
       5640,
       5642,
-      5644,
       5645,
       5646,
       5647,
@@ -9872,17 +9773,17 @@ window.PMS_GK_SYLLABUS = {
       5652,
       5653,
       5654,
-      5655
+      5655,
+      5656,
+      5657
      ]
     },
     {
-     "id": "a-section-set-137",
-     "title": "Section A · Set 137",
-     "label": "Set 137",
+     "id": "a-section-set-136",
+     "title": "Section A · Set 136",
+     "label": "Set 136",
      "count": 25,
      "questionIds": [
-      5656,
-      5657,
       5658,
       5659,
       5660,
@@ -9905,17 +9806,17 @@ window.PMS_GK_SYLLABUS = {
       5683,
       5684,
       5685,
-      5686
+      5686,
+      5687,
+      5688
      ]
     },
     {
-     "id": "a-section-set-138",
-     "title": "Section A · Set 138",
-     "label": "Set 138",
+     "id": "a-section-set-137",
+     "title": "Section A · Set 137",
+     "label": "Set 137",
      "count": 25,
      "questionIds": [
-      5687,
-      5688,
       5689,
       5690,
       5691,
@@ -9938,17 +9839,17 @@ window.PMS_GK_SYLLABUS = {
       5717,
       5721,
       5731,
-      5733
+      5733,
+      5734,
+      5740
      ]
     },
     {
-     "id": "a-section-set-139",
-     "title": "Section A · Set 139",
-     "label": "Set 139",
+     "id": "a-section-set-138",
+     "title": "Section A · Set 138",
+     "label": "Set 138",
      "count": 25,
      "questionIds": [
-      5734,
-      5740,
       5741,
       5742,
       5743,
@@ -9971,17 +9872,17 @@ window.PMS_GK_SYLLABUS = {
       5768,
       5769,
       5770,
-      5771
+      5771,
+      5773,
+      5776
      ]
     },
     {
-     "id": "a-section-set-140",
-     "title": "Section A · Set 140",
-     "label": "Set 140",
+     "id": "a-section-set-139",
+     "title": "Section A · Set 139",
+     "label": "Set 139",
      "count": 25,
      "questionIds": [
-      5773,
-      5776,
       5777,
       5778,
       5780,
@@ -10004,17 +9905,17 @@ window.PMS_GK_SYLLABUS = {
       5802,
       5803,
       5805,
-      5811
+      5811,
+      5812,
+      5813
      ]
     },
     {
-     "id": "a-section-set-141",
-     "title": "Section A · Set 141",
-     "label": "Set 141",
+     "id": "a-section-set-140",
+     "title": "Section A · Set 140",
+     "label": "Set 140",
      "count": 25,
      "questionIds": [
-      5812,
-      5813,
       5815,
       5816,
       5817,
@@ -10023,7 +9924,6 @@ window.PMS_GK_SYLLABUS = {
       5820,
       5822,
       5823,
-      5824,
       5825,
       5826,
       5827,
@@ -10037,23 +9937,22 @@ window.PMS_GK_SYLLABUS = {
       5840,
       5841,
       5849,
-      5850
+      5850,
+      5851,
+      5852,
+      5853
      ]
     },
     {
-     "id": "a-section-set-142",
-     "title": "Section A · Set 142",
-     "label": "Set 142",
+     "id": "a-section-set-141",
+     "title": "Section A · Set 141",
+     "label": "Set 141",
      "count": 25,
      "questionIds": [
-      5851,
-      5852,
-      5853,
       5854,
       5855,
       5856,
       5857,
-      5858,
       5859,
       5860,
       5861,
@@ -10064,30 +9963,27 @@ window.PMS_GK_SYLLABUS = {
       5872,
       5873,
       5874,
-      5875,
       5876,
       5877,
       5878,
       5879,
       5880,
-      5881
-     ]
-    },
-    {
-     "id": "a-section-set-143",
-     "title": "Section A · Set 143",
-     "label": "Set 143",
-     "count": 25,
-     "questionIds": [
+      5881,
       5883,
       5885,
       5886,
       5887,
-      5888,
-      5889,
+      5889
+     ]
+    },
+    {
+     "id": "a-section-set-142",
+     "title": "Section A · Set 142",
+     "label": "Set 142",
+     "count": 25,
+     "questionIds": [
       5890,
       5891,
-      5892,
       5893,
       5894,
       5895,
@@ -10103,26 +9999,25 @@ window.PMS_GK_SYLLABUS = {
       5906,
       5907,
       5908,
-      5910
-     ]
-    },
-    {
-     "id": "a-section-set-144",
-     "title": "Section A · Set 144",
-     "label": "Set 144",
-     "count": 25,
-     "questionIds": [
+      5910,
       5911,
       5912,
       5913,
       5914,
       5915,
       5916,
-      5917,
+      5917
+     ]
+    },
+    {
+     "id": "a-section-set-143",
+     "title": "Section A · Set 143",
+     "label": "Set 143",
+     "count": 25,
+     "questionIds": [
       5918,
       5919,
       5920,
-      5921,
       5922,
       5923,
       5924,
@@ -10136,24 +10031,23 @@ window.PMS_GK_SYLLABUS = {
       5933,
       5934,
       5935,
-      5936
-     ]
-    },
-    {
-     "id": "a-section-set-145",
-     "title": "Section A · Set 145",
-     "label": "Set 145",
-     "count": 25,
-     "questionIds": [
+      5936,
       5937,
       5938,
       5939,
       5940,
       5941,
       5942,
-      5943,
       5944,
-      5945,
+      5945
+     ]
+    },
+    {
+     "id": "a-section-set-144",
+     "title": "Section A · Set 144",
+     "label": "Set 144",
+     "count": 25,
+     "questionIds": [
       5947,
       5948,
       5951,
@@ -10169,15 +10063,7 @@ window.PMS_GK_SYLLABUS = {
       5963,
       5964,
       5968,
-      5969
-     ]
-    },
-    {
-     "id": "a-section-set-146",
-     "title": "Section A · Set 146",
-     "label": "Set 146",
-     "count": 25,
-     "questionIds": [
+      5969,
       5970,
       5971,
       5972,
@@ -10186,7 +10072,15 @@ window.PMS_GK_SYLLABUS = {
       5975,
       5978,
       5979,
-      5980,
+      5980
+     ]
+    },
+    {
+     "id": "a-section-set-145",
+     "title": "Section A · Set 145",
+     "label": "Set 145",
+     "count": 25,
+     "questionIds": [
       5982,
       5983,
       5985,
@@ -10202,15 +10096,7 @@ window.PMS_GK_SYLLABUS = {
       5995,
       5996,
       5997,
-      5998
-     ]
-    },
-    {
-     "id": "a-section-set-147",
-     "title": "Section A · Set 147",
-     "label": "Set 147",
-     "count": 25,
-     "questionIds": [
+      5998,
       5999,
       6000,
       6001,
@@ -10219,12 +10105,19 @@ window.PMS_GK_SYLLABUS = {
       6007,
       6008,
       6009,
-      6010,
+      6010
+     ]
+    },
+    {
+     "id": "a-section-set-146",
+     "title": "Section A · Set 146",
+     "label": "Set 146",
+     "count": 25,
+     "questionIds": [
       6011,
       6012,
       6013,
       6014,
-      6015,
       6017,
       6018,
       6019,
@@ -10235,15 +10128,7 @@ window.PMS_GK_SYLLABUS = {
       6025,
       6026,
       6028,
-      6029
-     ]
-    },
-    {
-     "id": "a-section-set-148",
-     "title": "Section A · Set 148",
-     "label": "Set 148",
-     "count": 25,
-     "questionIds": [
+      6029,
       6030,
       6031,
       6032,
@@ -10253,7 +10138,15 @@ window.PMS_GK_SYLLABUS = {
       6036,
       6037,
       6038,
-      6040,
+      6040
+     ]
+    },
+    {
+     "id": "a-section-set-147",
+     "title": "Section A · Set 147",
+     "label": "Set 147",
+     "count": 25,
+     "questionIds": [
       6041,
       6042,
       6043,
@@ -10268,15 +10161,7 @@ window.PMS_GK_SYLLABUS = {
       6058,
       6059,
       6060,
-      6061
-     ]
-    },
-    {
-     "id": "a-section-set-149",
-     "title": "Section A · Set 149",
-     "label": "Set 149",
-     "count": 25,
-     "questionIds": [
+      6061,
       6062,
       6063,
       6064,
@@ -10286,7 +10171,15 @@ window.PMS_GK_SYLLABUS = {
       6070,
       6072,
       6073,
-      6075,
+      6075
+     ]
+    },
+    {
+     "id": "a-section-set-148",
+     "title": "Section A · Set 148",
+     "label": "Set 148",
+     "count": 25,
+     "questionIds": [
       6076,
       6077,
       6078,
@@ -10301,15 +10194,7 @@ window.PMS_GK_SYLLABUS = {
       6087,
       6088,
       6089,
-      6090
-     ]
-    },
-    {
-     "id": "a-section-set-150",
-     "title": "Section A · Set 150",
-     "label": "Set 150",
-     "count": 25,
-     "questionIds": [
+      6090,
       6091,
       6093,
       6094,
@@ -10319,7 +10204,15 @@ window.PMS_GK_SYLLABUS = {
       6098,
       6099,
       6100,
-      6101,
+      6101
+     ]
+    },
+    {
+     "id": "a-section-set-149",
+     "title": "Section A · Set 149",
+     "label": "Set 149",
+     "count": 25,
+     "questionIds": [
       6102,
       6103,
       6104,
@@ -10334,15 +10227,7 @@ window.PMS_GK_SYLLABUS = {
       6115,
       6116,
       6118,
-      6119
-     ]
-    },
-    {
-     "id": "a-section-set-151",
-     "title": "Section A · Set 151",
-     "label": "Set 151",
-     "count": 25,
-     "questionIds": [
+      6119,
       6120,
       6121,
       6123,
@@ -10352,7 +10237,15 @@ window.PMS_GK_SYLLABUS = {
       6128,
       6129,
       6130,
-      6131,
+      6131
+     ]
+    },
+    {
+     "id": "a-section-set-150",
+     "title": "Section A · Set 150",
+     "label": "Set 150",
+     "count": 25,
+     "questionIds": [
       6132,
       6133,
       6134,
@@ -10367,17 +10260,8 @@ window.PMS_GK_SYLLABUS = {
       6144,
       6145,
       6146,
-      6149
-     ]
-    },
-    {
-     "id": "a-section-set-152",
-     "title": "Section A · Set 152",
-     "label": "Set 152",
-     "count": 25,
-     "questionIds": [
+      6149,
       6150,
-      6155,
       6156,
       6157,
       6158,
@@ -10386,7 +10270,15 @@ window.PMS_GK_SYLLABUS = {
       6162,
       6163,
       6164,
-      6165,
+      6165
+     ]
+    },
+    {
+     "id": "a-section-set-151",
+     "title": "Section A · Set 151",
+     "label": "Set 151",
+     "count": 25,
+     "questionIds": [
       6166,
       6167,
       6168,
@@ -10400,15 +10292,7 @@ window.PMS_GK_SYLLABUS = {
       6176,
       6177,
       6178,
-      6179
-     ]
-    },
-    {
-     "id": "a-section-set-153",
-     "title": "Section A · Set 153",
-     "label": "Set 153",
-     "count": 25,
-     "questionIds": [
+      6179,
       6180,
       6181,
       6182,
@@ -10419,7 +10303,15 @@ window.PMS_GK_SYLLABUS = {
       6189,
       6190,
       6191,
-      6192,
+      6192
+     ]
+    },
+    {
+     "id": "a-section-set-152",
+     "title": "Section A · Set 152",
+     "label": "Set 152",
+     "count": 25,
+     "questionIds": [
       6194,
       6195,
       6196,
@@ -10433,15 +10325,7 @@ window.PMS_GK_SYLLABUS = {
       6204,
       6205,
       6206,
-      6207
-     ]
-    },
-    {
-     "id": "a-section-set-154",
-     "title": "Section A · Set 154",
-     "label": "Set 154",
-     "count": 25,
-     "questionIds": [
+      6207,
       6208,
       6209,
       6210,
@@ -10452,7 +10336,15 @@ window.PMS_GK_SYLLABUS = {
       6215,
       6216,
       6217,
-      6218,
+      6218
+     ]
+    },
+    {
+     "id": "a-section-set-153",
+     "title": "Section A · Set 153",
+     "label": "Set 153",
+     "count": 25,
+     "questionIds": [
       6219,
       6220,
       6221,
@@ -10466,15 +10358,7 @@ window.PMS_GK_SYLLABUS = {
       6229,
       6230,
       6231,
-      6233
-     ]
-    },
-    {
-     "id": "a-section-set-155",
-     "title": "Section A · Set 155",
-     "label": "Set 155",
-     "count": 25,
-     "questionIds": [
+      6233,
       6234,
       6235,
       6236,
@@ -10485,8 +10369,15 @@ window.PMS_GK_SYLLABUS = {
       6241,
       6242,
       6243,
-      6244,
-      6245,
+      6244
+     ]
+    },
+    {
+     "id": "a-section-set-154",
+     "title": "Section A · Set 154",
+     "label": "Set 154",
+     "count": 25,
+     "questionIds": [
       6247,
       6250,
       6251,
@@ -10499,15 +10390,7 @@ window.PMS_GK_SYLLABUS = {
       6258,
       6259,
       6260,
-      6261
-     ]
-    },
-    {
-     "id": "a-section-set-156",
-     "title": "Section A · Set 156",
-     "label": "Set 156",
-     "count": 25,
-     "questionIds": [
+      6261,
       6262,
       6263,
       6265,
@@ -10519,7 +10402,15 @@ window.PMS_GK_SYLLABUS = {
       6271,
       6272,
       6273,
-      6274,
+      6274
+     ]
+    },
+    {
+     "id": "a-section-set-155",
+     "title": "Section A · Set 155",
+     "label": "Set 155",
+     "count": 25,
+     "questionIds": [
       6275,
       6276,
       6277,
@@ -10532,15 +10423,7 @@ window.PMS_GK_SYLLABUS = {
       6284,
       6285,
       6286,
-      6287
-     ]
-    },
-    {
-     "id": "a-section-set-157",
-     "title": "Section A · Set 157",
-     "label": "Set 157",
-     "count": 25,
-     "questionIds": [
+      6287,
       6289,
       6291,
       6292,
@@ -10551,9 +10434,16 @@ window.PMS_GK_SYLLABUS = {
       6297,
       6298,
       6299,
-      6300,
       6301,
-      6302,
+      6302
+     ]
+    },
+    {
+     "id": "a-section-set-156",
+     "title": "Section A · Set 156",
+     "label": "Set 156",
+     "count": 25,
+     "questionIds": [
       6304,
       6305,
       6306,
@@ -10565,21 +10455,12 @@ window.PMS_GK_SYLLABUS = {
       6312,
       6313,
       6314,
-      6315
-     ]
-    },
-    {
-     "id": "a-section-set-158",
-     "title": "Section A · Set 158",
-     "label": "Set 158",
-     "count": 25,
-     "questionIds": [
+      6315,
       6317,
       6318,
       6319,
       6320,
       6321,
-      6322,
       6323,
       6324,
       6325,
@@ -10587,26 +10468,24 @@ window.PMS_GK_SYLLABUS = {
       6327,
       6328,
       6329,
-      6330,
+      6330
+     ]
+    },
+    {
+     "id": "a-section-set-157",
+     "title": "Section A · Set 157",
+     "label": "Set 157",
+     "count": 13,
+     "questionIds": [
       6331,
       6332,
       6333,
       6334,
-      6335,
       6336,
       6337,
       6338,
       6339,
-      6340,
-      6341
-     ]
-    },
-    {
-     "id": "a-section-set-159",
-     "title": "Section A · Set 159",
-     "label": "Set 159",
-     "count": 4,
-     "questionIds": [
+      6341,
       6342,
       6343,
       6344,
@@ -10618,7 +10497,7 @@ window.PMS_GK_SYLLABUS = {
   {
    "id": "b",
    "title": "Physical Sciences",
-   "count": 525,
+   "count": 533,
    "dataUrl": "data/practice/pms-gk-syllabus/section-b.json",
    "subPoints": [
     {
@@ -10798,7 +10677,7 @@ window.PMS_GK_SYLLABUS = {
     {
      "id": "iii",
      "label": "Energy sources, fossil fuels and renewables, sustainable use",
-     "count": 59,
+     "count": 58,
      "packs": [
       {
        "id": "b-iii-set-1",
@@ -10854,7 +10733,6 @@ window.PMS_GK_SYLLABUS = {
         3165,
         3166,
         3167,
-        3168,
         3169,
         3170,
         3171,
@@ -10863,16 +10741,16 @@ window.PMS_GK_SYLLABUS = {
         3288,
         4102,
         4115,
-        4121
+        4121,
+        4400
        ]
       },
       {
        "id": "b-iii-set-3",
        "title": "Set 3",
        "label": "Set 3",
-       "count": 9,
+       "count": 8,
        "questionIds": [
-        4400,
         4461,
         4589,
         4616,
@@ -10888,7 +10766,7 @@ window.PMS_GK_SYLLABUS = {
     {
      "id": "iv",
      "label": "Basics of Physics and Chemistry: atomic structure, chemical bonding, radiations, laws and principles of Physics",
-     "count": 226,
+     "count": 234,
      "packs": [
       {
        "id": "b-iv-set-1",
@@ -10896,6 +10774,7 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 1",
        "count": 25,
        "questionIds": [
+        331,
         2269,
         2270,
         2272,
@@ -10919,8 +10798,7 @@ window.PMS_GK_SYLLABUS = {
         2312,
         2316,
         2317,
-        2318,
-        2319
+        2318
        ]
       },
       {
@@ -10929,6 +10807,7 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 2",
        "count": 25,
        "questionIds": [
+        2319,
         2320,
         2321,
         2322,
@@ -10952,8 +10831,7 @@ window.PMS_GK_SYLLABUS = {
         2364,
         2367,
         2368,
-        2369,
-        2370
+        2369
        ]
       },
       {
@@ -10962,6 +10840,7 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 3",
        "count": 25,
        "questionIds": [
+        2370,
         2371,
         2372,
         2373,
@@ -10985,8 +10864,7 @@ window.PMS_GK_SYLLABUS = {
         2412,
         2414,
         2415,
-        2416,
-        2417
+        2416
        ]
       },
       {
@@ -10995,6 +10873,7 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 4",
        "count": 25,
        "questionIds": [
+        2417,
         2418,
         2419,
         2420,
@@ -11018,8 +10897,7 @@ window.PMS_GK_SYLLABUS = {
         2463,
         2464,
         2465,
-        2466,
-        2467
+        2466
        ]
       },
       {
@@ -11028,6 +10906,7 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 5",
        "count": 25,
        "questionIds": [
+        2467,
         2468,
         2469,
         2470,
@@ -11046,7 +10925,6 @@ window.PMS_GK_SYLLABUS = {
         2505,
         2506,
         2507,
-        2539,
         2541,
         2542,
         2543,
@@ -11100,7 +10978,6 @@ window.PMS_GK_SYLLABUS = {
         2602,
         2603,
         2604,
-        2605,
         2606,
         2607,
         2608,
@@ -11118,7 +10995,8 @@ window.PMS_GK_SYLLABUS = {
         2654,
         2655,
         2656,
-        2657
+        2657,
+        2658
        ]
       },
       {
@@ -11127,7 +11005,6 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 8",
        "count": 25,
        "questionIds": [
-        2658,
         2659,
         2660,
         2661,
@@ -11151,7 +11028,8 @@ window.PMS_GK_SYLLABUS = {
         2679,
         2680,
         2681,
-        2682
+        2682,
+        2683
        ]
       },
       {
@@ -11160,7 +11038,6 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 9",
        "count": 25,
        "questionIds": [
-        2683,
         2684,
         2685,
         2686,
@@ -11178,22 +11055,31 @@ window.PMS_GK_SYLLABUS = {
         3991,
         4137,
         4241,
+        4242,
         4408,
         4976,
         5195,
+        5240,
         5386,
-        5703,
-        5864,
-        6147
+        5590,
+        5592
        ]
       },
       {
        "id": "b-iv-set-10",
        "title": "Set 10",
        "label": "Set 10",
-       "count": 1,
+       "count": 9,
        "questionIds": [
-        6183
+        5703,
+        5709,
+        5864,
+        5875,
+        6049,
+        6147,
+        6183,
+        6335,
+        6340
        ]
       }
      ]
@@ -11201,7 +11087,7 @@ window.PMS_GK_SYLLABUS = {
     {
      "id": "v",
      "label": "Materials, chemicals and their properties",
-     "count": 123,
+     "count": 124,
      "packs": [
       {
        "id": "b-v-set-1",
@@ -11339,7 +11225,7 @@ window.PMS_GK_SYLLABUS = {
        "id": "b-v-set-5",
        "title": "Set 5",
        "label": "Set 5",
-       "count": 23,
+       "count": 24,
        "questionIds": [
         2727,
         2728,
@@ -11355,6 +11241,7 @@ window.PMS_GK_SYLLABUS = {
         2738,
         2739,
         2740,
+        3168,
         4195,
         4547,
         4814,
@@ -11396,6 +11283,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 1",
      "count": 25,
      "questionIds": [
+      331,
       2206,
       2207,
       2208,
@@ -11419,8 +11307,7 @@ window.PMS_GK_SYLLABUS = {
       2226,
       2227,
       2228,
-      2229,
-      2230
+      2229
      ]
     },
     {
@@ -11429,6 +11316,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 2",
      "count": 25,
      "questionIds": [
+      2230,
       2231,
       2232,
       2233,
@@ -11452,8 +11340,7 @@ window.PMS_GK_SYLLABUS = {
       2251,
       2252,
       2269,
-      2270,
-      2272
+      2270
      ]
     },
     {
@@ -11462,6 +11349,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 3",
      "count": 25,
      "questionIds": [
+      2272,
       2278,
       2285,
       2286,
@@ -11485,8 +11373,7 @@ window.PMS_GK_SYLLABUS = {
       2317,
       2318,
       2319,
-      2320,
-      2321
+      2320
      ]
     },
     {
@@ -11495,6 +11382,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 4",
      "count": 25,
      "questionIds": [
+      2321,
       2322,
       2323,
       2324,
@@ -11518,8 +11406,7 @@ window.PMS_GK_SYLLABUS = {
       2367,
       2368,
       2369,
-      2370,
-      2371
+      2370
      ]
     },
     {
@@ -11528,6 +11415,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 5",
      "count": 25,
      "questionIds": [
+      2371,
       2372,
       2373,
       2374,
@@ -11551,8 +11439,7 @@ window.PMS_GK_SYLLABUS = {
       2408,
       2410,
       2411,
-      2412,
-      2414
+      2412
      ]
     },
     {
@@ -11561,6 +11448,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 6",
      "count": 25,
      "questionIds": [
+      2414,
       2415,
       2416,
       2417,
@@ -11584,8 +11472,7 @@ window.PMS_GK_SYLLABUS = {
       2454,
       2456,
       2457,
-      2460,
-      2461
+      2460
      ]
     },
     {
@@ -11594,6 +11481,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 7",
      "count": 25,
      "questionIds": [
+      2461,
       2462,
       2463,
       2464,
@@ -11617,8 +11505,7 @@ window.PMS_GK_SYLLABUS = {
       2501,
       2504,
       2505,
-      2506,
-      2507
+      2506
      ]
     },
     {
@@ -11627,6 +11514,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 8",
      "count": 25,
      "questionIds": [
+      2507,
       2508,
       2509,
       2510,
@@ -11650,8 +11538,7 @@ window.PMS_GK_SYLLABUS = {
       2528,
       2529,
       2530,
-      2531,
-      2532
+      2531
      ]
     },
     {
@@ -11660,9 +11547,9 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 9",
      "count": 25,
      "questionIds": [
+      2532,
       2533,
       2534,
-      2539,
       2541,
       2542,
       2543,
@@ -11736,7 +11623,6 @@ window.PMS_GK_SYLLABUS = {
       2602,
       2603,
       2604,
-      2605,
       2606,
       2607,
       2608,
@@ -11750,7 +11636,8 @@ window.PMS_GK_SYLLABUS = {
       2650,
       2651,
       2652,
-      2653
+      2653,
+      2654
      ]
     },
     {
@@ -11759,7 +11646,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 12",
      "count": 25,
      "questionIds": [
-      2654,
       2655,
       2656,
       2657,
@@ -11783,7 +11669,8 @@ window.PMS_GK_SYLLABUS = {
       2675,
       2676,
       2677,
-      2678
+      2678,
+      2679
      ]
     },
     {
@@ -11792,7 +11679,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 13",
      "count": 25,
      "questionIds": [
-      2679,
       2680,
       2681,
       2682,
@@ -11816,7 +11702,8 @@ window.PMS_GK_SYLLABUS = {
       2700,
       2701,
       2702,
-      2703
+      2703,
+      2704
      ]
     },
     {
@@ -11825,7 +11712,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 14",
      "count": 25,
      "questionIds": [
-      2704,
       2705,
       2706,
       2707,
@@ -11849,7 +11735,8 @@ window.PMS_GK_SYLLABUS = {
       2725,
       2726,
       2727,
-      2728
+      2728,
+      2729
      ]
     },
     {
@@ -11858,7 +11745,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 15",
      "count": 25,
      "questionIds": [
-      2729,
       2730,
       2731,
       2732,
@@ -11882,7 +11768,8 @@ window.PMS_GK_SYLLABUS = {
       2823,
       2824,
       2825,
-      2826
+      2826,
+      2827
      ]
     },
     {
@@ -11891,7 +11778,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 16",
      "count": 25,
      "questionIds": [
-      2827,
       2828,
       2829,
       2830,
@@ -11915,7 +11801,8 @@ window.PMS_GK_SYLLABUS = {
       3129,
       3130,
       3131,
-      3132
+      3132,
+      3133
      ]
     },
     {
@@ -11924,7 +11811,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 17",
      "count": 25,
      "questionIds": [
-      3133,
       3134,
       3135,
       3136,
@@ -11948,7 +11834,8 @@ window.PMS_GK_SYLLABUS = {
       3154,
       3155,
       3156,
-      3157
+      3157,
+      3158
      ]
     },
     {
@@ -11957,7 +11844,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 18",
      "count": 25,
      "questionIds": [
-      3158,
       3159,
       3160,
       3161,
@@ -11981,7 +11867,8 @@ window.PMS_GK_SYLLABUS = {
       3179,
       3180,
       3181,
-      3182
+      3182,
+      3183
      ]
     },
     {
@@ -11990,7 +11877,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 19",
      "count": 25,
      "questionIds": [
-      3183,
       3184,
       3185,
       3186,
@@ -12014,7 +11900,8 @@ window.PMS_GK_SYLLABUS = {
       3219,
       3288,
       3973,
-      3982
+      3982,
+      3991
      ]
     },
     {
@@ -12023,7 +11910,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 20",
      "count": 25,
      "questionIds": [
-      3991,
       4094,
       4102,
       4115,
@@ -12032,6 +11918,7 @@ window.PMS_GK_SYLLABUS = {
       4147,
       4195,
       4241,
+      4242,
       4400,
       4408,
       4410,
@@ -12060,6 +11947,7 @@ window.PMS_GK_SYLLABUS = {
       5138,
       5195,
       5197,
+      5240,
       5266,
       5270,
       5300,
@@ -12068,19 +11956,34 @@ window.PMS_GK_SYLLABUS = {
       5436,
       5459,
       5584,
+      5590,
+      5592,
       5626,
       5703,
+      5709,
       5796,
       5864,
       5868,
+      5875,
       5909,
-      6122,
+      6049,
+      6122
+     ]
+    },
+    {
+     "id": "b-section-set-22",
+     "title": "Section B · Set 22",
+     "label": "Set 22",
+     "count": 8,
+     "questionIds": [
       6125,
       6147,
       6148,
       6159,
       6183,
-      6232
+      6232,
+      6335,
+      6340
      ]
     }
    ]
@@ -12088,9 +11991,25 @@ window.PMS_GK_SYLLABUS = {
   {
    "id": "c",
    "title": "Biological Sciences",
-   "count": 397,
+   "count": 396,
    "dataUrl": "data/practice/pms-gk-syllabus/section-c.json",
    "subPoints": [
+    {
+     "id": "i",
+     "label": "Fundamentals of living organisms, cell structure, nucleus",
+     "count": 1,
+     "packs": [
+      {
+       "id": "c-i-set-1",
+       "title": "Set 1",
+       "label": "Set 1",
+       "count": 1,
+       "questionIds": [
+        2539
+       ]
+      }
+     ]
+    },
     {
      "id": "ii",
      "label": "Bio-molecules: proteins, lipids, carbohydrates, enzymes",
@@ -12126,7 +12045,7 @@ window.PMS_GK_SYLLABUS = {
     {
      "id": "iii",
      "label": "Plant and animal life",
-     "count": 105,
+     "count": 103,
      "packs": [
       {
        "id": "c-iii-set-1",
@@ -12250,24 +12169,22 @@ window.PMS_GK_SYLLABUS = {
         3039,
         3040,
         4016,
-        4148,
         4399,
         4407,
         4573,
         4595,
         5068,
         5303,
-        5385
+        5385,
+        5456
        ]
       },
       {
        "id": "c-iii-set-5",
        "title": "Set 5",
        "label": "Set 5",
-       "count": 5,
+       "count": 3,
        "questionIds": [
-        5440,
-        5456,
         5760,
         5902,
         6050
@@ -12809,11 +12726,11 @@ window.PMS_GK_SYLLABUS = {
       2487,
       2488,
       2535,
+      2539,
       2540,
       2548,
       2549,
-      2550,
-      2551
+      2550
      ]
     },
     {
@@ -12822,6 +12739,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 5",
      "count": 25,
      "questionIds": [
+      2551,
       2552,
       2616,
       2617,
@@ -12845,8 +12763,7 @@ window.PMS_GK_SYLLABUS = {
       2635,
       2636,
       2637,
-      2638,
-      2639
+      2638
      ]
     },
     {
@@ -12855,6 +12772,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 6",
      "count": 25,
      "questionIds": [
+      2639,
       2640,
       2641,
       2642,
@@ -12878,8 +12796,7 @@ window.PMS_GK_SYLLABUS = {
       2753,
       2754,
       2755,
-      2756,
-      2757
+      2756
      ]
     },
     {
@@ -12888,6 +12805,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 7",
      "count": 25,
      "questionIds": [
+      2757,
       2758,
       2759,
       2760,
@@ -12911,8 +12829,7 @@ window.PMS_GK_SYLLABUS = {
       2778,
       2779,
       2780,
-      2781,
-      2782
+      2781
      ]
     },
     {
@@ -12921,6 +12838,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 8",
      "count": 25,
      "questionIds": [
+      2782,
       2783,
       2784,
       2785,
@@ -12944,8 +12862,7 @@ window.PMS_GK_SYLLABUS = {
       2863,
       2864,
       2865,
-      2866,
-      2867
+      2866
      ]
     },
     {
@@ -12954,6 +12871,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 9",
      "count": 25,
      "questionIds": [
+      2867,
       2868,
       2869,
       2870,
@@ -12977,8 +12895,7 @@ window.PMS_GK_SYLLABUS = {
       2888,
       2889,
       2890,
-      2891,
-      2892
+      2891
      ]
     },
     {
@@ -12987,6 +12904,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 10",
      "count": 25,
      "questionIds": [
+      2892,
       2893,
       2894,
       2895,
@@ -13010,8 +12928,7 @@ window.PMS_GK_SYLLABUS = {
       2913,
       2914,
       2915,
-      2916,
-      2917
+      2916
      ]
     },
     {
@@ -13020,6 +12937,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 11",
      "count": 25,
      "questionIds": [
+      2917,
       2918,
       2919,
       2920,
@@ -13043,8 +12961,7 @@ window.PMS_GK_SYLLABUS = {
       3017,
       3018,
       3019,
-      3020,
-      3021
+      3020
      ]
     },
     {
@@ -13053,6 +12970,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 12",
      "count": 25,
      "questionIds": [
+      3021,
       3022,
       3023,
       3024,
@@ -13076,8 +12994,7 @@ window.PMS_GK_SYLLABUS = {
       3082,
       3083,
       3084,
-      3085,
-      3086
+      3085
      ]
     },
     {
@@ -13086,6 +13003,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 13",
      "count": 25,
      "questionIds": [
+      3086,
       3087,
       3088,
       3089,
@@ -13109,8 +13027,7 @@ window.PMS_GK_SYLLABUS = {
       3107,
       3108,
       3109,
-      3110,
-      3111
+      3110
      ]
     },
     {
@@ -13119,6 +13036,7 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 14",
      "count": 25,
      "questionIds": [
+      3111,
       3112,
       3113,
       3114,
@@ -13142,8 +13060,7 @@ window.PMS_GK_SYLLABUS = {
       3980,
       3990,
       4003,
-      4016,
-      4096
+      4016
      ]
     },
     {
@@ -13152,10 +13069,10 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 15",
      "count": 25,
      "questionIds": [
+      4096,
       4099,
       4136,
       4146,
-      4148,
       4151,
       4240,
       4294,
@@ -13183,7 +13100,7 @@ window.PMS_GK_SYLLABUS = {
      "id": "c-section-set-16",
      "title": "Section C · Set 16",
      "label": "Set 16",
-     "count": 22,
+     "count": 21,
      "questionIds": [
       5068,
       5082,
@@ -13193,7 +13110,6 @@ window.PMS_GK_SYLLABUS = {
       5385,
       5434,
       5435,
-      5440,
       5453,
       5456,
       5700,
@@ -13214,13 +13130,13 @@ window.PMS_GK_SYLLABUS = {
   {
    "id": "d",
    "title": "Environment Studies",
-   "count": 323,
+   "count": 339,
    "dataUrl": "data/practice/pms-gk-syllabus/section-d.json",
    "subPoints": [
     {
      "id": "i",
      "label": "Ecosystem, biodiversity, climate change, water cycle, biosphere, rock types",
-     "count": 275,
+     "count": 290,
      "packs": [
       {
        "id": "d-i-set-1",
@@ -13228,6 +13144,21 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 1",
        "count": 25,
        "questionIds": [
+        2083,
+        2085,
+        2086,
+        2087,
+        2103,
+        2105,
+        2106,
+        2107,
+        2108,
+        2109,
+        2110,
+        2111,
+        2112,
+        2116,
+        2605,
         3041,
         3042,
         3043,
@@ -13237,7 +13168,15 @@ window.PMS_GK_SYLLABUS = {
         3047,
         3048,
         3049,
-        3050,
+        3050
+       ]
+      },
+      {
+       "id": "d-i-set-2",
+       "title": "Set 2",
+       "label": "Set 2",
+       "count": 25,
+       "questionIds": [
         3051,
         3052,
         3053,
@@ -13252,15 +13191,7 @@ window.PMS_GK_SYLLABUS = {
         3062,
         3063,
         3064,
-        3065
-       ]
-      },
-      {
-       "id": "d-i-set-2",
-       "title": "Set 2",
-       "label": "Set 2",
-       "count": 25,
-       "questionIds": [
+        3065,
         3066,
         3067,
         3068,
@@ -13270,7 +13201,15 @@ window.PMS_GK_SYLLABUS = {
         3072,
         3073,
         3074,
-        3075,
+        3075
+       ]
+      },
+      {
+       "id": "d-i-set-3",
+       "title": "Set 3",
+       "label": "Set 3",
+       "count": 25,
+       "questionIds": [
         3076,
         3077,
         3078,
@@ -13285,15 +13224,7 @@ window.PMS_GK_SYLLABUS = {
         3220,
         3221,
         3222,
-        3223
-       ]
-      },
-      {
-       "id": "d-i-set-3",
-       "title": "Set 3",
-       "label": "Set 3",
-       "count": 25,
-       "questionIds": [
+        3223,
         3224,
         3225,
         3226,
@@ -13303,7 +13234,15 @@ window.PMS_GK_SYLLABUS = {
         3230,
         3231,
         3232,
-        3233,
+        3233
+       ]
+      },
+      {
+       "id": "d-i-set-4",
+       "title": "Set 4",
+       "label": "Set 4",
+       "count": 25,
+       "questionIds": [
         3234,
         3235,
         3236,
@@ -13318,15 +13257,7 @@ window.PMS_GK_SYLLABUS = {
         3245,
         3246,
         3247,
-        3248
-       ]
-      },
-      {
-       "id": "d-i-set-4",
-       "title": "Set 4",
-       "label": "Set 4",
-       "count": 25,
-       "questionIds": [
+        3248,
         3249,
         3250,
         3251,
@@ -13336,7 +13267,15 @@ window.PMS_GK_SYLLABUS = {
         3255,
         3256,
         3257,
-        3258,
+        3258
+       ]
+      },
+      {
+       "id": "d-i-set-5",
+       "title": "Set 5",
+       "label": "Set 5",
+       "count": 25,
+       "questionIds": [
         3259,
         3260,
         3261,
@@ -13351,15 +13290,7 @@ window.PMS_GK_SYLLABUS = {
         3270,
         3271,
         3272,
-        3273
-       ]
-      },
-      {
-       "id": "d-i-set-5",
-       "title": "Set 5",
-       "label": "Set 5",
-       "count": 25,
-       "questionIds": [
+        3273,
         3274,
         3275,
         3276,
@@ -13369,7 +13300,15 @@ window.PMS_GK_SYLLABUS = {
         3280,
         3281,
         3282,
-        3283,
+        3283
+       ]
+      },
+      {
+       "id": "d-i-set-6",
+       "title": "Set 6",
+       "label": "Set 6",
+       "count": 25,
+       "questionIds": [
         3285,
         3286,
         3287,
@@ -13384,15 +13323,7 @@ window.PMS_GK_SYLLABUS = {
         3297,
         3298,
         3299,
-        3300
-       ]
-      },
-      {
-       "id": "d-i-set-6",
-       "title": "Set 6",
-       "label": "Set 6",
-       "count": 25,
-       "questionIds": [
+        3300,
         3301,
         3302,
         3303,
@@ -13402,7 +13333,15 @@ window.PMS_GK_SYLLABUS = {
         3307,
         3308,
         3309,
-        3310,
+        3310
+       ]
+      },
+      {
+       "id": "d-i-set-7",
+       "title": "Set 7",
+       "label": "Set 7",
+       "count": 25,
+       "questionIds": [
         3311,
         3312,
         3313,
@@ -13417,15 +13356,7 @@ window.PMS_GK_SYLLABUS = {
         3322,
         3323,
         3324,
-        3325
-       ]
-      },
-      {
-       "id": "d-i-set-7",
-       "title": "Set 7",
-       "label": "Set 7",
-       "count": 25,
-       "questionIds": [
+        3325,
         3326,
         3327,
         3328,
@@ -13435,7 +13366,15 @@ window.PMS_GK_SYLLABUS = {
         3332,
         3335,
         3336,
-        3337,
+        3337
+       ]
+      },
+      {
+       "id": "d-i-set-8",
+       "title": "Set 8",
+       "label": "Set 8",
+       "count": 25,
+       "questionIds": [
         3338,
         3339,
         3340,
@@ -13450,15 +13389,7 @@ window.PMS_GK_SYLLABUS = {
         3350,
         3351,
         3352,
-        3353
-       ]
-      },
-      {
-       "id": "d-i-set-8",
-       "title": "Set 8",
-       "label": "Set 8",
-       "count": 25,
-       "questionIds": [
+        3353,
         3354,
         3355,
         3356,
@@ -13468,7 +13399,15 @@ window.PMS_GK_SYLLABUS = {
         3360,
         3361,
         3362,
-        3363,
+        3363
+       ]
+      },
+      {
+       "id": "d-i-set-9",
+       "title": "Set 9",
+       "label": "Set 9",
+       "count": 25,
+       "questionIds": [
         3364,
         3365,
         3366,
@@ -13483,15 +13422,7 @@ window.PMS_GK_SYLLABUS = {
         3375,
         3376,
         3377,
-        3378
-       ]
-      },
-      {
-       "id": "d-i-set-9",
-       "title": "Set 9",
-       "label": "Set 9",
-       "count": 25,
-       "questionIds": [
+        3378,
         3379,
         3380,
         3381,
@@ -13501,7 +13432,15 @@ window.PMS_GK_SYLLABUS = {
         3385,
         3386,
         3387,
-        3388,
+        3388
+       ]
+      },
+      {
+       "id": "d-i-set-10",
+       "title": "Set 10",
+       "label": "Set 10",
+       "count": 25,
+       "questionIds": [
         3389,
         3390,
         3391,
@@ -13516,15 +13455,7 @@ window.PMS_GK_SYLLABUS = {
         3400,
         3401,
         3402,
-        3403
-       ]
-      },
-      {
-       "id": "d-i-set-10",
-       "title": "Set 10",
-       "label": "Set 10",
-       "count": 25,
-       "questionIds": [
+        3403,
         3404,
         3405,
         3406,
@@ -13534,7 +13465,15 @@ window.PMS_GK_SYLLABUS = {
         3410,
         3411,
         3412,
-        3413,
+        3413
+       ]
+      },
+      {
+       "id": "d-i-set-11",
+       "title": "Set 11",
+       "label": "Set 11",
+       "count": 25,
+       "questionIds": [
         3414,
         3415,
         3416,
@@ -13549,15 +13488,7 @@ window.PMS_GK_SYLLABUS = {
         3425,
         4095,
         4213,
-        4236
-       ]
-      },
-      {
-       "id": "d-i-set-11",
-       "title": "Set 11",
-       "label": "Set 11",
-       "count": 25,
-       "questionIds": [
+        4236,
         4237,
         4291,
         4338,
@@ -13567,7 +13498,15 @@ window.PMS_GK_SYLLABUS = {
         4639,
         4691,
         4729,
-        4812,
+        4812
+       ]
+      },
+      {
+       "id": "d-i-set-12",
+       "title": "Set 12",
+       "label": "Set 12",
+       "count": 15,
+       "questionIds": [
         4871,
         5074,
         5077,
@@ -13654,14 +13593,15 @@ window.PMS_GK_SYLLABUS = {
     {
      "id": "iii",
      "label": "International conventions and regimes on climate change, biodiversity, wetlands, desertification, carbon credits",
-     "count": 6,
+     "count": 7,
      "packs": [
       {
        "id": "d-iii-set-1",
        "title": "Set 1",
        "label": "Set 1",
-       "count": 6,
+       "count": 7,
        "questionIds": [
+        1645,
         2284,
         2459,
         2596,
@@ -13696,6 +13636,21 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 1",
      "count": 25,
      "questionIds": [
+      1645,
+      2083,
+      2085,
+      2086,
+      2087,
+      2103,
+      2105,
+      2106,
+      2107,
+      2108,
+      2109,
+      2110,
+      2111,
+      2112,
+      2116,
       2283,
       2284,
       2287,
@@ -13705,11 +13660,20 @@ window.PMS_GK_SYLLABUS = {
       2360,
       2366,
       2430,
-      2448,
+      2448
+     ]
+    },
+    {
+     "id": "d-section-set-2",
+     "title": "Section D · Set 2",
+     "label": "Set 2",
+     "count": 25,
+     "questionIds": [
       2458,
       2459,
       2596,
       2601,
+      2605,
       2609,
       2610,
       2787,
@@ -13720,15 +13684,7 @@ window.PMS_GK_SYLLABUS = {
       2792,
       2793,
       2794,
-      2795
-     ]
-    },
-    {
-     "id": "d-section-set-2",
-     "title": "Section D · Set 2",
-     "label": "Set 2",
-     "count": 25,
-     "questionIds": [
+      2795,
       2796,
       2797,
       2798,
@@ -13737,7 +13693,15 @@ window.PMS_GK_SYLLABUS = {
       2801,
       2802,
       2803,
-      2804,
+      2804
+     ]
+    },
+    {
+     "id": "d-section-set-3",
+     "title": "Section D · Set 3",
+     "label": "Set 3",
+     "count": 25,
+     "questionIds": [
       2805,
       2806,
       2807,
@@ -13753,15 +13717,7 @@ window.PMS_GK_SYLLABUS = {
       3044,
       3045,
       3046,
-      3047
-     ]
-    },
-    {
-     "id": "d-section-set-3",
-     "title": "Section D · Set 3",
-     "label": "Set 3",
-     "count": 25,
-     "questionIds": [
+      3047,
       3048,
       3049,
       3050,
@@ -13770,7 +13726,15 @@ window.PMS_GK_SYLLABUS = {
       3053,
       3054,
       3055,
-      3056,
+      3056
+     ]
+    },
+    {
+     "id": "d-section-set-4",
+     "title": "Section D · Set 4",
+     "label": "Set 4",
+     "count": 25,
+     "questionIds": [
       3057,
       3058,
       3059,
@@ -13786,15 +13750,7 @@ window.PMS_GK_SYLLABUS = {
       3069,
       3070,
       3071,
-      3072
-     ]
-    },
-    {
-     "id": "d-section-set-4",
-     "title": "Section D · Set 4",
-     "label": "Set 4",
-     "count": 25,
-     "questionIds": [
+      3072,
       3073,
       3074,
       3075,
@@ -13803,7 +13759,15 @@ window.PMS_GK_SYLLABUS = {
       3078,
       3079,
       3080,
-      3213,
+      3213
+     ]
+    },
+    {
+     "id": "d-section-set-5",
+     "title": "Section D · Set 5",
+     "label": "Set 5",
+     "count": 25,
+     "questionIds": [
       3214,
       3215,
       3216,
@@ -13819,15 +13783,7 @@ window.PMS_GK_SYLLABUS = {
       3227,
       3228,
       3229,
-      3230
-     ]
-    },
-    {
-     "id": "d-section-set-5",
-     "title": "Section D · Set 5",
-     "label": "Set 5",
-     "count": 25,
-     "questionIds": [
+      3230,
       3231,
       3232,
       3233,
@@ -13836,7 +13792,15 @@ window.PMS_GK_SYLLABUS = {
       3236,
       3237,
       3238,
-      3239,
+      3239
+     ]
+    },
+    {
+     "id": "d-section-set-6",
+     "title": "Section D · Set 6",
+     "label": "Set 6",
+     "count": 25,
+     "questionIds": [
       3240,
       3241,
       3242,
@@ -13852,15 +13816,7 @@ window.PMS_GK_SYLLABUS = {
       3252,
       3253,
       3254,
-      3255
-     ]
-    },
-    {
-     "id": "d-section-set-6",
-     "title": "Section D · Set 6",
-     "label": "Set 6",
-     "count": 25,
-     "questionIds": [
+      3255,
       3256,
       3257,
       3258,
@@ -13869,7 +13825,15 @@ window.PMS_GK_SYLLABUS = {
       3261,
       3262,
       3263,
-      3264,
+      3264
+     ]
+    },
+    {
+     "id": "d-section-set-7",
+     "title": "Section D · Set 7",
+     "label": "Set 7",
+     "count": 25,
+     "questionIds": [
       3265,
       3266,
       3267,
@@ -13885,15 +13849,7 @@ window.PMS_GK_SYLLABUS = {
       3277,
       3278,
       3279,
-      3280
-     ]
-    },
-    {
-     "id": "d-section-set-7",
-     "title": "Section D · Set 7",
-     "label": "Set 7",
-     "count": 25,
-     "questionIds": [
+      3280,
       3281,
       3282,
       3283,
@@ -13902,7 +13858,15 @@ window.PMS_GK_SYLLABUS = {
       3286,
       3287,
       3289,
-      3290,
+      3290
+     ]
+    },
+    {
+     "id": "d-section-set-8",
+     "title": "Section D · Set 8",
+     "label": "Set 8",
+     "count": 25,
+     "questionIds": [
       3291,
       3292,
       3293,
@@ -13918,15 +13882,7 @@ window.PMS_GK_SYLLABUS = {
       3303,
       3304,
       3305,
-      3306
-     ]
-    },
-    {
-     "id": "d-section-set-8",
-     "title": "Section D · Set 8",
-     "label": "Set 8",
-     "count": 25,
-     "questionIds": [
+      3306,
       3307,
       3308,
       3309,
@@ -13935,7 +13891,15 @@ window.PMS_GK_SYLLABUS = {
       3312,
       3313,
       3314,
-      3315,
+      3315
+     ]
+    },
+    {
+     "id": "d-section-set-9",
+     "title": "Section D · Set 9",
+     "label": "Set 9",
+     "count": 25,
+     "questionIds": [
       3316,
       3317,
       3318,
@@ -13951,15 +13915,7 @@ window.PMS_GK_SYLLABUS = {
       3328,
       3329,
       3330,
-      3331
-     ]
-    },
-    {
-     "id": "d-section-set-9",
-     "title": "Section D · Set 9",
-     "label": "Set 9",
-     "count": 25,
-     "questionIds": [
+      3331,
       3332,
       3335,
       3336,
@@ -13968,7 +13924,15 @@ window.PMS_GK_SYLLABUS = {
       3339,
       3340,
       3341,
-      3342,
+      3342
+     ]
+    },
+    {
+     "id": "d-section-set-10",
+     "title": "Section D · Set 10",
+     "label": "Set 10",
+     "count": 25,
+     "questionIds": [
       3343,
       3344,
       3345,
@@ -13984,15 +13948,7 @@ window.PMS_GK_SYLLABUS = {
       3356,
       3357,
       3358,
-      3359
-     ]
-    },
-    {
-     "id": "d-section-set-10",
-     "title": "Section D · Set 10",
-     "label": "Set 10",
-     "count": 25,
-     "questionIds": [
+      3359,
       3360,
       3361,
       3362,
@@ -14001,7 +13957,15 @@ window.PMS_GK_SYLLABUS = {
       3365,
       3366,
       3367,
-      3368,
+      3368
+     ]
+    },
+    {
+     "id": "d-section-set-11",
+     "title": "Section D · Set 11",
+     "label": "Set 11",
+     "count": 25,
+     "questionIds": [
       3369,
       3370,
       3371,
@@ -14017,15 +13981,7 @@ window.PMS_GK_SYLLABUS = {
       3381,
       3382,
       3383,
-      3384
-     ]
-    },
-    {
-     "id": "d-section-set-11",
-     "title": "Section D · Set 11",
-     "label": "Set 11",
-     "count": 25,
-     "questionIds": [
+      3384,
       3385,
       3386,
       3387,
@@ -14034,7 +13990,15 @@ window.PMS_GK_SYLLABUS = {
       3390,
       3391,
       3392,
-      3393,
+      3393
+     ]
+    },
+    {
+     "id": "d-section-set-12",
+     "title": "Section D · Set 12",
+     "label": "Set 12",
+     "count": 25,
+     "questionIds": [
       3394,
       3395,
       3396,
@@ -14050,15 +14014,7 @@ window.PMS_GK_SYLLABUS = {
       3406,
       3407,
       3408,
-      3409
-     ]
-    },
-    {
-     "id": "d-section-set-12",
-     "title": "Section D · Set 12",
-     "label": "Set 12",
-     "count": 25,
-     "questionIds": [
+      3409,
       3410,
       3411,
       3412,
@@ -14067,7 +14023,15 @@ window.PMS_GK_SYLLABUS = {
       3415,
       3416,
       3417,
-      3418,
+      3418
+     ]
+    },
+    {
+     "id": "d-section-set-13",
+     "title": "Section D · Set 13",
+     "label": "Set 13",
+     "count": 25,
+     "questionIds": [
       3419,
       3420,
       3421,
@@ -14083,15 +14047,7 @@ window.PMS_GK_SYLLABUS = {
       4291,
       4338,
       4493,
-      4581
-     ]
-    },
-    {
-     "id": "d-section-set-13",
-     "title": "Section D · Set 13",
-     "label": "Set 13",
-     "count": 23,
-     "questionIds": [
+      4581,
       4594,
       4639,
       4691,
@@ -14100,7 +14056,15 @@ window.PMS_GK_SYLLABUS = {
       4871,
       5033,
       5074,
-      5077,
+      5077
+     ]
+    },
+    {
+     "id": "d-section-set-14",
+     "title": "Section D · Set 14",
+     "label": "Set 14",
+     "count": 14,
+     "questionIds": [
       5132,
       5134,
       5190,
@@ -14826,13 +14790,13 @@ window.PMS_GK_SYLLABUS = {
   {
    "id": "g",
    "title": "Basic Mathematics",
-   "count": 60,
+   "count": 82,
    "dataUrl": "data/practice/pms-gk-syllabus/section-g.json",
    "subPoints": [
     {
      "id": "i",
      "label": "Arithmetic, algebra, geometry; averages, ratios, percentages; sets; equations; areas; matrices and determinants; sequences",
-     "count": 40,
+     "count": 62,
      "packs": [
       {
        "id": "g-i-set-1",
@@ -14840,53 +14804,83 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 1",
        "count": 25,
        "questionIds": [
+        73,
+        233,
+        594,
+        610,
+        1612,
+        2018,
         2361,
         4006,
         4161,
         4196,
         4244,
+        4272,
+        4313,
+        4386,
         4394,
         4419,
         4421,
         4422,
         4423,
+        4537,
         4597,
         4598,
         4667,
         4739,
-        5072,
-        5146,
-        5240,
-        5275,
-        5276,
-        5348,
-        5392,
-        5393,
-        5442,
-        5466,
-        5499
+        4959
        ]
       },
       {
        "id": "g-i-set-2",
        "title": "Set 2",
        "label": "Set 2",
-       "count": 15,
+       "count": 25,
        "questionIds": [
+        5028,
+        5072,
+        5088,
+        5146,
+        5204,
+        5274,
+        5275,
+        5276,
+        5348,
+        5392,
+        5393,
+        5442,
+        5449,
+        5466,
+        5489,
+        5494,
+        5499,
         5502,
-        5590,
         5591,
-        5592,
+        5612,
         5629,
         5706,
-        5709,
         5752,
         5774,
-        5775,
+        5775
+       ]
+      },
+      {
+       "id": "g-i-set-3",
+       "title": "Set 3",
+       "label": "Set 3",
+       "count": 12,
+       "questionIds": [
         5804,
-        6049,
+        5824,
+        5858,
+        5888,
+        5892,
+        5921,
+        5943,
+        6015,
         6074,
         6092,
+        6245,
         6346
        ]
       }
@@ -14950,6 +14944,12 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 1",
      "count": 25,
      "questionIds": [
+      73,
+      233,
+      594,
+      610,
+      1612,
+      2018,
       2313,
       2361,
       2413,
@@ -14964,17 +14964,11 @@ window.PMS_GK_SYLLABUS = {
       4196,
       4210,
       4244,
+      4272,
       4293,
-      4394,
-      4419,
-      4421,
-      4422,
-      4423,
-      4473,
-      4474,
-      4479,
-      4509,
-      4597
+      4313,
+      4386,
+      4394
      ]
     },
     {
@@ -14983,48 +14977,78 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 2",
      "count": 25,
      "questionIds": [
+      4419,
+      4421,
+      4422,
+      4423,
+      4473,
+      4474,
+      4479,
+      4509,
+      4537,
+      4597,
       4598,
       4667,
       4739,
       4823,
+      4959,
+      5028,
       5072,
       5086,
+      5088,
       5146,
       5202,
-      5240,
+      5204,
       5242,
-      5275,
-      5276,
-      5348,
-      5364,
-      5392,
-      5393,
-      5442,
-      5466,
-      5499,
-      5502,
-      5547,
-      5590,
-      5591,
-      5592,
-      5629
+      5274,
+      5275
      ]
     },
     {
      "id": "g-section-set-3",
      "title": "Section G · Set 3",
      "label": "Set 3",
-     "count": 10,
+     "count": 25,
      "questionIds": [
+      5276,
+      5348,
+      5364,
+      5392,
+      5393,
+      5442,
+      5449,
+      5466,
+      5489,
+      5494,
+      5499,
+      5502,
+      5547,
+      5591,
+      5612,
+      5629,
       5706,
-      5709,
       5752,
       5774,
       5775,
       5804,
-      6049,
+      5824,
+      5858,
+      5888,
+      5892
+     ]
+    },
+    {
+     "id": "g-section-set-4",
+     "title": "Section G · Set 4",
+     "label": "Set 4",
+     "count": 7,
+     "questionIds": [
+      5921,
+      5943,
+      6015,
       6074,
       6092,
+      6245,
       6346
      ]
     }
@@ -15033,13 +15057,13 @@ window.PMS_GK_SYLLABUS = {
   {
    "id": "h",
    "title": "General",
-   "count": 219,
+   "count": 222,
    "dataUrl": "data/practice/pms-gk-syllabus/section-h.json",
    "subPoints": [
     {
      "id": "i",
      "label": "Famous scientists and their claim to fame",
-     "count": 34,
+     "count": 36,
      "packs": [
       {
        "id": "h-i-set-1",
@@ -15048,6 +15072,8 @@ window.PMS_GK_SYLLABUS = {
        "count": 25,
        "questionIds": [
         1623,
+        1649,
+        1650,
         2275,
         2536,
         2537,
@@ -15069,17 +15095,17 @@ window.PMS_GK_SYLLABUS = {
         4059,
         4657,
         4839,
-        4851,
-        5009,
-        5117
+        4851
        ]
       },
       {
        "id": "h-i-set-2",
        "title": "Set 2",
        "label": "Set 2",
-       "count": 9,
+       "count": 11,
        "questionIds": [
+        5009,
+        5117,
         5408,
         5421,
         5814,
@@ -15096,7 +15122,7 @@ window.PMS_GK_SYLLABUS = {
     {
      "id": "ii",
      "label": "Famous inventions, discoveries, scientific laws, theories, postulates",
-     "count": 91,
+     "count": 92,
      "packs": [
       {
        "id": "h-ii-set-1",
@@ -15104,6 +15130,7 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 1",
        "count": 25,
        "questionIds": [
+        1644,
         2274,
         2303,
         2305,
@@ -15127,8 +15154,7 @@ window.PMS_GK_SYLLABUS = {
         3963,
         3964,
         3971,
-        3975,
-        3983
+        3975
        ]
       },
       {
@@ -15137,6 +15163,7 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 2",
        "count": 25,
        "questionIds": [
+        3983,
         3984,
         3985,
         3986,
@@ -15160,8 +15187,7 @@ window.PMS_GK_SYLLABUS = {
         4011,
         4012,
         4013,
-        4014,
-        4015
+        4014
        ]
       },
       {
@@ -15170,6 +15196,7 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 3",
        "count": 25,
        "questionIds": [
+        4015,
         4017,
         4019,
         4020,
@@ -15193,16 +15220,16 @@ window.PMS_GK_SYLLABUS = {
         4039,
         4042,
         4043,
-        4046,
-        4101
+        4046
        ]
       },
       {
        "id": "h-ii-set-4",
        "title": "Set 4",
        "label": "Set 4",
-       "count": 16,
+       "count": 17,
        "questionIds": [
+        4101,
         4649,
         4746,
         4874,
@@ -15365,6 +15392,9 @@ window.PMS_GK_SYLLABUS = {
      "count": 25,
      "questionIds": [
       1623,
+      1644,
+      1649,
+      1650,
       2274,
       2275,
       2303,
@@ -15385,10 +15415,7 @@ window.PMS_GK_SYLLABUS = {
       2925,
       2926,
       2927,
-      2928,
-      2929,
-      2930,
-      2931
+      2928
      ]
     },
     {
@@ -15397,6 +15424,9 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 2",
      "count": 25,
      "questionIds": [
+      2929,
+      2930,
+      2931,
       2932,
       2933,
       2934,
@@ -15418,10 +15448,7 @@ window.PMS_GK_SYLLABUS = {
       2950,
       2951,
       2952,
-      2953,
-      2954,
-      2955,
-      2956
+      2953
      ]
     },
     {
@@ -15430,6 +15457,9 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 3",
      "count": 25,
      "questionIds": [
+      2954,
+      2955,
+      2956,
       2957,
       2958,
       2959,
@@ -15451,10 +15481,7 @@ window.PMS_GK_SYLLABUS = {
       2975,
       2976,
       2977,
-      2978,
-      2979,
-      2980,
-      2981
+      2978
      ]
     },
     {
@@ -15463,6 +15490,9 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 4",
      "count": 25,
      "questionIds": [
+      2979,
+      2980,
+      2981,
       2982,
       2983,
       2984,
@@ -15484,10 +15514,7 @@ window.PMS_GK_SYLLABUS = {
       3000,
       3438,
       3456,
-      3554,
-      3559,
-      3724,
-      3734
+      3554
      ]
     },
     {
@@ -15496,6 +15523,9 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 5",
      "count": 25,
      "questionIds": [
+      3559,
+      3724,
+      3734,
       3949,
       3950,
       3951,
@@ -15517,10 +15547,7 @@ window.PMS_GK_SYLLABUS = {
       3968,
       3970,
       3971,
-      3972,
-      3974,
-      3975,
-      3976
+      3972
      ]
     },
     {
@@ -15529,6 +15556,9 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 6",
      "count": 25,
      "questionIds": [
+      3974,
+      3975,
+      3976,
       3977,
       3978,
       3979,
@@ -15550,10 +15580,7 @@ window.PMS_GK_SYLLABUS = {
       4000,
       4001,
       4002,
-      4004,
-      4005,
-      4007,
-      4008
+      4004
      ]
     },
     {
@@ -15562,6 +15589,9 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 7",
      "count": 25,
      "questionIds": [
+      4005,
+      4007,
+      4008,
       4009,
       4010,
       4011,
@@ -15583,10 +15613,7 @@ window.PMS_GK_SYLLABUS = {
       4029,
       4030,
       4031,
-      4032,
-      4033,
-      4034,
-      4035
+      4032
      ]
     },
     {
@@ -15595,6 +15622,9 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 8",
      "count": 25,
      "questionIds": [
+      4033,
+      4034,
+      4035,
       4036,
       4037,
       4038,
@@ -15616,18 +15646,18 @@ window.PMS_GK_SYLLABUS = {
       4972,
       5009,
       5035,
-      5117,
-      5230,
-      5337,
-      5341
+      5117
      ]
     },
     {
      "id": "h-section-set-9",
      "title": "Section H · Set 9",
      "label": "Set 9",
-     "count": 19,
+     "count": 22,
      "questionIds": [
+      5230,
+      5337,
+      5341,
       5384,
       5408,
       5415,
@@ -16241,13 +16271,13 @@ window.PMS_GK_SYLLABUS = {
   {
    "id": "j",
    "title": "Urdu",
-   "count": 119,
+   "count": 120,
    "dataUrl": "data/practice/pms-gk-syllabus/section-j.json",
    "subPoints": [
     {
      "id": "all",
      "label": "Correct usage, grammar, idioms, proverbs",
-     "count": 119,
+     "count": 120,
      "packs": [
       {
        "id": "j-all-set-1",
@@ -16299,7 +16329,6 @@ window.PMS_GK_SYLLABUS = {
         3909,
         3910,
         3911,
-        3912,
         3913,
         3914,
         3915,
@@ -16312,7 +16341,8 @@ window.PMS_GK_SYLLABUS = {
         3922,
         3923,
         3924,
-        3925
+        3925,
+        3926
        ]
       },
       {
@@ -16321,7 +16351,6 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 3",
        "count": 25,
        "questionIds": [
-        3926,
         3927,
         3928,
         3929,
@@ -16345,7 +16374,8 @@ window.PMS_GK_SYLLABUS = {
         3947,
         3948,
         4299,
-        4358
+        4358,
+        4359
        ]
       },
       {
@@ -16354,9 +16384,9 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 4",
        "count": 25,
        "questionIds": [
-        4359,
         4565,
         4606,
+        4610,
         4674,
         4675,
         4747,
@@ -16385,7 +16415,7 @@ window.PMS_GK_SYLLABUS = {
        "id": "j-all-set-5",
        "title": "Set 5",
        "label": "Set 5",
-       "count": 19,
+       "count": 20,
        "questionIds": [
         5255,
         5291,
@@ -16405,7 +16435,8 @@ window.PMS_GK_SYLLABUS = {
         5848,
         5926,
         5984,
-        6039
+        6039,
+        6322
        ]
       }
      ]
@@ -16462,7 +16493,6 @@ window.PMS_GK_SYLLABUS = {
       3909,
       3910,
       3911,
-      3912,
       3913,
       3914,
       3915,
@@ -16475,7 +16505,8 @@ window.PMS_GK_SYLLABUS = {
       3922,
       3923,
       3924,
-      3925
+      3925,
+      3926
      ]
     },
     {
@@ -16484,7 +16515,6 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 3",
      "count": 25,
      "questionIds": [
-      3926,
       3927,
       3928,
       3929,
@@ -16508,7 +16538,8 @@ window.PMS_GK_SYLLABUS = {
       3947,
       3948,
       4299,
-      4358
+      4358,
+      4359
      ]
     },
     {
@@ -16517,9 +16548,9 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 4",
      "count": 25,
      "questionIds": [
-      4359,
       4565,
       4606,
+      4610,
       4674,
       4675,
       4747,
@@ -16548,7 +16579,7 @@ window.PMS_GK_SYLLABUS = {
      "id": "j-section-set-5",
      "title": "Section J · Set 5",
      "label": "Set 5",
-     "count": 19,
+     "count": 20,
      "questionIds": [
       5255,
       5291,
@@ -16568,7 +16599,8 @@ window.PMS_GK_SYLLABUS = {
       5848,
       5926,
       5984,
-      6039
+      6039,
+      6322
      ]
     }
    ]
@@ -16576,13 +16608,13 @@ window.PMS_GK_SYLLABUS = {
   {
    "id": "k",
    "title": "Islamic Studies",
-   "count": 322,
+   "count": 314,
    "dataUrl": "data/practice/pms-gk-syllabus/section-k.json",
    "subPoints": [
     {
      "id": "all",
      "label": "Holy Quran, Hadith, life of the Holy Prophet (PBUH), Khulafa-e-Rashideen, Pillars of Islam, basic beliefs, Islamic history events and personalities",
-     "count": 322,
+     "count": 314,
      "packs": [
       {
        "id": "k-all-set-1",
@@ -16856,10 +16888,7 @@ window.PMS_GK_SYLLABUS = {
        "questionIds": [
         4260,
         4308,
-        4309,
         4310,
-        4312,
-        4335,
         4341,
         4361,
         4362,
@@ -16876,9 +16905,12 @@ window.PMS_GK_SYLLABUS = {
         4563,
         4570,
         4572,
-        4574,
         4611,
-        4613
+        4613,
+        4678,
+        4679,
+        4759,
+        4760
        ]
       },
       {
@@ -16887,22 +16919,14 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 10",
        "count": 25,
        "questionIds": [
-        4678,
-        4679,
-        4759,
-        4760,
         4761,
         4763,
         4764,
         4837,
-        4838,
         4840,
-        4888,
         4890,
         4893,
-        4913,
         4939,
-        4940,
         4941,
         4942,
         4943,
@@ -16911,7 +16935,15 @@ window.PMS_GK_SYLLABUS = {
         4995,
         4996,
         4997,
-        4999
+        4999,
+        5026,
+        5049,
+        5050,
+        5101,
+        5102,
+        5103,
+        5104,
+        5157
        ]
       },
       {
@@ -16920,18 +16952,8 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 11",
        "count": 25,
        "questionIds": [
-        5026,
-        5049,
-        5050,
-        5101,
-        5102,
-        5103,
-        5104,
-        5105,
-        5157,
         5158,
         5159,
-        5160,
         5205,
         5207,
         5208,
@@ -16944,7 +16966,17 @@ window.PMS_GK_SYLLABUS = {
         5355,
         5398,
         5399,
-        5400
+        5400,
+        5402,
+        5504,
+        5524,
+        5559,
+        5561,
+        5602,
+        5603,
+        5604,
+        5605,
+        5641
        ]
       },
       {
@@ -16953,18 +16985,8 @@ window.PMS_GK_SYLLABUS = {
        "label": "Set 12",
        "count": 25,
        "questionIds": [
-        5402,
-        5504,
-        5524,
-        5559,
-        5561,
-        5578,
-        5602,
-        5603,
-        5604,
-        5605,
-        5641,
         5643,
+        5644,
         5719,
         5720,
         5722,
@@ -16977,15 +16999,7 @@ window.PMS_GK_SYLLABUS = {
         5870,
         5871,
         5882,
-        5884
-       ]
-      },
-      {
-       "id": "k-all-set-13",
-       "title": "Set 13",
-       "label": "Set 13",
-       "count": 22,
-       "questionIds": [
+        5884,
         5949,
         5950,
         5960,
@@ -16995,7 +17009,15 @@ window.PMS_GK_SYLLABUS = {
         5967,
         6002,
         6003,
-        6004,
+        6004
+       ]
+      },
+      {
+       "id": "k-all-set-13",
+       "title": "Set 13",
+       "label": "Set 13",
+       "count": 14,
+       "questionIds": [
         6052,
         6053,
         6055,
@@ -17004,9 +17026,11 @@ window.PMS_GK_SYLLABUS = {
         6152,
         6153,
         6154,
+        6155,
         6187,
         6288,
         6290,
+        6300,
         6303
        ]
       }
@@ -17286,10 +17310,7 @@ window.PMS_GK_SYLLABUS = {
      "questionIds": [
       4260,
       4308,
-      4309,
       4310,
-      4312,
-      4335,
       4341,
       4361,
       4362,
@@ -17306,9 +17327,12 @@ window.PMS_GK_SYLLABUS = {
       4563,
       4570,
       4572,
-      4574,
       4611,
-      4613
+      4613,
+      4678,
+      4679,
+      4759,
+      4760
      ]
     },
     {
@@ -17317,22 +17341,14 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 10",
      "count": 25,
      "questionIds": [
-      4678,
-      4679,
-      4759,
-      4760,
       4761,
       4763,
       4764,
       4837,
-      4838,
       4840,
-      4888,
       4890,
       4893,
-      4913,
       4939,
-      4940,
       4941,
       4942,
       4943,
@@ -17341,7 +17357,15 @@ window.PMS_GK_SYLLABUS = {
       4995,
       4996,
       4997,
-      4999
+      4999,
+      5026,
+      5049,
+      5050,
+      5101,
+      5102,
+      5103,
+      5104,
+      5157
      ]
     },
     {
@@ -17350,18 +17374,8 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 11",
      "count": 25,
      "questionIds": [
-      5026,
-      5049,
-      5050,
-      5101,
-      5102,
-      5103,
-      5104,
-      5105,
-      5157,
       5158,
       5159,
-      5160,
       5205,
       5207,
       5208,
@@ -17374,7 +17388,17 @@ window.PMS_GK_SYLLABUS = {
       5355,
       5398,
       5399,
-      5400
+      5400,
+      5402,
+      5504,
+      5524,
+      5559,
+      5561,
+      5602,
+      5603,
+      5604,
+      5605,
+      5641
      ]
     },
     {
@@ -17383,18 +17407,8 @@ window.PMS_GK_SYLLABUS = {
      "label": "Set 12",
      "count": 25,
      "questionIds": [
-      5402,
-      5504,
-      5524,
-      5559,
-      5561,
-      5578,
-      5602,
-      5603,
-      5604,
-      5605,
-      5641,
       5643,
+      5644,
       5719,
       5720,
       5722,
@@ -17407,15 +17421,7 @@ window.PMS_GK_SYLLABUS = {
       5870,
       5871,
       5882,
-      5884
-     ]
-    },
-    {
-     "id": "k-section-set-13",
-     "title": "Section K · Set 13",
-     "label": "Set 13",
-     "count": 22,
-     "questionIds": [
+      5884,
       5949,
       5950,
       5960,
@@ -17425,7 +17431,15 @@ window.PMS_GK_SYLLABUS = {
       5967,
       6002,
       6003,
-      6004,
+      6004
+     ]
+    },
+    {
+     "id": "k-section-set-13",
+     "title": "Section K · Set 13",
+     "label": "Set 13",
+     "count": 14,
+     "questionIds": [
       6052,
       6053,
       6055,
@@ -17434,9 +17448,11 @@ window.PMS_GK_SYLLABUS = {
       6152,
       6153,
       6154,
+      6155,
       6187,
       6288,
       6290,
+      6300,
       6303
      ]
     }

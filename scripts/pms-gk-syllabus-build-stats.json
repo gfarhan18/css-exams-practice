@@ -1,50 +1,50 @@
 {
-  "moved_from_prev_classification": 4017,
-  "explanations_rewritten": 180,
-  "distractor_sets_fixed": 64,
-  "a_xi_count": 665,
+  "moved_from_prev_classification": 1964,
+  "explanations_rewritten": 0,
+  "distractor_sets_fixed": 0,
+  "a_xi_count": 2063,
   "counts": {
-    "a.i": 391,
-    "a.xi": 665,
-    "a.xif": 1799,
+    "a.i": 665,
+    "a.vi": 82,
+    "a.xi": 2063,
     "a.vii": 26,
     "a.ii": 10,
-    "a.iv": 166,
-    "a.viii": 160,
+    "a.iv": 182,
+    "a.viii": 169,
     "a.ix": 309,
-    "a.vi": 103,
-    "a.xii": 263,
-    "a.v": 51,
-    "k.all": 322,
-    "h.i": 34,
-    "b.v": 123,
+    "g.i": 62,
+    "a.xii": 344,
+    "a.v": 52,
+    "b.iv": 234,
+    "k.all": 314,
+    "h.i": 36,
+    "h.ii": 92,
+    "d.iii": 7,
+    "d.i": 290,
+    "b.v": 124,
     "b.i": 110,
     "c.iv": 171,
     "c.v": 32,
-    "b.iv": 226,
-    "h.ii": 91,
     "c.ii": 17,
     "c.viii": 69,
-    "c.iii": 105,
+    "c.iii": 103,
     "d.ii": 41,
-    "d.iii": 6,
     "c.vi": 3,
     "e.ii": 2,
     "g.ii": 19,
     "h.iii": 94,
     "b.vi": 5,
     "e.i": 2,
-    "g.i": 40,
     "d.iv": 1,
-    "d.i": 275,
-    "b.iii": 59,
+    "c.i": 1,
+    "b.iii": 58,
     "f.i": 106,
     "f.ii": 35,
     "f.vi": 7,
     "f.v": 56,
     "f.iv": 5,
     "f.vii": 1,
-    "j.all": 119,
+    "j.all": 120,
     "i.all": 213,
     "a.iii": 10,
     "g.iii": 1,
@@ -53,65 +53,65 @@
   },
   "sample_reclassifications": [
     {
-      "id": 16,
-      "text": "Which consortium won the bid for 75% of PIA in December 2025?",
-      "from": "g.i",
-      "to": "a.i"
-    },
-    {
-      "id": 21,
-      "text": "Which train was hijacked by the BLA in March 2025?",
-      "from": "g.ii",
-      "to": "a.i"
-    },
-    {
-      "id": 22,
-      "text": "The deadliest attack in Pakistan in the first half of 2026, a train bombing, hap",
-      "from": "g.ii",
-      "to": "a.i"
-    },
-    {
       "id": 25,
       "text": "Who is Pakistan's first astronaut?",
-      "from": "a.iv",
-      "to": "a.xi"
+      "from": "a.xi",
+      "to": "a.vi"
     },
     {
       "id": 26,
       "text": "Spacecraft that carried Pakistan's first astronaut?",
-      "from": "a.i",
-      "to": "a.xi"
+      "from": "a.xi",
+      "to": "a.i"
     },
     {
       "id": 27,
       "text": "Pakistan's backup astronaut candidate trained in China?",
-      "from": "a.i",
-      "to": "a.xi"
+      "from": "a.xi",
+      "to": "a.i"
     },
     {
       "id": 29,
       "text": "Which other 'first' flew on Shenzhou-24 along with Pakistan's astronaut?",
-      "from": "a.i",
-      "to": "a.xi"
+      "from": "a.xi",
+      "to": "a.i"
     },
     {
       "id": 30,
       "text": "Pakistan\u2013China agreement for a Pakistani astronaut was signed between SUPARCO an",
-      "from": "a.i",
-      "to": "a.xif"
-    },
-    {
-      "id": 39,
-      "text": "GLOF stands for?",
-      "from": "f.i",
+      "from": "a.xif",
       "to": "a.i"
     },
     {
-      "id": 42,
-      "text": "Which constitutional amendment created the Federal Constitutional Court?",
-      "from": "a.i",
+      "id": 52,
+      "text": "Pakistan's 2025\u201326 UN Security Council term is its?",
+      "from": "a.xi",
+      "to": "a.vi"
+    },
+    {
+      "id": 70,
+      "text": "Venue of US\u2013Russia\u2013Ukraine talks in February 2026 (third round)?",
+      "from": "a.xif",
       "to": "a.xi"
+    },
+    {
+      "id": 71,
+      "text": "Russia's full-scale invasion of Ukraine began on?",
+      "from": "a.xif",
+      "to": "a.xi"
+    },
+    {
+      "id": 72,
+      "text": "Trump\u2013Putin summit of August 2025 was held in?",
+      "from": "a.vi",
+      "to": "a.xi"
+    },
+    {
+      "id": 73,
+      "text": "'Operation Spiderweb' (June 2025) was?",
+      "from": "a.xif",
+      "to": "g.i"
     }
   ],
-  "moved_vs_production_main": 4017
+  "moved_vs_production_main": 1964
 }

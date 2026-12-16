@@ -18,6 +18,7 @@ from pms_gk_distractor_fix import fix_distractors, needs_fix, ensure_unique_opti
 BANK_PATH = os.path.join(HERE, "data/practice/pms-gk-mcqs/pms-gk-mcqs-practice.json")
 OUT_DIR = os.path.join(HERE, "data/practice/pms-gk-syllabus")
 MANUAL_MAP_PATH = os.path.join(OUT_DIR, "manual-map.json")
+PASS4_COMBINED = os.path.join(OUT_DIR, "pass4", "pass4-combined.json")
 SET_SIZE = 25
 STATS_PATH = os.path.join(HERE, "scripts/pms-gk-syllabus-build-stats.json")
 
@@ -55,19 +56,33 @@ def main():
     id_to_q = {}
     counts = {}
 
-    if not os.path.isfile(MANUAL_MAP_PATH):
-        sys.exit(f"missing {MANUAL_MAP_PATH} — run merge-manual-maps.py first")
-    mdoc = json.load(open(MANUAL_MAP_PATH, encoding="utf-8"))
-    mmap = {int(k): v for k, v in mdoc["map"].items()}
-    opt_overrides = {int(k): v for k, v in mdoc.get("optionOverrides", {}).items()}
-    if len(mmap) != 6346:
-        sys.exit(f"manual-map has {len(mmap)} entries, need 6346")
+    use_pass4 = False
+    mmap = {}
+    opt_overrides = {}
+    pass4_expl = {}
+    if os.path.isfile(PASS4_COMBINED):
+        p4 = json.load(open(PASS4_COMBINED, encoding="utf-8"))
+        if len(p4.get("map", {})) == 6346:
+            mmap = {int(k): v for k, v in p4["map"].items()}
+            opt_overrides = {int(k): v for k, v in p4.get("options", {}).items()}
+            pass4_expl = {int(k): v for k, v in p4.get("explanations", {}).items()}
+            use_pass4 = True
+    if not use_pass4:
+        if not os.path.isfile(MANUAL_MAP_PATH):
+            sys.exit(f"missing {MANUAL_MAP_PATH} — run merge-manual-maps.py first")
+        mdoc = json.load(open(MANUAL_MAP_PATH, encoding="utf-8"))
+        mmap = {int(k): v for k, v in mdoc["map"].items()}
+        opt_overrides = {int(k): v for k, v in mdoc.get("optionOverrides", {}).items()}
+        if len(mmap) != 6346:
+            sys.exit(f"manual-map has {len(mmap)} entries, need 6346")
 
     for q in qs:
         code = mmap.get(q["id"])
         if not code:
             sys.exit(f"manual-map missing id {q['id']}")
         sec, sub = code.split(".", 1)
+        if sub == "xif":
+            sub = "xi"
         prev = old_map.get(q["id"])
         if prev and (prev[0], prev[1]) != (sec, sub):
             moved += 1
@@ -83,21 +98,31 @@ def main():
         q["syllabusSection"] = sec
         q["syllabusSubPoint"] = sub
 
-        if fix_distractors(q) or needs_fix(q):
-            if needs_fix(q):
-                fix_distractors(q)
-            distractor_fixes += 1
-        if q["id"] in opt_overrides:
-            for L, val in opt_overrides[q["id"]].items():
-                if L in "ABCD":
-                    q["options"][L] = val
-        ensure_unique_options(q)
-
-        old_exp = q.get("explanation", "")
-        new_exp, ch = rewrite_explanation(q)
-        q["explanation"] = new_exp
-        if ch:
-            expl_rewrites += 1
+        if use_pass4:
+            if q["id"] in opt_overrides:
+                q["options"] = dict(opt_overrides[q["id"]])
+            if q["id"] in pass4_expl:
+                q["explanation"] = pass4_expl[q["id"]]
+            elif not (q.get("explanation") or "").strip().startswith("Correct answer:"):
+                new_exp, ch = rewrite_explanation(q)
+                q["explanation"] = new_exp
+                if ch:
+                    expl_rewrites += 1
+        else:
+            if fix_distractors(q) or needs_fix(q):
+                if needs_fix(q):
+                    fix_distractors(q)
+                distractor_fixes += 1
+            if q["id"] in opt_overrides:
+                for L, val in opt_overrides[q["id"]].items():
+                    if L in "ABCD":
+                        q["options"][L] = val
+            ensure_unique_options(q)
+            old_exp = q.get("explanation", "")
+            new_exp, ch = rewrite_explanation(q)
+            q["explanation"] = new_exp
+            if ch:
+                expl_rewrites += 1
 
         if not isinstance(q.get("sources"), list):
             q["sources"] = [q["sources"]] if q.get("sources") else ["PMS GK PDF"]

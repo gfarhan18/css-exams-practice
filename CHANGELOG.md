@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-16 — PMS GK syllabus pass 4 (hand-authored distractors & classification)
+
+### Changed
+- **Pass 4 bank QA:** All **6,346** MCQs authored in `data/practice/pms-gk-syllabus/pass4/batch-*.json` with hand-written same-type distractors and sub-points; build uses `pass4/pass4-combined.json` (no random cross-domain pools).
+- **Section a:** Removed **a.xif**; **a.vi** limited to genuine global issues (**~82**); world countries & facts and residual current-affairs trivia consolidated under **a.xi**.
+- **Verifiers:** `scripts/pass4-verify-all-types.py` and `scripts/verify-pms-gk-pass4.py` enforce digit/type consistency, uniqueness, and no placeholders.
+
 ## 2026-12-16 — PMS GK syllabus pass 3 (manual map, a.xif, distractors)
 
 ### Changed

@@ -1,8 +1,140 @@
 {
  "section": "g",
  "title": "Basic Mathematics",
- "count": 60,
+ "count": 82,
  "questions": [
+  {
+   "id": 73,
+   "srcId": "pms-gk-0073",
+   "text": "'Operation Spiderweb' (June 2025) was?",
+   "options": {
+    "A": "A Russian missile strike on Kyiv",
+    "B": "A Ukrainian drone attack on Russian strategic bombers",
+    "C": "A NATO training exercise in Poland",
+    "D": "A Belarusian incursion into Ukraine"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: A Ukrainian drone attack on Russian strategic bombers. Drones smuggled in trucks hit airbases deep inside Russia, including in Siberia. Source: PMS GK PDF p.8.",
+   "section": "Current Affairs · CA-9 · Russia–Ukraine War",
+   "sources": [
+    "PMS GK PDF p.8"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 233,
+   "srcId": "pms-gk-0233",
+   "text": "Serbia's snap parliamentary election of 25 October 2026 was won by?",
+   "options": {
+    "A": "The 'Student List'",
+    "B": "Serbian Progressive Party",
+    "C": "Socialist Party of Serbia",
+    "D": "Democratic Party"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: The 'Student List'. It won about 52.6% of the vote and an outright majority in the 250-seat National Assembly. This ended 14 years of rule by Vučić's Serbian Progressive Party (SNS). The list was headed by Ilija Srdanović, a doctor from Novi Sad. Source: PMS GK PDF p.21.",
+   "section": "Current Affairs · CA-31 · World Events, Late 2026",
+   "sources": [
+    "PMS GK PDF p.21"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 594,
+   "srcId": "pms-gk-0594",
+   "text": "Cap on maximum tariff under Pakistan's new five-year trade policy?",
+   "options": {
+    "A": "12%",
+    "B": "15%",
+    "C": "5%",
+    "D": "19%"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 15%. It removes para-tariffs and cuts tariffs on nearly half of tariff lines. Source: PMS GK PDF p.42.",
+   "section": "Current Affairs · CA-48 · Economy, Energy & Europe 2026 (verified)",
+   "sources": [
+    "PMS GK PDF p.42"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 610,
+   "srcId": "pms-gk-0610",
+   "text": "Guiding motto of the New Delhi AI Declaration?",
+   "options": {
+    "C": "Sarvajan Hitaya, Sarvajan Sukhaya",
+    "A": "Vasudhaiva Kutumbakam",
+    "B": "Sabka Saath, Sabka Vikas",
+    "D": "Satyameva Jayate"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Sarvajan Hitaya, Sarvajan Sukhaya. 'Sarvajan Hitaya, Sarvajan Sukhaya' (welfare and happiness for all). Critics called it too general. Source: PMS GK PDF p.43.",
+   "section": "Current Affairs · CA-49 · Global Governance, Trade, Health & Tech 2026",
+   "sources": [
+    "PMS GK PDF p.43"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 1612,
+   "srcId": "pms-gk-1612",
+   "text": "American Declaration of Independence?",
+   "options": {
+    "A": "4 July 1776",
+    "B": "24",
+    "C": "24 days",
+    "D": "25 December"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 4 July 1776. Its main author was Thomas Jefferson. George Washington became the first president (1789). Source: PMS GK PDF p.100.",
+   "section": "World GK · C-5 · World History",
+   "sources": [
+    "PMS GK PDF p.100"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "World GK",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 2018,
+   "srcId": "pms-gk-2018",
+   "text": "UN Decade on Ecosystem Restoration?",
+   "options": {
+    "A": "2020–2029",
+    "B": "2019–2028",
+    "C": "2021–2030",
+    "D": "2018–2027"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 2021–2030. It was launched on World Environment Day 2021 (Pakistan host). Source: PMS GK PDF p.120.",
+   "section": "World GK · C-21 · International Days & UN Years",
+   "sources": [
+    "PMS GK PDF p.120"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "World GK",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
   {
    "id": 2313,
    "srcId": "pms-gk-2313",
@@ -30,10 +162,10 @@
    "srcId": "pms-gk-2361",
    "text": "'10% law' of energy transfer between trophic levels was given by?",
    "options": {
-    "A": "Resolution 2803",
+    "A": "Eugene Odum",
     "B": "Raymond Lindeman",
-    "C": "Iva Petrova",
-    "D": "An antigen on red blood cells"
+    "C": "Arthur Tansley",
+    "D": "Charles Elton"
    },
    "answer": "B",
    "explanation": "Correct answer: Raymond Lindeman. Only about 10% of energy passes to the next level, which is why food chains are short. The pyramid of energy is always upright. Source: PMS GK PDF p.139.",
@@ -119,9 +251,9 @@
    "text": "Bandwidth/data speed is measured in?",
    "options": {
     "A": "Asif Ali Zardari",
-    "B": "About 1,046 km",
+    "B": "Lira",
     "C": "Bits per second",
-    "D": "Indus and Jhelum rivers"
+    "D": "Ringgit"
    },
    "answer": "C",
    "explanation": "Correct answer: Bits per second. Storage is measured in bytes (MB, GB). Source: PMS GK PDF p.194.",
@@ -165,7 +297,7 @@
     "A": "Canada, France, Germany, Italy, Japan, UK and USA",
     "B": "'Jinnah: Creator of Pakistan' by Hector Bolitho",
     "C": "Muhammad ibn Musa al-Khwarizmi",
-    "D": "Jiuquan Satellite Launch Centre, China"
+    "D": "Naypyidaw"
    },
    "answer": "C",
    "explanation": "Correct answer: Muhammad ibn Musa al-Khwarizmi. His book was 'Al-Jabr'. The word 'algorithm' comes from his name. Source: PMS GK PDF p.222.",
@@ -278,7 +410,7 @@
     "D": "27.005 km"
    },
    "answer": "A",
-   "explanation": "Correct answer: 42.195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. . It commemorates the run from Marathon to Athens in ancient Greece. Source: PMS GK PDF p.233.",
+   "explanation": "Correct answer: 42.195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. . It commemorates the run from Marathon to Athens in ancient Greece. Source: PMS GK PDF p.233.",
    "section": "PMS/PPSC Past Papers · J-4 · PPSC Assistant Director (BS-17) S&GAD 2020",
    "sources": [
     "PMS GK PDF p.233"
@@ -297,13 +429,35 @@
     "A": "Twice a year",
     "B": "Impact printer",
     "C": "Nanga Parbat",
-    "D": "6th census"
+    "D": "Colombo"
    },
    "answer": "B",
    "explanation": "Correct answer: Impact printer. Laser and inkjet printers are non-impact. Source: PMS GK PDF p.235.",
    "section": "PMS/PPSC Past Papers · J-4 · PPSC Assistant Director (BS-17) S&GAD 2020",
    "sources": [
     "PMS GK PDF p.235"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4272,
+   "srcId": "pms-gk-4272",
+   "text": "Country whose national flag shows a map of its territory?",
+   "options": {
+    "A": "Cyprus",
+    "B": "Lari",
+    "C": "Jaipur",
+    "D": "Jakarta"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Cyprus. Kosovo's flag also shows its map. Source: PMS GK PDF p.236.",
+   "section": "PMS/PPSC Past Papers · J-5 · PPSC Assistant Director Archives (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.236"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -332,6 +486,50 @@
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "g",
    "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 4313,
+   "srcId": "pms-gk-4313",
+   "text": "Approximate number of Muslims in the second migration to Abyssinia?",
+   "options": {
+    "A": "About 61",
+    "B": "About 76",
+    "C": "About 101",
+    "D": "About 71"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: About 101. The first migration had about 15 people. Ja'far bin Abi Talib spoke before King Najashi. Source: PMS GK PDF p.239.",
+   "section": "PMS/PPSC Past Papers · J-5 · PPSC Assistant Director Archives (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.239"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4386,
+   "srcId": "pms-gk-4386",
+   "text": "Founder of Oracle Corporation?",
+   "options": {
+    "A": "US linguist and public intellectual",
+    "B": "Wang Yi",
+    "C": "John Logie Baird",
+    "D": "Larry Ellison"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Larry Ellison. Founders of other companies: Microsoft (Gates and Allen), Apple (Jobs and Wozniak), Amazon (Bezos) and Nvidia (Jensen Huang). Source: PMS GK PDF p.243.",
+   "section": "PMS/PPSC Past Papers · J-8 · PPSC S&GAD 2026 Paper: Reconstructed",
+   "sources": [
+    "PMS GK PDF p.243"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
   },
   {
    "id": 4394,
@@ -532,6 +730,28 @@
    "syllabusSubPoint": "ii"
   },
   {
+   "id": 4537,
+   "srcId": "pms-gk-4537",
+   "text": "Meaning of 'Radd-ul-Fasaad' (2017 operation)?",
+   "options": {
+    "A": "Khairpur, Sindh",
+    "B": "Krona",
+    "C": "Palk Strait",
+    "D": "Elimination of strife/discord"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Elimination of strife/discord. It was a nationwide operation launched after Zarb-e-Azb. Source: PMS GK PDF p.250.",
+   "section": "PMS/PPSC Past Papers · J-11 · PPSC Assistant (BS-16) S&GAD 2022 (Paper 2):",
+   "sources": [
+    "PMS GK PDF p.250"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 4597,
    "srcId": "pms-gk-4597",
    "text": "A 5.5 cm × 9 cm photograph enlarged in the ratio 7:5 becomes?",
@@ -542,7 +762,7 @@
     "D": "7.7 cm × 12.6 cm"
    },
    "answer": "D",
-   "explanation": "Correct answer: 7.7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. Multiply each side by 1.4. Source: PMS GK PDF p.253.",
+   "explanation": "Correct answer: 7.7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. Multiply each side by 1.4. Source: PMS GK PDF p.253.",
    "section": "PMS/PPSC Past Papers · J-12 · PPSC Assistant (BS-16) 2022 (Explained Paper):",
    "sources": [
     "PMS GK PDF p.253"
@@ -630,7 +850,7 @@
     "D": "79.2 km/h"
    },
    "answer": "D",
-   "explanation": "Correct answer: 79.2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. L/8 = (L+264)/20 gives L = 176 m. Speed is 22 m/s, which is 79.2 km/h. Source: PMS GK PDF p.265.",
+   "explanation": "Correct answer: 79.2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. L/8 = (L+264)/20 gives L = 176 m. Speed is 22 m/s, which is 79.2 km/h. Source: PMS GK PDF p.265.",
    "section": "PMS/PPSC Past Papers · J-15 · PPSC Assistant (S&GAD) 2019 – Paper 2",
    "sources": [
     "PMS GK PDF p.265"
@@ -642,14 +862,58 @@
    "syllabusSubPoint": "ii"
   },
   {
+   "id": 4959,
+   "srcId": "pms-gk-4959",
+   "text": "Gwadar port's operations were handed to a Chinese company in?",
+   "options": {
+    "A": "2013",
+    "B": "2011",
+    "C": "2015",
+    "D": "2008"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 2013. Before that, the Port of Singapore Authority ran it (2007–2012). Source: PMS GK PDF p.272.",
+   "section": "PMS/PPSC Past Papers · J-18 · PPSC Assistant BS-16 (S&GAD & Punjab Police)",
+   "sources": [
+    "PMS GK PDF p.272"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5028,
+   "srcId": "pms-gk-5028",
+   "text": "PIDC (Pakistan Industrial Development Corporation) was set up in?",
+   "options": {
+    "A": "1950",
+    "B": "1954",
+    "C": "1947",
+    "D": "1952"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 1952. It led early industrialisation. Source: PMS GK PDF p.275.",
+   "section": "PMS/PPSC Past Papers · J-19 · PPSC Protocol Assistant BS-12 (S&GAD) 2024",
+   "sources": [
+    "PMS GK PDF p.275"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 5072,
    "srcId": "pms-gk-5072",
    "text": "Pakistan's (and the world's) largest fort by perimeter?",
    "options": {
     "A": "Ranikot Fort, Sindh",
-    "B": "Normal view",
-    "C": "Barack Obama",
-    "D": "Hazrat Ibrahim"
+    "B": "Quaid-e-Azam Solar Park, Bahawalpur",
+    "C": "Granada, Spain",
+    "D": "Vatican City"
    },
    "answer": "A",
    "explanation": "Correct answer: Ranikot Fort, Sindh. It is called the 'Great Wall of Sindh'. Source: PMS GK PDF p.278.",
@@ -668,10 +932,10 @@
    "srcId": "pms-gk-5086",
    "text": "Average speed for 203 miles in 3.5 hours?",
    "options": {
-    "A": "53 mph",
+    "A": "49.3mph",
     "B": "58 mph",
-    "C": "50 mph",
-    "D": "56 mph"
+    "C": "64.96mph",
+    "D": "53.94mph"
    },
    "answer": "B",
    "explanation": "Correct answer: 58 mph. 203 ÷ 3.5 = 58. Source: PMS GK PDF p.278.",
@@ -684,6 +948,28 @@
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "g",
    "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 5088,
+   "srcId": "pms-gk-5088",
+   "text": "Next in 5, 13, 25, 41, 61,?",
+   "options": {
+    "A": "80",
+    "B": "90",
+    "C": "75",
+    "D": "85"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 85. The gaps grow by 4 each time (8, 12, 16, 20, 24). Source: PMS GK PDF p.278.",
+   "section": "PMS/PPSC Past Papers · J-20 · PPSC Assistant BS-16 (S&GAD & Police) 2024 –",
+   "sources": [
+    "PMS GK PDF p.278"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
   },
   {
    "id": 5146,
@@ -712,9 +998,9 @@
    "srcId": "pms-gk-5202",
    "text": "A car covers 150 km in 3 hours. Distance in 8 hours?",
    "options": {
-    "A": "360 km",
-    "B": "520 km",
-    "C": "320 km",
+    "A": "340km",
+    "B": "448km",
+    "C": "372km",
     "D": "400 km"
    },
    "answer": "D",
@@ -730,20 +1016,20 @@
    "syllabusSubPoint": "ii"
   },
   {
-   "id": 5240,
-   "srcId": "pms-gk-5240",
-   "text": "Volume of a cone (r = 10 cm, h = 30 cm)?",
+   "id": 5204,
+   "srcId": "pms-gk-5204",
+   "text": "Next in 2, 1, 3, 4, 7,?",
    "options": {
-    "A": "1000π cm³",
-    "B": "1005π cm³",
-    "C": "997π cm³",
-    "D": "995π cm³"
+    "A": "6",
+    "B": "16",
+    "C": "11",
+    "D": "1"
    },
-   "answer": "A",
-   "explanation": "Correct answer: 1000π cm³. V = (1/3)πr²h. Source: PMS GK PDF p.286.",
-   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "answer": "C",
+   "explanation": "Correct answer: 11. Each term is the sum of the previous two (Lucas numbers). Source: PMS GK PDF p.284.",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
    "sources": [
-    "PMS GK PDF p.286"
+    "PMS GK PDF p.284"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -774,6 +1060,28 @@
    "syllabusSubPoint": "ii"
   },
   {
+   "id": 5274,
+   "srcId": "pms-gk-5274",
+   "text": "Missing term: 7, 13, 21,?, 43, 57",
+   "options": {
+    "A": "31",
+    "B": "26",
+    "C": "36",
+    "D": "21"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 31. The gaps are 6, 8, 10, 12, 14. Source: PMS GK PDF p.287.",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "sources": [
+    "PMS GK PDF p.287"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 5275,
    "srcId": "pms-gk-5275",
    "text": "Area of an equilateral triangle with perimeter 60 cm?",
@@ -800,10 +1108,10 @@
    "srcId": "pms-gk-5276",
    "text": "Area of one face of a cube with volume 343 m³?",
    "options": {
-    "A": "46 m²",
-    "B": "47 m²",
+    "A": "41.65m²",
+    "B": "54.88m²",
     "C": "49 m²",
-    "D": "41 m²"
+    "D": "45.57m²"
    },
    "answer": "C",
    "explanation": "Correct answer: 49 m². Side = 7 m. Source: PMS GK PDF p.287.",
@@ -844,9 +1152,9 @@
    "srcId": "pms-gk-5364",
    "text": "Distance from the start to the first hurdle in the men's 400 m hurdles?",
    "options": {
-    "A": "50 m",
-    "B": "42 m",
-    "C": "47 m",
+    "A": "38.25m",
+    "B": "50.4m",
+    "C": "41.85m",
     "D": "45 m"
    },
    "answer": "D",
@@ -866,10 +1174,10 @@
    "srcId": "pms-gk-5392",
    "text": "Area of a triangle with base 28 and height 12?",
    "options": {
-    "A": "130",
-    "B": "150",
+    "A": "163",
+    "B": "173",
     "C": "168",
-    "D": "120"
+    "D": "158"
    },
    "answer": "C",
    "explanation": "Correct answer: 168. ½ × 28 × 12. Source: PMS GK PDF p.293.",
@@ -910,14 +1218,36 @@
    "srcId": "pms-gk-5442",
    "text": "Ratio 1: x: 5 sums to 11. x =?",
    "options": {
-    "A": "8",
+    "A": "0",
     "B": "5",
-    "C": "4",
-    "D": "2"
+    "C": "10",
+    "D": "-5"
    },
    "answer": "B",
    "explanation": "Correct answer: 5. 11 − 6. Source: PMS GK PDF p.296.",
    "section": "PMS/PPSC Past Papers · J-28 · PPSC PMS Phase-I 2026 (GK MCQs)",
+   "sources": [
+    "PMS GK PDF p.296"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5449,
+   "srcId": "pms-gk-5449",
+   "text": "Oracle Corporation co-founder?",
+   "options": {
+    "A": "Larry Ellison",
+    "B": "Shah Ismail I",
+    "C": "Kishanganga Hydroelectric Project",
+    "D": "Sibi Mela"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Larry Ellison. Oracle makes database software. Source: PMS GK PDF p.296.",
+   "section": "PMS/PPSC Past Papers · J-29 · PPSC PMS Phase-II 2026 (GK MCQs)",
    "sources": [
     "PMS GK PDF p.296"
    ],
@@ -933,9 +1263,9 @@
    "text": "135 boys are 45% of participants. Total?",
    "options": {
     "A": "300",
-    "B": "220",
-    "C": "600",
-    "D": "210"
+    "B": "295",
+    "C": "305",
+    "D": "290"
    },
    "answer": "A",
    "explanation": "Correct answer: 300. 135 ÷ 0.45. Source: PMS GK PDF p.297.",
@@ -950,14 +1280,58 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 5489,
+   "srcId": "pms-gk-5489",
+   "text": "Islamic Development Bank began operations in?",
+   "options": {
+    "A": "1973",
+    "B": "1975",
+    "C": "1977",
+    "D": "1970"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 1975. It is an OIC body. Source: PMS GK PDF p.298.",
+   "section": "PMS/PPSC Past Papers · J-30 · PPSC Sergeant / Senior Inspector /",
+   "sources": [
+    "PMS GK PDF p.298"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5494,
+   "srcId": "pms-gk-5494",
+   "text": "Operation Radd-ul-Fasaad (2017) aimed at?",
+   "options": {
+    "A": "Twisting spiral design",
+    "B": "straw",
+    "C": "Regression testing",
+    "D": "Eliminating terrorism nationwide"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Eliminating terrorism nationwide. Zarb-e-Azb (2014) targeted North Waziristan. Source: PMS GK PDF p.298.",
+   "section": "PMS/PPSC Past Papers · J-30 · PPSC Sergeant / Senior Inspector /",
+   "sources": [
+    "PMS GK PDF p.298"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 5499,
    "srcId": "pms-gk-5499",
    "text": "LCM and HCF of 18 and 144?",
    "options": {
     "A": "LCM 144, HCF 18",
-    "B": "Refraction of light",
-    "C": "They are in continuous free fall",
-    "D": "60–100 beats per minute"
+    "B": "LCM 122.4HCF 18",
+    "C": "LCM 161.28HCF 18",
+    "D": "LCM 133.92HCF 18"
    },
    "answer": "A",
    "explanation": "Correct answer: LCM 144, HCF 18. 18 divides 144. Source: PMS GK PDF p.298.",
@@ -1016,28 +1390,6 @@
    "syllabusSubPoint": "ii"
   },
   {
-   "id": 5590,
-   "srcId": "pms-gk-5590",
-   "text": "Volume of a cylinder with r = 4 cm, h = 10 cm?",
-   "options": {
-    "A": "About 553.0 cm³",
-    "B": "About 502.7 cm³",
-    "C": "About 628.4 cm³",
-    "D": "About 754.0 cm³"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: About 502.7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. . V = πr²h. Source: PMS GK PDF p.303.",
-   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
-   "sources": [
-    "PMS GK PDF p.303"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
    "id": 5591,
    "srcId": "pms-gk-5591",
    "text": "Time for Rs 450 to earn Rs 81 at 4.5% simple interest?",
@@ -1060,20 +1412,20 @@
    "syllabusSubPoint": "i"
   },
   {
-   "id": 5592,
-   "srcId": "pms-gk-5592",
-   "text": "Volume of a sphere with r = 3 cm?",
+   "id": 5612,
+   "srcId": "pms-gk-5612",
+   "text": "Port Qasim became operational in?",
    "options": {
-    "A": "36π cm³",
-    "B": "26π cm³",
-    "C": "41π cm³",
-    "D": "38π cm³"
+    "A": "1980",
+    "B": "1978",
+    "C": "1982",
+    "D": "1975"
    },
    "answer": "A",
-   "explanation": "Correct answer: 36π cm³. π × 27. Source: PMS GK PDF p.303.",
-   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
+   "explanation": "Correct answer: 1980. It is Pakistan's second-largest port. Source: PMS GK PDF p.304.",
+   "section": "PMS/PPSC Past Papers · J-33 · PPSC General Knowledge & Subject Specific",
    "sources": [
-    "PMS GK PDF p.303"
+    "PMS GK PDF p.304"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -1086,9 +1438,9 @@
    "srcId": "pms-gk-5629",
    "text": "LCM of 27 and 63?",
    "options": {
-    "A": "380",
-    "B": "94",
-    "C": "230",
+    "A": "184",
+    "B": "194",
+    "C": "179",
     "D": "189"
    },
    "answer": "D",
@@ -1109,34 +1461,12 @@
    "text": "36% of 1,450,000?",
    "options": {
     "A": "522,000",
-    "B": "310,000",
-    "C": "780,000",
-    "D": "570,000"
+    "B": "521995",
+    "C": "522005",
+    "D": "521990"
    },
    "answer": "A",
    "explanation": "Correct answer: 522,000. 0.36 × 1,450,000. Source: PMS GK PDF p.308.",
-   "section": "PMS/PPSC Past Papers · J-35 · PPSC Assistant BS-16 2025",
-   "sources": [
-    "PMS GK PDF p.308"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 5709,
-   "srcId": "pms-gk-5709",
-   "text": "Volume of a sphere with radius 2r?",
-   "options": {
-    "A": "(4/3)π(2r)³",
-    "B": "(8/3)πr³",
-    "C": "(16/3)πr³",
-    "D": "(32/3)πr³"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: (32/3)πr³. π(2r)³. Source: PMS GK PDF p.308.",
    "section": "PMS/PPSC Past Papers · J-35 · PPSC Assistant BS-16 2025",
    "sources": [
     "PMS GK PDF p.308"
@@ -1174,10 +1504,10 @@
    "srcId": "pms-gk-5774",
    "text": "Simple interest on Rs 15,580 at 5% for 1.5 years?",
    "options": {
-    "A": "Rs 817.95",
+    "A": "Rs 993.225",
     "B": "Rs 1,168.50",
-    "C": "Rs 1,285.35",
-    "D": "Rs 1,051.65"
+    "C": "Rs 1,308.72",
+    "D": "Rs 1,086.705"
    },
    "answer": "B",
    "explanation": "Correct answer: Rs 1,168.50. 50. 50. 50. 50. 50. 50. 50. 50. 50. 50. 50. 50. 50. 15,580 × 0.05 × 1.5. Source: PMS GK PDF p.312.",
@@ -1196,10 +1526,10 @@
    "srcId": "pms-gk-5775",
    "text": "A chair sold for Rs 720 at a 25% loss. Price for a 25% gain?",
    "options": {
-    "A": "Rs 1,100",
+    "A": "Rs 1,020",
     "B": "Rs 1,200",
-    "C": "Rs 900",
-    "D": "Rs 1,300"
+    "C": "Rs 1,344",
+    "D": "Rs 1,116"
    },
    "answer": "B",
    "explanation": "Correct answer: Rs 1,200. Cost price = 960. Source: PMS GK PDF p.312.",
@@ -1218,10 +1548,10 @@
    "srcId": "pms-gk-5804",
    "text": "20% more than 80,000?",
    "options": {
-    "A": "67,000",
-    "B": "86,000",
+    "A": "95995",
+    "B": "96005",
     "C": "96,000",
-    "D": "140,000"
+    "D": "95990"
    },
    "answer": "C",
    "explanation": "Correct answer: 96,000. 80,000 × 1.2. Source: PMS GK PDF p.313.",
@@ -1236,20 +1566,152 @@
    "syllabusSubPoint": "i"
   },
   {
-   "id": 6049,
-   "srcId": "pms-gk-6049",
-   "text": "Volume of blood pumped per heartbeat?",
+   "id": 5824,
+   "srcId": "pms-gk-5824",
+   "text": "Operation Swift Retort (27 February 2019) responded to?",
    "options": {
-    "A": "19th century",
-    "B": "Stroke volume",
-    "C": "Fix bugs and security holes",
-    "D": "Punjab Civil Secretariat, Lahore"
+    "A": "Eastern/central Pacific",
+    "B": "Broome, Western Australia",
+    "C": "UAE and Bahrain",
+    "D": "India's Balakot strike"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: India's Balakot strike. Wing Commander Abhinandan was captured. Source: PMS GK PDF p.314.",
+   "section": "PMS/PPSC Past Papers · J-39 · PPSC Assistant Superintendent Jail 2025",
+   "sources": [
+    "PMS GK PDF p.314"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5858,
+   "srcId": "pms-gk-5858",
+   "text": "Operation to annex Hyderabad Deccan (Sept 1948)?",
+   "options": {
+    "A": "Operation Polo",
+    "B": "Petulant / irritable",
+    "C": "Jaffar Express",
+    "D": "Nadir / abyss"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Operation Polo. Nizam Mir Osman Ali Khan ruled Hyderabad. Source: PMS GK PDF p.316.",
+   "section": "PMS/PPSC Past Papers · J-40 · PMS-relevant GK from BS-16/17 PPSC Papers",
+   "sources": [
+    "PMS GK PDF p.316"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5888,
+   "srcId": "pms-gk-5888",
+   "text": "Operation Zarb-e-Azb (2014) was launched in?",
+   "options": {
+    "A": "North Waziristan",
+    "B": "Begum Ra'ana Liaquat Ali Khan",
+    "C": "Muhammad Ali Sadpara",
+    "D": "Thirty Years' War"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: North Waziristan. Radd-ul-Fasaad followed in 2017. Source: PMS GK PDF p.317.",
+   "section": "PMS/PPSC Past Papers · J-40 · PMS-relevant GK from BS-16/17 PPSC Papers",
+   "sources": [
+    "PMS GK PDF p.317"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5892,
+   "srcId": "pms-gk-5892",
+   "text": "Mediator of the 1966 Tashkent Declaration?",
+   "options": {
+    "A": "Estuaries",
+    "B": "USSR",
+    "C": "Pyruvate",
+    "D": "Myanmar"
    },
    "answer": "B",
-   "explanation": "Correct answer: Stroke volume. Cardiac output = stroke volume × heart rate. Source: PMS GK PDF p.325.",
+   "explanation": "Correct answer: USSR. Ayub Khan and Lal Bahadur Shastri signed it. Source: PMS GK PDF p.317.",
+   "section": "PMS/PPSC Past Papers · J-40 · PMS-relevant GK from BS-16/17 PPSC Papers",
+   "sources": [
+    "PMS GK PDF p.317"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5921,
+   "srcId": "pms-gk-5921",
+   "text": "US operation that killed Osama bin Laden (2011)?",
+   "options": {
+    "A": "Operation Neptune Spear",
+    "B": "Mulla Wajhi",
+    "C": "Mohammed Shahabuddin",
+    "D": "Arithmetic Logic Unit"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Operation Neptune Spear. It was carried out in Abbottabad on 2 May 2011. Source: PMS GK PDF p.319.",
+   "section": "PMS/PPSC Past Papers · J-40 · PMS-relevant GK from BS-16/17 PPSC Papers",
+   "sources": [
+    "PMS GK PDF p.319"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5943,
+   "srcId": "pms-gk-5943",
+   "text": "Military operation launched in East Pakistan on 25 March 1971?",
+   "options": {
+    "A": "Internet Service Provider",
+    "B": "Justice Ayesha Malik",
+    "C": "Operation Searchlight",
+    "D": "Gadi Eisenkot"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Operation Searchlight. Bangladesh separated in December 1971. Source: PMS GK PDF p.320.",
+   "section": "PMS/PPSC Past Papers · J-41 · PMS-relevant GK from BS-17 Papers (AD Local",
+   "sources": [
+    "PMS GK PDF p.320"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 6015,
+   "srcId": "pms-gk-6015",
+   "text": "First textbook of Public Administration (1926)?",
+   "options": {
+    "A": "A Federal Constitutional Court and the post of Chief of Defence Forces",
+    "B": "Leonard D. White, 'Introduction to the Study of Public Administration'",
+    "C": "Electricity from Kyrgyzstan and Tajikistan to Afghanistan and Pakistan",
+    "D": "Foundational work on artificial neural networks / machine learning"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Leonard D. White, 'Introduction to the Study of Public Administration'. White, 'Introduction to the Study of Public Administration'. White, 'Introduction to the Study of Public Administration'. White, 'Introduction to the Study of Public Administration'. White, 'Introduction to the Study of Public Administration'. White, 'Introduction to the Study of Public Administration'. White, 'Introduction to the Study of Public Administration'. White, 'Introduction to the Study of Public Administration'. White, 'Introduction to the Study of Public Administration'. White, 'Introduction to the Study of Public Administration'. White, 'Introduction to the Study of Public Administration'. White, 'Introduction to the Study of Public Administration'. White, 'Introduction to the Study of Public Administration'. White, 'Introduction to the Study of Public Administration'. Woodrow Wilson's essay dates from 1887. Source: PMS GK PDF p.323.",
    "section": "PMS/PPSC Past Papers · J-42 · PMS-relevant GK from BS-17 Papers",
    "sources": [
-    "PMS GK PDF p.325"
+    "PMS GK PDF p.323"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -1284,10 +1746,10 @@
    "srcId": "pms-gk-6092",
    "text": "Muslim mathematician who popularised zero and algebra?",
    "options": {
-    "A": "Afghanistan",
-    "B": "Eyelid",
+    "A": "Pacemaker",
+    "B": "Uracil",
     "C": "Al-Khwarizmi",
-    "D": "Bogotá"
+    "D": "Cirrus"
    },
    "answer": "C",
    "explanation": "Correct answer: Al-Khwarizmi. His book was 'Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala'. Source: PMS GK PDF p.327.",
@@ -1302,14 +1764,36 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 6245,
+   "srcId": "pms-gk-6245",
+   "text": "2008 Bajaur military operation?",
+   "options": {
+    "A": "Operation Sherdil",
+    "B": "Rob Jetten",
+    "C": "Hazrat Dawud",
+    "D": "Hans J. Morgenthau"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Operation Sherdil. Rah-e-Rast (Swat) followed in 2009. Source: PMS GK PDF p.335.",
+   "section": "PMS/PPSC Past Papers · J-45 · PMS-relevant GK from BS-16/17 Papers",
+   "sources": [
+    "PMS GK PDF p.335"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 6346,
    "srcId": "pms-gk-6346",
    "text": "Element with the highest percentage in the human body (by mass)?",
    "options": {
     "A": "Oxygen",
-    "B": "Vietnam",
-    "C": "UAE",
-    "D": "Kharian"
+    "B": "Coring",
+    "C": "Antineutrino",
+    "D": "Interpol"
    },
    "answer": "A",
    "explanation": "Correct answer: Oxygen. Carbon is about 18%. Source: PMS GK PDF p.340.",

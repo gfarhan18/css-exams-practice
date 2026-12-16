@@ -1,7 +1,7 @@
 {
  "section": "h",
  "title": "General",
- "count": 219,
+ "count": 222,
  "questions": [
   {
    "id": 1623,
@@ -26,14 +26,80 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 1644,
+   "srcId": "pms-gk-1644",
+   "text": "UN Convention on the Law of the Sea (UNCLOS) sets a country's territorial sea at?",
+   "options": {
+    "A": "4 °C",
+    "B": "4.74–5.50 g",
+    "C": "4/5",
+    "D": "12 nautical miles"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 12 nautical miles. The Exclusive Economic Zone (EEZ) extends 200 nautical miles. In 2015 the UN extended Pakistan's continental shelf to 350 nautical miles. Source: PMS GK PDF p.102.",
+   "section": "World GK · C-7 · World GK: Organisations & Treaties (more)",
+   "sources": [
+    "PMS GK PDF p.102"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "World GK",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 1649,
+   "srcId": "pms-gk-1649",
+   "text": "'Father of Economics'?",
+   "options": {
+    "A": "Magnetic tape",
+    "B": "Mahmud of Ghazni",
+    "C": "Mail merge",
+    "D": "Adam Smith"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Adam Smith. He wrote 'The Wealth of Nations' (1776) and coined the 'invisible hand'. J.M. Keynes founded macroeconomics. Source: PMS GK PDF p.102.",
+   "section": "World GK · C-8 · Personalities & Their Contributions (more)",
+   "sources": [
+    "PMS GK PDF p.102"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "World GK",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 1650,
+   "srcId": "pms-gk-1650",
+   "text": "Father of psychoanalysis?",
+   "options": {
+    "A": "Magnetic tape",
+    "B": "Mahmud of Ghazni",
+    "C": "Sigmund Freud",
+    "D": "Mail merge"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Sigmund Freud. He wrote 'The Interpretation of Dreams'. Carl Jung was his student and later rival. Source: PMS GK PDF p.102.",
+   "section": "World GK · C-8 · Personalities & Their Contributions (more)",
+   "sources": [
+    "PMS GK PDF p.102"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "World GK",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 2274,
    "srcId": "pms-gk-2274",
    "text": "Penicillin was discovered by?",
    "options": {
-    "A": "Pascal's law",
-    "B": "About 70–100 mg/dL",
+    "A": "Louis Pasteur",
+    "B": "Robert Koch",
     "C": "Alexander Fleming",
-    "D": "Nairobi, Kenya"
+    "D": "Joseph Lister"
    },
    "answer": "C",
    "explanation": "Correct answer: Alexander Fleming. It was the first true antibiotic. Antibiotics kill bacteria and are useless against viruses such as flu and COVID-19. Source: PMS GK PDF p.133.",
@@ -75,9 +141,9 @@
    "text": "X-rays were discovered by?",
    "options": {
     "A": "Wilhelm Röntgen",
-    "B": "Byzantines, under Khalid bin Walid",
-    "C": "Hazrat Ayyub",
-    "D": "622 CE"
+    "B": "Marie Curie",
+    "C": "Henri Becquerel",
+    "D": "J.J. Thomson"
    },
    "answer": "A",
    "explanation": "Correct answer: Wilhelm Röntgen. He won the first Nobel Prize in Physics (1901). X-rays pass through soft tissue but not bone. Source: PMS GK PDF p.135.",
@@ -273,9 +339,9 @@
    "text": "Father of Taxonomy (binomial nomenclature)?",
    "options": {
     "A": "Carl Linnaeus",
-    "B": "≈54.69",
-    "C": "George Foreman",
-    "D": "Brian Lara, 400*"
+    "B": "Charles Darwin",
+    "C": "Gregor Mendel",
+    "D": "Georges Cuvier"
    },
    "answer": "A",
    "explanation": "Correct answer: Carl Linnaeus. Humans are named Homo sapiens under his system. Source: PMS GK PDF p.149.",
@@ -294,9 +360,9 @@
    "srcId": "pms-gk-2537",
    "text": "Father of Biology?",
    "options": {
-    "A": "CRISPR-Cas9",
-    "B": "Venus",
-    "C": "Nowshera",
+    "A": "Hippocrates",
+    "B": "Galen",
+    "C": "Carl Linnaeus",
     "D": "Aristotle"
    },
    "answer": "D",
@@ -602,10 +668,10 @@
    "srcId": "pms-gk-2934",
    "text": "Instrument to measure depth of the sea?",
    "options": {
-    "A": "First Chinese woman to walk in space",
-    "B": "623 years",
+    "A": "Hygrometer / Barometer",
+    "B": "Radar / Altimeter",
     "C": "Sonar / Fathometer",
-    "D": "Wind speed"
+    "D": "Seismograph / Ammeter"
    },
    "answer": "C",
    "explanation": "Correct answer: Sonar / Fathometer. Sonar uses sound pulses. Source: PMS GK PDF p.167.",
@@ -712,10 +778,10 @@
    "srcId": "pms-gk-2939",
    "text": "Who invented the electric bulb (practical)?",
    "options": {
-    "A": "10th year of Prophethood",
-    "B": "Shah Ismail I",
+    "A": "Alexander Graham Bell",
+    "B": "Nikola Tesla",
     "C": "Thomas Edison",
-    "D": "114 / 30"
+    "D": "Alessandro Volta"
    },
    "answer": "C",
    "explanation": "Correct answer: Thomas Edison. Others such as Joseph Swan were also involved. Source: PMS GK PDF p.167.",
@@ -735,9 +801,9 @@
    "text": "Who invented the radio (wireless telegraph)?",
    "options": {
     "A": "Guglielmo Marconi",
-    "B": "Far side of the Moon",
-    "C": "Chromosome 21",
-    "D": "Ada Lovelace"
+    "B": "Alexander Graham Bell",
+    "C": "Samuel Morse",
+    "D": "Lee de Forest"
    },
    "answer": "A",
    "explanation": "Correct answer: Guglielmo Marconi. He won the 1909 Nobel Prize. Source: PMS GK PDF p.167.",
@@ -889,9 +955,9 @@
    "text": "Who discovered the electron?",
    "options": {
     "A": "J. J. Thomson",
-    "B": "About 5–6 litres",
-    "C": "2 / 3 / 4",
-    "D": "No atmosphere to scatter sunlight"
+    "B": "Ernest Rutherford",
+    "C": "James Chadwick",
+    "D": "Niels Bohr"
    },
    "answer": "A",
    "explanation": "Correct answer: J. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. . Rutherford discovered the nucleus. Source: PMS GK PDF p.168.",
@@ -955,9 +1021,9 @@
    "text": "Who proposed the law of universal gravitation?",
    "options": {
     "A": "Isaac Newton",
-    "B": "Knowingly courting trouble",
-    "C": "Kishanganga Hydroelectric Project",
-    "D": "36π cm³"
+    "B": "Galileo Galilei",
+    "C": "Johannes Kepler",
+    "D": "Robert Hooke"
    },
    "answer": "A",
    "explanation": "Correct answer: Isaac Newton. In the Principia (1687). Source: PMS GK PDF p.168.",
@@ -998,10 +1064,10 @@
    "srcId": "pms-gk-2952",
    "text": "Who discovered the laws of planetary motion?",
    "options": {
-    "A": "شہر",
-    "B": "Hazrat Aisha",
+    "A": "Galileo Galilei",
+    "B": "Nicolaus Copernicus",
     "C": "Johannes Kepler",
-    "D": "Reduce data redundancy"
+    "D": "Isaac Newton"
    },
    "answer": "C",
    "explanation": "Correct answer: Johannes Kepler. Three laws. Source: PMS GK PDF p.168.",
@@ -1021,9 +1087,9 @@
    "text": "Who discovered the four moons of Jupiter?",
    "options": {
     "A": "Galileo Galilei",
-    "B": "Article 6",
-    "C": "Gregor Mendel",
-    "D": "Earth Overshoot Day"
+    "B": "Johannes Kepler",
+    "C": "Giovanni Cassini",
+    "D": "Christiaan Huygens"
    },
    "answer": "A",
    "explanation": "Correct answer: Galileo Galilei. In 1610. Source: PMS GK PDF p.168.",
@@ -1042,9 +1108,9 @@
    "srcId": "pms-gk-2954",
    "text": "Who formulated the periodic table (1869)?",
    "options": {
-    "A": "Bell Laboratories",
-    "B": "Hazrat Abdullah bin Amr bin al-As",
-    "C": "Hydrogen, methane and carbon monoxide",
+    "A": "John Dalton",
+    "B": "Antoine Lavoisier",
+    "C": "Henry Cavendish",
     "D": "Dmitri Mendeleev"
    },
    "answer": "D",
@@ -1152,8 +1218,8 @@
    "srcId": "pms-gk-2959",
    "text": "Who invented the first computer design (Analytical Engine)?",
    "options": {
-    "A": "(4x + 3)²",
-    "B": "Army camp",
+    "A": "Alan Turing",
+    "B": "Blaise Pascal",
     "C": "Charles Babbage",
     "D": "Ringgit"
    },
@@ -1262,10 +1328,10 @@
    "srcId": "pms-gk-2964",
    "text": "Which gas is used in fire extinguishers?",
    "options": {
-    "A": "New content",
-    "B": "7 bits",
+    "A": "Carbon monoxide",
+    "B": "Hydrogen",
     "C": "Carbon dioxide",
-    "D": "Prime Meridian"
+    "D": "Methane"
    },
    "answer": "C",
    "explanation": "Correct answer: Carbon dioxide. It displaces oxygen. Source: PMS GK PDF p.168.",
@@ -1350,9 +1416,9 @@
    "srcId": "pms-gk-2968",
    "text": "Chemical formula of water?",
    "options": {
-    "A": "Hezbollah",
-    "B": "Timor-Leste",
-    "C": "EO-1",
+    "A": "H₂O₂",
+    "B": "CO₂",
+    "C": "H₂S",
     "D": "H₂O"
    },
    "answer": "D",
@@ -1482,10 +1548,10 @@
    "srcId": "pms-gk-2974",
    "text": "Symbol of gold?",
    "options": {
-    "A": "Superconductor",
+    "A": "Ag",
     "B": "Au",
-    "C": "Transpiration",
-    "D": "CRISPR-Cas9"
+    "C": "Gd",
+    "D": "Ga"
    },
    "answer": "B",
    "explanation": "Correct answer: Au. From Latin aurum. Source: PMS GK PDF p.169.",
@@ -1614,10 +1680,10 @@
    "srcId": "pms-gk-2980",
    "text": "Alloy of copper and tin?",
    "options": {
-    "A": "Appalachians",
-    "B": "Lisp",
+    "A": "Copper",
+    "B": "Brass",
     "C": "Bronze",
-    "D": "Music"
+    "D": "Steel"
    },
    "answer": "C",
    "explanation": "Correct answer: Bronze. Brass is copper and zinc. Source: PMS GK PDF p.169.",
@@ -1659,9 +1725,9 @@
    "text": "Alloy used in electric fuse wire?",
    "options": {
     "A": "Tin and lead",
-    "B": "Writ jurisdiction of the High Courts",
-    "C": "Fatima Jinnah",
-    "D": "26th Amendment"
+    "B": "Copper and zinc",
+    "C": "Zinc and aluminium",
+    "D": "Iron and chromium"
    },
    "answer": "A",
    "explanation": "Correct answer: Tin and lead. It melts at low temperature. Source: PMS GK PDF p.169.",
@@ -1681,9 +1747,9 @@
    "text": "Which rays from the Sun cause sunburn?",
    "options": {
     "A": "Ultraviolet (UV) rays",
-    "B": "4 years",
-    "C": "Flower arrangement",
-    "D": "Shibli Nomani"
+    "B": "Infrared rays",
+    "C": "X-rays",
+    "D": "Gamma rays"
    },
    "answer": "A",
    "explanation": "Correct answer: Ultraviolet (UV) rays. The ozone layer absorbs much of them. Source: PMS GK PDF p.169.",
@@ -1812,10 +1878,10 @@
    "srcId": "pms-gk-2989",
    "text": "Which agreement (2015) aims to limit warming to well below 2 °C?",
    "options": {
-    "A": "Zainab, Ruqayyah, Umm Kulthum, Fatima",
+    "A": "Kyoto Protocol",
     "B": "Paris Agreement",
-    "C": "12th Nabawi",
-    "D": "Hazrat Khalid bin Walid"
+    "C": "Montreal Protocol",
+    "D": "Copenhagen Accord"
    },
    "answer": "B",
    "explanation": "Correct answer: Paris Agreement. Adopted at COP21. Source: PMS GK PDF p.169.",
@@ -1879,9 +1945,9 @@
    "text": "Which colours make up white light dispersion (VIBGYOR)?",
    "options": {
     "A": "Violet, Indigo, Blue, Green, Yellow, Orange, Red",
-    "B": "Photochemical and particulate (PM2.5) pollution",
-    "C": "Cave Hira, first five verses of Surah Al-Alaq",
-    "D": "It tends to weaken it and bring drought and heat risk"
+    "B": "Violet, Indigo, Blue, Green, Yellow, Orange, Pink",
+    "C": "Violet, Indigo, Blue, Green, Yellow, Brown, Red",
+    "D": "Magenta, Indigo, Blue, Green, Yellow, Orange, Red"
    },
    "answer": "A",
    "explanation": "Correct answer: Violet, Indigo, Blue, Green, Yellow, Orange, Red. Newton showed this with a prism. Source: PMS GK PDF p.170.",
@@ -2010,9 +2076,9 @@
    "srcId": "pms-gk-2998",
    "text": "Which is the largest mammal?",
    "options": {
-    "A": "About 5,800–6,000 K",
-    "B": "Near the Sun",
-    "C": "Victor Hess",
+    "A": "African elephant",
+    "B": "Whale shark",
+    "C": "Sperm whale",
     "D": "Blue whale"
    },
    "answer": "D",
@@ -2076,10 +2142,10 @@
    "srcId": "pms-gk-3438",
    "text": "The World Wide Web was invented by?",
    "options": {
-    "A": "HMS Beagle",
-    "B": "Voyager 1",
+    "A": "Bill Gates",
+    "B": "Demis Hassabis",
     "C": "Tim Berners-Lee",
-    "D": "Sulphuric acid"
+    "D": "Geoffrey Hinton"
    },
    "answer": "C",
    "explanation": "Correct answer: Tim Berners-Lee. The internet began as ARPANET (1969). Email was created by Ray Tomlinson (1971), who introduced the @ sign. Source: PMS GK PDF p.192.",
@@ -2099,9 +2165,9 @@
    "text": "Nobel Chemistry 2024 (half) went to Demis Hassabis and John Jumper for?",
    "options": {
     "A": "AlphaFold, AI that predicts protein structures",
-    "B": "Rapid Support Forces (RSF), led by Mohamed Hamdan Dagalo",
-    "C": "The Reconstruction of Religious Thought in Islam",
-    "D": "Genetic disorder of haemoglobin production"
+    "B": "mRNA vaccines that train cells to make viral proteins",
+    "C": "Lithium-ion batteries for portable rechargeable storage",
+    "D": "PCR method for amplifying DNA samples in the lab"
    },
    "answer": "A",
    "explanation": "Correct answer: AlphaFold, AI that predicts protein structures. David Baker shared the prize for computational protein design. Hassabis leads Google DeepMind. Source: PMS GK PDF p.193.",
@@ -2120,9 +2186,9 @@
    "srcId": "pms-gk-3554",
    "text": "Who is considered the 'father of AI' for coining the term in 1956?",
    "options": {
-    "A": "A woman Secretary-General",
-    "B": "Flash memory",
-    "C": "Accept / agree",
+    "A": "Alan Turing",
+    "B": "Marvin Minsky",
+    "C": "John von Neumann",
     "D": "John McCarthy"
    },
    "answer": "D",
@@ -2142,10 +2208,10 @@
    "srcId": "pms-gk-3559",
    "text": "Who shared the 2024 Nobel Prize in Physics for work on neural networks?",
    "options": {
-    "A": "Qasim, Abdullah (Tayyab/Tahir), Ibrahim",
-    "B": "622 AD",
+    "A": "Yann LeCun, Yoshua Bengio and Geoffrey Hinton",
+    "B": "Demis Hassabis and John Jumper",
     "C": "Geoffrey Hinton and John Hopfield",
-    "D": "Hazrat Abu Ubaidah bin Jarrah"
+    "D": "Yann LeCun and Yoshua Bengio"
    },
    "answer": "C",
    "explanation": "Correct answer: Geoffrey Hinton and John Hopfield. Both worked on foundations of machine learning. Source: PMS GK PDF p.199.",
@@ -2208,7 +2274,7 @@
    "srcId": "pms-gk-3949",
    "text": "Movable-type printing press was invented by?",
    "options": {
-    "A": "Article 199",
+    "A": "Riyal",
     "B": "Johannes Gutenberg",
     "C": "Chaudhry Fazal Ilahi",
     "D": "Chief Election Commissioner"
@@ -2231,7 +2297,7 @@
    "text": "The steam engine was improved into a practical machine by?",
    "options": {
     "A": "James Watt",
-    "B": "Article 6",
+    "B": "Peso",
     "C": "Chaudhry Muhammad Ali",
     "D": "Ownership of ownerless property"
    },
@@ -2296,10 +2362,10 @@
    "srcId": "pms-gk-3953",
    "text": "Dynamite was invented by?",
    "options": {
-    "A": "Ctrl + L",
+    "A": "Primary pollutants",
     "B": "Alfred Nobel",
-    "C": "Yawm al-'Aruba",
-    "D": "About 4.7 million"
+    "C": "Australia and New Zealand",
+    "D": "Convict / blame"
    },
    "answer": "B",
    "explanation": "Correct answer: Alfred Nobel. His fortune funds the Nobel Prizes, first awarded in 1901. Source: PMS GK PDF p.219.",
@@ -2342,7 +2408,7 @@
    "options": {
     "A": "The Hague",
     "B": "Antonie van Leeuwenhoek",
-    "C": "Louis Pasteur",
+    "C": "Pound",
     "D": "Louise Brown"
    },
    "answer": "B",
@@ -2450,7 +2516,7 @@
    "srcId": "pms-gk-3960",
    "text": "First handheld mobile phone call (1973) was made by?",
    "options": {
-    "A": "Article 260(3)",
+    "A": "Manila",
     "B": "Asif Ali Zardari",
     "C": "Martin Cooper",
     "D": "National language: Urdu"
@@ -2544,7 +2610,7 @@
     "D": "Jawaharlal Nehru"
    },
    "answer": "A",
-   "explanation": "Correct answer: J. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. The first test, Trinity, was in New Mexico in July 1945. Source: PMS GK PDF p.220.",
+   "explanation": "Correct answer: J. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. The first test, Trinity, was in New Mexico in July 1945. Source: PMS GK PDF p.220.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.220"
@@ -2632,7 +2698,7 @@
     "D": "1.706 km"
    },
    "answer": "A",
-   "explanation": "Correct answer: 1.609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. Also: 1 inch is 2.54 cm, 1 foot is 30.48 cm, and 1 acre is about 4,047 m². Source: PMS GK PDF p.220.",
+   "explanation": "Correct answer: 1.609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. Also: 1 inch is 2.54 cm, 1 foot is 30.48 cm, and 1 acre is about 4,047 m². Source: PMS GK PDF p.220.",
    "section": "General (Inventions, Units) · I-2 · Units & Measures",
    "sources": [
     "PMS GK PDF p.220"
@@ -2649,9 +2715,9 @@
    "text": "Atomic theory (1803) was proposed by?",
    "options": {
     "A": "John Dalton",
-    "B": "Stop at the very start",
-    "C": "(x + 5)(x − 4) / ((x + 2)(x − 2))",
-    "D": "Sadruddin Hashwani"
+    "B": "J.J. Thomson",
+    "C": "Ernest Rutherford",
+    "D": "Niels Bohr"
    },
    "answer": "A",
    "explanation": "Correct answer: John Dalton. Later models: Thomson's 'plum pudding', Rutherford's nucleus and Bohr's electron orbits (1913). Source: PMS GK PDF p.220.",
@@ -2781,7 +2847,7 @@
    "text": "Scholar who first distinguished smallpox from measles?",
    "options": {
     "A": "Strong magnetic fields and radio waves",
-    "B": "Stephen Hawking",
+    "B": "Hazrat Dawood",
     "C": "Macroeconomic stabilisation",
     "D": "Abu Bakr al-Razi"
    },
@@ -2803,9 +2869,9 @@
    "text": "'Father of surgery' in the Islamic world?",
    "options": {
     "A": "Abu al-Qasim al-Zahrawi",
-    "B": "Gravitational pull of the Moon",
-    "C": "Rain gauge",
-    "D": "Karachi (K-2, K-3) and Chashma"
+    "B": "Abu Jahl",
+    "C": "Hazrat Bilal",
+    "D": "Imam Malik"
    },
    "answer": "A",
    "explanation": "Correct answer: Abu al-Qasim al-Zahrawi. He wrote 'Al-Tasrif' and illustrated over 200 surgical instruments. Source: PMS GK PDF p.221.",
@@ -2825,9 +2891,9 @@
    "text": "Mathematician-poet who reformed the Persian (Jalali) calendar?",
    "options": {
     "A": "John Blankenbaker",
-    "B": "Hazrat Abu Ayyub Ansari",
+    "B": "Rand",
     "C": "Omar Khayyam",
-    "D": "476 AD"
+    "D": "Abu Rayhan al-Biruni"
    },
    "answer": "C",
    "explanation": "Correct answer: Omar Khayyam. He also wrote the 'Rubaiyat' and solved cubic equations. Source: PMS GK PDF p.221.",
@@ -2912,7 +2978,7 @@
    "srcId": "pms-gk-3986",
    "text": "Radio (wireless telegraphy) is credited to?",
    "options": {
-    "A": "Karachi (K-2, K-3) and Chashma",
+    "A": "Riyadh",
     "B": "Guglielmo Marconi",
     "C": "Acetic (ethanoic) acid",
     "D": "Gall bladder"
@@ -2936,8 +3002,8 @@
    "options": {
     "A": "Johannes Gutenberg",
     "B": "Corruption Perceptions Index",
-    "C": "3 (no gold, 1 silver, 2 bronze), 31st",
-    "D": "95th out of 139"
+    "C": "Vienna",
+    "D": "Bern"
    },
    "answer": "A",
    "explanation": "Correct answer: Johannes Gutenberg. The Gutenberg Bible was printed around 1455. Source: PMS GK PDF p.221.",
@@ -2981,7 +3047,7 @@
     "A": "Wright brothers",
     "B": "Very small",
     "C": "Climax community",
-    "D": "16 years"
+    "D": "Peso"
    },
    "answer": "A",
    "explanation": "Correct answer: Wright brothers. The flight lasted 12 seconds. Source: PMS GK PDF p.221.",
@@ -3000,7 +3066,7 @@
    "srcId": "pms-gk-3992",
    "text": "Mercury barometer was invented by?",
    "options": {
-    "A": "Galileo Galilei",
+    "A": "Cairo",
     "B": "Archimedes",
     "C": "Evangelista Torricelli",
     "D": "Thomas Edison"
@@ -3022,9 +3088,9 @@
    "srcId": "pms-gk-3993",
    "text": "Telescope was first used for astronomy by?",
    "options": {
-    "A": "Kathmandu, Nepal",
-    "B": "Mian Mahmud Ali Kasuri",
-    "C": "Article 6",
+    "A": "Nicolaus Copernicus",
+    "B": "Albert Einstein",
+    "C": "Krishan Chander",
     "D": "Galileo Galilei"
    },
    "answer": "D",
@@ -3045,7 +3111,7 @@
    "text": "First email (1971) was sent by?",
    "options": {
     "A": "Imran Khan",
-    "B": "Vint Cerf",
+    "B": "Dirham",
     "C": "Pete Hegseth",
     "D": "Ray Tomlinson"
    },
@@ -3066,7 +3132,7 @@
    "srcId": "pms-gk-3996",
    "text": "First handheld mobile phone call (1973)?",
    "options": {
-    "A": "About 17 metres",
+    "A": "Peso",
     "B": "Martin Cooper",
     "C": "A harmful secondary pollutant",
     "D": "Wheat, barley and rye"
@@ -3176,8 +3242,8 @@
    "srcId": "pms-gk-4001",
    "text": "Laws of motion and universal gravitation?",
    "options": {
-    "A": "(4x + 3)²",
-    "B": "Army camp",
+    "A": "Krishan Chander",
+    "B": "Faiz Ahmed Faiz",
     "C": "One of the world's largest salt mines",
     "D": "Isaac Newton"
    },
@@ -3199,9 +3265,9 @@
    "text": "Theory of relativity?",
    "options": {
     "A": "Albert Einstein",
-    "B": "Ain Jalut",
-    "C": "Sigmund Freud",
-    "D": "Hafeez Jalandhari"
+    "B": "Isaac Newton",
+    "C": "Krishan Chander",
+    "D": "Faiz Ahmed Faiz"
    },
    "answer": "A",
    "explanation": "Correct answer: Albert Einstein. He won the Nobel Prize in 1921 for the photoelectric effect. Source: PMS GK PDF p.222.",
@@ -3267,7 +3333,7 @@
     "A": "Series; parallel",
     "B": "Mercury pollution",
     "C": "Ibn al-Haytham",
-    "D": "Louis Pasteur"
+    "D": "Mexico City"
    },
    "answer": "C",
    "explanation": "Correct answer: Ibn al-Haytham. He pioneered the scientific method. Source: PMS GK PDF p.222.",
@@ -3331,7 +3397,7 @@
    "text": "Ballpoint pen?",
    "options": {
     "A": "Lewis Waterman",
-    "B": "Hazrat Idris",
+    "B": "Peso",
     "C": "László Bíró",
     "D": "Convex lens"
    },
@@ -3374,10 +3440,10 @@
    "srcId": "pms-gk-4012",
    "text": "Morse code and electric telegraph?",
    "options": {
-    "A": "5 days",
+    "A": "Byzantines, under Khalid bin Walid",
     "B": "Samuel Morse",
-    "C": "Sibi Mela",
-    "D": "Chaudhry Rahmat Ali, 'Now or Never'"
+    "C": "Hazrat Ali (RA) and Hazrat Muawiya",
+    "D": "IBM Deep Blue"
    },
    "answer": "B",
    "explanation": "Correct answer: Samuel Morse. The first message (1844) was 'What hath God wrought'. Source: PMS GK PDF p.222.",
@@ -3465,7 +3531,7 @@
     "A": "Constitutional monarchy",
     "B": "Manhattan Project",
     "C": "پاؤں",
-    "D": "28/3"
+    "D": "Lira"
    },
    "answer": "B",
    "explanation": "Correct answer: Manhattan Project. (led scientifically by J. Robert Oppenheimer). The first test, called Trinity, took place in July 1945. Source: PMS GK PDF p.223.",
@@ -3484,7 +3550,7 @@
    "srcId": "pms-gk-4018",
    "text": "Dynamo-electric 'father of electricity'?",
    "options": {
-    "A": "SMTP / POP3",
+    "A": "Peso",
     "B": "Namibia, Angola and South Africa",
     "C": "Michael Faraday",
     "D": "Justice Sir Abdul Rashid"
@@ -3640,7 +3706,7 @@
    "options": {
     "A": "Jawaharlal Nehru",
     "B": "Hingol National Park",
-    "C": "6 years",
+    "C": "Madrid",
     "D": "Muhammad Bashir"
    },
    "answer": "D",
@@ -4035,9 +4101,9 @@
    "text": "Law of Independent Assortment was given by?",
    "options": {
     "A": "Gregor Mendel",
-    "B": "10th year of Nabuwwat",
+    "B": "Ottawa",
     "C": "Lyndon B. Johnson",
-    "D": "XXXII (32nd) Olympiad"
+    "D": "Brasília"
    },
    "answer": "A",
    "explanation": "Correct answer: Gregor Mendel. His laws are dominance, segregation and independent assortment, from experiments on pea plants. Source: PMS GK PDF p.227.",
@@ -4101,9 +4167,9 @@
    "text": "Father of the Internet (co-designer of TCP/IP)?",
    "options": {
     "A": "Vint Cerf",
-    "B": "Khunjerab Pass",
-    "C": "20.0–34.9",
-    "D": "Hideki Shirakawa"
+    "B": "John von Neumann",
+    "C": "Alan Turing",
+    "D": "Bill Gates"
    },
    "answer": "A",
    "explanation": "Correct answer: Vint Cerf. Tim Berners-Lee invented the World Wide Web (1989), which is not the same as the Internet. Source: PMS GK PDF p.257.",
@@ -4125,7 +4191,7 @@
     "A": "Yawm al-'Aruba",
     "B": "Henri Becquerel",
     "C": "To tempt with false promises",
-    "D": "Syed Ameer Ali"
+    "D": "Warsaw"
    },
    "answer": "B",
    "explanation": "Correct answer: Henri Becquerel. He shared the 1903 Nobel Prize with Pierre and Marie Curie. Source: PMS GK PDF p.261.",
@@ -4145,8 +4211,8 @@
    "text": "'Abul Bashar' (father of mankind) is the title of?",
    "options": {
     "A": "Hazrat Adam",
-    "B": "Sadruddin Hashwani",
-    "C": "Dr G.W. Leitner",
+    "B": "Imam Abu Hanifa",
+    "C": "Hazrat Mus'ab bin Umair",
     "D": "Nelson Mandela"
    },
    "answer": "A",
@@ -4213,7 +4279,7 @@
     "A": "Jaffar Express",
     "B": "Radiation dose",
     "C": "Judicial appointments",
-    "D": "153–154"
+    "D": "Sound pressure level in decibels"
    },
    "answer": "B",
    "explanation": "Correct answer: Radiation dose. A Geiger counter detects radiation. Source: PMS GK PDF p.268.",
@@ -4254,10 +4320,10 @@
    "srcId": "pms-gk-4972",
    "text": "Benjamin Franklin invented the?",
    "options": {
-    "A": "9 Dhul Hijjah",
-    "B": "Mulla Wajhi",
+    "A": "Bifocal spectacles",
+    "B": "Go to bed",
     "C": "Lightning rod",
-    "D": "Muhammad Ali Bogra"
+    "D": "CDU/CSU led by Friedrich Merz"
    },
    "answer": "C",
    "explanation": "Correct answer: Lightning rod. He also invented bifocals. Source: PMS GK PDF p.273.",
@@ -4276,10 +4342,10 @@
    "srcId": "pms-gk-5009",
    "text": "'Father of Economics'?",
    "options": {
-    "A": "Karl Marx",
-    "B": "David Ricardo",
+    "A": "David Hockney",
+    "B": "Three Gorges Dam",
     "C": "Adam Smith",
-    "D": "Alfred Marshall"
+    "D": "Bakht Nasr"
    },
    "answer": "C",
    "explanation": "Correct answer: Adam Smith. Keynes founded modern macroeconomics. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.274.",
@@ -4298,10 +4364,10 @@
    "srcId": "pms-gk-5035",
    "text": "Soda (carbonated) water was invented by?",
    "options": {
-    "A": "SBP Monetary Policy Committee",
+    "A": "Alexander Graham Bell",
     "B": "Joseph Priestley",
-    "C": "Lok Virsa",
-    "D": "45 years"
+    "C": "Hazrat Yaqub",
+    "D": "Hyderabad Kingsmen"
    },
    "answer": "B",
    "explanation": "Correct answer: Joseph Priestley. He also discovered oxygen. Source: PMS GK PDF p.276.",
@@ -4320,10 +4386,10 @@
    "srcId": "pms-gk-5117",
    "text": "Abdus Salam won the Nobel Prize in Physics in?",
    "options": {
-    "A": "1999",
-    "B": "1974",
+    "A": "1977",
+    "B": "1981",
     "C": "1979",
-    "D": "1983"
+    "D": "1974"
    },
    "answer": "C",
    "explanation": "Correct answer: 1979. He shared it with Glashow and Weinberg. He was the first Pakistani Nobel laureate. Source: PMS GK PDF p.280.",
@@ -4364,10 +4430,10 @@
    "srcId": "pms-gk-5337",
    "text": "Cosmic rays were discovered by?",
    "options": {
-    "A": "Karl Landsteiner",
-    "B": "Marie and Pierre Curie",
+    "A": "Jameel Ahmad",
+    "B": "Clean Development Mechanism",
     "C": "Victor Hess",
-    "D": "Marie Curie"
+    "D": "William Cowper"
    },
    "answer": "C",
    "explanation": "Correct answer: Victor Hess. He used balloon flights and won the Nobel Prize in 1936. Source: PMS GK PDF p.290.",
@@ -4386,9 +4452,9 @@
    "srcId": "pms-gk-5341",
    "text": "Gamma rays were discovered by?",
    "options": {
-    "A": "James Chadwick",
-    "B": "Wilhelm Röntgen",
-    "C": "Marie and Pierre Curie",
+    "A": "Diamer-Bhasha Dam",
+    "B": "North Macedonia",
+    "C": "António Guterres",
     "D": "Paul Villard"
    },
    "answer": "D",
@@ -4408,10 +4474,10 @@
    "srcId": "pms-gk-5384",
    "text": "Germ theory of disease is associated with?",
    "options": {
-    "A": "No law repugnant to the Quran and Sunnah",
-    "B": "Fatima Jinnah",
+    "A": "Lyndon B. Johnson",
+    "B": "Carlos Alcaraz",
     "C": "Louis Pasteur",
-    "D": "Article 51"
+    "D": "Michael Faraday"
    },
    "answer": "C",
    "explanation": "Correct answer: Louis Pasteur. Pasteur also invented pasteurisation. Source: PMS GK PDF p.293.",
@@ -4430,9 +4496,9 @@
    "srcId": "pms-gk-5408",
    "text": "'Father of the atomic bomb'?",
    "options": {
-    "A": "Vinson Massif",
-    "B": "Ahmad Shah Abdali defeated the Marathas",
-    "C": "Ahmed Aboul Gheit",
+    "A": "Hans J. Morgenthau",
+    "B": "National Finance Commission",
+    "C": "Wang Yi",
     "D": "J. Robert Oppenheimer"
    },
    "answer": "D",
@@ -4452,10 +4518,10 @@
    "srcId": "pms-gk-5415",
    "text": "Musical instrument invented in Pakistan?",
    "options": {
-    "A": "Max Weber",
+    "A": "Chief Election Commissioner",
     "B": "Sagar Veena",
-    "C": "About 909 km",
-    "D": "Tunku Abdul Rahman"
+    "C": "Sir John Marshall",
+    "D": "Ajeet Javed"
    },
    "answer": "B",
    "explanation": "Correct answer: Sagar Veena. It is developed in Lahore. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.294.",
@@ -4475,9 +4541,9 @@
    "text": "2025 Nobel Prize in Physiology/Medicine was for?",
    "options": {
     "A": "Peripheral immune tolerance",
-    "B": "mRNA vaccine technology",
-    "C": "Metal-organic frameworks",
-    "D": "Macroscopic quantum tunnelling"
+    "B": "A woman Secretary-General",
+    "C": "Liberals under Mark Carney",
+    "D": "Bilateral cooperative approaches and carbon trading"
    },
    "answer": "A",
    "explanation": "Correct answer: Peripheral immune tolerance. The work concerns regulatory T-cells. Source: PMS GK PDF p.294.",
@@ -4497,9 +4563,9 @@
    "text": "Oxygen was discovered by?",
    "options": {
     "A": "Joseph Priestley (1774) — and independently Scheele",
-    "B": "Saad bin Abi Waqqas defeated the Sassanids",
-    "C": "Rapid Support Forces (RSF), led by Mohamed Hamdan Dagalo",
-    "D": "Macroscopic quantum tunnelling in electric circuits"
+    "B": "Joseph Priestley (1,507.9) — and independently Scheele",
+    "C": "Joseph Priestley (1,986.88) — and independently Scheele",
+    "D": "Joseph Priestley (1,649.82) — and independently Scheele"
    },
    "answer": "A",
    "explanation": "Correct answer: Joseph Priestley (1774) — and independently Scheele. Lavoisier named it. Source: PMS GK PDF p.301.",
@@ -4518,10 +4584,10 @@
    "srcId": "pms-gk-5665",
    "text": "Integrated circuit was invented by?",
    "options": {
-    "A": "Kip",
+    "A": "Muhammad Bashir",
     "B": "Jack Kilby",
-    "C": "Gordon Moore",
-    "D": "Henry Greathead"
+    "C": "Quick Response",
+    "D": "Adi Dassler"
    },
    "answer": "B",
    "explanation": "Correct answer: Jack Kilby. Kilby won the Nobel in 2000. Source: PMS GK PDF p.306.",
@@ -4540,9 +4606,9 @@
    "srcId": "pms-gk-5682",
    "text": "Cotton gin (1793–94) was invented by?",
    "options": {
-    "A": "Edward Jenner",
-    "B": "Jaun Elia",
-    "C": "Samuel Morse",
+    "A": "Mumtaz Mufti",
+    "B": "Gianni Infantino",
+    "C": "Tashkent Declaration",
     "D": "Eli Whitney"
    },
    "answer": "D",
@@ -4563,9 +4629,9 @@
    "text": "Transistor was invented (1947) at?",
    "options": {
     "A": "Bell Laboratories",
-    "B": "Khyber Pakhtunkhwa",
-    "C": "Celeste Saulo",
-    "D": "Henley Passport Index"
+    "B": "Johannes Gutenberg",
+    "C": "Dennis Ritchie",
+    "D": "Javier Milei"
    },
    "answer": "A",
    "explanation": "Correct answer: Bell Laboratories. The inventors were Bardeen, Brattain and Shockley. Source: PMS GK PDF p.308.",
@@ -4584,9 +4650,9 @@
    "srcId": "pms-gk-5746",
    "text": "Gramophone (flat disc) was invented by?",
    "options": {
-    "A": "Maulana Jalaluddin Rumi",
-    "B": "Ho Chi Minh",
-    "C": "Yen / Won",
+    "A": "Vitamin A",
+    "B": "Ahmad Shah Abdali",
+    "C": "Hashim Khan",
     "D": "Emile Berliner"
    },
    "answer": "D",
@@ -4606,9 +4672,9 @@
    "srcId": "pms-gk-5814",
    "text": "'Father of Sociology' (coined the term)?",
    "options": {
-    "A": "Herodotus",
-    "B": "Jean-Jacques Rousseau",
-    "C": "Herbert Spencer",
+    "A": "Multi-Tool Word",
+    "B": "New Delhi",
+    "C": "Tim Berners-Lee",
     "D": "Auguste Comte"
    },
    "answer": "D",
@@ -4628,9 +4694,9 @@
    "srcId": "pms-gk-5821",
    "text": "'Father of Indian archaeology'?",
    "options": {
-    "A": "Bakht Nasr",
-    "B": "Professional / expert",
-    "C": "Hybrid computer",
+    "A": "Muhammad Bashir",
+    "B": "Quick Response",
+    "C": "Adi Dassler",
     "D": "Alexander Cunningham"
    },
    "answer": "D",
@@ -4650,10 +4716,10 @@
    "srcId": "pms-gk-5946",
    "text": "Instrument to measure fluid (gas) pressure?",
    "options": {
-    "A": "SiO2",
-    "B": "REDD+",
+    "A": "Khabar-e-Ahad",
+    "B": "Novelist",
     "C": "Manometer",
-    "D": "Zimbabwe"
+    "D": "Lisp"
    },
    "answer": "C",
    "explanation": "Correct answer: Manometer. A barometer measures atmospheric pressure. Source: PMS GK PDF p.320.",
@@ -4672,9 +4738,9 @@
    "srcId": "pms-gk-5981",
    "text": "Father of the Indian Constitution?",
    "options": {
-    "A": "Norwegian Academy of Science and Letters",
-    "B": "Sanju Samson",
-    "C": "8th term as a non-permanent member",
+    "A": "High Pressure Processing",
+    "B": "Surah Al-Fatihah",
+    "C": "Ernest Hemingway",
     "D": "B. R. Ambedkar"
    },
    "answer": "D",
@@ -4694,10 +4760,10 @@
    "srcId": "pms-gk-6016",
    "text": "Father of Scientific Management?",
    "options": {
-    "A": "Henry Ford",
+    "A": "Hazrat Ali Hujwiri",
     "B": "F. W. Taylor",
-    "C": "Max Weber",
-    "D": "William Harvey"
+    "C": "John F. Kennedy",
+    "D": "Amir Timur"
    },
    "answer": "B",
    "explanation": "Correct answer: F. W. Taylor. W. Taylor. W. Taylor. W. Taylor. W. Taylor. W. Taylor. W. Taylor. W. Taylor. W. Taylor. W. Taylor. W. Taylor. W. Taylor. W. Taylor. W. Taylor. Henri Fayol is the father of modern management. Source: PMS GK PDF p.323.",
@@ -4738,9 +4804,9 @@
    "srcId": "pms-gk-6107",
    "text": "Not a pressure-measuring instrument: barometer, manometer, galvanometer?",
    "options": {
-    "A": "Euro",
-    "B": "Nairobi",
-    "C": "Knesset",
+    "A": "Lira",
+    "B": "Algebra",
+    "C": "Khaur",
     "D": "Galvanometer"
    },
    "answer": "D",
@@ -4782,10 +4848,10 @@
    "srcId": "pms-gk-6193",
    "text": "'Father of History'?",
    "options": {
-    "A": "Rawalpindi",
+    "A": "Qiyas",
     "B": "Herodotus",
-    "C": "Mu'tah",
-    "D": "Nitrogen"
+    "C": "Fath-ul-Futuh",
+    "D": "Al-Kawthar"
    },
    "answer": "B",
    "explanation": "Correct answer: Herodotus. He was a Greek historian who wrote 'The Histories' about the Greco-Persian wars. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.332.",
@@ -4805,9 +4871,9 @@
    "text": "'Father of Modern Psychology'?",
    "options": {
     "A": "Wilhelm Wundt",
-    "B": "Sigmund Freud",
-    "C": "Carl Linnaeus",
-    "D": "Carl Jung"
+    "B": "Kamila Shamsie",
+    "C": "Hazrat Hamza",
+    "D": "The President"
    },
    "answer": "A",
    "explanation": "Correct answer: Wilhelm Wundt. He set up the first psychology lab (Leipzig, 1879). Source: PMS GK PDF p.338.",
