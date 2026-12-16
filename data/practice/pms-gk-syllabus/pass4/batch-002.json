@@ -7,10 +7,10 @@
       "id": 151,
       "subpoint": "a.xii",
       "options": {
-        "A": "8 medals (1 silver, 7 bronze, no gold), 32nd",
-        "B": "12 medals (3 silver, 9 bronze, no gold), 27th",
+        "A": "7 medals (1 silver, 6 bronze, no gold), 34th",
+        "B": "14 medals (1 gold, 4 silver, 9 bronze), 24th",
         "C": "10 medals (2 silver, 8 bronze, no gold), 29th",
-        "D": "15 medals (4 silver, 11 bronze, no gold), 25th"
+        "D": "10 medals (3 silver, 7 bronze, no gold), 27th"
       }
     },
     {
@@ -18,19 +18,19 @@
       "subpoint": "a.xii",
       "options": {
         "A": "Los Angeles 2028, then Brisbane 2032",
-        "B": "Paris 2024, then Los Angeles 2028",
-        "C": "Brisbane 2032, then Los Angeles 2028",
-        "D": "Tokyo 2020, then Paris 2024"
+        "B": "Brisbane 2028, then Los Angeles 2032",
+        "C": "Los Angeles 2028, then Tokyo 2032",
+        "D": "London 2028, then Brisbane 2032"
       }
     },
     {
       "id": 153,
       "subpoint": "a.i",
       "options": {
-        "A": "Operation Zarb-e-Azb",
+        "A": "Operation Azm-e-Istehkam",
         "B": "Operation Ghazab lil-Haq",
-        "C": "Operation Swift Retort",
-        "D": "Operation Marg Bar Sarmachar"
+        "C": "Operation Radd-ul-Fasaad",
+        "D": "Operation Zarb-e-Azb"
       }
     },
     {
@@ -39,8 +39,8 @@
       "options": {
         "A": "Eid-ul-Fitr",
         "B": "Eid-ul-Adha",
-        "C": "Ramadan ceasefire",
-        "D": "Ashura observance"
+        "C": "Ashura",
+        "D": "Eid Milad-un-Nabi"
       }
     },
     {
@@ -48,34 +48,34 @@
       "subpoint": "a.i",
       "options": {
         "A": "TTP and ISIS-Khorasan",
-        "B": "Tunku Abdul Rahman",
-        "C": "Khwaja Mir Dard",
-        "D": "Sadruddin Hashwani"
+        "B": "BLA and Jundullah",
+        "C": "Al-Qaeda and Haqqani Network",
+        "D": "Lashkar-e-Jhangvi and Sipah-e-Sahaba"
       }
     },
     {
       "id": 156,
       "subpoint": "a.viii",
       "options": {
-        "A": "Operation Prosperity Guardian",
-        "B": "Operation Midnight Hammer",
+        "A": "Operation Desert Storm",
+        "B": "Operation Rolling Thunder",
         "C": "Operation Inherent Resolve",
         "D": "Operation Epic Fury"
       }
     },
     {
       "id": 157,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Uncrewed lunar flyby demonstration",
-        "B": "First SLS launch without crew",
-        "C": "Artemis I uncrewed test flight",
+        "A": "Uncrewed test flight of the Orion capsule",
+        "B": "Lunar landing mission of the Artemis programme",
+        "C": "Commercial lunar cargo mission",
         "D": "Crewed mission of the Artemis programme"
       }
     },
     {
       "id": 158,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
         "A": "Reid Wiseman",
         "B": "Victor Glover",
@@ -85,31 +85,31 @@
     },
     {
       "id": 159,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Endurance",
-        "B": "Resilience",
+        "A": "Columbia",
+        "B": "Freedom",
         "C": "Integrity",
-        "D": "Discovery"
+        "D": "Endeavour"
       }
     },
     {
       "id": 160,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
         "A": "Apollo 11",
         "B": "Apollo 15",
         "C": "Apollo 17",
-        "D": "Apollo 13"
+        "D": "Apollo 16"
       }
     },
     {
       "id": 161,
       "subpoint": "a.viii",
       "options": {
-        "A": "Awami League",
-        "B": "Jatiya Party",
-        "C": "Bangladesh Jamaat-e-Islami",
+        "A": "Bangladesh Jamaat-e-Islami",
+        "B": "Awami League",
+        "C": "Jatiya Party (Ershad)",
         "D": "Bangladesh Nationalist Party"
       }
     },
@@ -118,8 +118,8 @@
       "subpoint": "a.viii",
       "options": {
         "A": "Tarique Rahman",
-        "B": "Sheikh Hasina",
-        "C": "Dr Muhammad Yunus",
+        "B": "Mirza Fakhrul Islam",
+        "C": "Sheikh Hasina",
         "D": "Khaleda Zia"
       }
     },
@@ -129,8 +129,8 @@
       "options": {
         "A": "Fakhruddin Ahmed",
         "B": "Dr Muhammad Yunus",
-        "C": "Tarique Rahman",
-        "D": "Khaleda Zia"
+        "C": "Iajuddin Ahmed",
+        "D": "Moeen U Ahmed"
       }
     },
     {
@@ -139,8 +139,8 @@
       "options": {
         "A": "Nepali Congress",
         "B": "Rastriya Swatantra Party",
-        "C": "Nepali Congress and allied parties",
-        "D": "South Africa beat Australia"
+        "C": "CPN (UML)",
+        "D": "CPN (Maoist Centre)"
       }
     },
     {
@@ -149,8 +149,8 @@
       "options": {
         "A": "KP Sharma Oli",
         "B": "Balendra (Balen) Shah",
-        "C": "Sher Bahadur Deuba",
-        "D": "Pushpa Kamal Dahal"
+        "C": "Pushpa Kamal Dahal (Prachanda)",
+        "D": "Sher Bahadur Deuba"
       }
     },
     {
@@ -159,27 +159,27 @@
       "options": {
         "A": "Bidya Devi Bhandari",
         "B": "Sushila Karki",
-        "C": "Onsari Gharti Magar",
-        "D": "Ram Baran Yadav"
+        "C": "Pampha Bhusal",
+        "D": "Sahana Pradhan"
       }
     },
     {
       "id": 167,
       "subpoint": "a.viii",
       "options": {
-        "A": "240",
-        "B": "300",
+        "A": "165",
+        "B": "240",
         "C": "275",
-        "D": "325"
+        "D": "330"
       }
     },
     {
       "id": 168,
       "subpoint": "a.viii",
       "options": {
-        "A": "Ali Larijani",
-        "B": "Mohsen Rezaei",
-        "C": "Hassan Rouhani",
+        "A": "Ayatollah Alireza Arafi",
+        "B": "Ayatollah Sadeq Amoli Larijani",
+        "C": "Ayatollah Mohammad Mohammadi Golpayegani",
         "D": "Ayatollah Mojtaba Khamenei"
       }
     },
@@ -190,7 +190,7 @@
         "A": "Assembly of Experts",
         "B": "Guardian Council",
         "C": "Expediency Discernment Council",
-        "D": "Islamic Consultative Assembly"
+        "D": "Islamic Consultative Assembly (Majlis)"
       }
     },
     {
@@ -198,14 +198,14 @@
       "subpoint": "a.vi",
       "options": {
         "A": "Evian-les-Bains, France",
-        "B": "Indian and Eurasian plates",
-        "C": "'Jinnah: Creator of Pakistan' by Hector Bolitho",
-        "D": "Peace for all, dignity for all"
+        "B": "Biarritz, France",
+        "C": "Kananaskis, Canada",
+        "D": "Hiroshima, Japan"
       }
     },
     {
       "id": 171,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
         "A": "USA, UK, France, Germany, Italy, Japan, Russia",
         "B": "USA, UK, France, Germany, Italy, Canada, Australia",
@@ -219,8 +219,8 @@
       "options": {
         "A": "Astana, Kazakhstan",
         "B": "Bishkek, Kyrgyzstan",
-        "C": "New Delhi, India",
-        "D": "Qingdao, China"
+        "C": "Tashkent, Uzbekistan",
+        "D": "Tianjin, China"
       }
     },
     {
@@ -229,7 +229,7 @@
       "options": {
         "A": "India",
         "B": "Pakistan",
-        "C": "Kazakhstan",
+        "C": "Iran",
         "D": "Russia"
       }
     },
@@ -237,40 +237,40 @@
       "id": 174,
       "subpoint": "a.vi",
       "options": {
-        "A": "Kazan, Russia",
+        "A": "Brasília, Brazil",
         "B": "New Delhi, India",
-        "C": "Johannesburg, South Africa",
-        "D": "Brasília, Brazil"
+        "C": "Moscow, Russia",
+        "D": "Johannesburg, South Africa"
       }
     },
     {
       "id": 175,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
         "A": "United States",
-        "B": "Brazil",
-        "C": "India",
-        "D": "South Africa"
+        "B": "South Africa",
+        "C": "Brazil",
+        "D": "United Kingdom"
       }
     },
     {
       "id": 176,
       "subpoint": "a.vi",
       "options": {
-        "A": "Bengaluru",
-        "B": "Mumbai",
+        "A": "Mumbai",
+        "B": "Bengaluru",
         "C": "New Delhi",
         "D": "Hyderabad"
       }
     },
     {
       "id": 177,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
         "A": "3 November 2026",
-        "B": "5 November 2026",
-        "C": "3 November 2025",
-        "D": "8 November 2026"
+        "B": "10 November 2026",
+        "C": "27 October 2026",
+        "D": "5 November 2026"
       }
     },
     {
@@ -288,8 +288,8 @@
       "subpoint": "a.i",
       "options": {
         "A": "Reza Baqir",
-        "B": "Murtaza Syed",
-        "C": "Yaseen Anwar",
+        "B": "Tariq Bajwa",
+        "C": "Ashraf Mahmood Wathra",
         "D": "Jameel Ahmad"
       }
     },
@@ -297,9 +297,9 @@
       "id": 180,
       "subpoint": "a.i",
       "options": {
-        "A": "$18.5 billion",
-        "B": "$22.0 billion",
-        "C": "$16.8 billion",
+        "A": "$17.5 billion",
+        "B": "$23.8 billion",
+        "C": "$15.4 billion",
         "D": "$20.2 billion"
       }
     },
@@ -308,28 +308,28 @@
       "subpoint": "a.i",
       "options": {
         "A": "M. John Harrison, 'The End of Everything'",
-        "B": "Samantha Harvey, 'Orbital'",
-        "C": "David Szalay, 'Flesh'",
-        "D": "Paul Lynch, 'Prophet Song'"
+        "B": "Ali Smith, 'Gliff'",
+        "C": "Sarah Moss, 'The Fell Year'",
+        "D": "Rachel Cusk, 'Parade of Silence'"
       }
     },
     {
       "id": 182,
       "subpoint": "a.i",
       "options": {
-        "A": "Samantha Harvey, 'Orbital'",
+        "A": "Kiran Desai, 'The Loneliness of Sonia and Sunny'",
         "B": "David Szalay, 'Flesh'",
-        "C": "Anna Burns, 'Milkman'",
-        "D": "Damon Galgut, 'The Promise'"
+        "C": "Susan Choi, 'Flashlight'",
+        "D": "Andrew Miller, 'The Land in Winter'"
       }
     },
     {
       "id": 183,
       "subpoint": "a.i",
       "options": {
-        "A": "'Kairos' by Jenny Erpenbeck",
-        "B": "'Heart Lamp' by Banu Mushtaq",
-        "C": "'Time Shelter' by Georgi Gospodinov",
+        "A": "'Heart Lamp' by Banu Mushtaq",
+        "B": "'Time Shelter' by Georgi Gospodinov",
+        "C": "'Kairos' by Jenny Erpenbeck",
         "D": "'Taiwan Travelogue' by Yáng Shuāng-zǐ"
       }
     },
@@ -337,39 +337,39 @@
       "id": 184,
       "subpoint": "a.vi",
       "options": {
-        "A": "Nicolás Maduro",
-        "B": "Juan Guaidó",
+        "A": "Diosdado Cabello",
+        "B": "María Corina Machado",
         "C": "Delcy Rodríguez",
-        "D": "Hugo Chávez"
+        "D": "Edmundo González Urrutia"
       }
     },
     {
       "id": 185,
       "subpoint": "a.vi",
       "options": {
-        "A": "Gen Vladimir Padrino López",
-        "B": "Chief of Staff Delcy Rodríguez",
-        "C": "Interior Minister Diosdado Cabello",
+        "A": "Interior Minister Diosdado Cabello",
+        "B": "Foreign Minister Yván Gil",
+        "C": "Attorney General Tarek William Saab",
         "D": "Defence Minister Vladimir Padrino López"
       }
     },
     {
       "id": 186,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
         "A": "Rapid Support Forces (RSF), led by Mohamed Hamdan Dagalo",
-        "B": "The Sudanese Armed Forces and the Rapid Support Forces",
-        "C": "Government forces and rebel militias in Darfur",
-        "D": "A program that converses with users in natural language"
+        "B": "Sudan People's Liberation Movement-North, led by Abdelaziz al-Hilu",
+        "C": "Justice and Equality Movement, led by Gibril Ibrahim",
+        "D": "Sudan Liberation Army, led by Minni Minnawi"
       }
     },
     {
       "id": 187,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
         "A": "El Fasher",
         "B": "Nyala",
-        "C": "Geneina",
+        "C": "El Geneina",
         "D": "Zalingei"
       }
     },
@@ -378,44 +378,44 @@
       "subpoint": "a.vi",
       "options": {
         "A": "Kamil Idris",
-        "B": "Propane and butane",
-        "C": "Concave mirror",
-        "D": "Olaf Scholz"
+        "B": "Abdalla Hamdok",
+        "C": "Mariam al-Mahdi",
+        "D": "Ibrahim Ghandour"
       }
     },
     {
       "id": 189,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
         "A": "Terence Tao",
-        "B": "Andrew Wiles",
+        "B": "Michel Talagrand",
         "C": "Gerd Faltings",
-        "D": "Grigori Perelman"
+        "D": "Masaki Kashiwara"
       }
     },
     {
       "id": 190,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
         "A": "Royal Swedish Academy of Sciences",
-        "B": "International Mathematical Union",
+        "B": "Norwegian Nobel Committee",
         "C": "Norwegian Academy of Science and Letters",
-        "D": "Clay Mathematics Institute"
+        "D": "International Mathematical Union"
       }
     },
     {
       "id": 191,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
         "A": "Tommy Koh (Singapore), Runa Khan (Bangladesh), Bo Kyi",
-        "B": "Pressure and friction melt a thin water layer",
-        "C": "Qualifications and disqualifications of MPs",
-        "D": "International Criminal Court and its officials"
+        "B": "Vandana Shiva (India), Sunita Narain (India), Ayesha Jalal (Pakistan)",
+        "C": "Ela Bhatt (India), Muhammad Yunus (Bangladesh), Aung San Suu Kyi (Myanmar)",
+        "D": "Anwar Ibrahim (Malaysia), Tri Rismaharini (Indonesia), Maria Ressa (Philippines)"
       }
     },
     {
       "id": 192,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
         "A": "Philippines",
         "B": "Indonesia",
@@ -425,21 +425,21 @@
     },
     {
       "id": 193,
-      "subpoint": "a.iv",
+      "subpoint": "a.xi",
       "options": {
-        "A": "The Reconstruction of Religious Thought in Islam",
+        "A": "Malala Yousafzai, Abdus Salam, Arfa Karim",
         "B": "Abdul Sattar Edhi, Akhtar Hameed Khan, Asma Jahangir",
-        "C": "Cleaning of blood by a machine when kidneys fail",
-        "D": "Land heats faster than water, creating low pressure over land"
+        "C": "Imran Khan, Abdul Qadeer Khan, Jehangir Khan",
+        "D": "Benazir Bhutto, Fatima Jinnah, Begum Rana Liaquat Ali Khan"
       }
     },
     {
       "id": 194,
       "subpoint": "a.ix",
       "options": {
-        "A": "Kilian Jornet",
-        "B": "Reinhold Messner",
-        "C": "Nirmal Purja (without nickname)",
+        "A": "Reinhold Messner",
+        "B": "Ed Viesturs",
+        "C": "Kami Rita Sherpa",
         "D": "Nirmal 'Nims' Purja"
       }
     },
@@ -447,20 +447,20 @@
       "id": 195,
       "subpoint": "a.ix",
       "options": {
-        "A": "President Ebrahim Raisi",
+        "A": "President Masoud Pezeshkian",
         "B": "Supreme Leader Ayatollah Ali Khamenei",
-        "C": "IRGC Commander Hossein Salami",
-        "D": "President Masoud Pezeshkian"
+        "C": "Speaker Mohammad Bagher Ghalibaf",
+        "D": "Foreign Minister Abbas Araghchi"
       }
     },
     {
       "id": 196,
       "subpoint": "a.ix",
       "options": {
-        "A": "Li Keqiang",
-        "B": "Wen Jiabao",
+        "A": "Wen Jiabao",
+        "B": "Li Peng",
         "C": "Zhu Rongji",
-        "D": "Li Peng"
+        "D": "Li Keqiang"
       }
     },
     {
@@ -468,9 +468,9 @@
       "subpoint": "a.ix",
       "options": {
         "A": "Ratko Mladić",
-        "B": "Feeling ill",
-        "C": "Qurratulain Hyder",
-        "D": "Hazrat Hamza"
+        "B": "Radovan Karadžić",
+        "C": "Slobodan Milošević",
+        "D": "Biljana Plavšić"
       }
     },
     {
@@ -478,7 +478,7 @@
       "subpoint": "a.ix",
       "options": {
         "A": "Sir Viv Richards",
-        "B": "Sir Frank Worrell",
+        "B": "Brian Lara",
         "C": "Sir Clive Lloyd",
         "D": "Sir Garfield (Garry) Sobers"
       }
@@ -488,9 +488,9 @@
       "subpoint": "a.ix",
       "options": {
         "A": "Sheikh Hamad bin Khalifa Al Thani",
-        "B": "Olaf Scholz",
-        "C": "In good times and bad",
-        "D": "Idealistic but unrealistic"
+        "B": "Sheikh Tamim bin Hamad Al Thani",
+        "C": "Sheikh Khalifa bin Hamad Al Thani",
+        "D": "Sheikh Jassim bin Hamad Al Thani"
       }
     },
     {
@@ -498,9 +498,9 @@
       "subpoint": "a.ix",
       "options": {
         "A": "King Olav V",
-        "B": "King Haakon VII",
+        "B": "King Carl XVI Gustaf",
         "C": "King Harald V",
-        "D": "King Oscar II"
+        "D": "King Frederik X"
       }
     },
     {
@@ -508,9 +508,9 @@
       "subpoint": "a.ix",
       "options": {
         "A": "Marjane Satrapi",
-        "B": "Forough Farrokhzad",
-        "C": "Azar Nafisi",
-        "D": "Sima Bina"
+        "B": "Azar Nafisi",
+        "C": "Shirin Ebadi",
+        "D": "Shirin Neshat"
       }
     },
     {
@@ -518,19 +518,19 @@
       "subpoint": "a.ix",
       "options": {
         "A": "David Hockney",
-        "B": "Richard Hamilton",
-        "C": "Peter Blake",
-        "D": "Roy Lichtenstein"
+        "B": "Damien Hirst",
+        "C": "Banksy",
+        "D": "Peter Blake"
       }
     },
     {
       "id": 203,
       "subpoint": "a.ix",
       "options": {
-        "A": "Martin Luther King Jr.",
-        "B": "John Lewis",
+        "A": "Rev. Al Sharpton",
+        "B": "Andrew Young",
         "C": "Rev. Jesse Jackson",
-        "D": "Malcolm X"
+        "D": "Rev. Joseph Lowery"
       }
     },
     {
@@ -539,8 +539,8 @@
       "options": {
         "A": "Betty Friedan",
         "B": "Gloria Steinem",
-        "C": "Simone de Beauvoir",
-        "D": "Susan B. Anthony"
+        "C": "Angela Davis",
+        "D": "Germaine Greer"
       }
     },
     {
@@ -548,29 +548,29 @@
       "subpoint": "a.ix",
       "options": {
         "A": "Yayoi Kusama",
-        "B": "Marina Abramović",
-        "C": "Louise Bourgeois",
-        "D": "Cindy Sherman"
+        "B": "Takashi Murakami",
+        "C": "Yoko Ono",
+        "D": "Chiharu Shiota"
       }
     },
     {
       "id": 206,
       "subpoint": "a.i",
       "options": {
-        "A": "3.4%",
+        "A": "2.7%",
         "B": "3.7%",
-        "C": "2.6%",
-        "D": "4.4%"
+        "C": "4.2%",
+        "D": "3.1%"
       }
     },
     {
       "id": 207,
       "subpoint": "a.i",
       "options": {
-        "A": "Fell sharply to a multi-year low",
-        "B": "Remained largely flat year-on-year",
+        "A": "Fell sharply after a market crash",
+        "B": "Stayed flat throughout the year",
         "C": "Hit record highs",
-        "D": "Declined amid sustained foreign selling"
+        "D": "Was suspended for six months"
       }
     },
     {
@@ -587,90 +587,90 @@
       "id": 209,
       "subpoint": "a.viii",
       "options": {
-        "A": "Olaf Scholz",
-        "B": "To curse / condemn",
-        "C": "Kofi Annan and the United Nations",
+        "A": "Mohammed al-Bashir",
+        "B": "Mazloum Abdi",
+        "C": "Riyad Hijab",
         "D": "Ahmed al-Sharaa"
       }
     },
     {
       "id": 210,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
         "A": "Joseph Aoun",
-        "B": "Najib Mikati",
+        "B": "Nawaf Salam",
         "C": "Michel Aoun",
-        "D": "Saad Hariri"
+        "D": "Samir Geagea"
       }
     },
     {
       "id": 211,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
-        "A": "20 January 2017",
-        "B": "20 January 2021",
-        "C": "20 January 2024",
+        "A": "6 January 2025",
+        "B": "5 November 2024",
+        "C": "20 February 2025",
         "D": "20 January 2025"
       }
     },
     {
       "id": 212,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
         "A": "Liberation Day",
-        "B": "America First Day",
-        "C": "Reciprocal Tariff Day",
-        "D": "Trade Reset Day"
+        "B": "Independence Day",
+        "C": "Victory Day",
+        "D": "Reciprocity Day"
       }
     },
     {
       "id": 213,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Scott Morrison",
+        "A": "Peter Dutton",
         "B": "Anthony Albanese",
-        "C": "Peter Dutton",
-        "D": "Malcolm Turnbull"
+        "C": "Scott Morrison",
+        "D": "Sussan Ley"
       }
     },
     {
       "id": 214,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
         "A": "Romania",
-        "B": "Croatia",
+        "B": "Poland",
         "C": "Bulgaria",
-        "D": "Poland"
+        "D": "Hungary"
       }
     },
     {
       "id": 215,
-      "subpoint": "a.iv",
+      "subpoint": "a.xi",
       "options": {
         "A": "Timor-Leste",
         "B": "Papua New Guinea",
-        "C": "Cambodia",
-        "D": "Laos"
+        "C": "Sri Lanka",
+        "D": "Bhutan"
       }
     },
     {
       "id": 216,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Saudi Arabia",
-        "B": "United Arab Emirates",
+        "A": "Malaysia",
+        "B": "Türkiye",
         "C": "Indonesia",
-        "D": "Egypt"
+        "D": "Nigeria"
       }
     },
     {
       "id": 217,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Department of Homeland Security",
+        "A": "Department of State",
         "B": "Department of Defense",
-        "C": "Department of State",
-        "D": "Department of Commerce"
+        "C": "Department of Homeland Security",
+        "D": "Department of Veterans Affairs"
       }
     },
     {
@@ -680,7 +680,7 @@
         "A": "China",
         "B": "Russia",
         "C": "United States",
-        "D": "Brazil"
+        "D": "India"
       }
     },
     {
@@ -688,9 +688,9 @@
       "subpoint": "a.xii",
       "options": {
         "A": "Harry Kane",
-        "B": "Erling Haaland",
-        "C": "Kylian Mbappé",
-        "D": "Rodri"
+        "B": "Lamine Yamal",
+        "C": "Ousmane Dembélé",
+        "D": "Kylian Mbappé"
       }
     },
     {
@@ -698,8 +698,8 @@
       "subpoint": "a.xii",
       "options": {
         "A": "Aitana Bonmatí",
-        "B": "Alex Morgan",
-        "C": "Sam Kerr",
+        "B": "Ada Hegerberg",
+        "C": "Lauren James",
         "D": "Alexia Putellas"
       }
     },
@@ -708,18 +708,18 @@
       "subpoint": "a.xii",
       "options": {
         "A": "Manchester City",
-        "B": "Olaf Scholz",
-        "C": "Hasan Abdal to Khunjerab",
-        "D": "Quaid-e-Azam Muhammad Ali Jinnah"
+        "B": "Arsenal",
+        "C": "Paris Saint-Germain",
+        "D": "Real Madrid"
       }
     },
     {
       "id": 222,
       "subpoint": "a.xii",
       "options": {
-        "A": "The Spectator and Tatler",
-        "B": "Peace for all, dignity for all",
-        "C": "Barack Obama",
+        "A": "Donald Trump",
+        "B": "Pope Leo XIV",
+        "C": "Volodymyr Zelensky",
         "D": "The Architects of AI"
       }
     },
@@ -727,10 +727,10 @@
       "id": 223,
       "subpoint": "a.xii",
       "options": {
-        "A": "England",
-        "B": "Australia",
+        "A": "Bangladesh",
+        "B": "Zimbabwe",
         "C": "Sri Lanka",
-        "D": "New Zealand"
+        "D": "West Indies"
       }
     },
     {
@@ -740,136 +740,136 @@
         "A": "Shan Masood",
         "B": "Mohammad Rizwan",
         "C": "Babar Azam",
-        "D": "Sarfaraz Ahmed"
+        "D": "Saud Shakeel"
       }
     },
     {
       "id": 225,
       "subpoint": "a.xii",
       "options": {
-        "A": "Shaheen Afridi",
+        "A": "Salman Ali Agha",
         "B": "Sahibzada Farhan",
-        "C": "Mohammad Rizwan",
-        "D": "Shadab Khan"
+        "C": "Shaheen Shah Afridi",
+        "D": "Babar Azam"
       }
     },
     {
       "id": 226,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
         "A": "Jiuquan Satellite Launch Centre, China",
-        "B": "Taiyuan Satellite Launch Centre (Shanxi)",
+        "B": "Wenchang Spacecraft Launch Site, China",
         "C": "Yangjiang Seashore Launch Centre, China",
-        "D": "Wenchang Space Launch Site (Hainan)"
+        "D": "Xichang Satellite Launch Centre, China"
       }
     },
     {
       "id": 227,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Jiuquan Satellite Launch Center (Gansu)",
-        "B": "Xichang Satellite Launch Center (Sichuan)",
+        "A": "Jiuquan Satellite Launch Centre (Gansu)",
+        "B": "Xichang Satellite Launch Centre (Sichuan)",
         "C": "Taiyuan Satellite Launch Centre (Shanxi)",
-        "D": "Wenchang Space Launch Site (Hainan)"
+        "D": "Wenchang Spacecraft Launch Site (Hainan)"
       }
     },
     {
       "id": 228,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Xichang Satellite Launch Center, China",
-        "B": "Wenchang Space Launch Site, China",
+        "A": "Taiyuan Satellite Launch Centre, China",
+        "B": "Xichang Satellite Launch Centre, China",
         "C": "Jiuquan Satellite Launch Centre, China",
-        "D": "Taiyuan Satellite Launch Centre, China"
+        "D": "Wenchang Spacecraft Launch Site, China"
       }
     },
     {
       "id": 229,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Turkey–Syria border quake",
-        "B": "Morocco Al Haouz earthquake",
-        "C": "Japan Noto Peninsula earthquake",
+        "A": "Myanmar (Mandalay) earthquake",
+        "B": "Afghanistan (Herat) earthquakes",
+        "C": "Türkiye (Kahramanmaraş) earthquake",
         "D": "Venezuela 'doublet' quakes"
       }
     },
     {
       "id": 230,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Turkey and Greece",
-        "B": "Chile and Peru",
-        "C": "Nepal and India",
+        "A": "Japan (Hokkaido, June) and Chile",
+        "B": "Türkiye (Malatya, June) and Iran",
+        "C": "Nepal (Gorkha, June) and Pakistan",
         "D": "Philippines (Mindanao, June) and Indonesia"
       }
     },
     {
       "id": 231,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
         "A": "1960 Valdivia, Chile",
-        "B": "1964 Alaska, USA",
-        "C": "2004 Indian Ocean tsunami quake",
+        "B": "2004 Sumatra, Indonesia",
+        "C": "1964 Anchorage, Alaska",
         "D": "2011 Tōhoku, Japan"
       }
     },
     {
       "id": 232,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Shenyang, China",
+        "A": "Messina, Italy",
         "B": "Tangshan, China",
-        "C": "Guatemala City, Guatemala",
-        "D": "San Francisco, USA"
+        "C": "Bhuj (Gujarat), India",
+        "D": "Kobe, Japan"
       }
     },
     {
       "id": 233,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
         "A": "The 'Student List'",
-        "B": "Serbian Progressive Party",
+        "B": "Serbian Progressive Party (SNS)",
         "C": "Socialist Party of Serbia",
-        "D": "Democratic Party"
+        "D": "Serbian Radical Party"
       }
     },
     {
       "id": 234,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
         "A": "Collapse of the Novi Sad railway station canopy",
-        "B": "Higher speed, lower latency, more connected devices",
-        "C": "Evaporating a refrigerant that absorbs heat inside",
-        "D": "Peace for all, dignity for all"
+        "B": "Bridge collapse in Belgrade",
+        "C": "Explosion at an arms factory in Kragujevac",
+        "D": "Flooding of the Danube at Šabac"
       }
     },
     {
       "id": 235,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Bangkok, Thailand",
-        "B": "San Francisco, USA",
-        "C": "Tianjin, China",
+        "A": "Gyeongju, South Korea",
+        "B": "Lima, Peru",
+        "C": "Honolulu, USA",
         "D": "Shenzhen, China"
       }
     },
     {
       "id": 236,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
-        "A": "First US–China bilateral at APEC",
-        "B": "First India–US summit at APEC",
-        "C": "First ASEAN–APEC joint statement",
+        "A": "First meeting between the leaders of Japan and North Korea",
+        "B": "First APEC leaders' meeting held entirely online",
+        "C": "First visit by a Pope to an APEC summit",
         "D": "First trilateral meeting of the leaders of China, the US and Russia"
       }
     },
     {
       "id": 237,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
-        "A": "18",
+        "A": "17",
         "B": "19",
-        "C": "20",
+        "C": "23",
         "D": "21"
       }
     },
@@ -877,18 +877,18 @@
       "id": 238,
       "subpoint": "a.vi",
       "options": {
-        "A": "New Delhi, India",
-        "B": "Rio de Janeiro, Brazil",
+        "A": "Washington, D.C. (Camp David), USA",
+        "B": "Palm Beach (Mar-a-Lago), USA",
         "C": "Miami (Trump National Doral), USA",
-        "D": "Johannesburg, South Africa"
+        "D": "Las Vegas (Trump International), USA"
       }
     },
     {
       "id": 239,
       "subpoint": "a.vi",
       "options": {
-        "A": "Russia",
-        "B": "China",
+        "A": "China",
+        "B": "Russia",
         "C": "India",
         "D": "United States"
       }
@@ -897,8 +897,8 @@
       "id": 240,
       "subpoint": "a.vi",
       "options": {
-        "A": "Baku, Azerbaijan",
-        "B": "Dubai, UAE",
+        "A": "Belém, Brazil",
+        "B": "Baku, Azerbaijan",
         "C": "Antalya, Türkiye",
         "D": "Sharm el-Sheikh, Egypt"
       }
@@ -907,9 +907,9 @@
       "id": 241,
       "subpoint": "a.vi",
       "options": {
-        "A": "Peace for all, dignity for all",
-        "B": "Hazrat Abu Ubaidah bin al-Jarrah",
-        "C": "Leaving no one behind",
+        "A": "Loss and Damage Fund",
+        "B": "Global Methane Pledge",
+        "C": "Carbon Border Adjustment Mechanism",
         "D": "Second Global Stocktake"
       }
     },
@@ -917,7 +917,7 @@
       "id": 242,
       "subpoint": "a.vi",
       "options": {
-        "A": "188",
+        "A": "191",
         "B": "194",
         "C": "196",
         "D": "198"
@@ -927,35 +927,35 @@
       "id": 243,
       "subpoint": "a.vi",
       "options": {
-        "A": "Brazil",
-        "B": "Australia",
-        "C": "UAE",
+        "A": "Kenya",
+        "B": "Nigeria",
+        "C": "Egypt",
         "D": "Ethiopia"
       }
     },
     {
       "id": 244,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Saudi Arabia",
-        "B": "Switzerland of Pakistan",
+        "A": "Riyadh, Saudi Arabia",
+        "B": "Geneva, Switzerland",
         "C": "Istanbul, Türkiye",
-        "D": "Peace for all, dignity for all"
+        "D": "Abu Dhabi, UAE"
       }
     },
     {
       "id": 245,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
         "A": "Andriy Yermak",
-        "B": "Volodymyr Zelensky",
+        "B": "Rustem Umerov",
         "C": "Kyrylo Budanov",
-        "D": "Rustem Umerov"
+        "D": "Oleksandr Syrskyi"
       }
     },
     {
       "id": 246,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
         "A": "Andy Burnham",
         "B": "Keir Starmer",
@@ -965,31 +965,31 @@
     },
     {
       "id": 247,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Peru",
-        "B": "Chile",
-        "C": "Thailand",
+        "A": "Thailand",
+        "B": "Philippines",
+        "C": "Indonesia",
         "D": "Vietnam"
       }
     },
     {
       "id": 248,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
-        "A": "IUCN",
-        "B": "UNEP",
+        "A": "UNEP",
+        "B": "WMO",
         "C": "IISD",
-        "D": "WWF"
+        "D": "UNFCCC Secretariat"
       }
     },
     {
       "id": 249,
       "subpoint": "a.ii",
       "options": {
-        "A": "September 2024",
-        "B": "September 2023",
-        "C": "September 2026",
+        "A": "June 2025",
+        "B": "November 2025",
+        "C": "March 2026",
         "D": "September 2025"
       }
     },
@@ -997,19 +997,19 @@
       "id": 250,
       "subpoint": "a.ii",
       "options": {
-        "A": "70th",
+        "A": "60th",
         "B": "75th",
-        "C": "80th",
-        "D": "65th"
+        "C": "65th",
+        "D": "70th"
       }
     },
     {
       "id": 251,
       "subpoint": "a.v",
       "options": {
-        "A": "Energy",
-        "B": "Education",
-        "C": "Agriculture",
+        "A": "Agriculture",
+        "B": "Healthcare",
+        "C": "Education",
         "D": "Defence"
       }
     },
@@ -1018,39 +1018,39 @@
       "subpoint": "a.v",
       "options": {
         "A": "November 2026",
-        "B": "November 2025",
-        "C": "October 2026",
-        "D": "December 2026"
+        "B": "August 2026",
+        "C": "February 2026",
+        "D": "December 2025"
       }
     },
     {
       "id": 253,
       "subpoint": "a.iv",
       "options": {
-        "A": "Badr Albusaidi",
-        "B": "Sayyid Haitham bin Tariq",
+        "A": "Sayyid Asaad bin Tariq Al Said",
+        "B": "Sayyid Theyazin bin Haitham Al Said",
         "C": "Sayyid Badr Albusaidi",
-        "D": "Yusuf bin Alawi"
+        "D": "Yousuf bin Alawi bin Abdullah"
       }
     },
     {
       "id": 254,
       "subpoint": "a.v",
       "options": {
-        "A": "About $35.2 billion",
+        "A": "About $38.3 billion",
         "B": "About $41.6 billion",
-        "C": "About $38.0 billion",
-        "D": "About $45.8 billion"
+        "C": "About $34.9 billion",
+        "D": "About $45.2 billion"
       }
     },
     {
       "id": 255,
       "subpoint": "a.ii",
       "options": {
-        "A": "$1.5 billion",
+        "A": "$1.2 billion",
         "B": "$2.2 billion",
-        "C": "$3.0 billion",
-        "D": "$4.5 billion"
+        "C": "$3.4 billion",
+        "D": "$5.1 billion"
       }
     },
     {
@@ -1058,28 +1058,28 @@
       "subpoint": "a.v",
       "options": {
         "A": "Russia",
-        "B": "China",
-        "C": "Saudi Arabia",
-        "D": "Qatar"
+        "B": "Azerbaijan",
+        "C": "Kazakhstan",
+        "D": "Türkiye"
       }
     },
     {
       "id": 257,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Namira Salim",
+        "A": "Khurram Daud",
         "B": "Zeeshan Ali",
-        "C": "Faisal Chaudhry",
-        "D": "Khurram Daud"
+        "C": "Syed Salman Hashmi",
+        "D": "Mohammad Abid Hussain"
       }
     },
     {
       "id": 258,
       "subpoint": "a.xii",
       "options": {
-        "A": "Max Verstappen",
-        "B": "Lando Norris",
-        "C": "Oscar Piastri",
+        "A": "George Russell",
+        "B": "Max Verstappen",
+        "C": "Charles Leclerc",
         "D": "Andrea Kimi Antonelli"
       }
     },
@@ -1089,8 +1089,8 @@
       "options": {
         "A": "Lando Norris",
         "B": "Max Verstappen",
-        "C": "Charles Leclerc",
-        "D": "Lewis Hamilton"
+        "C": "Oscar Piastri",
+        "D": "George Russell"
       }
     },
     {
@@ -1098,8 +1098,8 @@
       "subpoint": "a.xii",
       "options": {
         "A": "Los Angeles Dodgers",
-        "B": "New York Yankees",
-        "C": "Houston Astros",
+        "B": "Toronto Blue Jays",
+        "C": "New York Yankees",
         "D": "Milwaukee Brewers"
       }
     },
@@ -1109,7 +1109,7 @@
       "options": {
         "A": "Jannik Sinner",
         "B": "Novak Djokovic",
-        "C": "Daniil Medvedev",
+        "C": "Alexander Zverev",
         "D": "Carlos Alcaraz"
       }
     },
@@ -1118,9 +1118,9 @@
       "subpoint": "a.xii",
       "options": {
         "A": "France",
-        "B": "South Africa",
-        "C": "New Zealand",
-        "D": "Ireland"
+        "B": "Ireland",
+        "C": "South Africa",
+        "D": "New Zealand"
       }
     },
     {
@@ -1128,19 +1128,19 @@
       "subpoint": "a.xii",
       "options": {
         "A": "South Africa, Zimbabwe and Namibia",
-        "B": "India and Sri Lanka",
-        "C": "Australia and New Zealand",
-        "D": "England and Wales"
+        "B": "Australia and New Zealand",
+        "C": "England, Scotland and Ireland",
+        "D": "West Indies and the United States"
       }
     },
     {
       "id": 264,
       "subpoint": "a.xii",
       "options": {
-        "A": "12",
-        "B": "16",
+        "A": "10",
+        "B": "12",
         "C": "14",
-        "D": "18"
+        "D": "16"
       }
     },
     {
@@ -1150,7 +1150,7 @@
         "A": "Johannesburg",
         "B": "Cape Town",
         "C": "Durban",
-        "D": "Harare"
+        "D": "Centurion"
       }
     },
     {
@@ -1158,19 +1158,19 @@
       "subpoint": "a.xii",
       "options": {
         "A": "Qatar",
-        "B": "Japan",
+        "B": "UAE",
         "C": "Saudi Arabia",
-        "D": "South Korea"
+        "D": "Iran"
       }
     },
     {
       "id": 267,
       "subpoint": "a.xii",
       "options": {
-        "A": "Saudi Arabia",
+        "A": "Iran",
         "B": "South Korea",
         "C": "Japan",
-        "D": "Iran"
+        "D": "Saudi Arabia"
       }
     },
     {
@@ -1178,17 +1178,17 @@
       "subpoint": "a.xii",
       "options": {
         "A": "Morocco, Spain and Portugal",
-        "B": "USA, Mexico and Canada",
-        "C": "Argentina, Uruguay and Paraguay",
-        "D": "Qatar and neighbouring Gulf states"
+        "B": "Argentina, Uruguay and Paraguay",
+        "C": "Egypt, Greece and Saudi Arabia",
+        "D": "Italy, Türkiye and Greece"
       }
     },
     {
       "id": 269,
       "subpoint": "a.xii",
       "options": {
-        "A": "Paris",
-        "B": "Brisbane",
+        "A": "Brisbane",
+        "B": "Paris",
         "C": "Los Angeles",
         "D": "Tokyo"
       }
@@ -1199,27 +1199,27 @@
       "options": {
         "A": "Salt Lake City, USA",
         "B": "French Alps",
-        "C": "Milan–Cortina, Italy",
-        "D": "Beijing, China"
+        "C": "Sapporo, Japan",
+        "D": "Barcelona–Pyrenees, Spain"
       }
     },
     {
       "id": 271,
       "subpoint": "a.xii",
       "options": {
-        "A": "Hangzhou, China",
-        "B": "Jakarta, Indonesia",
+        "A": "Riyadh, Saudi Arabia",
+        "B": "Tashkent, Uzbekistan",
         "C": "Doha, Qatar",
-        "D": "Aichi–Nagoya, Japan"
+        "D": "Bangkok, Thailand"
       }
     },
     {
       "id": 272,
       "subpoint": "a.xii",
       "options": {
-        "A": "Birmingham, UK",
-        "B": "Gold Coast, Australia",
-        "C": "Glasgow, Scotland",
+        "A": "Victoria, Canada",
+        "B": "Birmingham, England",
+        "C": "Durban, South Africa",
         "D": "Ahmedabad, India"
       }
     },
@@ -1228,9 +1228,9 @@
       "subpoint": "a.xii",
       "options": {
         "A": "Brazil",
-        "B": "Australia",
-        "C": "USA",
-        "D": "Germany"
+        "B": "Colombia",
+        "C": "Chile",
+        "D": "United States"
       }
     },
     {
@@ -1238,19 +1238,19 @@
       "subpoint": "a.viii",
       "options": {
         "A": "The opening US–Israeli strikes of the 2026 war",
-        "B": "An internal Iranian palace coup in June 2026",
-        "C": "An Iranian opposition uprising in Tehran, February 2026",
-        "D": "A drone strike during nuclear talks, March 2026"
+        "B": "A helicopter crash in East Azerbaijan in 2024",
+        "C": "A Houthi missile strike on Tehran in 2025",
+        "D": "An internal coup by IRGC commanders in 2026"
       }
     },
     {
       "id": 275,
       "subpoint": "a.viii",
       "options": {
-        "A": "Ali Khamenei",
-        "B": "Hassan Khomeini",
+        "A": "Alireza Arafi",
+        "B": "Sadeq Amoli Larijani",
         "C": "Mojtaba Khamenei",
-        "D": "Ahmad Khatami"
+        "D": "Hassan Rouhani"
       }
     },
     {
@@ -1260,17 +1260,17 @@
         "A": "Masoud Pezeshkian",
         "B": "Ebrahim Raisi",
         "C": "Hassan Rouhani",
-        "D": "Mohammad Khatami"
+        "D": "Saeed Jalili"
       }
     },
     {
       "id": 277,
       "subpoint": "a.viii",
       "options": {
-        "A": "Benjamin Netanyahu",
-        "B": "António Guterres",
+        "A": "Tony Blair",
+        "B": "Jared Kushner",
         "C": "Donald Trump",
-        "D": "Mohammed bin Salman"
+        "D": "António Guterres"
       }
     },
     {
@@ -1278,29 +1278,29 @@
       "subpoint": "a.viii",
       "options": {
         "A": "UN Security Council",
-        "B": "Earth Overshoot Day",
-        "C": "Pascal's law",
-        "D": "Peace for all, dignity for all"
+        "B": "UN General Assembly",
+        "C": "UN Human Rights Council",
+        "D": "International Court of Justice"
       }
     },
     {
       "id": 279,
       "subpoint": "a.viii",
       "options": {
-        "A": "US General Mark Milley",
+        "A": "US General Michael Kurilla",
         "B": "US Major General Jasper Jeffers",
-        "C": "NATO Commander Chris Cavoli",
-        "D": "UN Force Commander"
+        "C": "US Lieutenant General Alexus Grynkewich",
+        "D": "US Admiral Brad Cooper"
       }
     },
     {
       "id": 280,
       "subpoint": "a.viii",
       "options": {
-        "A": "No unit",
+        "A": "Tony Blair",
         "B": "Nickolay Mladenov",
-        "C": "F. W. Taylor",
-        "D": "Peace for all, dignity for all"
+        "C": "Sigrid Kaag",
+        "D": "Tor Wennesland"
       }
     },
     {
@@ -1308,8 +1308,8 @@
       "subpoint": "a.viii",
       "options": {
         "A": "September 2026",
-        "B": "October 2026",
-        "C": "August 2026",
+        "B": "March 2026",
+        "C": "January 2027",
         "D": "November 2026"
       }
     },
@@ -1317,49 +1317,49 @@
       "id": 282,
       "subpoint": "a.viii",
       "options": {
-        "A": "27 September 2026",
+        "A": "20 October 2026",
         "B": "27 October 2026",
-        "C": "28 October 2025",
-        "D": "27 November 2026"
+        "C": "3 November 2026",
+        "D": "15 September 2026"
       }
     },
     {
       "id": 283,
       "subpoint": "a.viii",
       "options": {
-        "A": "Mohammed Deif",
-        "B": "Ismail Haniyeh",
+        "A": "Mohammad Mustafa",
+        "B": "Mahmoud Abbas",
         "C": "Ali Shaath",
-        "D": "Yahya Sinwar"
+        "D": "Salam Fayyad"
       }
     },
     {
       "id": 284,
       "subpoint": "a.viii",
       "options": {
-        "A": "September 2026",
-        "B": "August 2026",
+        "A": "August 2026",
+        "B": "January 2026",
         "C": "October 2026",
-        "D": "November 2026"
+        "D": "December 2025"
       }
     },
     {
       "id": 285,
       "subpoint": "a.viii",
       "options": {
-        "A": "June 2026",
-        "B": "May 2026",
+        "A": "March 2025",
+        "B": "January 2026",
         "C": "July 2026",
-        "D": "August 2026"
+        "D": "November 2026"
       }
     },
     {
       "id": 286,
       "subpoint": "a.viii",
       "options": {
-        "A": "USA, UK, France and Germany",
-        "B": "Iran, Iraq, Syria and Lebanon",
-        "C": "Qatar, UAE, Oman and Kuwait",
+        "A": "Qatar, Oman, Kuwait and Bahrain",
+        "B": "UAE, Jordan, Indonesia and Malaysia",
+        "C": "Egypt, Jordan, Qatar and Iran",
         "D": "Türkiye, Egypt, Pakistan and Saudi Arabia"
       }
     },
@@ -1367,30 +1367,30 @@
       "id": 287,
       "subpoint": "a.viii",
       "options": {
-        "A": "Hezbollah",
-        "B": "Islamic Jihad",
+        "A": "Hizbullah",
+        "B": "Kataib Hezbollah",
         "C": "Ansar Allah",
-        "D": "Al-Qaeda in Arabian Peninsula"
+        "D": "Harakat al-Nujaba"
       }
     },
     {
       "id": 288,
       "subpoint": "a.viii",
       "options": {
-        "A": "Ali Shamkhani",
+        "A": "Ali Larijani",
         "B": "Mohsen Rezaei",
-        "C": "Hossein Salami",
-        "D": "Esmail Qaani"
+        "C": "Saeed Jalili",
+        "D": "Ali Shamkhani"
       }
     },
     {
       "id": 289,
       "subpoint": "a.viii",
       "options": {
-        "A": "Two different proofs",
+        "A": "Bab-el-Mandeb",
         "B": "Strait of Hormuz",
-        "C": "Peace for all, dignity for all",
-        "D": "City of Flowers"
+        "C": "Strait of Malacca",
+        "D": "Bosphorus"
       }
     },
     {
@@ -1399,28 +1399,28 @@
       "options": {
         "A": "March 2026",
         "B": "April 2026",
-        "C": "May 2026",
-        "D": "June 2026"
+        "C": "June 2026",
+        "D": "September 2025"
       }
     },
     {
       "id": 291,
       "subpoint": "a.i",
       "options": {
-        "A": "Thirty Years' War",
-        "B": "Peace for all, dignity for all",
+        "A": "Operation Vijay",
+        "B": "Operation Meghdoot",
         "C": "Operation Sindoor",
-        "D": "The photoelectric effect"
+        "D": "Operation Trident"
       }
     },
     {
       "id": 292,
       "subpoint": "a.i",
       "options": {
-        "A": "Marka-e-Azadi",
-        "B": "Operation Swift Retort II",
+        "A": "Operation Swift Retort",
+        "B": "Operation Zarb-e-Azb",
         "C": "Marka-e-Haq",
-        "D": "Operation Marg Bar Sarmachar"
+        "D": "Operation Rah-e-Nijat"
       }
     },
     {
@@ -1428,19 +1428,19 @@
       "subpoint": "a.i",
       "options": {
         "A": "20 May 2025",
-        "B": "11 May 2025",
-        "C": "20 April 2025",
-        "D": "1 June 2025"
+        "B": "20 June 2025",
+        "C": "1 May 2025",
+        "D": "14 August 2025"
       }
     },
     {
       "id": 294,
-      "subpoint": "a.vi",
+      "subpoint": "a.xi",
       "options": {
         "A": "2023–2024",
         "B": "2025–2026",
         "C": "2024–2025",
-        "D": "2022–2023"
+        "D": "2026–2027"
       }
     },
     {
@@ -1450,7 +1450,7 @@
         "A": "Doha, Qatar",
         "B": "Cairo, Egypt",
         "C": "Sharm el-Sheikh, Egypt",
-        "D": "Abu Dhabi, UAE"
+        "D": "Riyadh, Saudi Arabia"
       }
     },
     {
@@ -1458,19 +1458,19 @@
       "subpoint": "a.i",
       "options": {
         "A": "21 April 2025",
-        "B": "24 April 2025",
-        "C": "27 February 2026",
-        "D": "23 April 2025"
+        "B": "14 April 2025",
+        "C": "26 April 2025",
+        "D": "8 May 2025"
       }
     },
     {
       "id": 297,
-      "subpoint": "a.i",
+      "subpoint": "a.xi",
       "options": {
-        "A": "Pope Francis",
-        "B": "Benedict XVI",
+        "A": "Pius XIII",
+        "B": "John Paul III",
         "C": "Leo XIV",
-        "D": "John Paul II"
+        "D": "Benedict XVII"
       }
     },
     {
@@ -1479,8 +1479,8 @@
       "options": {
         "A": "Olaf Scholz",
         "B": "Friedrich Merz",
-        "C": "Angela Merkel",
-        "D": "Frank-Walter Steinmeier"
+        "C": "Armin Laschet",
+        "D": "Robert Habeck"
       }
     },
     {
@@ -1490,7 +1490,7 @@
         "A": "Justin Trudeau",
         "B": "Pierre Poilievre",
         "C": "Mark Carney",
-        "D": "Jagmeet Singh"
+        "D": "Chrystia Freeland"
       }
     },
     {
@@ -1498,8 +1498,8 @@
       "subpoint": "a.i",
       "options": {
         "A": "Yuriko Koike",
-        "B": "Sushila Karki",
-        "C": "Tansu Çiller",
+        "B": "Seiko Hashimoto",
+        "C": "Yoko Kamikawa",
         "D": "Sanae Takaichi"
       }
     }
