@@ -13,13 +13,17 @@ FIX_DIR = os.path.join(HERE, "data/practice/pms-gk-syllabus/pass5/applied-fixes"
 
 def load_fixes():
     fixes = {}
-    for path in sorted(glob.glob(os.path.join(FIX_DIR, "*.json"))):
+    paths = sorted(glob.glob(os.path.join(FIX_DIR, "*.json")))
+    paths += sorted(glob.glob(os.path.join(FIX_DIR, "fix-rem-*.json")))
+    paths = sorted(set(paths))
+    type_path = os.path.join(FIX_DIR, "fix-type.json")
+    if type_path in paths:
+        paths.remove(type_path)
+        paths.append(type_path)
+    for path in paths:
         doc = json.load(open(path, encoding="utf-8"))
         for it in doc.get("items", []):
-            qid = it["id"]
-            if qid in fixes:
-                sys.exit(f"duplicate fix id {qid}")
-            fixes[qid] = it
+            fixes[it["id"]] = it
     return fixes
 
 
