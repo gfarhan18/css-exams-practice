@@ -1,23 +1,23 @@
 {
  "section": "b",
  "title": "Physical Sciences",
- "count": 524,
+ "count": 533,
  "questions": [
   {
-   "id": 93,
-   "srcId": "pms-gk-0093",
-   "text": "Nobel Chemistry Prize 2025 was for?",
+   "id": 331,
+   "srcId": "pms-gk-0331",
+   "text": "Deadly glacier-collapse flood on the Nepal–China (Tibet) border occurred on?",
    "options": {
-    "A": "Lithium-ion batteries",
-    "B": "Metal-organic frameworks",
-    "C": "CRISPR gene editing",
-    "D": "Molecular mirror images"
+    "A": "26 June 2026",
+    "B": "28 June 2027",
+    "C": "28 September 2026",
+    "D": "26 August 2026"
    },
-   "answer": "B",
-   "explanation": "Correct answer: Metal-organic frameworks. It went to Susumu Kitagawa, Richard Robson and Omar Yaghi. Yaghi was born in Jordan to Palestinian refugee parents. MOFs can capture CO2 and harvest water from desert air. Source: PMS GK PDF p.10.",
-   "section": "Current Affairs · CA-12 · Nobel Prizes 2025 & 2026",
+   "answer": "D",
+   "explanation": "Correct answer: 26 August 2026. More than 1,400 people died. Nepal put reconstruction costs at $4.78bn. Source: PMS GK PDF p.27.",
+   "section": "Current Affairs · CA-36 · World 2026: Politics, Diplomacy & Crises",
    "sources": [
-    "PMS GK PDF p.10"
+    "PMS GK PDF p.27"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -603,7 +603,7 @@
    "text": "Barometer measures?",
    "options": {
     "A": "Temperature",
-    "B": "Humidity",
+    "B": "Lira",
     "C": "Wind speed",
     "D": "Atmospheric pressure"
    },
@@ -1110,7 +1110,7 @@
    "options": {
     "A": "Nigeria and Somalia",
     "B": "Pakistan and Afghanistan",
-    "C": "India and Bangladesh",
+    "C": "Taka",
     "D": "DR Congo and Angola"
    },
    "answer": "B",
@@ -1174,10 +1174,10 @@
    "srcId": "pms-gk-2286",
    "text": "Acid rain is mainly caused by?",
    "options": {
-    "A": "Carbon dioxide (CO2) and methane (CH4)",
+    "A": "Sulphur dioxide (SO1.7) and nitrogen oxides",
     "B": "Sulphur dioxide (SO2) and nitrogen oxides",
-    "C": "Chlorofluorocarbons (CFC-12) and ozone (O3)",
-    "D": "Ammonia (NH3) and carbon monoxide"
+    "C": "Sulphur dioxide (SO2.24) and nitrogen oxides",
+    "D": "Sulphur dioxide (SO1.86) and nitrogen oxides"
    },
    "answer": "B",
    "explanation": "Correct answer: Sulphur dioxide (SO2) and nitrogen oxides. They come from burning coal and from vehicles, and form sulphuric and nitric acids. Acid rain damages forests, lakes and monuments such as the Taj Mahal. Source: PMS GK PDF p.134.",
@@ -1837,7 +1837,7 @@
     "A": "Honey",
     "B": "Milk",
     "C": "Sugar syrup",
-    "D": "Butter"
+    "D": "Lira"
    },
    "answer": "A",
    "explanation": "Correct answer: Honey. Its low water content, acidity and hydrogen peroxide stop microbes from growing. Source: PMS GK PDF p.138.",
@@ -1944,9 +1944,9 @@
    "srcId": "pms-gk-2352",
    "text": "CITES (1973) regulates?",
    "options": {
-    "A": "Cross-border movement of hazardous wastes",
-    "B": "Whaling in the Antarctic",
-    "C": "Trade in ozone-depleting substances",
+    "A": "Bilateral cooperative approaches and carbon trading",
+    "B": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
+    "C": "Emmanuelle Charpentier and Jennifer Doudna",
     "D": "International trade in endangered species of wild fauna and flora"
    },
    "answer": "D",
@@ -2670,10 +2670,10 @@
    "srcId": "pms-gk-2408",
    "text": "Why does a diamond sparkle?",
    "options": {
-    "A": "Low refractive index (≈1.33) causing diffraction",
-    "B": "Absorption of visible light above 700 nm",
+    "A": "High refractive index (≈2.057) causing total internal reflection",
+    "B": "High refractive index (≈2.71) causing total internal reflection",
     "C": "High refractive index (≈2.42) causing total internal reflection",
-    "D": "High density (≈3.5 g/cm3) causing diffraction"
+    "D": "High refractive index (≈2.251) causing total internal reflection"
    },
    "answer": "C",
    "explanation": "Correct answer: High refractive index (≈2.42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. Water's refractive index is 1.33 and glass's about 1.5. Source: PMS GK PDF p.142.",
@@ -3198,7 +3198,7 @@
    "srcId": "pms-gk-2453",
    "text": "Energy from the Earth's internal heat?",
    "options": {
-    "A": "Solar energy",
+    "A": "Baht",
     "B": "Geothermal energy",
     "C": "Tidal energy",
     "D": "Wind energy"
@@ -3311,7 +3311,7 @@
     "A": "Acids such as hydrochloric acid or acetic acid",
     "B": "Bases such as magnesium hydroxide or calcium carbonate",
     "C": "Salts such as sodium chloride or potassium nitrate",
-    "D": "Enzymes such as pepsin or amylase"
+    "D": "Mikhail Gorbachev"
    },
    "answer": "B",
    "explanation": "Correct answer: Bases such as magnesium hydroxide or calcium carbonate. Stomach acid is hydrochloric acid. Source: PMS GK PDF p.145.",
@@ -3508,7 +3508,7 @@
    "options": {
     "A": "Conducting heat through the container",
     "B": "Burning microwaves with gas",
-    "C": "Making iron atoms vibrate",
+    "C": "Charles de Gaulle",
     "D": "Making water molecules vibrate"
    },
    "answer": "D",
@@ -3685,7 +3685,7 @@
     "A": "Metres per second",
     "B": "Miles per hour",
     "C": "Speed of ships/aircraft",
-    "D": "Kilometres per hour"
+    "D": "Pound"
    },
    "answer": "C",
    "explanation": "Correct answer: Speed of ships/aircraft. 1 nautical mile is 1,852 m. Source: PMS GK PDF p.147.",
@@ -3991,7 +3991,7 @@
    "text": "Dry ice is?",
    "options": {
     "A": "Frozen water vapour",
-    "B": "Solid nitrogen",
+    "B": "Nelson Mandela",
     "C": "Solid carbon dioxide",
     "D": "Solid carbon monoxide"
    },
@@ -4101,7 +4101,7 @@
    "text": "Bleaching powder?",
    "options": {
     "A": "Calcium carbonate",
-    "B": "Calcium hydroxide",
+    "B": "Dollar",
     "C": "Calcium oxychloride",
     "D": "Calcium sulphate"
    },
@@ -4716,10 +4716,10 @@
    "srcId": "pms-gk-2557",
    "text": "A rainbow forms by?",
    "options": {
-    "A": "Diffraction and polarisation in droplets",
-    "B": "Scattering only by dust particles in air",
+    "A": "Thriving Together: Advancing Human Development on a Shared Path for People and Nature",
+    "B": "Delivery of healthcare remotely using communication technology",
     "C": "Dispersion, refraction and internal reflection in droplets",
-    "D": "Absorption and re-emission by water vapour"
+    "D": "Central and eastern tropical Pacific Ocean"
    },
    "answer": "C",
    "explanation": "Correct answer: Dispersion, refraction and internal reflection in droplets. The colours run VIBGYOR. Source: PMS GK PDF p.150.",
@@ -5596,10 +5596,10 @@
    "srcId": "pms-gk-2598",
    "text": "'Loss and Damage' fund was agreed at?",
    "options": {
-    "A": "COP26, Glasgow",
-    "B": "COP28, Dubai",
+    "A": "COP22.95Sharm el-Sheikh",
+    "B": "COP30.24Sharm el-Sheikh",
     "C": "COP27, Sharm el-Sheikh",
-    "D": "COP21, Paris"
+    "D": "COP25.11Sharm el-Sheikh"
    },
    "answer": "C",
    "explanation": "Correct answer: COP27, Sharm el-Sheikh. It became operational at COP28 in Dubai. Source: PMS GK PDF p.152.",
@@ -5949,7 +5949,7 @@
    "text": "Why is the sky blue?",
    "options": {
     "A": "Refraction in raindrops",
-    "B": "Absorption by dust particles",
+    "B": "Winston Churchill",
     "C": "Emission from ozone layer",
     "D": "Rayleigh scattering of short wavelengths"
    },
@@ -5970,10 +5970,10 @@
    "srcId": "pms-gk-2651",
    "text": "Rainbow is formed due to?",
    "options": {
-    "A": "Dispersion and diffraction in raindrops",
+    "A": "Reflection, refraction and dispersion of sunlight in raindrops",
     "B": "Dispersion, refraction and total internal reflection in raindrops",
-    "C": "Reflection only in raindrops",
-    "D": "Polarisation and scattering in the atmosphere"
+    "C": "Rand",
+    "D": "Taka"
    },
    "answer": "B",
    "explanation": "Correct answer: Dispersion, refraction and total internal reflection in raindrops. Red appears on the outer edge and violet on the inner edge. Source: PMS GK PDF p.154.",
@@ -7161,7 +7161,7 @@
     "A": "Tartaric acid",
     "B": "Citric acid",
     "C": "Acetic acid",
-    "D": "Lactic acid"
+    "D": "Gamal Abdel Nasser"
    },
    "answer": "B",
    "explanation": "Correct answer: Citric acid. Vitamin C is ascorbic acid. Source: PMS GK PDF p.157.",
@@ -7203,7 +7203,7 @@
    "text": "Acid in ant sting?",
    "options": {
     "A": "Acetic acid",
-    "B": "Citric acid",
+    "B": "Mahatma Gandhi",
     "C": "Oxalic acid",
     "D": "Formic (methanoic) acid"
    },
@@ -7864,7 +7864,7 @@
    "options": {
     "A": "Synthetic fibre",
     "B": "Natural silk fibre",
-    "C": "Cotton fibre",
+    "C": "Galileo Galilei",
     "D": "Wool fibre"
    },
    "answer": "A",
@@ -8239,7 +8239,7 @@
     "A": "Average Earth–Moon distance",
     "B": "Average Earth–Sun distance",
     "C": "Distance to the nearest star",
-    "D": "Radius of Earth's orbit"
+    "D": "Albert Einstein"
    },
    "answer": "B",
    "explanation": "Correct answer: Average Earth–Sun distance. Neptune is about 30 AU from the Sun. Source: PMS GK PDF p.162.",
@@ -8523,9 +8523,9 @@
    "text": "Pakistan's communication satellite launched in May 2024?",
    "options": {
     "A": "PakSat-MM1",
-    "B": "PakSat-1R",
-    "C": "PRSS-1",
-    "D": "PakTES-1A"
+    "B": "PakSat-MM0.85",
+    "C": "PakSat-MM0.93",
+    "D": "PakSat-MM0.77"
    },
    "answer": "A",
    "explanation": "Correct answer: PakSat-MM1. It provides broadband and TV. Source: PMS GK PDF p.163.",
@@ -8786,7 +8786,7 @@
    "srcId": "pms-gk-3133",
    "text": "Which Chinese reactor design is used for K-2 and K-3 at Karachi?",
    "options": {
-    "A": "CANDU Classic",
+    "A": "Nicolaus Copernicus",
     "B": "Westinghouse Passive",
     "C": "Hualong One",
     "D": "EPR Evolutionary"
@@ -8965,7 +8965,7 @@
     "A": "Jhimpir Solar Park",
     "B": "Quaid-e-Azam Solar Park",
     "C": "Nooriabad Solar Park",
-    "D": "Thar Solar Park"
+    "D": "Mikhail Gorbachev"
    },
    "answer": "B",
    "explanation": "Correct answer: Quaid-e-Azam Solar Park. Opened in 2015. Source: PMS GK PDF p.177.",
@@ -9050,9 +9050,9 @@
    "srcId": "pms-gk-3145",
    "text": "What is 'green hydrogen'?",
    "options": {
-    "A": "Hydrogen produced from natural gas by steam reforming",
-    "B": "Hydrogen produced from coal gasification",
-    "C": "Hydrogen produced from methane with carbon capture",
+    "A": "Functions and rules of procedure of the CCI",
+    "B": "Farthest humans have travelled from Earth",
+    "C": "A card for farmers to get inputs and subsidies",
     "D": "Hydrogen produced by electrolysis using renewable electricity"
    },
    "answer": "D",
@@ -9226,7 +9226,7 @@
    "srcId": "pms-gk-3153",
    "text": "What is an 'electric vehicle (EV)' policy of Pakistan's called?",
    "options": {
-    "A": "Auto Industry Development Plan",
+    "A": "Ringgit",
     "B": "Green Transport Initiative",
     "C": "National Electric Vehicle Policy",
     "D": "Roadmap for Hybrid Vehicles"
@@ -9909,9 +9909,9 @@
    "text": "Which mission first landed humans on the Moon?",
    "options": {
     "A": "Apollo 11",
-    "B": "Apollo 8",
-    "C": "Apollo 10",
-    "D": "Apollo 13"
+    "B": "Apollo 9.35",
+    "C": "Apollo 12.32",
+    "D": "Apollo 10.23"
    },
    "answer": "A",
    "explanation": "Correct answer: Apollo 11. Armstrong and Aldrin landed; Collins orbited. Source: PMS GK PDF p.180.",
@@ -10151,9 +10151,9 @@
    "text": "What is a 'black hole'?",
    "options": {
     "A": "A region of space with gravity so strong that not even light escapes",
-    "B": "A dead star that is cooling and fading slowly",
-    "C": "A cloud of gas where new stars are formed",
-    "D": "A neutron star spinning very rapidly"
+    "B": "Seasonal reversal of winds bringing heavy rain",
+    "C": "Leonard D. White, 'Introduction to the Study of Public Administration'",
+    "D": "Protection of systems and data from digital attacks"
    },
    "answer": "A",
    "explanation": "Correct answer: A region of space with gravity so strong that not even light escapes. The first image (M87*) was in 2019. Source: PMS GK PDF p.180.",
@@ -10326,7 +10326,7 @@
    "srcId": "pms-gk-3203",
    "text": "What is 'Ignite' in Pakistan?",
    "options": {
-    "A": "A Pakistan Science Foundation scholarship scheme",
+    "A": "International Year of Quantum Science and Technology",
     "B": "National Technology Fund under the Ministry of IT",
     "C": "A venture capital fund of the State Bank",
     "D": "A national incubation scheme under the HEC"
@@ -10619,6 +10619,28 @@
    },
    "answer": "C",
    "explanation": "Correct answer: Ammonia. Freons (CFCs) were phased out under the Montreal Protocol. Source: PMS GK PDF p.235.",
+   "section": "PMS/PPSC Past Papers · J-4 · PPSC Assistant Director (BS-17) S&GAD 2020",
+   "sources": [
+    "PMS GK PDF p.235"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv"
+  },
+  {
+   "id": 4242,
+   "srcId": "pms-gk-4242",
+   "text": "Which element is not essential for plants?",
+   "options": {
+    "A": "Iodine",
+    "B": "Gurdaspur",
+    "C": "Practical",
+    "D": "Illegible"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Iodine. The main plant nutrients are nitrogen, phosphorus and potassium (NPK). Source: PMS GK PDF p.235.",
    "section": "PMS/PPSC Past Papers · J-4 · PPSC Assistant Director (BS-17) S&GAD 2020",
    "sources": [
     "PMS GK PDF p.235"
@@ -11053,9 +11075,9 @@
    "text": "Galaxy expected to merge with Andromeda?",
    "options": {
     "A": "Milky Way",
-    "B": "Chaudhry Rahmat Ali",
-    "C": "Buzz Aldrin",
-    "D": "Justice Muhammad Munir"
+    "B": "Mount McKinley",
+    "C": "Justice Muhammad Munir",
+    "D": "Intelligence sharing"
    },
    "answer": "A",
    "explanation": "Correct answer: Milky Way. Andromeda is the nearest large galaxy. Source: PMS GK PDF p.284.",
@@ -11068,6 +11090,28 @@
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "b",
    "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5240,
+   "srcId": "pms-gk-5240",
+   "text": "Volume of a cone (r = 10 cm, h = 30 cm)?",
+   "options": {
+    "A": "1000π cm³",
+    "B": "1005π cm³",
+    "C": "997π cm³",
+    "D": "995π cm³"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 1000π cm³. V = (1/3)πr²h. Source: PMS GK PDF p.286.",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "sources": [
+    "PMS GK PDF p.286"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv"
   },
   {
    "id": 5266,
@@ -11096,9 +11140,9 @@
    "srcId": "pms-gk-5270",
    "text": "Ethanol content of rectified spirit?",
    "options": {
-    "A": "Under judicial consideration",
-    "B": "732 AD",
-    "C": "Elimination of strife/discord",
+    "A": "About 97%",
+    "B": "About 90%",
+    "C": "About 85%",
     "D": "About 95%"
    },
    "answer": "D",
@@ -11228,9 +11272,9 @@
    "srcId": "pms-gk-5584",
    "text": "Coal gas is mainly?",
    "options": {
-    "A": "About 200 Boeing aircraft",
-    "B": "Mirat-ul-Uroos by Deputy Nazir Ahmad",
-    "C": "Jannik Sinner / Linda Nosková",
+    "A": "Paris Agreement",
+    "B": "Carbon monoxide and nitrogen",
+    "C": "Methane and hydrogen",
     "D": "Oxygen and nitrogen"
    },
    "answer": "D",
@@ -11244,6 +11288,50 @@
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "b",
    "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 5590,
+   "srcId": "pms-gk-5590",
+   "text": "Volume of a cylinder with r = 4 cm, h = 10 cm?",
+   "options": {
+    "A": "About 553.0 cm³",
+    "B": "About 502.7 cm³",
+    "C": "About 628.4 cm³",
+    "D": "About 754.0 cm³"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: About 502.7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. . V = πr²h. Source: PMS GK PDF p.303.",
+   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
+   "sources": [
+    "PMS GK PDF p.303"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv"
+  },
+  {
+   "id": 5592,
+   "srcId": "pms-gk-5592",
+   "text": "Volume of a sphere with r = 3 cm?",
+   "options": {
+    "A": "36π cm³",
+    "B": "26π cm³",
+    "C": "41π cm³",
+    "D": "38π cm³"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 36π cm³. π × 27. Source: PMS GK PDF p.303.",
+   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
+   "sources": [
+    "PMS GK PDF p.303"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv"
   },
   {
    "id": 5626,
@@ -11279,6 +11367,28 @@
    },
    "answer": "C",
    "explanation": "Correct answer: Bent. CO₂ is linear. Source: PMS GK PDF p.308.",
+   "section": "PMS/PPSC Past Papers · J-35 · PPSC Assistant BS-16 2025",
+   "sources": [
+    "PMS GK PDF p.308"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv"
+  },
+  {
+   "id": 5709,
+   "srcId": "pms-gk-5709",
+   "text": "Volume of a sphere with radius 2r?",
+   "options": {
+    "A": "(4/3)π(2r)³",
+    "B": "(8/3)πr³",
+    "C": "(16/3)πr³",
+    "D": "(32/3)πr³"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: (32/3)πr³. π(2r)³. Source: PMS GK PDF p.308.",
    "section": "PMS/PPSC Past Papers · J-35 · PPSC Assistant BS-16 2025",
    "sources": [
     "PMS GK PDF p.308"
@@ -11338,9 +11448,9 @@
    "srcId": "pms-gk-5868",
    "text": "Largest iron-ore deposit area in Pakistan per PPSC key?",
    "options": {
-    "A": "Bhutan",
-    "B": "Tabuk",
-    "C": "F5",
+    "A": "Modem",
+    "B": "Gilgit",
+    "C": "Chomolungma",
     "D": "Kalabagh"
    },
    "answer": "D",
@@ -11354,6 +11464,28 @@
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "b",
    "syllabusSubPoint": "vi"
+  },
+  {
+   "id": 5875,
+   "srcId": "pms-gk-5875",
+   "text": "Most abundant dissolved element in seawater?",
+   "options": {
+    "A": "Mountaineer",
+    "B": "Chlorine",
+    "C": "Rain",
+    "D": "Pascal"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Chlorine. Sodium is second. Source: PMS GK PDF p.316.",
+   "section": "PMS/PPSC Past Papers · J-40 · PMS-relevant GK from BS-16/17 PPSC Papers",
+   "sources": [
+    "PMS GK PDF p.316"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv"
   },
   {
    "id": 5909,
@@ -11376,6 +11508,28 @@
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "b",
    "syllabusSubPoint": "v"
+  },
+  {
+   "id": 6049,
+   "srcId": "pms-gk-6049",
+   "text": "Volume of blood pumped per heartbeat?",
+   "options": {
+    "A": "Taxila and Pushkalavati",
+    "B": "Stroke volume",
+    "C": "Cardiac output per minute",
+    "D": "Ejection fraction"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Stroke volume. Cardiac output = stroke volume × heart rate. Source: PMS GK PDF p.325.",
+   "section": "PMS/PPSC Past Papers · J-42 · PMS-relevant GK from BS-17 Papers",
+   "sources": [
+    "PMS GK PDF p.325"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv"
   },
   {
    "id": 6122,
@@ -11493,9 +11647,9 @@
    "text": "Optical fibre works on?",
    "options": {
     "A": "Total internal reflection",
-    "B": "About 5–6 litres",
-    "C": "B.R. Ambedkar and Tej Bahadur Sapru",
-    "D": "Elimination of atomic weapons"
+    "B": "Refraction and scattering in the fibre core",
+    "C": "Horse-trading of legislators",
+    "D": "Arif Habib-led consortium"
    },
    "answer": "A",
    "explanation": "Correct answer: Total internal reflection. Light stays inside the glass core because the cladding has a lower refractive index. Source: PMS GK PDF p.332.",
@@ -11530,6 +11684,50 @@
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "b",
    "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 6335,
+   "srcId": "pms-gk-6335",
+   "text": "Most abundant element in the universe?",
+   "options": {
+    "A": "Hydrogen",
+    "B": "Hutch",
+    "C": "Assume",
+    "D": "Mawdu'"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Hydrogen. Helium is second. Source: PMS GK PDF p.339.",
+   "section": "PMS/PPSC Past Papers · J-46 · PMS-relevant GK from BS-17 Papers (Lecturer",
+   "sources": [
+    "PMS GK PDF p.339"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv"
+  },
+  {
+   "id": 6340,
+   "srcId": "pms-gk-6340",
+   "text": "Element fixed by cyanobacteria?",
+   "options": {
+    "A": "Nitrogen",
+    "B": "Photographer",
+    "C": "Haemoglobin",
+    "D": "Ism-e-Zarf"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Nitrogen. Rhizobium in legumes also fixes nitrogen. Source: PMS GK PDF p.339.",
+   "section": "PMS/PPSC Past Papers · J-46 · PMS-relevant GK from BS-17 Papers (Lecturer",
+   "sources": [
+    "PMS GK PDF p.339"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv"
   }
  ]
 }

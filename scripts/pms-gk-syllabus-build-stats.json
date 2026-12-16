@@ -1,42 +1,43 @@
 {
-  "moved_from_prev_classification": 6346,
+  "moved_from_prev_classification": 1954,
   "explanations_rewritten": 0,
   "distractor_sets_fixed": 0,
-  "a_xi_count": 2037,
+  "a_xi_count": 2057,
   "counts": {
-    "a.i": 382,
-    "a.xi": 2037,
-    "a.vii": 28,
+    "a.i": 676,
+    "a.vi": 82,
+    "a.xi": 2057,
+    "a.vii": 26,
     "a.ii": 10,
-    "a.iv": 166,
-    "a.viii": 167,
-    "a.ix": 417,
-    "a.vi": 416,
-    "b.iv": 225,
-    "a.xii": 271,
-    "a.v": 51,
-    "k.all": 320,
-    "h.i": 34,
+    "a.iv": 182,
+    "a.viii": 169,
+    "a.ix": 304,
+    "g.i": 62,
+    "a.xii": 343,
+    "a.v": 52,
+    "b.iv": 234,
+    "a.iii": 11,
+    "k.all": 314,
+    "h.i": 36,
+    "h.ii": 92,
+    "d.iii": 7,
+    "d.i": 290,
     "b.v": 124,
     "b.i": 110,
     "c.iv": 171,
     "c.v": 32,
-    "h.ii": 91,
     "c.ii": 17,
     "c.viii": 69,
-    "c.iii": 105,
+    "c.iii": 103,
     "d.ii": 41,
-    "d.iii": 6,
     "c.vi": 3,
     "e.ii": 2,
     "g.ii": 19,
     "h.iii": 94,
     "b.vi": 5,
     "e.i": 2,
-    "g.i": 39,
     "d.iv": 1,
     "c.i": 1,
-    "d.i": 276,
     "b.iii": 58,
     "f.i": 106,
     "f.ii": 35,
@@ -44,74 +45,73 @@
     "f.v": 56,
     "f.iv": 5,
     "f.vii": 1,
-    "j.all": 119,
+    "j.all": 120,
     "i.all": 213,
-    "a.iii": 10,
     "g.iii": 1,
     "b.ii": 2,
     "a.x": 1
   },
   "sample_reclassifications": [
     {
-      "id": 1,
-      "text": "Total outlay of Pakistan's federal budget FY2026-27?",
-      "from": "?",
+      "id": 25,
+      "text": "Who is Pakistan's first astronaut?",
+      "from": "a.xi",
+      "to": "a.vi"
+    },
+    {
+      "id": 26,
+      "text": "Spacecraft that carried Pakistan's first astronaut?",
+      "from": "a.xi",
       "to": "a.i"
     },
     {
-      "id": 2,
-      "text": "Largest single expenditure head in the FY27 federal budget?",
-      "from": "?",
+      "id": 27,
+      "text": "Pakistan's backup astronaut candidate trained in China?",
+      "from": "a.xi",
       "to": "a.i"
     },
     {
-      "id": 3,
-      "text": "GDP growth target set in the FY2026-27 budget?",
-      "from": "?",
+      "id": 29,
+      "text": "Which other 'first' flew on Shenzhou-24 along with Pakistan's astronaut?",
+      "from": "a.xi",
       "to": "a.i"
     },
     {
-      "id": 4,
-      "text": "Defence allocation in the FY2026-27 federal budget?",
-      "from": "?",
+      "id": 30,
+      "text": "Pakistan\u2013China agreement for a Pakistani astronaut was signed between SUPARCO an",
+      "from": "a.xif",
       "to": "a.i"
     },
     {
-      "id": 5,
-      "text": "FBR tax collection target for FY2026-27?",
-      "from": "?",
-      "to": "a.i"
+      "id": 52,
+      "text": "Pakistan's 2025\u201326 UN Security Council term is its?",
+      "from": "a.xi",
+      "to": "a.vi"
     },
     {
-      "id": 6,
-      "text": "Size of the National Development Outlay approved by the NEC for FY27?",
-      "from": "?",
-      "to": "a.i"
+      "id": 70,
+      "text": "Venue of US\u2013Russia\u2013Ukraine talks in February 2026 (third round)?",
+      "from": "a.xif",
+      "to": "a.xi"
     },
     {
-      "id": 7,
-      "text": "Punjab's budget outlay for FY2026-27?",
-      "from": "?",
-      "to": "a.i"
+      "id": 71,
+      "text": "Russia's full-scale invasion of Ukraine began on?",
+      "from": "a.xif",
+      "to": "a.xi"
     },
     {
-      "id": 8,
-      "text": "Pakistan's fiscal year runs from?",
-      "from": "?",
-      "to": "a.i"
+      "id": 72,
+      "text": "Trump\u2013Putin summit of August 2025 was held in?",
+      "from": "a.vi",
+      "to": "a.xi"
     },
     {
-      "id": 9,
-      "text": "Size and length of Pakistan's current IMF Extended Fund Facility (EFF)?",
-      "from": "?",
-      "to": "a.i"
-    },
-    {
-      "id": 10,
-      "text": "Which IMF review of the EFF did the Executive Board complete on 8 May 2026?",
-      "from": "?",
-      "to": "a.i"
+      "id": 73,
+      "text": "'Operation Spiderweb' (June 2025) was?",
+      "from": "a.xif",
+      "to": "g.i"
     }
   ],
-  "moved_vs_production_main": 6346
+  "moved_vs_production_main": 1954
 }

@@ -1,7 +1,7 @@
 {
  "section": "j",
  "title": "Urdu",
- "count": 119,
+ "count": 120,
  "questions": [
   {
    "id": 3779,
@@ -450,7 +450,7 @@
    "options": {
     "A": "No unit",
     "B": "F. W. Taylor",
-    "C": "Mexico City",
+    "C": "Hazrat Sumayyah",
     "D": "Intizar Hussain"
    },
    "answer": "D",
@@ -890,7 +890,7 @@
    "options": {
     "A": "Mohammed Hanif",
     "B": "Hybrid computer",
-    "C": "Abuja",
+    "C": "Hazrat Abu Ubaidah bin Jarrah",
     "D": "Feigning ignorance knowingly"
    },
    "answer": "A",
@@ -955,7 +955,7 @@
    "text": "'Pakistan Movement: Historic Documents' was compiled by?",
    "options": {
     "A": "G. Allana",
-    "B": "North and South Islands of New Zealand",
+    "B": "K. K. Aziz",
     "C": "Gravitational pull of the Moon",
     "D": "Brasília"
    },
@@ -1306,10 +1306,10 @@
    "srcId": "pms-gk-3936",
    "text": "Mirza Ghalib was born in / is buried in?",
    "options": {
-    "A": "Lucknow (1837) / Agra",
+    "A": "Agra (1,527.45) / Delhi",
     "B": "Agra (1797) / Delhi",
-    "C": "Delhi (1861) / Rangoon",
-    "D": "Sialkot (1877) / Lahore"
+    "C": "Agra (2,012.64) / Delhi",
+    "D": "Agra (1,671.21) / Delhi"
    },
    "answer": "B",
    "explanation": "Correct answer: Agra (1797) / Delhi. Mir Taqi Mir is buried in Lucknow. Source: PMS GK PDF p.218.",
@@ -1856,10 +1856,10 @@
    "srcId": "pms-gk-4831",
    "text": "Stage play 'Faseel-e-Shab' is by?",
    "options": {
-    "A": "Marco Rubio",
-    "B": "Dublin",
+    "A": "Series; parallel",
+    "B": "Robert Hooke",
     "C": "Mirza Adeeb",
-    "D": "Iva Petrova"
+    "D": "Concave (diverging) lens"
    },
    "answer": "C",
    "explanation": "Correct answer: Mirza Adeeb. He was a dramatist and also wrote 'Mitti ka Diya'. Source: PMS GK PDF p.265.",
@@ -2252,10 +2252,10 @@
    "srcId": "pms-gk-5292",
    "text": "Complete: 'جھوٹ کے ___ نہیں ہوتے'",
    "options": {
-    "A": "He remarked that two and two makes four",
-    "B": "100th",
+    "A": "پر",
+    "B": "ہاتھ",
     "C": "پاؤں",
-    "D": "Misogynist / misogamist"
+    "D": "دانت"
    },
    "answer": "C",
    "explanation": "Correct answer: پاؤں. A lie cannot stand. Source: PMS GK PDF p.288.",
@@ -2296,10 +2296,10 @@
    "srcId": "pms-gk-5357",
    "text": "Complete: 'بچہ بغل میں، ڈھنڈورا ___ میں'",
    "options": {
-    "A": "New Delhi Declaration on AI Impact",
-    "B": "Ten Companions given glad tidings of Paradise",
+    "A": "گاؤں",
+    "B": "محلہ",
     "C": "شہر",
-    "D": "8th term as a non-permanent member"
+    "D": "ملک"
    },
    "answer": "C",
    "explanation": "Correct answer: شہر. Searching far for something close at hand. Source: PMS GK PDF p.291.",
@@ -2318,9 +2318,9 @@
    "srcId": "pms-gk-5359",
    "text": "Complete: 'غریب کی جورو ___ کی بھابھی'",
    "options": {
-    "A": "Trading of emission reductions",
-    "B": "(x + 5)(x − 4) / ((x + 2)(x − 2))",
-    "C": "Calcium sulphate hemihydrate",
+    "A": "بڑوں",
+    "B": "ہمسائے",
+    "C": "امیروں",
     "D": "سب"
    },
    "answer": "D",
@@ -2406,9 +2406,9 @@
    "srcId": "pms-gk-5634",
    "text": "Intizar Hussain's autobiography?",
    "options": {
-    "A": "Ada Lovelace",
-    "B": "Justice Sir Abdul Rashid",
-    "C": "Rumen Radev",
+    "A": "Speak plainly",
+    "B": "Ankara, Türkiye",
+    "C": "Civil Disobedience Movement",
     "D": "Justuju Kya Hai"
    },
    "answer": "D",
@@ -2516,10 +2516,10 @@
    "srcId": "pms-gk-5846",
    "text": "Complete: 'ہاتھی کے پاؤں میں سب کا ___'",
    "options": {
-    "A": "732 AD",
-    "B": "Elimination of strife/discord",
+    "A": "سر",
+    "B": "دل",
     "C": "پاؤں",
-    "D": "Removal or impeachment of the President"
+    "D": "منہ"
    },
    "answer": "C",
    "explanation": "Correct answer: پاؤں. The great include all the lesser. Source: PMS GK PDF p.315.",
@@ -2538,10 +2538,10 @@
    "srcId": "pms-gk-5848",
    "text": "Complete: 'آپ ہی ___، آپ ہی باندی'",
    "options": {
-    "A": "661 AD",
+    "A": "شہزادی",
     "B": "بی بی",
-    "C": "Ojos del Salado",
-    "D": "A person used as a tool by others"
+    "C": "میاں",
+    "D": "وزیر"
    },
    "answer": "B",
    "explanation": "Correct answer: بی بی. Doing everything oneself. Source: PMS GK PDF p.315.",
@@ -2604,16 +2604,38 @@
    "srcId": "pms-gk-6039",
    "text": "Last Mughal emperor, also an Urdu poet?",
    "options": {
-    "A": "Babur",
+    "A": "UN Security Council",
     "B": "Bahadur Shah Zafar",
-    "C": "Humayun",
-    "D": "Akbar"
+    "C": "António José Seguro",
+    "D": "National Electric Vehicle Policy"
    },
    "answer": "B",
    "explanation": "Correct answer: Bahadur Shah Zafar. He was exiled to Rangoon after 1857. Source: PMS GK PDF p.324.",
    "section": "PMS/PPSC Past Papers · J-42 · PMS-relevant GK from BS-17 Papers",
    "sources": [
     "PMS GK PDF p.324"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "j",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 6322,
+   "srcId": "pms-gk-6322",
+   "text": "Allama Iqbal died on?",
+   "options": {
+    "A": "21 April 1938",
+    "B": "19 April 1938",
+    "C": "24 April 1938",
+    "D": "21 April 1937"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 21 April 1938. He was born on 9 November 1877 in Sialkot. Source: PMS GK PDF p.338.",
+   "section": "PMS/PPSC Past Papers · J-46 · PMS-relevant GK from BS-17 Papers (Lecturer",
+   "sources": [
+    "PMS GK PDF p.338"
    ],
    "caveat": "",
    "alreadyCorrect": false,
