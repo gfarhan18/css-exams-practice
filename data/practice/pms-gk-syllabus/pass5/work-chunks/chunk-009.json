@@ -1,0 +1,3429 @@
+{
+  "chunk": 9,
+  "ids": [
+    2261,
+    2264,
+    2265,
+    2267,
+    2268,
+    2269,
+    2270,
+    2271,
+    2273,
+    2275,
+    2276,
+    2277,
+    2278,
+    2281,
+    2283,
+    2284,
+    2288,
+    2289,
+    2290,
+    2294,
+    2295,
+    2296,
+    2298,
+    2300,
+    2302,
+    2303,
+    2305,
+    2307,
+    2309,
+    2314,
+    2315,
+    2317,
+    2320,
+    2321,
+    2323,
+    2326,
+    2327,
+    2328,
+    2329,
+    2331,
+    2333,
+    2334,
+    2335,
+    2336,
+    2337,
+    2339,
+    2340,
+    2341,
+    2343,
+    2344,
+    2346,
+    2347,
+    2348,
+    2350,
+    2351,
+    2352,
+    2354,
+    2355,
+    2357,
+    2358,
+    2359,
+    2362,
+    2363,
+    2364,
+    2365,
+    2367,
+    2368,
+    2369,
+    2370,
+    2371,
+    2375,
+    2377,
+    2378,
+    2380,
+    2384,
+    2385,
+    2386,
+    2387,
+    2389,
+    2390,
+    2391,
+    2392,
+    2393,
+    2394,
+    2395,
+    2397,
+    2398,
+    2401,
+    2402,
+    2403,
+    2405,
+    2406,
+    2407,
+    2411,
+    2412,
+    2414,
+    2415,
+    2416,
+    2417,
+    2418
+  ],
+  "items": [
+    {
+      "id": 2261,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.iv",
+      "text": "Functional unit of the kidney?",
+      "answer": "B",
+      "correct": "Nephron",
+      "options": {
+        "A": "Belgium",
+        "B": "Nephron",
+        "C": "Bern",
+        "D": "Ankara"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Belgium",
+          "fromId": 1785,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Bern",
+          "fromId": 1688,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Ankara",
+          "fromId": 1603,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2264,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.iv",
+      "text": "A baby's sex is determined by the chromosome from?",
+      "answer": "C",
+      "correct": "Father",
+      "options": {
+        "A": "Europe",
+        "B": "Beas",
+        "C": "Father",
+        "D": "Persia/Iran"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Europe",
+          "fromId": 4438,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Beas",
+          "fromId": 4365,
+          "fromSp": "a.vii"
+        },
+        {
+          "letter": "D",
+          "text": "Persia/Iran",
+          "fromId": 4274,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2265,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.iv",
+      "text": "DNA's double helix structure was described in 1953 by?",
+      "answer": "B",
+      "correct": "James Watson and Francis Crick",
+      "options": {
+        "A": "Sir Evan Jenkins",
+        "B": "James Watson and Francis Crick",
+        "C": "Last-stand battle",
+        "D": "Gurdaspur, Batala and Pathankot"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sir Evan Jenkins",
+          "fromId": 6171,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Last-stand battle",
+          "fromId": 6072,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Gurdaspur, Batala and Pathankot",
+          "fromId": 5995,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2267,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.iv",
+      "text": "Longest cell in the human body?",
+      "answer": "A",
+      "correct": "Neuron",
+      "options": {
+        "A": "Neuron",
+        "B": "Karachi–Kotri",
+        "C": "AJK",
+        "D": "Sialkot"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Karachi–Kotri",
+          "fromId": 1501,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "AJK",
+          "fromId": 1379,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Sialkot",
+          "fromId": 1352,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2268,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "Deficiency of vitamin C causes?",
+      "answer": "A",
+      "correct": "Scurvy",
+      "options": {
+        "A": "Scurvy",
+        "B": "Larynx",
+        "C": "Sublimation",
+        "D": "Viruses"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Larynx",
+          "fromId": 2634,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Sublimation",
+          "fromId": 2534,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Viruses",
+          "fromId": 2487,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 2269,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Vitamin made by the skin in sunlight?",
+      "answer": "D",
+      "correct": "Vitamin D",
+      "options": {
+        "A": "Vitamin A",
+        "B": "Vitamin C",
+        "C": "Vitamin K",
+        "D": "Vitamin D"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Vitamin A",
+          "fromId": 2640,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Vitamin C",
+          "fromId": 2477,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 2270,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Iodine deficiency causes?",
+      "answer": "B",
+      "correct": "Goitre",
+      "options": {
+        "A": "Genetics",
+        "B": "Goitre",
+        "C": "Gharo–Jhimpir",
+        "D": "Silica"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Genetics",
+          "fromId": 2882,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Gharo–Jhimpir",
+          "fromId": 2789,
+          "fromSp": "d.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Silica",
+          "fromId": 2738,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 2271,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "Malaria is caused by?",
+      "answer": "C",
+      "correct": "Plasmodium (a protozoan), spread by female Anopheles mosquitoes",
+      "options": {
+        "A": "Stronger human rights oversight of artificial intelligence",
+        "B": "National Technology Fund under the Ministry of IT",
+        "C": "Plasmodium (a protozoan), spread by female Anopheles mosquitoes",
+        "D": "Dispersion, refraction and internal reflection in droplets"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Stronger human rights oversight of artificial intelligence",
+          "fromId": 895,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "National Technology Fund under the Ministry of IT",
+          "fromId": 3203,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Dispersion, refraction and internal reflection in droplets",
+          "fromId": 2557,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2273,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "Tuberculosis is caused by?",
+      "answer": "A",
+      "correct": "Mycobacterium tuberculosis",
+      "options": {
+        "A": "Mycobacterium tuberculosis",
+        "B": "Vienna, Bratislava, Budapest, Belgrade",
+        "C": "Asia / Australia",
+        "D": "Lake Superior"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Vienna, Bratislava, Budapest, Belgrade",
+          "fromId": 3298,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Asia / Australia",
+          "fromId": 3228,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Lake Superior",
+          "fromId": 2113,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2275,
+      "batchFile": "batch-016.json",
+      "subpoint": "h.i",
+      "text": "Father of medicine?",
+      "answer": "B",
+      "correct": "Hippocrates",
+      "options": {
+        "A": "CaCO₃",
+        "B": "Hippocrates",
+        "C": "Brain",
+        "D": "Tiangong"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "CaCO₃",
+          "fromId": 2969,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Brain",
+          "fromId": 2899,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Tiangong",
+          "fromId": 2844,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 2276,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.ii",
+      "text": "Protein deficiency in children causes?",
+      "answer": "A",
+      "correct": "Kwashiorkor",
+      "options": {
+        "A": "Kwashiorkor",
+        "B": "Ta'dil",
+        "C": "Prague",
+        "D": "California"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Ta'dil",
+          "fromId": 5049,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Prague",
+          "fromId": 4947,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "California",
+          "fromId": 4842,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2277,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "Hepatitis affects which organ?",
+      "answer": "D",
+      "correct": "Liver",
+      "options": {
+        "A": "Incorrigible",
+        "B": "Muwatta",
+        "C": "TSMC",
+        "D": "Liver"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Incorrigible",
+          "fromId": 3804,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Muwatta",
+          "fromId": 3694,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "TSMC",
+          "fromId": 3512,
+          "fromSp": "f.v"
+        }
+      ]
+    },
+    {
+      "id": 2278,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Study of birds is called?",
+      "answer": "A",
+      "correct": "Ornithology",
+      "options": {
+        "A": "Ornithology",
+        "B": "Hawaii",
+        "C": "Ovum",
+        "D": "Qasida"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Hawaii",
+          "fromId": 4385,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Ovum",
+          "fromId": 4294,
+          "fromSp": "c.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Qasida",
+          "fromId": 4207,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2281,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.iii",
+      "text": "Oxygen released in photosynthesis comes from?",
+      "answer": "B",
+      "correct": "Water",
+      "options": {
+        "A": "Israel",
+        "B": "Water",
+        "C": "Mawdu'",
+        "D": "Steadfast"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Israel",
+          "fromId": 5755,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Mawdu'",
+          "fromId": 5720,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Steadfast",
+          "fromId": 5632,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 2283,
+      "batchFile": "batch-016.json",
+      "subpoint": "d.ii",
+      "text": "The ozone layer is mainly located in the?",
+      "answer": "D",
+      "correct": "Stratosphere",
+      "options": {
+        "A": "Maliki",
+        "B": "AlphaGo",
+        "C": "Algorithm",
+        "D": "Stratosphere"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Maliki",
+          "fromId": 3707,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "AlphaGo",
+          "fromId": 3557,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "C",
+          "text": "Algorithm",
+          "fromId": 3469,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 2284,
+      "batchFile": "batch-016.json",
+      "subpoint": "d.iii",
+      "text": "Kyoto Protocol (1997) concerned?",
+      "answer": "B",
+      "correct": "Binding greenhouse-gas cuts for developed countries",
+      "options": {
+        "A": "Lira",
+        "B": "Binding greenhouse-gas cuts for developed countries",
+        "C": "England, Scotland, Wales, Northern Ireland",
+        "D": "International Criminal Court and its officials"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lira",
+          "fromId": 1590,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "England, Scotland, Wales, Northern Ireland",
+          "fromId": 3331,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "International Criminal Court and its officials",
+          "fromId": 399,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2288,
+      "batchFile": "batch-016.json",
+      "subpoint": "d.ii",
+      "text": "Which greenhouse gas is about 80× more potent than CO2 over 20 years?",
+      "answer": "A",
+      "correct": "Methane",
+      "options": {
+        "A": "Methane",
+        "B": "Chlorine",
+        "C": "Iltutmish",
+        "D": "Mawdu'"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Chlorine",
+          "fromId": 5875,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Iltutmish",
+          "fromId": 5788,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Mawdu'",
+          "fromId": 5720,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 2289,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "IPCC (1988) was set up by?",
+      "answer": "D",
+      "correct": "WMO and UNEP",
+      "options": {
+        "A": "O negative / AB positive",
+        "B": "Helium / neon / argon",
+        "C": "Raymond Lindeman",
+        "D": "WMO and UNEP"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "O negative / AB positive",
+          "fromId": 2474,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Raymond Lindeman",
+          "fromId": 2361,
+          "fromSp": "g.i"
+        }
+      ]
+    },
+    {
+      "id": 2290,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "UNEP headquarters?",
+      "answer": "A",
+      "correct": "Nairobi, Kenya",
+      "options": {
+        "A": "Nairobi, Kenya",
+        "B": "JD Vance",
+        "C": "Imam Malik",
+        "D": "Ahmed Ben Bella"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "JD Vance",
+          "fromId": 5623,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Imam Malik",
+          "fromId": 5560,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Ahmed Ben Bella",
+          "fromId": 5484,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2294,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.iii",
+      "text": "Endangered freshwater mammal found in the Indus River?",
+      "answer": "C",
+      "correct": "Indus River dolphin",
+      "options": {
+        "A": "Military affairs",
+        "B": "Ibn Arabi",
+        "C": "Indus River dolphin",
+        "D": "Lord Dalhousie"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Military affairs",
+          "fromId": 5988,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Ibn Arabi",
+          "fromId": 5913,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Lord Dalhousie",
+          "fromId": 5820,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2295,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Pakistan's 'Living Indus' initiative was named a UN World Restoration Flagship in?",
+      "answer": "C",
+      "correct": "2024",
+      "options": {
+        "A": "2004",
+        "B": "2019",
+        "C": "2024",
+        "D": "2018"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "2004",
+          "fromId": 1156,
+          "fromSp": "a.vii"
+        },
+        {
+          "letter": "B",
+          "text": "2019",
+          "fromId": 4901,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "2018",
+          "fromId": 2801,
+          "fromSp": "d.ii"
+        }
+      ]
+    },
+    {
+      "id": 2296,
+      "batchFile": "batch-016.json",
+      "subpoint": "e.ii",
+      "text": "Pasteurisation was developed by?",
+      "answer": "C",
+      "correct": "Louis Pasteur",
+      "options": {
+        "A": "Yellow River",
+        "B": "Union victory in the US Civil War",
+        "C": "Louis Pasteur",
+        "D": "Ursula von der Leyen / António Costa"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Yellow River",
+          "fromId": 2093,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Union victory in the US Civil War",
+          "fromId": 1938,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Ursula von der Leyen / António Costa",
+          "fromId": 1849,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2298,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Sugar found in milk?",
+      "answer": "C",
+      "correct": "Lactose",
+      "options": {
+        "A": "Huangpu",
+        "B": "Andes",
+        "C": "Lactose",
+        "D": "Seine"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Huangpu",
+          "fromId": 3314,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Andes",
+          "fromId": 3232,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Seine",
+          "fromId": 2089,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2300,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Gluten is found in?",
+      "answer": "B",
+      "correct": "Wheat, barley and rye",
+      "options": {
+        "A": "Pay one debt by creating another",
+        "B": "Wheat, barley and rye",
+        "C": "Separate electorates for Muslims",
+        "D": "Red Sea"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Pay one debt by creating another",
+          "fromId": 4880,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Separate electorates for Muslims",
+          "fromId": 4808,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Red Sea",
+          "fromId": 4727,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2302,
+      "batchFile": "batch-016.json",
+      "subpoint": "e.ii",
+      "text": "Preserving food with salt or sugar works by?",
+      "answer": "D",
+      "correct": "Osmosis",
+      "options": {
+        "A": "Ammonia",
+        "B": "Luminosity",
+        "C": "Euclid",
+        "D": "Osmosis"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ammonia",
+          "fromId": 4241,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Luminosity",
+          "fromId": 4139,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Euclid",
+          "fromId": 3976,
+          "fromSp": "h.i"
+        }
+      ]
+    },
+    {
+      "id": 2303,
+      "batchFile": "batch-016.json",
+      "subpoint": "h.ii",
+      "text": "X-rays were discovered by?",
+      "answer": "A",
+      "correct": "Wilhelm Röntgen",
+      "options": {
+        "A": "Wilhelm Röntgen",
+        "B": "Marie Curie",
+        "C": "Henri Becquerel",
+        "D": "J.J. Thomson"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Marie Curie",
+          "fromId": 1955,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Henri Becquerel",
+          "fromId": 2946,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "D",
+          "text": "J.J. Thomson",
+          "fromId": 3991,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2305,
+      "batchFile": "batch-016.json",
+      "subpoint": "h.ii",
+      "text": "Optical fibres work on the principle of?",
+      "answer": "A",
+      "correct": "Total internal reflection",
+      "options": {
+        "A": "Total internal reflection",
+        "B": "Marjane Satrapi",
+        "C": "Reid Wiseman",
+        "D": "Peripheral immune tolerance"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Marjane Satrapi",
+          "fromId": 201,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Reid Wiseman",
+          "fromId": 158,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Peripheral immune tolerance",
+          "fromId": 95,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2307,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "A transformer works only on?",
+      "answer": "A",
+      "correct": "Alternating current (AC), by mutual induction",
+      "options": {
+        "A": "Alternating current (AC), by mutual induction",
+        "B": "John Clarke, Michel Devoret, John Martinis",
+        "C": "Winston Churchill",
+        "D": "Krona"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "John Clarke, Michel Devoret, John Martinis",
+          "fromId": 303,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Winston Churchill",
+          "fromId": 1871,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2309,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Why do pressure cookers cook faster?",
+      "answer": "A",
+      "correct": "Higher pressure raises water's boiling point",
+      "options": {
+        "A": "Higher pressure raises water's boiling point",
+        "B": "Baht",
+        "C": "Ringgit",
+        "D": "He married two daughters of the Prophet ﷺ"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Ringgit",
+          "fromId": 1592,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "He married two daughters of the Prophet ﷺ",
+          "fromId": 3709,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 2314,
+      "batchFile": "batch-016.json",
+      "subpoint": "h.iii",
+      "text": "SI unit of frequency?",
+      "answer": "B",
+      "correct": "Hertz",
+      "options": {
+        "A": "Tbilisi",
+        "B": "Hertz",
+        "C": "Sedimentary",
+        "D": "Outdated"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Tbilisi",
+          "fromId": 4163,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Sedimentary",
+          "fromId": 4093,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Outdated",
+          "fromId": 3879,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 2315,
+      "batchFile": "batch-016.json",
+      "subpoint": "h.ii",
+      "text": "Stethoscope was invented by?",
+      "answer": "D",
+      "correct": "René Laennec",
+      "options": {
+        "A": "'Taiwan Travelogue' by Yáng Shuāng-zǐ",
+        "B": "Peshawar Zalmi",
+        "C": "Ankara, Türkiye",
+        "D": "René Laennec"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "'Taiwan Travelogue' by Yáng Shuāng-zǐ",
+          "fromId": 183,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Peshawar Zalmi",
+          "fromId": 123,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Ankara, Türkiye",
+          "fromId": 61,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 2317,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Periodic table was developed by?",
+      "answer": "B",
+      "correct": "Dmitri Mendeleev",
+      "options": {
+        "A": "Antoine Lavoisier",
+        "B": "Dmitri Mendeleev",
+        "C": "John Dalton",
+        "D": "Niels Bohr"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Antoine Lavoisier",
+          "fromId": 2957,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "C",
+          "text": "John Dalton",
+          "fromId": 3971,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 2320,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Rust is chemically?",
+      "answer": "D",
+      "correct": "Hydrated iron(III) oxide",
+      "options": {
+        "A": "Rio Grande",
+        "B": "Japan destroyed the Russian fleet",
+        "C": "Kristalina Georgieva / Ajay Banga",
+        "D": "Hydrated iron(III) oxide"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Rio Grande",
+          "fromId": 2094,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Japan destroyed the Russian fleet",
+          "fromId": 1939,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Kristalina Georgieva / Ajay Banga",
+          "fromId": 1850,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2321,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "'King of Chemicals' is?",
+      "answer": "B",
+      "correct": "Sulphuric acid",
+      "options": {
+        "A": "Storting / Folketing / Riksdag",
+        "B": "Sulphuric acid",
+        "C": "Ferdinand Magellan",
+        "D": "Stephen Hawking"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Storting / Folketing / Riksdag",
+          "fromId": 1696,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Ferdinand Magellan",
+          "fromId": 1622,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Stephen Hawking",
+          "fromId": 1553,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2323,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Vulcanisation of rubber uses?",
+      "answer": "A",
+      "correct": "Sulphur",
+      "options": {
+        "A": "Sulphur",
+        "B": "Lira",
+        "C": "Lahore–Islamabad",
+        "D": "Kasur"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Lira",
+          "fromId": 1590,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Lahore–Islamabad",
+          "fromId": 1389,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Kasur",
+          "fromId": 1305,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2326,
+      "batchFile": "batch-016.json",
+      "subpoint": "h.ii",
+      "text": "Portland cement was invented by?",
+      "answer": "B",
+      "correct": "Joseph Aspdin",
+      "options": {
+        "A": "Field Marshal",
+        "B": "Joseph Aspdin",
+        "C": "Mullah Hibatullah Akhundzada",
+        "D": "Yulia Svyrydenko"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Field Marshal",
+          "fromId": 735,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Mullah Hibatullah Akhundzada",
+          "fromId": 658,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Yulia Svyrydenko",
+          "fromId": 620,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2327,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Non-stick cookware is coated with?",
+      "answer": "A",
+      "correct": "Teflon",
+      "options": {
+        "A": "Teflon",
+        "B": "Omniscient",
+        "C": "Qiyas",
+        "D": "Meta"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Omniscient",
+          "fromId": 3812,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Qiyas",
+          "fromId": 3704,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Meta",
+          "fromId": 3544,
+          "fromSp": "f.v"
+        }
+      ]
+    },
+    {
+      "id": 2328,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.viii",
+      "text": "First vaccine (smallpox) was developed by?",
+      "answer": "C",
+      "correct": "Edward Jenner",
+      "options": {
+        "A": "Allama Rashid-ul-Khairi",
+        "B": "Canis Major Dwarf",
+        "C": "Edward Jenner",
+        "D": "Hur Mujahideen"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Allama Rashid-ul-Khairi",
+          "fromId": 5680,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Canis Major Dwarf",
+          "fromId": 5626,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "D",
+          "text": "Hur Mujahideen",
+          "fromId": 5566,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2329,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.viii",
+      "text": "First country to introduce typhoid conjugate vaccine (TCV) into routine immunisation (2019)?",
+      "answer": "C",
+      "correct": "Pakistan",
+      "options": {
+        "A": "Uruguay",
+        "B": "Brazil",
+        "C": "Pakistan",
+        "D": "Houthis"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Uruguay",
+          "fromId": 117,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Brazil",
+          "fromId": 105,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Houthis",
+          "fromId": 58,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 2331,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.viii",
+      "text": "Cholera is caused by?",
+      "answer": "B",
+      "correct": "Vibrio cholerae",
+      "options": {
+        "A": "Chalk / limestone",
+        "B": "Vibrio cholerae",
+        "C": "A New World",
+        "D": "Mechanical energy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Chalk / limestone",
+          "fromId": 5664,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "A New World",
+          "fromId": 5610,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Mechanical energy",
+          "fromId": 5544,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2333,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.viii",
+      "text": "Largest artery in the human body?",
+      "answer": "B",
+      "correct": "Aorta",
+      "options": {
+        "A": "Fluorine",
+        "B": "Aorta",
+        "C": "Eutrophication",
+        "D": "Stratosphere"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Fluorine",
+          "fromId": 2417,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Eutrophication",
+          "fromId": 2357,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Stratosphere",
+          "fromId": 2283,
+          "fromSp": "d.ii"
+        }
+      ]
+    },
+    {
+      "id": 2334,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.viii",
+      "text": "Hormone that regulates sleep, secreted by the pineal gland?",
+      "answer": "C",
+      "correct": "Melatonin",
+      "options": {
+        "A": "Riyal",
+        "B": "Tenge",
+        "C": "Melatonin",
+        "D": "Jaipur"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Riyal",
+          "fromId": 2050,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "B",
+          "text": "Tenge",
+          "fromId": 2027,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Jaipur",
+          "fromId": 1782,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2335,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.viii",
+      "text": "Colour blindness and haemophilia are?",
+      "answer": "D",
+      "correct": "X-linked recessive disorders",
+      "options": {
+        "A": "Indus Delta",
+        "B": "Europe (Spain) and Africa",
+        "C": "Caspian Sea",
+        "D": "X-linked recessive disorders"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Indus Delta",
+          "fromId": 3293,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Europe (Spain) and Africa",
+          "fromId": 3226,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Caspian Sea",
+          "fromId": 2112,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2336,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.viii",
+      "text": "The cell was first observed by?",
+      "answer": "B",
+      "correct": "Robert Hooke",
+      "options": {
+        "A": "Join two rails",
+        "B": "Robert Hooke",
+        "C": "Franc",
+        "D": "North Korea"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Join two rails",
+          "fromId": 5653,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "North Korea",
+          "fromId": 5527,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2337,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.viii",
+      "text": "Binomial nomenclature (genus + species naming) was introduced by?",
+      "answer": "C",
+      "correct": "Carl Linnaeus",
+      "options": {
+        "A": "Fazal Mahmood",
+        "B": "Ahmad Faraz",
+        "C": "Carl Linnaeus",
+        "D": "Calm / peaceful"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Fazal Mahmood",
+          "fromId": 5094,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Ahmad Faraz",
+          "fromId": 4989,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Calm / peaceful",
+          "fromId": 4928,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 2339,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.viii",
+      "text": "Plant hormone responsible for growth towards light (phototropism)?",
+      "answer": "B",
+      "correct": "Auxin",
+      "options": {
+        "A": "Denar",
+        "B": "Auxin",
+        "C": "Riyadh",
+        "D": "Thailand"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Denar",
+          "fromId": 2039,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Riyadh",
+          "fromId": 1889,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Thailand",
+          "fromId": 1768,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2340,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.viii",
+      "text": "Largest single flower in the world?",
+      "answer": "B",
+      "correct": "Rafflesia arnoldii",
+      "options": {
+        "A": "Roosevelt Hotel",
+        "B": "Rafflesia arnoldii",
+        "C": "Adi Dassler",
+        "D": "John Donne"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Roosevelt Hotel",
+          "fromId": 5567,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Adi Dassler",
+          "fromId": 5493,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "John Donne",
+          "fromId": 5353,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2341,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.viii",
+      "text": "Loss of water vapour from leaves through stomata is called?",
+      "answer": "C",
+      "correct": "Transpiration",
+      "options": {
+        "A": "Peso",
+        "B": "Rufiyaa",
+        "C": "Transpiration",
+        "D": "Montreal"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Rufiyaa",
+          "fromId": 2043,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Montreal",
+          "fromId": 1902,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 2343,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Beta-carotene in carrots is converted by the body into?",
+      "answer": "B",
+      "correct": "Vitamin A",
+      "options": {
+        "A": "About a quarter",
+        "B": "Vitamin A",
+        "C": "Maulana Abul Kalam Azad",
+        "D": "National language — Urdu"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "About a quarter",
+          "fromId": 1208,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Maulana Abul Kalam Azad",
+          "fromId": 1135,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "National language — Urdu",
+          "fromId": 1077,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2344,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Omega-3 fatty acids are abundant in?",
+      "answer": "A",
+      "correct": "Oily fish (salmon, sardines) and flaxseed",
+      "options": {
+        "A": "Oily fish (salmon, sardines) and flaxseed",
+        "B": "The dead are soon forgotten; life is transient",
+        "C": "Bolivar",
+        "D": "Collapse of the Novi Sad railway station canopy"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "The dead are soon forgotten; life is transient",
+          "fromId": 5555,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Collapse of the Novi Sad railway station canopy",
+          "fromId": 234,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2346,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.vi",
+      "text": "Main mineral for strong bones and teeth?",
+      "answer": "B",
+      "correct": "Calcium",
+      "options": {
+        "A": "Danube",
+        "B": "Calcium",
+        "C": "Kwacha",
+        "D": "Dram"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Danube",
+          "fromId": 2092,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Kwacha",
+          "fromId": 2055,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Dram",
+          "fromId": 2032,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2347,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Trans fats are mainly produced by?",
+      "answer": "C",
+      "correct": "Partial hydrogenation of vegetable oils",
+      "options": {
+        "A": "Thirty Years' War",
+        "B": "Dollar",
+        "C": "Partial hydrogenation of vegetable oils",
+        "D": "Sheikh Saadi Shirazi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Thirty Years' War",
+          "fromId": 1701,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Sheikh Saadi Shirazi",
+          "fromId": 1557,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2348,
+      "batchFile": "batch-016.json",
+      "subpoint": "e.i",
+      "text": "Most important nutrient for growth and tissue repair?",
+      "answer": "A",
+      "correct": "Protein",
+      "options": {
+        "A": "Protein",
+        "B": "Incorrigible",
+        "C": "Maliki",
+        "D": "At-Tawbah"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Incorrigible",
+          "fromId": 3804,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Maliki",
+          "fromId": 3707,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "At-Tawbah",
+          "fromId": 3647,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 2350,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "El Niño is the abnormal warming of?",
+      "answer": "C",
+      "correct": "Central and eastern tropical Pacific Ocean",
+      "options": {
+        "A": "An informal, secret, non-binding Security Council vote",
+        "B": "Warming of Pacific surface waters affecting global weather",
+        "C": "Central and eastern tropical Pacific Ocean",
+        "D": "Official residence of the British Prime Minister"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "An informal, secret, non-binding Security Council vote",
+          "fromId": 863,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Warming of Pacific surface waters affecting global weather",
+          "fromId": 3060,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Official residence of the British Prime Minister",
+          "fromId": 4375,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2351,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Basel Convention (1989) deals with?",
+      "answer": "B",
+      "correct": "Transboundary movement of hazardous wastes",
+      "options": {
+        "A": "Sports goods (footballs) and surgical instruments",
+        "B": "Transboundary movement of hazardous wastes",
+        "C": "Cleaning of blood by a machine when kidneys fail",
+        "D": "Allah's words conveyed in the Prophet's ﷺ wording"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sports goods (footballs) and surgical instruments",
+          "fromId": 1200,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Cleaning of blood by a machine when kidneys fail",
+          "fromId": 3123,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Allah's words conveyed in the Prophet's ﷺ wording",
+          "fromId": 5398,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 2352,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "CITES (1973) regulates?",
+      "answer": "D",
+      "correct": "International trade in endangered species of wild fauna and flora",
+      "options": {
+        "A": "Bilateral cooperative approaches and carbon trading",
+        "B": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
+        "C": "Emmanuelle Charpentier and Jennifer Doudna",
+        "D": "International trade in endangered species of wild fauna and flora"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bilateral cooperative approaches and carbon trading",
+          "fromId": 572,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
+          "fromId": 90,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Emmanuelle Charpentier and Jennifer Doudna",
+          "fromId": 3082,
+          "fromSp": "c.viii"
+        }
+      ]
+    },
+    {
+      "id": 2354,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Cartagena Protocol (2000) under the CBD concerns?",
+      "answer": "C",
+      "correct": "Biosafety of living modified organisms",
+      "options": {
+        "A": "Kyrylo Budanov",
+        "B": "Gerd Faltings",
+        "C": "Biosafety of living modified organisms",
+        "D": "South Africa, Zimbabwe and Namibia"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Kyrylo Budanov",
+          "fromId": 245,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Gerd Faltings",
+          "fromId": 189,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "South Africa, Zimbabwe and Namibia",
+          "fromId": 134,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2355,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "UN Convention to Combat Desertification (UNCCD) was adopted in?",
+      "answer": "C",
+      "correct": "1994",
+      "options": {
+        "A": "1974",
+        "B": "1979",
+        "C": "1994",
+        "D": "1993"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1974",
+          "fromId": 5649,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "1979",
+          "fromId": 1275,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "1993",
+          "fromId": 1732,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2357,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Excess nutrients in water causing algal blooms and oxygen loss is called?",
+      "answer": "A",
+      "correct": "Eutrophication",
+      "options": {
+        "A": "Eutrophication",
+        "B": "Burma",
+        "C": "Andorra",
+        "D": "Narowal"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Burma",
+          "fromId": 6257,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Andorra",
+          "fromId": 6091,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Narowal",
+          "fromId": 5918,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2358,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.vi",
+      "text": "Increase of a toxin's concentration up the food chain?",
+      "answer": "C",
+      "correct": "Biomagnification",
+      "options": {
+        "A": "Turkmenistan",
+        "B": "Jamaica",
+        "C": "Biomagnification",
+        "D": "Borrowing"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Turkmenistan",
+          "fromId": 4791,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Jamaica",
+          "fromId": 4690,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Borrowing",
+          "fromId": 4610,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 2359,
+      "batchFile": "batch-016.json",
+      "subpoint": "d.ii",
+      "text": "The Antarctic ozone hole was discovered in?",
+      "answer": "B",
+      "correct": "1985",
+      "options": {
+        "A": "1970",
+        "B": "1985",
+        "C": "1980",
+        "D": "2000"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1970",
+          "fromId": 991,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "1980",
+          "fromId": 1116,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "2000",
+          "fromId": 1503,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2362,
+      "batchFile": "batch-016.json",
+      "subpoint": "a.ix",
+      "text": "Headquarters of IUCN and WWF?",
+      "answer": "A",
+      "correct": "Gland, Switzerland",
+      "options": {
+        "A": "Gland, Switzerland",
+        "B": "Geneva, Switzerland",
+        "C": "Nairobi, Kenya",
+        "D": "Bonn, Germany"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Geneva, Switzerland",
+          "fromId": 2153,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Nairobi, Kenya",
+          "fromId": 2192,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 2363,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Carbon stored in mangroves, seagrass and salt marshes is called?",
+      "answer": "D",
+      "correct": "Blue carbon",
+      "options": {
+        "A": "Elimination of atomic weapons",
+        "B": "Richard Nixon",
+        "C": "Style manual for research papers",
+        "D": "Blue carbon"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Elimination of atomic weapons",
+          "fromId": 5980,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Richard Nixon",
+          "fromId": 5912,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Style manual for research papers",
+          "fromId": 5815,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2364,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Pakistan's first large solar park (2015)?",
+      "answer": "B",
+      "correct": "Quaid-e-Azam Solar Park, Bahawalpur",
+      "options": {
+        "A": "Recognition of Bangladesh",
+        "B": "Quaid-e-Azam Solar Park, Bahawalpur",
+        "C": "Franc",
+        "D": "Nasreddin Murat-Khan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Recognition of Bangladesh",
+          "fromId": 1137,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Nasreddin Murat-Khan",
+          "fromId": 1032,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2365,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.vi",
+      "text": "Number of recognised global biodiversity hotspots?",
+      "answer": "C",
+      "correct": "36",
+      "options": {
+        "A": "41",
+        "B": "30",
+        "C": "36",
+        "D": "40"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "41",
+          "fromId": 5186,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "30",
+          "fromId": 5669,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "40",
+          "fromId": 3659,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 2367,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Thickest layer of the Earth?",
+      "answer": "A",
+      "correct": "Mantle",
+      "options": {
+        "A": "Mantle",
+        "B": "Dhaka",
+        "C": "Satyagraha",
+        "D": "AJK"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Dhaka",
+          "fromId": 1648,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Satyagraha",
+          "fromId": 1582,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "AJK",
+          "fromId": 1379,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2368,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Continental drift theory was proposed by?",
+      "answer": "C",
+      "correct": "Alfred Wegener",
+      "options": {
+        "A": "Gerd Faltings",
+        "B": "South Africa, Zimbabwe and Namibia",
+        "C": "Alfred Wegener",
+        "D": "Anchorage, Alaska"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Gerd Faltings",
+          "fromId": 189,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "South Africa, Zimbabwe and Namibia",
+          "fromId": 134,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Anchorage, Alaska",
+          "fromId": 72,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2369,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "The Himalaya formed due to the collision of?",
+      "answer": "B",
+      "correct": "Indian and Eurasian plates",
+      "options": {
+        "A": "USA – Trump National Doral, Miami",
+        "B": "Indian and Eurasian plates",
+        "C": "Barcelona, Spain; won by Pakistan",
+        "D": "Aedes aegypti mosquito"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "USA – Trump National Doral, Miami",
+          "fromId": 468,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Barcelona, Spain; won by Pakistan",
+          "fromId": 141,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Aedes aegypti mosquito",
+          "fromId": 2646,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 2370,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Granite and basalt are examples of?",
+      "answer": "B",
+      "correct": "Igneous rocks",
+      "options": {
+        "A": "Sedimentary rocks",
+        "B": "Igneous rocks",
+        "C": "Metamorphic rocks",
+        "D": "Fossiliferous rocks"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sedimentary rocks",
+          "fromId": 3042,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Metamorphic rocks",
+          "fromId": 3043,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2371,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Molten rock below the surface is called?",
+      "answer": "C",
+      "correct": "Magma",
+      "options": {
+        "A": "ILO",
+        "B": "Sadequain",
+        "C": "Magma",
+        "D": "Gluconeogenesis"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "ILO",
+          "fromId": 4317,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Sadequain",
+          "fromId": 4222,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Gluconeogenesis",
+          "fromId": 4136,
+          "fromSp": "c.ii"
+        }
+      ]
+    },
+    {
+      "id": 2375,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.i",
+      "text": "Largest moon in the Solar System?",
+      "answer": "D",
+      "correct": "Ganymede",
+      "options": {
+        "A": "Ta'dil",
+        "B": "Prague",
+        "C": "California",
+        "D": "Ganymede"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ta'dil",
+          "fromId": 5049,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "Prague",
+          "fromId": 4947,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "California",
+          "fromId": 4842,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2377,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "Gravitational waves were first detected in 2015 by?",
+      "answer": "C",
+      "correct": "LIGO",
+      "options": {
+        "A": "Calcium",
+        "B": "Water",
+        "C": "LIGO",
+        "D": "Mars"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Calcium",
+          "fromId": 2346,
+          "fromSp": "b.vi"
+        },
+        {
+          "letter": "B",
+          "text": "Water",
+          "fromId": 2281,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Mars",
+          "fromId": 2244,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 2378,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "The Higgs boson ('God particle') was discovered in 2012 at?",
+      "answer": "C",
+      "correct": "CERN's Large Hadron Collider",
+      "options": {
+        "A": "Anutin Charnvirakul",
+        "B": "Gustavo Petro",
+        "C": "CERN's Large Hadron Collider",
+        "D": "Aaron Hardie"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Anutin Charnvirakul",
+          "fromId": 551,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Gustavo Petro",
+          "fromId": 484,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Aaron Hardie",
+          "fromId": 408,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2380,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.iv",
+      "text": "NASA rover that landed in Mars' Jezero Crater (2021)?",
+      "answer": "B",
+      "correct": "Perseverance",
+      "options": {
+        "A": "Naypyidaw",
+        "B": "Perseverance",
+        "C": "Attock",
+        "D": "Chiniot"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Naypyidaw",
+          "fromId": 1601,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Attock",
+          "fromId": 1487,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Chiniot",
+          "fromId": 1354,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2384,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.i",
+      "text": "Our galaxy is a?",
+      "answer": "B",
+      "correct": "Barred spiral galaxy",
+      "options": {
+        "A": "Paris, France",
+        "B": "Barred spiral galaxy",
+        "C": "Alternating current",
+        "D": "O negative / AB positive"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Paris, France",
+          "fromId": 1518,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Alternating current",
+          "fromId": 2568,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "O negative / AB positive",
+          "fromId": 2474,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 2385,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "Body Mass Index (BMI) is calculated as?",
+      "answer": "B",
+      "correct": "Weight (kg) ÷ height (m)²",
+      "options": {
+        "A": "George Bernard Shaw",
+        "B": "Weight (kg) ÷ height (m)²",
+        "C": "Mirza Adeeb",
+        "D": "Haseena Moin"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "George Bernard Shaw",
+          "fromId": 4927,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Mirza Adeeb",
+          "fromId": 4831,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Haseena Moin",
+          "fromId": 4756,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2386,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "Thalassaemia is a?",
+      "answer": "C",
+      "correct": "Genetic disorder of haemoglobin production",
+      "options": {
+        "A": "Transistors on a chip roughly double every two years",
+        "B": "Moratorium on customs duties on electronic transmissions",
+        "C": "Genetic disorder of haemoglobin production",
+        "D": "Vibrating water molecules with microwaves"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Transistors on a chip roughly double every two years",
+          "fromId": 3511,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "B",
+          "text": "Moratorium on customs duties on electronic transmissions",
+          "fromId": 613,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "D",
+          "text": "Vibrating water molecules with microwaves",
+          "fromId": 2675,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2387,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "Hepatitis C differs from Hepatitis B because?",
+      "answer": "C",
+      "correct": "No vaccine exists for Hep C, but it is curable with antivirals",
+      "options": {
+        "A": "Material with zero electrical resistance below a critical temperature",
+        "B": "Atmospheric refraction of point-like starlight",
+        "C": "No vaccine exists for Hep C, but it is curable with antivirals",
+        "D": "A saying whose meaning is from Allah and wording from the Prophet ﷺ"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Material with zero electrical resistance below a critical temperature",
+          "fromId": 3156,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Atmospheric refraction of point-like starlight",
+          "fromId": 2465,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "A saying whose meaning is from Allah and wording from the Prophet ﷺ",
+          "fromId": 4368,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 2389,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "Tetanus is caused by?",
+      "answer": "C",
+      "correct": "Clostridium tetani",
+      "options": {
+        "A": "Katalin Karikó and Drew Weissman",
+        "B": "Montreal Protocol",
+        "C": "Clostridium tetani",
+        "D": "Ibn al-Haytham"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Katalin Karikó and Drew Weissman",
+          "fromId": 3092,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "B",
+          "text": "Montreal Protocol",
+          "fromId": 2988,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Ibn al-Haytham",
+          "fromId": 2917,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 2390,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "'Good' cholesterol is?",
+      "answer": "C",
+      "correct": "HDL",
+      "options": {
+        "A": "Cellulose",
+        "B": "Vacuum",
+        "C": "HDL",
+        "D": "Nucleus"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Cellulose",
+          "fromId": 2748,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Vacuum",
+          "fromId": 2660,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Nucleus",
+          "fromId": 2545,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2391,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "Medical term for a heart attack?",
+      "answer": "D",
+      "correct": "Myocardial infarction",
+      "options": {
+        "A": "Comedy acting",
+        "B": "Land surrounded by water on three sides",
+        "C": "Sheikh Ahmed Yassin",
+        "D": "Myocardial infarction"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Comedy acting",
+          "fromId": 4540,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Land surrounded by water on three sides",
+          "fromId": 4453,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Sheikh Ahmed Yassin",
+          "fromId": 4379,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2392,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "Parkinson's disease is linked to the loss of which neurotransmitter?",
+      "answer": "C",
+      "correct": "Dopamine",
+      "options": {
+        "A": "German",
+        "B": "Cocci",
+        "C": "Dopamine",
+        "D": "Drama"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "German",
+          "fromId": 4682,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Cocci",
+          "fromId": 4595,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Drama",
+          "fromId": 4516,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2393,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "Leukaemia is cancer of?",
+      "answer": "B",
+      "correct": "Blood-forming tissues",
+      "options": {
+        "A": "UN Security Council",
+        "B": "Blood-forming tissues",
+        "C": "Joseph Aoun",
+        "D": "Tarique Rahman"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "UN Security Council",
+          "fromId": 278,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Joseph Aoun",
+          "fromId": 210,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Tarique Rahman",
+          "fromId": 162,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 2394,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "Clouding of the eye's lens is called?",
+      "answer": "A",
+      "correct": "Cataract",
+      "options": {
+        "A": "Cataract",
+        "B": "Lahore",
+        "C": "Integrity",
+        "D": "Karkh"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Lahore",
+          "fromId": 436,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Integrity",
+          "fromId": 159,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Karkh",
+          "fromId": 19,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2395,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "Antibodies are produced by?",
+      "answer": "C",
+      "correct": "B-lymphocytes",
+      "options": {
+        "A": "Sweden",
+        "B": "Handouts",
+        "C": "B-lymphocytes",
+        "D": "Paleozoic"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sweden",
+          "fromId": 4578,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Handouts",
+          "fromId": 4503,
+          "fromSp": "f.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Paleozoic",
+          "fromId": 4413,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2397,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "Most common type of kidney stone?",
+      "answer": "B",
+      "correct": "Calcium oxalate",
+      "options": {
+        "A": "Lula da Silva",
+        "B": "Calcium oxalate",
+        "C": "New York City",
+        "D": "Grand National Assembly"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lula da Silva",
+          "fromId": 1858,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "New York City",
+          "fromId": 1778,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Grand National Assembly",
+          "fromId": 1699,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2398,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.v",
+      "text": "Measles is caused by a?",
+      "answer": "B",
+      "correct": "Virus",
+      "options": {
+        "A": "Persian",
+        "B": "Virus",
+        "C": "Temperature",
+        "D": "Business-to-Consumer"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Persian",
+          "fromId": 5355,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Temperature",
+          "fromId": 5338,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Business-to-Consumer",
+          "fromId": 5310,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2401,
+      "batchFile": "batch-017.json",
+      "subpoint": "b.iv",
+      "text": "Newton's first law is also called the law of?",
+      "answer": "A",
+      "correct": "Inertia",
+      "options": {
+        "A": "Inertia",
+        "B": "Stagflation",
+        "C": "Asbab-e-Baghawat-e-Hind",
+        "D": "Bhutan"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Stagflation",
+          "fromId": 1112,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Asbab-e-Baghawat-e-Hind",
+          "fromId": 957,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Bhutan",
+          "fromId": 749,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2402,
+      "batchFile": "batch-017.json",
+      "subpoint": "b.iv",
+      "text": "A ship floats because of?",
+      "answer": "D",
+      "correct": "Archimedes' principle",
+      "options": {
+        "A": "He served as IDF Chief of Staff",
+        "B": "Macky Sall",
+        "C": "World Press Freedom Index",
+        "D": "Archimedes' principle"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "He served as IDF Chief of Staff",
+          "fromId": 930,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "World Press Freedom Index",
+          "fromId": 797,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2403,
+      "batchFile": "batch-017.json",
+      "subpoint": "b.iv",
+      "text": "Hydraulic brakes and presses work on?",
+      "answer": "D",
+      "correct": "Pascal's law",
+      "options": {
+        "A": "Rock debris deposited by glaciers",
+        "B": "Larry Ellison",
+        "C": "Islamic history",
+        "D": "Pascal's law"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Rock debris deposited by glaciers",
+          "fromId": 4455,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Larry Ellison",
+          "fromId": 4386,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "C",
+          "text": "Islamic history",
+          "fromId": 4311,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2405,
+      "batchFile": "batch-017.json",
+      "subpoint": "b.iv",
+      "text": "Change in pitch of an approaching ambulance siren is due to?",
+      "answer": "C",
+      "correct": "Doppler effect",
+      "options": {
+        "A": "Tipu Sultan was killed at Seringapatam",
+        "B": "Donald Trump / JD Vance / Marco Rubio",
+        "C": "Doppler effect",
+        "D": "Thomas Hobbes"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Tipu Sultan was killed at Seringapatam",
+          "fromId": 1933,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Donald Trump / JD Vance / Marco Rubio",
+          "fromId": 1833,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Thomas Hobbes",
+          "fromId": 1746,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2406,
+      "batchFile": "batch-017.json",
+      "subpoint": "b.iv",
+      "text": "A Thermos (vacuum) flask reduces heat transfer by?",
+      "answer": "C",
+      "correct": "Conduction, convection and radiation",
+      "options": {
+        "A": "António Guterres",
+        "B": "Prabowo Subianto",
+        "C": "Conduction, convection and radiation",
+        "D": "Karol Nawrocki"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "António Guterres",
+          "fromId": 624,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Prabowo Subianto",
+          "fromId": 560,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Karol Nawrocki",
+          "fromId": 495,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2407,
+      "batchFile": "batch-017.json",
+      "subpoint": "b.iv",
+      "text": "Sea breeze blows during the day because?",
+      "answer": "C",
+      "correct": "Land heats faster than water, creating low pressure over land",
+      "options": {
+        "A": "Rupee",
+        "B": "A region of space with gravity so strong that not even light escapes",
+        "C": "Land heats faster than water, creating low pressure over land",
+        "D": "Leonard D. White, 'Introduction to the Study of Public Administration'"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "A region of space with gravity so strong that not even light escapes",
+          "fromId": 3195,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "D",
+          "text": "Leonard D. White, 'Introduction to the Study of Public Administration'",
+          "fromId": 6015,
+          "fromSp": "g.i"
+        }
+      ]
+    },
+    {
+      "id": 2411,
+      "batchFile": "batch-017.json",
+      "subpoint": "b.iv",
+      "text": "Material that conducts with zero resistance at very low temperatures?",
+      "answer": "B",
+      "correct": "Superconductor",
+      "options": {
+        "A": "Phagocytosis",
+        "B": "Superconductor",
+        "C": "Community",
+        "D": "Asad"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Phagocytosis",
+          "fromId": 4468,
+          "fromSp": "c.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Community",
+          "fromId": 4399,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Asad",
+          "fromId": 4299,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 2412,
+      "batchFile": "batch-017.json",
+      "subpoint": "b.iv",
+      "text": "Control rods in nuclear reactors are made of?",
+      "answer": "A",
+      "correct": "Boron or cadmium",
+      "options": {
+        "A": "Boron or cadmium",
+        "B": "=",
+        "C": "New Guinea",
+        "D": "Great Barrier Reef, Australia"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "=",
+          "fromId": 3434,
+          "fromSp": "f.ii"
+        },
+        {
+          "letter": "C",
+          "text": "New Guinea",
+          "fromId": 3361,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Great Barrier Reef, Australia",
+          "fromId": 3262,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2414,
+      "batchFile": "batch-017.json",
+      "subpoint": "b.iv",
+      "text": "Silicon is a?",
+      "answer": "B",
+      "correct": "Semiconductor",
+      "options": {
+        "A": "Services",
+        "B": "Semiconductor",
+        "C": "Qatar",
+        "D": "Iceland"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Services",
+          "fromId": 1110,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Qatar",
+          "fromId": 936,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Iceland",
+          "fromId": 745,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2415,
+      "batchFile": "batch-017.json",
+      "subpoint": "b.iv",
+      "text": "Lightning conductors are usually made of?",
+      "answer": "C",
+      "correct": "Copper",
+      "options": {
+        "A": "Cerebrum",
+        "B": "Helium",
+        "C": "Copper",
+        "D": "Sphygmomanometer"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Cerebrum",
+          "fromId": 2632,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Helium",
+          "fromId": 2533,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Sphygmomanometer",
+          "fromId": 2482,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 2416,
+      "batchFile": "batch-017.json",
+      "subpoint": "b.iv",
+      "text": "Atomic number equals the number of?",
+      "answer": "D",
+      "correct": "Protons",
+      "options": {
+        "A": "Egypt",
+        "B": "Charles de Gaulle",
+        "C": "Hezbollah",
+        "D": "Protons"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Egypt",
+          "fromId": 894,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Charles de Gaulle",
+          "fromId": 1662,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Hezbollah",
+          "fromId": 464,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 2417,
+      "batchFile": "batch-017.json",
+      "subpoint": "b.iv",
+      "text": "Most electronegative element?",
+      "answer": "A",
+      "correct": "Fluorine",
+      "options": {
+        "A": "Fluorine",
+        "B": "Mysore",
+        "C": "Garrulous",
+        "D": "Coring"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Mysore",
+          "fromId": 4344,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Garrulous",
+          "fromId": 4250,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Coring",
+          "fromId": 4149,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2418,
+      "batchFile": "batch-017.json",
+      "subpoint": "b.iv",
+      "text": "Lightest metal?",
+      "answer": "C",
+      "correct": "Lithium",
+      "options": {
+        "A": "Fath-ul-Futuh",
+        "B": "Deepfake",
+        "C": "Lithium",
+        "D": "Ctrl+Shift+Esc"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Fath-ul-Futuh",
+          "fromId": 3685,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "Deepfake",
+          "fromId": 3510,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "D",
+          "text": "Ctrl+Shift+Esc",
+          "fromId": 3435,
+          "fromSp": "f.i"
+        }
+      ]
+    }
+  ]
+}

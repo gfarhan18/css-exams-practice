@@ -1,0 +1,3369 @@
+{
+  "chunk": 20,
+  "ids": [
+    3848,
+    3849,
+    3850,
+    3852,
+    3853,
+    3854,
+    3855,
+    3856,
+    3857,
+    3858,
+    3859,
+    3860,
+    3861,
+    3862,
+    3863,
+    3864,
+    3865,
+    3866,
+    3867,
+    3868,
+    3869,
+    3870,
+    3871,
+    3872,
+    3873,
+    3874,
+    3875,
+    3876,
+    3877,
+    3878,
+    3879,
+    3880,
+    3881,
+    3882,
+    3883,
+    3884,
+    3885,
+    3886,
+    3887,
+    3888,
+    3889,
+    3890,
+    3891,
+    3892,
+    3893,
+    3894,
+    3895,
+    3896,
+    3897,
+    3898,
+    3899,
+    3900,
+    3901,
+    3907,
+    3909,
+    3911,
+    3912,
+    3913,
+    3914,
+    3915,
+    3916,
+    3917,
+    3918,
+    3919,
+    3920,
+    3921,
+    3922,
+    3923,
+    3924,
+    3925,
+    3926,
+    3927,
+    3928,
+    3929,
+    3930,
+    3931,
+    3932,
+    3934,
+    3935,
+    3937,
+    3938,
+    3939,
+    3940,
+    3941,
+    3942,
+    3946,
+    3947,
+    3948,
+    3949,
+    3950,
+    3951,
+    3952,
+    3953,
+    3954,
+    3955,
+    3956,
+    3957,
+    3958,
+    3959,
+    3960
+  ],
+  "items": [
+    {
+      "id": 3848,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Life story written by oneself?",
+      "answer": "C",
+      "correct": "Autobiography",
+      "options": {
+        "A": "Sedimentary",
+        "B": "Qiyas",
+        "C": "Autobiography",
+        "D": "Meta"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sedimentary",
+          "fromId": 4093,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Qiyas",
+          "fromId": 3704,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Meta",
+          "fromId": 3544,
+          "fromSp": "f.v"
+        }
+      ]
+    },
+    {
+      "id": 3849,
+      "batchFile": "batch-026.json",
+      "subpoint": "c.v",
+      "text": "A medicine that kills germs on living tissue?",
+      "answer": "D",
+      "correct": "Antiseptic",
+      "options": {
+        "A": "Marka-e-Haq",
+        "B": "Rodri",
+        "C": "Tahzib-ul-Akhlaq",
+        "D": "Antiseptic"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Marka-e-Haq",
+          "fromId": 292,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Rodri",
+          "fromId": 112,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Tahzib-ul-Akhlaq",
+          "fromId": 3926,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 3850,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Burn the midnight oil'?",
+      "answer": "C",
+      "correct": "Work late into the night",
+      "options": {
+        "A": "Labour (Keir Starmer), a landslide",
+        "B": "New Delhi Declaration on AI Impact",
+        "C": "Work late into the night",
+        "D": "Gabriel Boric"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Labour (Keir Starmer), a landslide",
+          "fromId": 651,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "New Delhi Declaration on AI Impact",
+          "fromId": 609,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Gabriel Boric",
+          "fromId": 544,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3852,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Beat around the bush'?",
+      "answer": "B",
+      "correct": "Avoid the main point",
+      "options": {
+        "A": "Maulana Shabbir Ahmad Usmani",
+        "B": "Avoid the main point",
+        "C": "World War I",
+        "D": "Vienna"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Maulana Shabbir Ahmad Usmani",
+          "fromId": 1188,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "World War I",
+          "fromId": 4619,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Vienna",
+          "fromId": 1670,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3853,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Once in a blue moon'?",
+      "answer": "B",
+      "correct": "Very rarely",
+      "options": {
+        "A": "The wicked only respond to force",
+        "B": "Very rarely",
+        "C": "Ottawa",
+        "D": "Namibia, Angola and South Africa"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Ottawa",
+          "fromId": 1599,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Namibia, Angola and South Africa",
+          "fromId": 5190,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3854,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Cry wolf'?",
+      "answer": "D",
+      "correct": "Raise false alarms",
+      "options": {
+        "A": "Kishwar Naheed",
+        "B": "Eli Whitney",
+        "C": "Keenjhar (Kalri) Lake",
+        "D": "Raise false alarms"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Kishwar Naheed",
+          "fromId": 3948,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "B",
+          "text": "Eli Whitney",
+          "fromId": 5682,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Keenjhar (Kalri) Lake",
+          "fromId": 3273,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3855,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Spill the beans'?",
+      "answer": "C",
+      "correct": "Reveal a secret",
+      "options": {
+        "A": "Jack Kilby",
+        "B": "Flying Horse",
+        "C": "Reveal a secret",
+        "D": "Berlin"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Jack Kilby",
+          "fromId": 5665,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "B",
+          "text": "Flying Horse",
+          "fromId": 5611,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Berlin",
+          "fromId": 5490,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3856,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Under the weather'?",
+      "answer": "A",
+      "correct": "Feeling ill",
+      "options": {
+        "A": "Feeling ill",
+        "B": "Peso",
+        "C": "Niccolò Machiavelli",
+        "D": "Port Qasim"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Niccolò Machiavelli",
+          "fromId": 1561,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Port Qasim",
+          "fromId": 1500,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3857,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Bite the bullet'?",
+      "answer": "C",
+      "correct": "Face something unpleasant bravely",
+      "options": {
+        "A": "Ice is less dense than water",
+        "B": "Peter Mutharika",
+        "C": "Face something unpleasant bravely",
+        "D": "Great Barrier Reef, Australia"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ice is less dense than water",
+          "fromId": 2678,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Peter Mutharika",
+          "fromId": 647,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Great Barrier Reef, Australia",
+          "fromId": 3262,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3858,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'The ball is in your court'?",
+      "answer": "B",
+      "correct": "It's your decision now",
+      "options": {
+        "A": "Péter Magyar / António José Seguro",
+        "B": "It's your decision now",
+        "C": "New York City",
+        "D": "Federal Parliament / Tshogdu"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Péter Magyar / António José Seguro",
+          "fromId": 1857,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "New York City",
+          "fromId": 1778,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Federal Parliament / Tshogdu",
+          "fromId": 1698,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3859,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Cost an arm and a leg'?",
+      "answer": "A",
+      "correct": "Very expensive",
+      "options": {
+        "A": "Very expensive",
+        "B": "Payload specialist",
+        "C": "Samina Baig",
+        "D": "Khalilur Rahman"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Payload specialist",
+          "fromId": 578,
+          "fromSp": "a.v"
+        },
+        {
+          "letter": "C",
+          "text": "Samina Baig",
+          "fromId": 518,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Khalilur Rahman",
+          "fromId": 444,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3860,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Hit the sack'?",
+      "answer": "D",
+      "correct": "Go to bed",
+      "options": {
+        "A": "Franc",
+        "B": "Niccolò Machiavelli",
+        "C": "Port Qasim",
+        "D": "Go to bed"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Niccolò Machiavelli",
+          "fromId": 1561,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Port Qasim",
+          "fromId": 1500,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3861,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Piece of cake'?",
+      "answer": "C",
+      "correct": "Very easy",
+      "options": {
+        "A": "Black Sea and Sea of Marmara",
+        "B": "Belgium and Netherlands",
+        "C": "Very easy",
+        "D": "Pretoria"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Black Sea and Sea of Marmara",
+          "fromId": 1792,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Belgium and Netherlands",
+          "fromId": 139,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3862,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Hold your horses'?",
+      "answer": "D",
+      "correct": "Be patient",
+      "options": {
+        "A": "Justice Yahya Afridi",
+        "B": "Hassan Ali Effendi",
+        "C": "Chaudhry Muhammad Ali",
+        "D": "Be patient"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Justice Yahya Afridi",
+          "fromId": 1442,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Hassan Ali Effendi",
+          "fromId": 1186,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Chaudhry Muhammad Ali",
+          "fromId": 1320,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3863,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Miss the boat'?",
+      "answer": "A",
+      "correct": "Lose an opportunity",
+      "options": {
+        "A": "Lose an opportunity",
+        "B": "Ankara",
+        "C": "Firefly's Blue Ghost",
+        "D": "Paul Biya"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Ankara",
+          "fromId": 1603,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Firefly's Blue Ghost",
+          "fromId": 675,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Paul Biya",
+          "fromId": 631,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3864,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Pull someone's leg'?",
+      "answer": "A",
+      "correct": "Tease / joke",
+      "options": {
+        "A": "Tease / joke",
+        "B": "Riyal",
+        "C": "Angel Falls, Venezuela",
+        "D": "Light Emitting Diode"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Riyal",
+          "fromId": 2050,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Angel Falls, Venezuela",
+          "fromId": 3254,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Light Emitting Diode",
+          "fromId": 3171,
+          "fromSp": "b.iii"
+        }
+      ]
+    },
+    {
+      "id": 3865,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Through thick and thin'?",
+      "answer": "B",
+      "correct": "In good times and bad",
+      "options": {
+        "A": "Vienna",
+        "B": "In good times and bad",
+        "C": "Very small",
+        "D": "Climax community"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Vienna",
+          "fromId": 1670,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Very small",
+          "fromId": 4192,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Climax community",
+          "fromId": 4141,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3866,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Apple of one's eye'?",
+      "answer": "A",
+      "correct": "Someone very dear",
+      "options": {
+        "A": "Someone very dear",
+        "B": "A giant storm",
+        "C": "Akasaki, Amano and Nakamura",
+        "D": "Hanoi"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "A giant storm",
+          "fromId": 2582,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Akasaki, Amano and Nakamura",
+          "fromId": 3172,
+          "fromSp": "b.iii"
+        }
+      ]
+    },
+    {
+      "id": 3867,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'At the eleventh hour'?",
+      "answer": "C",
+      "correct": "At the last moment",
+      "options": {
+        "A": "Yellow River",
+        "B": "First and Third",
+        "C": "At the last moment",
+        "D": "Liberals under Mark Carney"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Yellow River",
+          "fromId": 2093,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "First and Third",
+          "fromId": 5569,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Liberals under Mark Carney",
+          "fromId": 642,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3868,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'A white elephant'?",
+      "answer": "C",
+      "correct": "Costly but useless possession",
+      "options": {
+        "A": "Jawaharlal Nehru",
+        "B": "Hingol National Park",
+        "C": "Costly but useless possession",
+        "D": "London"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Jawaharlal Nehru",
+          "fromId": 1559,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Hingol National Park",
+          "fromId": 1492,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "London",
+          "fromId": 856,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 3869,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Achilles' heel'?",
+      "answer": "A",
+      "correct": "A weak point",
+      "options": {
+        "A": "A weak point",
+        "B": "Baht",
+        "C": "Central equatorial Pacific",
+        "D": "Andaman Islands"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Central equatorial Pacific",
+          "fromId": 883,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Andaman Islands",
+          "fromId": 4426,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3870,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Herculean task'?",
+      "answer": "B",
+      "correct": "Extremely difficult task",
+      "options": {
+        "A": "Natural Language Processing",
+        "B": "Extremely difficult task",
+        "C": "Two different proofs",
+        "D": "Rear Admiral James Wilfred Jefford"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Natural Language Processing",
+          "fromId": 3551,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "C",
+          "text": "Two different proofs",
+          "fromId": 3492,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "Rear Admiral James Wilfred Jefford",
+          "fromId": 5574,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3871,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "'Crocodile tears'?",
+      "answer": "C",
+      "correct": "Fake sorrow",
+      "options": {
+        "A": "Euro",
+        "B": "General Zia-ul-Haq",
+        "C": "Fake sorrow",
+        "D": "No law repugnant to the Quran and Sunnah"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Euro",
+          "fromId": 2041,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "General Zia-ul-Haq",
+          "fromId": 1329,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "No law repugnant to the Quran and Sunnah",
+          "fromId": 1243,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3872,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Synonym of 'Abate'?",
+      "answer": "C",
+      "correct": "Diminish / lessen",
+      "options": {
+        "A": "Abuja",
+        "B": "Basic Input/Output System",
+        "C": "Diminish / lessen",
+        "D": "Naypyidaw"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Abuja",
+          "fromId": 1602,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Basic Input/Output System",
+          "fromId": 3521,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "Naypyidaw",
+          "fromId": 1601,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3873,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Synonym of 'Candid'?",
+      "answer": "B",
+      "correct": "Frank",
+      "options": {
+        "A": "Solids",
+        "B": "Frank",
+        "C": "Algeria",
+        "D": "Kathmandu"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Solids",
+          "fromId": 2228,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "C",
+          "text": "Algeria",
+          "fromId": 2140,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Kathmandu",
+          "fromId": 1676,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3874,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Synonym of 'Diligent'?",
+      "answer": "D",
+      "correct": "Industrious",
+      "options": {
+        "A": "Hawaii",
+        "B": "Zimbabwe",
+        "C": "Cyprus",
+        "D": "Industrious"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hawaii",
+          "fromId": 4385,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Zimbabwe",
+          "fromId": 4323,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Cyprus",
+          "fromId": 4272,
+          "fromSp": "g.i"
+        }
+      ]
+    },
+    {
+      "id": 3875,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Synonym of 'Frugal'?",
+      "answer": "D",
+      "correct": "Thrifty",
+      "options": {
+        "A": "Seismograph",
+        "B": "Kidney",
+        "C": "Antarctica",
+        "D": "Thrifty"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Seismograph",
+          "fromId": 2931,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Kidney",
+          "fromId": 2888,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Antarctica",
+          "fromId": 2793,
+          "fromSp": "d.ii"
+        }
+      ]
+    },
+    {
+      "id": 3876,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Synonym of 'Gregarious'?",
+      "answer": "C",
+      "correct": "Sociable",
+      "options": {
+        "A": "Paris, France",
+        "B": "Karimabad",
+        "C": "Sociable",
+        "D": "Rome, Italy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Paris, France",
+          "fromId": 1518,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Karimabad",
+          "fromId": 3341,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Rome, Italy",
+          "fromId": 1519,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3877,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Synonym of 'Lucid'?",
+      "answer": "B",
+      "correct": "Clear",
+      "options": {
+        "A": "Father",
+        "B": "Clear",
+        "C": "Zinc",
+        "D": "Kangchenjunga"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Father",
+          "fromId": 2264,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Zinc",
+          "fromId": 2219,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Kangchenjunga",
+          "fromId": 2098,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3878,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Synonym of 'Meticulous'?",
+      "answer": "C",
+      "correct": "Careful / precise",
+      "options": {
+        "A": "Arctic Ocean",
+        "B": "Gutenberg Bible",
+        "C": "Careful / precise",
+        "D": "Holy League defeated the Ottoman navy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Arctic Ocean",
+          "fromId": 2128,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Gutenberg Bible",
+          "fromId": 1972,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Holy League defeated the Ottoman navy",
+          "fromId": 1929,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3879,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Synonym of 'Obsolete'?",
+      "answer": "B",
+      "correct": "Outdated",
+      "options": {
+        "A": "Mi'raj",
+        "B": "Outdated",
+        "C": "VisiCalc",
+        "D": "Kilimanjaro"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Mi'raj",
+          "fromId": 3603,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "VisiCalc",
+          "fromId": 3475,
+          "fromSp": "f.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Kilimanjaro",
+          "fromId": 3390,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3880,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Synonym of 'Pragmatic'?",
+      "answer": "B",
+      "correct": "Practical",
+      "options": {
+        "A": "Joule",
+        "B": "Practical",
+        "C": "Rabies",
+        "D": "Poikilotherms"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Joule",
+          "fromId": 2922,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Rabies",
+          "fromId": 2875,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Poikilotherms",
+          "fromId": 2773,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 3881,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Synonym of 'Tenacious'?",
+      "answer": "B",
+      "correct": "Persistent",
+      "options": {
+        "A": "Paris, France",
+        "B": "Persistent",
+        "C": "Silicon",
+        "D": "Focus"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Paris, France",
+          "fromId": 1518,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Silicon",
+          "fromId": 3140,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Focus",
+          "fromId": 3049,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3882,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Synonym of 'Zealous'?",
+      "answer": "D",
+      "correct": "Enthusiastic",
+      "options": {
+        "A": "Ijma",
+        "B": "Rubai",
+        "C": "Seven",
+        "D": "Enthusiastic"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ijma",
+          "fromId": 4941,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "Rubai",
+          "fromId": 4836,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Seven",
+          "fromId": 4760,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 3883,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Antonym of 'Benevolent'?",
+      "answer": "B",
+      "correct": "Malevolent",
+      "options": {
+        "A": "Music",
+        "B": "Malevolent",
+        "C": "Damascus",
+        "D": "Sagarmatha"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Music",
+          "fromId": 5352,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Damascus",
+          "fromId": 5251,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Sagarmatha",
+          "fromId": 5189,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3884,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Antonym of 'Opaque'?",
+      "answer": "C",
+      "correct": "Transparent",
+      "options": {
+        "A": "Hawaii",
+        "B": "Ovum",
+        "C": "Transparent",
+        "D": "Qasida"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hawaii",
+          "fromId": 4385,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Ovum",
+          "fromId": 4294,
+          "fromSp": "c.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Qasida",
+          "fromId": 4207,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3885,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Antonym of 'Verbose'?",
+      "answer": "A",
+      "correct": "Concise / terse",
+      "options": {
+        "A": "Concise / terse",
+        "B": "Kaghan Valley (Naran) with Chilas",
+        "C": "A moderator in CANDU reactors",
+        "D": "Outer core"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Kaghan Valley (Naran) with Chilas",
+          "fromId": 3239,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "A moderator in CANDU reactors",
+          "fromId": 3149,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Outer core",
+          "fromId": 3047,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3886,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Antonym of 'Ostentatious'?",
+      "answer": "A",
+      "correct": "Modest / unpretentious",
+      "options": {
+        "A": "Modest / unpretentious",
+        "B": "Huang He",
+        "C": "Abuja",
+        "D": "Karachi, Port Qasim and Gwadar"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Huang He",
+          "fromId": 3310,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Abuja",
+          "fromId": 1602,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Karachi, Port Qasim and Gwadar",
+          "fromId": 5135,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3887,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Antonym of 'Docile'?",
+      "answer": "B",
+      "correct": "Rebellious / unruly",
+      "options": {
+        "A": "Peso",
+        "B": "Rebellious / unruly",
+        "C": "Ghulam Muhammad",
+        "D": "Dollar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Ghulam Muhammad",
+          "fromId": 1030,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3888,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Antonym of 'Prodigal'?",
+      "answer": "D",
+      "correct": "Thrifty",
+      "options": {
+        "A": "Zarb-e-Azb",
+        "B": "Wazirabad",
+        "C": "Tarbela",
+        "D": "Thrifty"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Zarb-e-Azb",
+          "fromId": 1480,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Wazirabad",
+          "fromId": 1353,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Tarbela",
+          "fromId": 1197,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3889,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Antonym of 'Exonerate'?",
+      "answer": "B",
+      "correct": "Convict / blame",
+      "options": {
+        "A": "Baghdad",
+        "B": "Convict / blame",
+        "C": "Antalya, Türkiye",
+        "D": "Foreign Terrorist Organisation"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Baghdad",
+          "fromId": 5370,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Antalya, Türkiye",
+          "fromId": 79,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "D",
+          "text": "Foreign Terrorist Organisation",
+          "fromId": 23,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3890,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Antonym of 'Ascend'?",
+      "answer": "D",
+      "correct": "Descend",
+      "options": {
+        "A": "Ctrl+;",
+        "B": "Clockwise",
+        "C": "Ijtihad",
+        "D": "Descend"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ctrl+;",
+          "fromId": 4155,
+          "fromSp": "f.ii"
+        },
+        {
+          "letter": "B",
+          "text": "Clockwise",
+          "fromId": 4091,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Ijtihad",
+          "fromId": 3703,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 3891,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Antonym of 'Hostile'?",
+      "answer": "A",
+      "correct": "Friendly",
+      "options": {
+        "A": "Friendly",
+        "B": "Rand",
+        "C": "Whitefly",
+        "D": "H₂O"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Rand",
+          "fromId": 1691,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Whitefly",
+          "fromId": 3026,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "H₂O",
+          "fromId": 2968,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 3892,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Antonym of 'Augment'?",
+      "answer": "B",
+      "correct": "Diminish / reduce",
+      "options": {
+        "A": "Gluteus maximus",
+        "B": "Diminish / reduce",
+        "C": "Mars and Jupiter",
+        "D": "Peso"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Gluteus maximus",
+          "fromId": 2438,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Mars and Jupiter",
+          "fromId": 2374,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "D",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3893,
+      "batchFile": "batch-026.json",
+      "subpoint": "i.all",
+      "text": "Antonym of 'Lethargic'?",
+      "answer": "D",
+      "correct": "Energetic",
+      "options": {
+        "A": "Boxer",
+        "B": "SRAM",
+        "C": "Decreases",
+        "D": "Energetic"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Boxer",
+          "fromId": 5405,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "SRAM",
+          "fromId": 5342,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Decreases",
+          "fromId": 5239,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3894,
+      "batchFile": "batch-026.json",
+      "subpoint": "j.all",
+      "text": "'Udas Naslain' (1963) was written by?",
+      "answer": "C",
+      "correct": "Abdullah Hussain",
+      "options": {
+        "A": "Euro",
+        "B": "Franc",
+        "C": "Abdullah Hussain",
+        "D": "Satoshi Nakamoto"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Euro",
+          "fromId": 2041,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Satoshi Nakamoto",
+          "fromId": 3444,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 3895,
+      "batchFile": "batch-026.json",
+      "subpoint": "j.all",
+      "text": "'Khuda Ki Basti' was written by?",
+      "answer": "B",
+      "correct": "Shaukat Siddiqui",
+      "options": {
+        "A": "Indian and Eurasian plates",
+        "B": "Shaukat Siddiqui",
+        "C": "Slave (Mamluk) dynasty",
+        "D": "Cairo, Egypt"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Indian and Eurasian plates",
+          "fromId": 2369,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Slave (Mamluk) dynasty",
+          "fromId": 5023,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Cairo, Egypt",
+          "fromId": 2161,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3896,
+      "batchFile": "batch-026.json",
+      "subpoint": "j.all",
+      "text": "'Basti' (Urdu novel) was written by?",
+      "answer": "D",
+      "correct": "Intizar Hussain",
+      "options": {
+        "A": "No unit",
+        "B": "F. W. Taylor",
+        "C": "Hazrat Sumayyah",
+        "D": "Intizar Hussain"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "No unit",
+          "fromId": 6105,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "B",
+          "text": "F. W. Taylor",
+          "fromId": 6016,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "C",
+          "text": "Hazrat Sumayyah",
+          "fromId": 3715,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 3897,
+      "batchFile": "batch-026.json",
+      "subpoint": "j.all",
+      "text": "'Raja Gidh' was written by?",
+      "answer": "A",
+      "correct": "Bano Qudsia",
+      "options": {
+        "A": "Bano Qudsia",
+        "B": "Ashfaq Ahmed",
+        "C": "Jawaharlal Nehru",
+        "D": "Banu Qaynuqa"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Jawaharlal Nehru",
+          "fromId": 1559,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Banu Qaynuqa",
+          "fromId": 3777,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 3898,
+      "batchFile": "batch-026.json",
+      "subpoint": "j.all",
+      "text": "'Zavia' is a collection of talks by?",
+      "answer": "A",
+      "correct": "Ashfaq Ahmed",
+      "options": {
+        "A": "Ashfaq Ahmed",
+        "B": "John Dramani Mahama",
+        "C": "Keir Starmer",
+        "D": "Abdul Khaliq"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "John Dramani Mahama",
+          "fromId": 626,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Keir Starmer",
+          "fromId": 562,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Abdul Khaliq",
+          "fromId": 508,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3899,
+      "batchFile": "batch-026.json",
+      "subpoint": "j.all",
+      "text": "'Alipur ka Aili' is the autobiography of?",
+      "answer": "D",
+      "correct": "Mumtaz Mufti",
+      "options": {
+        "A": "Mulla Wajhi",
+        "B": "Davos, Switzerland",
+        "C": "Mosul Dam",
+        "D": "Mumtaz Mufti"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Davos, Switzerland",
+          "fromId": 4847,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Mosul Dam",
+          "fromId": 4771,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3900,
+      "batchFile": "batch-026.json",
+      "subpoint": "j.all",
+      "text": "'Peer-e-Kamil' was written by?",
+      "answer": "D",
+      "correct": "Umera Ahmed",
+      "options": {
+        "A": "Second Anglo-Afghan War",
+        "B": "Alexander Cunningham",
+        "C": "head",
+        "D": "Umera Ahmed"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Second Anglo-Afghan War",
+          "fromId": 5915,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Alexander Cunningham",
+          "fromId": 5821,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "C",
+          "text": "head",
+          "fromId": 5740,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3901,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Toba Tek Singh' (short story) was written by?",
+      "answer": "C",
+      "correct": "Saadat Hasan Manto",
+      "options": {
+        "A": "Syed Ameer Ali",
+        "B": "John F. Kennedy",
+        "C": "Saadat Hasan Manto",
+        "D": "Allama Iqbal"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Syed Ameer Ali",
+          "fromId": 4450,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "John F. Kennedy",
+          "fromId": 6341,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Allama Iqbal",
+          "fromId": 1762,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3907,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "Iqbal's first Urdu poetry collection?",
+      "answer": "B",
+      "correct": "Bang-e-Dra",
+      "options": {
+        "A": "Neptune",
+        "B": "Bang-e-Dra",
+        "C": "Chloroplast",
+        "D": "Larynx"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Neptune",
+          "fromId": 2820,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Chloroplast",
+          "fromId": 2743,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Larynx",
+          "fromId": 2634,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 3909,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "Iqbal's English prose work?",
+      "answer": "C",
+      "correct": "The Reconstruction of Religious Thought in Islam",
+      "options": {
+        "A": "Baht",
+        "B": "International trade in endangered species",
+        "C": "The Reconstruction of Religious Thought in Islam",
+        "D": "Stronger human rights oversight of artificial intelligence"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "International trade in endangered species",
+          "fromId": 2796,
+          "fromSp": "d.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Stronger human rights oversight of artificial intelligence",
+          "fromId": 895,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3911,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Moth Smoke' and 'The Reluctant Fundamentalist' were written by?",
+      "answer": "A",
+      "correct": "Mohsin Hamid",
+      "options": {
+        "A": "Mohsin Hamid",
+        "B": "Dinar",
+        "C": "Solar eclipse",
+        "D": "To purify / to grow"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Dinar",
+          "fromId": 2049,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Solar eclipse",
+          "fromId": 5101,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "To purify / to grow",
+          "fromId": 4993,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 3912,
+      "batchFile": "batch-027.json",
+      "subpoint": "a.xii",
+      "text": "'Home Fire' (Women's Prize 2018) was written by?",
+      "answer": "B",
+      "correct": "Kamila Shamsie",
+      "options": {
+        "A": "Mohsin Hamid",
+        "B": "Kamila Shamsie",
+        "C": "Bapsi Sidhwa",
+        "D": "Mohammed Hanif"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Mohsin Hamid",
+          "fromId": 3911,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "Bapsi Sidhwa",
+          "fromId": 3910,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Mohammed Hanif",
+          "fromId": 3917,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 3913,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Burnt Shadows' was written by?",
+      "answer": "C",
+      "correct": "Kamila Shamsie",
+      "options": {
+        "A": "Peso",
+        "B": "White Paper",
+        "C": "Kamila Shamsie",
+        "D": "Niklaus Wirth"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "White Paper",
+          "fromId": 5064,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Niklaus Wirth",
+          "fromId": 4976,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 3914,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Trespassing' was written by?",
+      "answer": "A",
+      "correct": "Uzma Aslam Khan",
+      "options": {
+        "A": "Uzma Aslam Khan",
+        "B": "Jansher Khan",
+        "C": "Iran under the Shah",
+        "D": "Former President Alberto Fujimori"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Jansher Khan",
+          "fromId": 503,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Iran under the Shah",
+          "fromId": 4383,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Former President Alberto Fujimori",
+          "fromId": 481,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3915,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'The Shadow of the Crescent Moon' was written by?",
+      "answer": "C",
+      "correct": "Fatima Bhutto",
+      "options": {
+        "A": "Moosa Harraj",
+        "B": "Be obsessed with an idea",
+        "C": "Fatima Bhutto",
+        "D": "Civil Disobedience Movement"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Moosa Harraj",
+          "fromId": 5745,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Be obsessed with an idea",
+          "fromId": 5675,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Civil Disobedience Movement",
+          "fromId": 5620,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3916,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'In Other Rooms, Other Wonders' (short stories) was written by?",
+      "answer": "C",
+      "correct": "Daniyal Mueenuddin",
+      "options": {
+        "A": "Generative AI",
+        "B": "North America",
+        "C": "Daniyal Mueenuddin",
+        "D": "Vienna, Bratislava, Budapest, Belgrade"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Generative AI",
+          "fromId": 3458,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "B",
+          "text": "North America",
+          "fromId": 3399,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Vienna, Bratislava, Budapest, Belgrade",
+          "fromId": 3298,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3917,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'A Case of Exploding Mangoes' was written by?",
+      "answer": "A",
+      "correct": "Mohammed Hanif",
+      "options": {
+        "A": "Mohammed Hanif",
+        "B": "Hybrid computer",
+        "C": "Hazrat Abu Ubaidah bin Jarrah",
+        "D": "Feigning ignorance knowingly"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Hybrid computer",
+          "fromId": 4924,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Hazrat Abu Ubaidah bin Jarrah",
+          "fromId": 3613,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Feigning ignorance knowingly",
+          "fromId": 4755,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3918,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Jinnah of Pakistan' was written by?",
+      "answer": "B",
+      "correct": "Stanley Wolpert",
+      "options": {
+        "A": "Hector Bolitho",
+        "B": "Stanley Wolpert",
+        "C": "Henry Kissinger",
+        "D": "Mukhtar Masood"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Henry Kissinger",
+          "fromId": 1566,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Mukhtar Masood",
+          "fromId": 4392,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3919,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'The Sole Spokesman' was written by?",
+      "answer": "D",
+      "correct": "Ayesha Jalal",
+      "options": {
+        "A": "Walk: Stagger",
+        "B": "Muhammad Ghori",
+        "C": "Buenos Aires",
+        "D": "Ayesha Jalal"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Walk: Stagger",
+          "fromId": 4602,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Muhammad Ghori",
+          "fromId": 4538,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Buenos Aires",
+          "fromId": 5795,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3920,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Pakistan Movement: Historic Documents' was compiled by?",
+      "answer": "A",
+      "correct": "G. Allana",
+      "options": {
+        "A": "G. Allana",
+        "B": "K. K. Aziz",
+        "C": "Gravitational pull of the Moon",
+        "D": "Brasília"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Gravitational pull of the Moon",
+          "fromId": 3073,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Brasília",
+          "fromId": 1604,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3921,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Freedom at Midnight' was written by?",
+      "answer": "A",
+      "correct": "Larry Collins and Dominique Lapierre",
+      "options": {
+        "A": "Larry Collins and Dominique Lapierre",
+        "B": "Bill Gates and Paul Allen",
+        "C": "Khushwant Singh",
+        "D": "Helen Keller"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Bill Gates and Paul Allen",
+          "fromId": 5878,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Helen Keller",
+          "fromId": 1661,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3922,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Pakistan or the Partition of India' was written by?",
+      "answer": "D",
+      "correct": "B. R. Ambedkar",
+      "options": {
+        "A": "Berlin",
+        "B": "An impracticable hope",
+        "C": "Wireless Fidelity",
+        "D": "B. R. Ambedkar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Berlin",
+          "fromId": 5490,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "An impracticable hope",
+          "fromId": 4742,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Wireless Fidelity",
+          "fromId": 4651,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3923,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Friends Not Masters' is the autobiography of?",
+      "answer": "B",
+      "correct": "Ayub Khan",
+      "options": {
+        "A": "Former President Alberto Fujimori",
+        "B": "Ayub Khan",
+        "C": "Israr Khan Kakar",
+        "D": "Samiullah Khan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Former President Alberto Fujimori",
+          "fromId": 481,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Israr Khan Kakar",
+          "fromId": 4447,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Samiullah Khan",
+          "fromId": 507,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3924,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'In the Line of Fire' is the memoir of?",
+      "answer": "C",
+      "correct": "Pervez Musharraf",
+      "options": {
+        "A": "Edwin Hubble",
+        "B": "Shah Waliullah",
+        "C": "Pervez Musharraf",
+        "D": "Brasília"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Edwin Hubble",
+          "fromId": 3973,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "B",
+          "text": "Shah Waliullah",
+          "fromId": 3740,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Brasília",
+          "fromId": 1604,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3925,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'The Myth of Independence' was written by?",
+      "answer": "A",
+      "correct": "Zulfikar Ali Bhutto",
+      "options": {
+        "A": "Zulfikar Ali Bhutto",
+        "B": "Munshi Sajjad Hussain",
+        "C": "The Big Board",
+        "D": "Charity begins at home"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Munshi Sajjad Hussain",
+          "fromId": 4519,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "The Big Board",
+          "fromId": 4433,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Charity begins at home",
+          "fromId": 4356,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 3926,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "Sir Syed's Urdu journal for social reform (1870)?",
+      "answer": "B",
+      "correct": "Tahzib-ul-Akhlaq",
+      "options": {
+        "A": "Illegible",
+        "B": "Tahzib-ul-Akhlaq",
+        "C": "Chishtiyya",
+        "D": "Jordan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Illegible",
+          "fromId": 3833,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Chishtiyya",
+          "fromId": 6325,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Jordan",
+          "fromId": 6153,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 3927,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "Sir Syed's book on the causes of the 1857 revolt?",
+      "answer": "B",
+      "correct": "Asbab-e-Baghawat-e-Hind",
+      "options": {
+        "A": "Whitefly",
+        "B": "Asbab-e-Baghawat-e-Hind",
+        "C": "H₂O",
+        "D": "Heart"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Whitefly",
+          "fromId": 3026,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "C",
+          "text": "H₂O",
+          "fromId": 2968,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Heart",
+          "fromId": 2898,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 3928,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "Father of Urdu prose (Bagh-o-Bahar)?",
+      "answer": "A",
+      "correct": "Mir Amman",
+      "options": {
+        "A": "Mir Amman",
+        "B": "Gravitational pull of the Moon",
+        "C": "Unai Simón",
+        "D": "Peso"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Gravitational pull of the Moon",
+          "fromId": 3073,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Unai Simón",
+          "fromId": 530,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3929,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Umrao Jan Ada' was written by?",
+      "answer": "C",
+      "correct": "Mirza Hadi Ruswa",
+      "options": {
+        "A": "Peso",
+        "B": "Sana Mir",
+        "C": "Mirza Hadi Ruswa",
+        "D": "Allotropes of carbon"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Sana Mir",
+          "fromId": 5443,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Allotropes of carbon",
+          "fromId": 5340,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3930,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Mirat-ul-Uroos', the first Urdu novel, was written by?",
+      "answer": "C",
+      "correct": "Deputy Nazir Ahmad",
+      "options": {
+        "A": "Peso",
+        "B": "Jack Kilby",
+        "C": "Deputy Nazir Ahmad",
+        "D": "Dollar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Jack Kilby",
+          "fromId": 5665,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 3931,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Fasana-e-Azad' was written by?",
+      "answer": "C",
+      "correct": "Ratan Nath Sarshar",
+      "options": {
+        "A": "Sanju Samson",
+        "B": "Underground uranium enrichment site",
+        "C": "Ratan Nath Sarshar",
+        "D": "Debt servicing / markup"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sanju Samson",
+          "fromId": 121,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Underground uranium enrichment site",
+          "fromId": 60,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Debt servicing / markup",
+          "fromId": 2,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3932,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "Poet called 'Shair-e-Inqilab'?",
+      "answer": "C",
+      "correct": "Josh Malihabadi",
+      "options": {
+        "A": "Pretoria",
+        "B": "washes",
+        "C": "Josh Malihabadi",
+        "D": "Gabriel's wing"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "washes",
+          "fromId": 5284,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Gabriel's wing",
+          "fromId": 5217,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 3934,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "Author of Pakistan's national anthem?",
+      "answer": "A",
+      "correct": "Hafeez Jalandhari",
+      "options": {
+        "A": "Hafeez Jalandhari",
+        "B": "Baghdad",
+        "C": "Oaths of office",
+        "D": "Riyadh"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Baghdad",
+          "fromId": 5370,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Oaths of office",
+          "fromId": 1252,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Riyadh",
+          "fromId": 1889,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3935,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Shahnama-e-Islam' was written by?",
+      "answer": "D",
+      "correct": "Hafeez Jalandhari",
+      "options": {
+        "A": "Henri Becquerel",
+        "B": "Black holes",
+        "C": "Pure gold",
+        "D": "Hafeez Jalandhari"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Henri Becquerel",
+          "fromId": 2946,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Black holes",
+          "fromId": 2833,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Pure gold",
+          "fromId": 2730,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 3937,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Aasar-us-Sanadeed' (on Delhi's monuments) was written by?",
+      "answer": "B",
+      "correct": "Sir Syed Ahmad Khan",
+      "options": {
+        "A": "Ahmad Shah Abdali",
+        "B": "Sir Syed Ahmad Khan",
+        "C": "The Mongols under Hulagu Khan",
+        "D": "Khan Abdul Qayyum Khan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ahmad Shah Abdali",
+          "fromId": 1292,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "The Mongols under Hulagu Khan",
+          "fromId": 5884,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Khan Abdul Qayyum Khan",
+          "fromId": 1182,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3938,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Darbar-e-Akbari' was written by?",
+      "answer": "C",
+      "correct": "Muhammad Hussain Azad",
+      "options": {
+        "A": "Warm Atlantic ocean current",
+        "B": "Joining of light nuclei releasing energy",
+        "C": "Muhammad Hussain Azad",
+        "D": "Metamorphic rocks"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Warm Atlantic ocean current",
+          "fromId": 3238,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Joining of light nuclei releasing energy",
+          "fromId": 3147,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Metamorphic rocks",
+          "fromId": 3043,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3939,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Shayad' is the first poetry collection of?",
+      "answer": "B",
+      "correct": "Jaun Elia",
+      "options": {
+        "A": "Ajeet Javed",
+        "B": "Jaun Elia",
+        "C": "Dr Jamil Jalibi",
+        "D": "Hanoi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ajeet Javed",
+          "fromId": 6228,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Dr Jamil Jalibi",
+          "fromId": 4748,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3940,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "Revolutionary poet famous for the poem 'Dastoor'?",
+      "answer": "A",
+      "correct": "Habib Jalib",
+      "options": {
+        "A": "Habib Jalib",
+        "B": "Peso",
+        "C": "'B-' (affirmed), stable outlook",
+        "D": "Dollar"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "'B-' (affirmed), stable outlook",
+          "fromId": 830,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 3941,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "Travel writer and novelist of 'Bahao' and 'Nikle Teri Talash Mein'?",
+      "answer": "D",
+      "correct": "Mustansar Hussain Tarar",
+      "options": {
+        "A": "The White House",
+        "B": "António Guterres",
+        "C": "Prabowo Subianto",
+        "D": "Mustansar Hussain Tarar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "The White House",
+          "fromId": 664,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "António Guterres",
+          "fromId": 624,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Prabowo Subianto",
+          "fromId": 560,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3942,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "Editor of the literary magazine 'Funoon' and a major short-story writer?",
+      "answer": "C",
+      "correct": "Ahmad Nadeem Qasmi",
+      "options": {
+        "A": "Warsaw",
+        "B": "Vienna",
+        "C": "Ahmad Nadeem Qasmi",
+        "D": "George Foreman"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Vienna",
+          "fromId": 1670,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "George Foreman",
+          "fromId": 4396,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3946,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Barg-e-Nai' is the poetry collection of?",
+      "answer": "C",
+      "correct": "Nasir Kazmi",
+      "options": {
+        "A": "Mirza Adeeb",
+        "B": "Haseena Moin",
+        "C": "Nasir Kazmi",
+        "D": "Auto Outline"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Haseena Moin",
+          "fromId": 4756,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Auto Outline",
+          "fromId": 4662,
+          "fromSp": "f.ii"
+        }
+      ]
+    },
+    {
+      "id": 3947,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "Poet of Sahiwal whose collection is 'Shab-e-Raftah'?",
+      "answer": "C",
+      "correct": "Majeed Amjad",
+      "options": {
+        "A": "Definition of a Muslim",
+        "B": "Fidel Castro",
+        "C": "Majeed Amjad",
+        "D": "Pretoria"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Definition of a Muslim",
+          "fromId": 1046,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Fidel Castro",
+          "fromId": 1659,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3948,
+      "batchFile": "batch-027.json",
+      "subpoint": "j.all",
+      "text": "'Buri Aurat ki Katha' (autobiography) is by?",
+      "answer": "C",
+      "correct": "Kishwar Naheed",
+      "options": {
+        "A": "Madrid",
+        "B": "Cloud computing",
+        "C": "Kishwar Naheed",
+        "D": "Guido van Rossum"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Cloud computing",
+          "fromId": 3514,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "D",
+          "text": "Guido van Rossum",
+          "fromId": 3442,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 3949,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Movable-type printing press was invented by?",
+      "answer": "B",
+      "correct": "Johannes Gutenberg",
+      "options": {
+        "A": "Riyal",
+        "B": "Johannes Gutenberg",
+        "C": "Chaudhry Fazal Ilahi",
+        "D": "Chief Election Commissioner"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Riyal",
+          "fromId": 2050,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Chaudhry Fazal Ilahi",
+          "fromId": 1328,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Chief Election Commissioner",
+          "fromId": 1242,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3950,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "The steam engine was improved into a practical machine by?",
+      "answer": "A",
+      "correct": "James Watt",
+      "options": {
+        "A": "James Watt",
+        "B": "Peso",
+        "C": "Chaudhry Muhammad Ali",
+        "D": "Ownership of ownerless property"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Chaudhry Muhammad Ali",
+          "fromId": 1320,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Ownership of ownerless property",
+          "fromId": 1238,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3951,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "First powered aeroplane flight (1903)?",
+      "answer": "C",
+      "correct": "Wright brothers",
+      "options": {
+        "A": "Nuclear fission",
+        "B": "Gilgit-Baltistan and Chitral",
+        "C": "Wright brothers",
+        "D": "Schleiden and Schwann"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Nuclear fission",
+          "fromId": 2694,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Gilgit-Baltistan and Chitral",
+          "fromId": 2615,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Schleiden and Schwann",
+          "fromId": 2540,
+          "fromSp": "c.ii"
+        }
+      ]
+    },
+    {
+      "id": 3952,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Television was first demonstrated by?",
+      "answer": "A",
+      "correct": "John Logie Baird",
+      "options": {
+        "A": "John Logie Baird",
+        "B": "Jack Kilby",
+        "C": "Thomas Edison",
+        "D": "J.J. Thomson"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Thomas Edison",
+          "fromId": 2939,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "D",
+          "text": "J.J. Thomson",
+          "fromId": 3991,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 3953,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Dynamite was invented by?",
+      "answer": "B",
+      "correct": "Alfred Nobel",
+      "options": {
+        "A": "Primary pollutants",
+        "B": "Alfred Nobel",
+        "C": "Australia and New Zealand",
+        "D": "Convict / blame"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Primary pollutants",
+          "fromId": 4144,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Australia and New Zealand",
+          "fromId": 4050,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Convict / blame",
+          "fromId": 3889,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 3954,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Electromagnetic induction was discovered by?",
+      "answer": "A",
+      "correct": "Michael Faraday",
+      "options": {
+        "A": "Michael Faraday",
+        "B": "J.J. Thomson",
+        "C": "Light energy into electrical energy",
+        "D": "Alexander Graham Bell"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "J.J. Thomson",
+          "fromId": 3991,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Light energy into electrical energy",
+          "fromId": 2308,
+          "fromSp": "c.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Alexander Graham Bell",
+          "fromId": 1579,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3955,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Microorganisms were first observed with a microscope by?",
+      "answer": "B",
+      "correct": "Antonie van Leeuwenhoek",
+      "options": {
+        "A": "The Hague",
+        "B": "Antonie van Leeuwenhoek",
+        "C": "Pound",
+        "D": "Louise Brown"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "The Hague",
+          "fromId": 1679,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Louise Brown",
+          "fromId": 1966,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3956,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Paper was invented in?",
+      "answer": "B",
+      "correct": "China",
+      "options": {
+        "A": "Lion",
+        "B": "China",
+        "C": "Truce",
+        "D": "Jumla-e-Mo'tarza"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lion",
+          "fromId": 5269,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Truce",
+          "fromId": 5211,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Jumla-e-Mo'tarza",
+          "fromId": 5098,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 3957,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "The concept of zero as a number is credited to?",
+      "answer": "D",
+      "correct": "Indian mathematicians",
+      "options": {
+        "A": "Miami (Trump National Doral), USA",
+        "B": "England and France",
+        "C": "Nuh, Ibrahim, Musa, Isa and Muhammad ﷺ",
+        "D": "Indian mathematicians"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Miami (Trump National Doral), USA",
+          "fromId": 238,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "England and France",
+          "fromId": 1796,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Nuh, Ibrahim, Musa, Isa and Muhammad ﷺ",
+          "fromId": 3630,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 3958,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Ballpoint pen was invented by?",
+      "answer": "C",
+      "correct": "László Bíró",
+      "options": {
+        "A": "Thomas Edison",
+        "B": "Blaise Pascal",
+        "C": "László Bíró",
+        "D": "Lewis Waterman"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Thomas Edison",
+          "fromId": 2939,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Blaise Pascal",
+          "fromId": 6329,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Lewis Waterman",
+          "fromId": 6265,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3959,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Diesel engine was invented by?",
+      "answer": "D",
+      "correct": "Rudolf Diesel",
+      "options": {
+        "A": "Michel Foucault",
+        "B": "El Fasher",
+        "C": "South Africa",
+        "D": "Rudolf Diesel"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Michel Foucault",
+          "fromId": 6299,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "El Fasher",
+          "fromId": 187,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "South Africa",
+          "fromId": 128,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3960,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "First handheld mobile phone call (1973) was made by?",
+      "answer": "C",
+      "correct": "Martin Cooper",
+      "options": {
+        "A": "Manila",
+        "B": "Asif Ali Zardari",
+        "C": "Martin Cooper",
+        "D": "National language: Urdu"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Manila",
+          "fromId": 1680,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Asif Ali Zardari",
+          "fromId": 1340,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "National language: Urdu",
+          "fromId": 1249,
+          "fromSp": "a.xi"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,905 @@
+{
+  "chunk": 20,
+  "items": [
+    {
+      "id": 3848,
+      "options": {
+        "A": "Biography",
+        "B": "Memoir",
+        "C": "Autobiography",
+        "D": "Anthology"
+      }
+    },
+    {
+      "id": 3849,
+      "options": {
+        "A": "Scurvy",
+        "B": "Plasmodium (a protozoan), spread by female Anopheles mosquitoes",
+        "C": "Mycobacterium tuberculosis",
+        "D": "Antiseptic"
+      }
+    },
+    {
+      "id": 3850,
+      "options": {
+        "A": "Avoid the main point",
+        "B": "Very rarely",
+        "C": "Work late into the night",
+        "D": "Start a conversation"
+      }
+    },
+    {
+      "id": 3852,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Very rarely",
+        "D": "Start a conversation"
+      }
+    },
+    {
+      "id": 3853,
+      "options": {
+        "A": "The wicked only respond to force",
+        "B": "Very rarely",
+        "C": "Work late into the night",
+        "D": "Avoid the main point"
+      }
+    },
+    {
+      "id": 3854,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Very rarely",
+        "D": "Raise false alarms"
+      }
+    },
+    {
+      "id": 3855,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Reveal a secret",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3856,
+      "options": {
+        "A": "Feeling ill",
+        "B": "Work late into the night",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3857,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Face something unpleasant bravely",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3858,
+      "options": {
+        "A": "Work late into the night",
+        "B": "It's your decision now",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3859,
+      "options": {
+        "A": "Very expensive",
+        "B": "Work late into the night",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3860,
+      "options": {
+        "A": "Franc",
+        "B": "Work late into the night",
+        "C": "Avoid the main point",
+        "D": "Go to bed"
+      }
+    },
+    {
+      "id": 3861,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Very easy",
+        "D": "Pretoria"
+      }
+    },
+    {
+      "id": 3862,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Very rarely",
+        "D": "Be patient"
+      }
+    },
+    {
+      "id": 3863,
+      "options": {
+        "A": "Lose an opportunity",
+        "B": "Work late into the night",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3864,
+      "options": {
+        "A": "Tease / joke",
+        "B": "Work late into the night",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3865,
+      "options": {
+        "A": "Work late into the night",
+        "B": "In good times and bad",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3866,
+      "options": {
+        "A": "Someone very dear",
+        "B": "Work late into the night",
+        "C": "Avoid the main point",
+        "D": "Hanoi"
+      }
+    },
+    {
+      "id": 3867,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "At the last moment",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3868,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Costly but useless possession",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3869,
+      "options": {
+        "A": "A weak point",
+        "B": "Baht",
+        "C": "Work late into the night",
+        "D": "Avoid the main point"
+      }
+    },
+    {
+      "id": 3870,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Extremely difficult task",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3871,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Fake sorrow",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3872,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Diminish / lessen",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3873,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Frank",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3874,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Very rarely",
+        "D": "Industrious"
+      }
+    },
+    {
+      "id": 3875,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Very rarely",
+        "D": "Thrifty"
+      }
+    },
+    {
+      "id": 3876,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Sociable",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3877,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Clear",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3878,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Careful / precise",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3879,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Outdated",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3880,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Practical",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3881,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Persistent",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3882,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Very rarely",
+        "D": "Enthusiastic"
+      }
+    },
+    {
+      "id": 3883,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Malevolent",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3884,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Transparent",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3885,
+      "options": {
+        "A": "Concise / terse",
+        "B": "Work late into the night",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3886,
+      "options": {
+        "A": "Modest / unpretentious",
+        "B": "Work late into the night",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3887,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Rebellious / unruly",
+        "C": "Avoid the main point",
+        "D": "Dollar"
+      }
+    },
+    {
+      "id": 3888,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Very rarely",
+        "D": "Thrifty"
+      }
+    },
+    {
+      "id": 3889,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Convict / blame",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3890,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Very rarely",
+        "D": "Descend"
+      }
+    },
+    {
+      "id": 3891,
+      "options": {
+        "A": "Friendly",
+        "B": "Work late into the night",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3892,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Diminish / reduce",
+        "C": "Avoid the main point",
+        "D": "Very rarely"
+      }
+    },
+    {
+      "id": 3893,
+      "options": {
+        "A": "Work late into the night",
+        "B": "Avoid the main point",
+        "C": "Very rarely",
+        "D": "Energetic"
+      }
+    },
+    {
+      "id": 3894,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Franc",
+        "C": "Abdullah Hussain",
+        "D": "Ibn Majah"
+      }
+    },
+    {
+      "id": 3895,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Shaukat Siddiqui",
+        "C": "Ibn Majah",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3896,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Imam Bukhari",
+        "D": "Intizar Hussain"
+      }
+    },
+    {
+      "id": 3897,
+      "options": {
+        "A": "Bano Qudsia",
+        "B": "Ashfaq Ahmed",
+        "C": "Al-Ghazali",
+        "D": "Ibn Majah"
+      }
+    },
+    {
+      "id": 3898,
+      "options": {
+        "A": "Ashfaq Ahmed",
+        "B": "Al-Ghazali",
+        "C": "Ibn Majah",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3899,
+      "options": {
+        "A": "Mulla Wajhi",
+        "B": "Al-Ghazali",
+        "C": "Ibn Majah",
+        "D": "Mumtaz Mufti"
+      }
+    },
+    {
+      "id": 3900,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Imam Bukhari",
+        "D": "Umera Ahmed"
+      }
+    },
+    {
+      "id": 3901,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Saadat Hasan Manto",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3907,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Bang-e-Dra",
+        "C": "Ibn Majah",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3909,
+      "options": {
+        "A": "Baht",
+        "B": "Al-Ghazali",
+        "C": "The Reconstruction of Religious Thought in Islam",
+        "D": "Ibn Majah"
+      }
+    },
+    {
+      "id": 3911,
+      "options": {
+        "A": "Mohsin Hamid",
+        "B": "Al-Ghazali",
+        "C": "Ibn Majah",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3912,
+      "options": {
+        "A": "USA, Mexico and Canada",
+        "B": "Kamila Shamsie",
+        "C": "48",
+        "D": "MetLife Stadium, East Rutherford, New Jersey"
+      }
+    },
+    {
+      "id": 3913,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Kamila Shamsie",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3914,
+      "options": {
+        "A": "Uzma Aslam Khan",
+        "B": "Al-Ghazali",
+        "C": "Ibn Majah",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3915,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Fatima Bhutto",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3916,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Daniyal Mueenuddin",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3917,
+      "options": {
+        "A": "Mohammed Hanif",
+        "B": "Al-Ghazali",
+        "C": "Ibn Majah",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3918,
+      "options": {
+        "A": "Hector Bolitho",
+        "B": "Stanley Wolpert",
+        "C": "Al-Ghazali",
+        "D": "Ibn Majah"
+      }
+    },
+    {
+      "id": 3919,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Imam Bukhari",
+        "D": "Ayesha Jalal"
+      }
+    },
+    {
+      "id": 3920,
+      "options": {
+        "A": "G. Allana",
+        "B": "K. K. Aziz",
+        "C": "Al-Ghazali",
+        "D": "Ibn Majah"
+      }
+    },
+    {
+      "id": 3921,
+      "options": {
+        "A": "Larry Collins and Dominique Lapierre",
+        "B": "Al-Ghazali",
+        "C": "Khushwant Singh",
+        "D": "Ibn Majah"
+      }
+    },
+    {
+      "id": 3922,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Imam Bukhari",
+        "D": "B. R. Ambedkar"
+      }
+    },
+    {
+      "id": 3923,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ayub Khan",
+        "C": "Ibn Majah",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3924,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Pervez Musharraf",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3925,
+      "options": {
+        "A": "Zulfikar Ali Bhutto",
+        "B": "Al-Ghazali",
+        "C": "Ibn Majah",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3926,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Tahzib-ul-Akhlaq",
+        "C": "Ibn Majah",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3927,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Asbab-e-Baghawat-e-Hind",
+        "C": "Ibn Majah",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3928,
+      "options": {
+        "A": "Mir Amman",
+        "B": "Al-Ghazali",
+        "C": "Ibn Majah",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3929,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Mirza Hadi Ruswa",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3930,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Deputy Nazir Ahmad",
+        "D": "Dollar"
+      }
+    },
+    {
+      "id": 3931,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Ratan Nath Sarshar",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3932,
+      "options": {
+        "A": "Pretoria",
+        "B": "Al-Ghazali",
+        "C": "Josh Malihabadi",
+        "D": "Ibn Majah"
+      }
+    },
+    {
+      "id": 3934,
+      "options": {
+        "A": "Hafeez Jalandhari",
+        "B": "Al-Ghazali",
+        "C": "Ibn Majah",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3935,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Imam Bukhari",
+        "D": "Hafeez Jalandhari"
+      }
+    },
+    {
+      "id": 3937,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Sir Syed Ahmad Khan",
+        "C": "Ibn Majah",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3938,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Muhammad Hussain Azad",
+        "D": "Imam Bukhari"
+      }
+    },
+    {
+      "id": 3939,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Jaun Elia",
+        "C": "Ibn Majah",
+        "D": "Hanoi"
+      }
+    },
+    {
+      "id": 3940,
+      "options": {
+        "A": "Habib Jalib",
+        "B": "Al-Ghazali",
+        "C": "Ibn Majah",
+        "D": "Dollar"
+      }
+    },
+    {
+      "id": 3941,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Imam Bukhari",
+        "D": "Mustansar Hussain Tarar"
+      }
+    },
+    {
+      "id": 3942,
+      "options": {
+        "A": "Warsaw",
+        "B": "Al-Ghazali",
+        "C": "Ahmad Nadeem Qasmi",
+        "D": "Ibn Majah"
+      }
+    },
+    {
+      "id": 3946,
+      "options": {
+        "A": "Mirza Adeeb",
+        "B": "Al-Ghazali",
+        "C": "Nasir Kazmi",
+        "D": "Ibn Majah"
+      }
+    },
+    {
+      "id": 3947,
+      "options": {
+        "A": "Al-Ghazali",
+        "B": "Ibn Majah",
+        "C": "Majeed Amjad",
+        "D": "Pretoria"
+      }
+    },
+    {
+      "id": 3948,
+      "options": {
+        "A": "Madrid",
+        "B": "Al-Ghazali",
+        "C": "Kishwar Naheed",
+        "D": "Ibn Majah"
+      }
+    },
+    {
+      "id": 3949,
+      "options": {
+        "A": "12 nautical miles",
+        "B": "Johannes Gutenberg",
+        "C": "René Laennec",
+        "D": "Joseph Aspdin"
+      }
+    },
+    {
+      "id": 3950,
+      "options": {
+        "A": "James Watt",
+        "B": "12 nautical miles",
+        "C": "René Laennec",
+        "D": "Joseph Aspdin"
+      }
+    },
+    {
+      "id": 3951,
+      "options": {
+        "A": "12 nautical miles",
+        "B": "René Laennec",
+        "C": "Wright brothers",
+        "D": "Joseph Aspdin"
+      }
+    },
+    {
+      "id": 3952,
+      "options": {
+        "A": "John Logie Baird",
+        "B": "Jack Kilby",
+        "C": "12 nautical miles",
+        "D": "René Laennec"
+      }
+    },
+    {
+      "id": 3953,
+      "options": {
+        "A": "12 nautical miles",
+        "B": "Alfred Nobel",
+        "C": "René Laennec",
+        "D": "Joseph Aspdin"
+      }
+    },
+    {
+      "id": 3954,
+      "options": {
+        "A": "Michael Faraday",
+        "B": "12 nautical miles",
+        "C": "René Laennec",
+        "D": "Joseph Aspdin"
+      }
+    },
+    {
+      "id": 3955,
+      "options": {
+        "A": "12 nautical miles",
+        "B": "Antonie van Leeuwenhoek",
+        "C": "Pound",
+        "D": "René Laennec"
+      }
+    },
+    {
+      "id": 3956,
+      "options": {
+        "A": "12 nautical miles",
+        "B": "China",
+        "C": "René Laennec",
+        "D": "Joseph Aspdin"
+      }
+    },
+    {
+      "id": 3957,
+      "options": {
+        "A": "12 nautical miles",
+        "B": "René Laennec",
+        "C": "Joseph Aspdin",
+        "D": "Indian mathematicians"
+      }
+    },
+    {
+      "id": 3958,
+      "options": {
+        "A": "12 nautical miles",
+        "B": "René Laennec",
+        "C": "László Bíró",
+        "D": "Joseph Aspdin"
+      }
+    },
+    {
+      "id": 3959,
+      "options": {
+        "A": "12 nautical miles",
+        "B": "René Laennec",
+        "C": "Joseph Aspdin",
+        "D": "Rudolf Diesel"
+      }
+    },
+    {
+      "id": 3960,
+      "options": {
+        "A": "12 nautical miles",
+        "B": "René Laennec",
+        "C": "Martin Cooper",
+        "D": "Joseph Aspdin"
+      }
+    }
+  ]
+}

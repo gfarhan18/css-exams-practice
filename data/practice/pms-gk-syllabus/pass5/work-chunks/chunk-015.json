@@ -1,0 +1,3411 @@
+{
+  "chunk": 15,
+  "ids": [
+    3123,
+    3124,
+    3126,
+    3128,
+    3130,
+    3134,
+    3135,
+    3137,
+    3138,
+    3139,
+    3140,
+    3142,
+    3143,
+    3145,
+    3146,
+    3147,
+    3150,
+    3151,
+    3152,
+    3154,
+    3155,
+    3156,
+    3157,
+    3158,
+    3159,
+    3160,
+    3161,
+    3162,
+    3164,
+    3165,
+    3166,
+    3167,
+    3168,
+    3169,
+    3170,
+    3171,
+    3176,
+    3177,
+    3178,
+    3182,
+    3186,
+    3188,
+    3191,
+    3193,
+    3194,
+    3195,
+    3196,
+    3197,
+    3198,
+    3199,
+    3200,
+    3201,
+    3214,
+    3215,
+    3216,
+    3218,
+    3219,
+    3220,
+    3223,
+    3224,
+    3225,
+    3226,
+    3227,
+    3229,
+    3230,
+    3231,
+    3232,
+    3234,
+    3238,
+    3239,
+    3240,
+    3242,
+    3244,
+    3245,
+    3246,
+    3247,
+    3248,
+    3249,
+    3250,
+    3251,
+    3252,
+    3253,
+    3255,
+    3257,
+    3258,
+    3260,
+    3263,
+    3265,
+    3266,
+    3267,
+    3269,
+    3270,
+    3271,
+    3272,
+    3274,
+    3275,
+    3278,
+    3280,
+    3281,
+    3284
+  ],
+  "items": [
+    {
+      "id": 3123,
+      "batchFile": "batch-021.json",
+      "subpoint": "c.viii",
+      "text": "What is 'hemodialysis'?",
+      "answer": "C",
+      "correct": "Cleaning of blood by a machine when kidneys fail",
+      "options": {
+        "A": "Farming without synthetic fertilisers and pesticides",
+        "B": "International Non-Governmental Organisation",
+        "C": "Cleaning of blood by a machine when kidneys fail",
+        "D": "Caretaker governments & Election Commission"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Farming without synthetic fertilisers and pesticides",
+          "fromId": 3036,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "B",
+          "text": "International Non-Governmental Organisation",
+          "fromId": 4318,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Caretaker governments & Election Commission",
+          "fromId": 1144,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3124,
+      "batchFile": "batch-021.json",
+      "subpoint": "c.viii",
+      "text": "What is 'organ transplantation'?",
+      "answer": "D",
+      "correct": "Replacing a failed organ with a donor organ",
+      "options": {
+        "A": "Isaac Newton",
+        "B": "An organism whose genes are altered by genetic engineering",
+        "C": "Paris, France",
+        "D": "Replacing a failed organ with a donor organ"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Isaac Newton",
+          "fromId": 1578,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Paris, France",
+          "fromId": 1518,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3126,
+      "batchFile": "batch-021.json",
+      "subpoint": "c.viii",
+      "text": "Who discovered the ABO blood groups?",
+      "answer": "D",
+      "correct": "Karl Landsteiner",
+      "options": {
+        "A": "Deterring outside intervention",
+        "B": "Operation Midnight Hammer",
+        "C": "Sahibzada Farhan",
+        "D": "Karl Landsteiner"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Deterring outside intervention",
+          "fromId": 377,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Operation Midnight Hammer",
+          "fromId": 315,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Sahibzada Farhan",
+          "fromId": 225,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3128,
+      "batchFile": "batch-021.json",
+      "subpoint": "b.iii",
+      "text": "Which is Pakistan's largest hydropower dam by installed capacity (existing)?",
+      "answer": "A",
+      "correct": "Tarbela",
+      "options": {
+        "A": "Tarbela",
+        "B": "Mawdu'",
+        "C": "Humiliation",
+        "D": "Berlin"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Mawdu'",
+          "fromId": 5720,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Humiliation",
+          "fromId": 5595,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Berlin",
+          "fromId": 5490,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3130,
+      "batchFile": "batch-021.json",
+      "subpoint": "b.iii",
+      "text": "Which hydropower project on the Neelum River was completed in 2018?",
+      "answer": "B",
+      "correct": "Neelum-Jhelum Hydropower Project",
+      "options": {
+        "A": "Banu Saad",
+        "B": "Neelum-Jhelum Hydropower Project",
+        "C": "George Stephenson",
+        "D": "Goods whose import or export is banned"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Banu Saad",
+          "fromId": 4939,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "George Stephenson",
+          "fromId": 4851,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "D",
+          "text": "Goods whose import or export is banned",
+          "fromId": 4782,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3134,
+      "batchFile": "batch-021.json",
+      "subpoint": "b.iii",
+      "text": "What is the 'Thar coalfield' primarily used for?",
+      "answer": "A",
+      "correct": "Coal-based power generation in Sindh",
+      "options": {
+        "A": "Coal-based power generation in Sindh",
+        "B": "Monitor and filter network traffic",
+        "C": "Kaghan Valley",
+        "D": "Keenjhar (Kalri) Lake"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Monitor and filter network traffic",
+          "fromId": 3440,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Kaghan Valley",
+          "fromId": 3374,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Keenjhar (Kalri) Lake",
+          "fromId": 3273,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3135,
+      "batchFile": "batch-021.json",
+      "subpoint": "b.iii",
+      "text": "Which gas fields supply much of Pakistan's natural gas (largest)?",
+      "answer": "D",
+      "correct": "Sui",
+      "options": {
+        "A": "Paris, France",
+        "B": "Atacama",
+        "C": "Peso",
+        "D": "Sui"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Paris, France",
+          "fromId": 1518,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Atacama",
+          "fromId": 2108,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3137,
+      "batchFile": "batch-021.json",
+      "subpoint": "b.iii",
+      "text": "What is the chief component of natural gas?",
+      "answer": "B",
+      "correct": "Methane",
+      "options": {
+        "A": "HDL",
+        "B": "Methane",
+        "C": "Pakistan",
+        "D": "Scurvy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "HDL",
+          "fromId": 2390,
+          "fromSp": "c.v"
+        },
+        {
+          "letter": "C",
+          "text": "Pakistan",
+          "fromId": 53,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Scurvy",
+          "fromId": 2268,
+          "fromSp": "c.v"
+        }
+      ]
+    },
+    {
+      "id": 3138,
+      "batchFile": "batch-021.json",
+      "subpoint": "b.iii",
+      "text": "What is 'LPG' mainly made of?",
+      "answer": "C",
+      "correct": "Propane and butane",
+      "options": {
+        "A": "Cooling of equatorial Pacific waters",
+        "B": "Johannes Kepler",
+        "C": "Propane and butane",
+        "D": "William Harvey"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Cooling of equatorial Pacific waters",
+          "fromId": 3061,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Johannes Kepler",
+          "fromId": 2952,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "D",
+          "text": "William Harvey",
+          "fromId": 2855,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 3139,
+      "batchFile": "batch-021.json",
+      "subpoint": "b.iii",
+      "text": "What is a 'solar cell'?",
+      "answer": "D",
+      "correct": "A device converting sunlight directly to electricity",
+      "options": {
+        "A": "A citrus hybrid widely grown around Sargodha",
+        "B": "Two-thirds of the total membership of each House",
+        "C": "Gamal Abdel Nasser",
+        "D": "A device converting sunlight directly to electricity"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "A citrus hybrid widely grown around Sargodha",
+          "fromId": 3024,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Two-thirds of the total membership of each House",
+          "fromId": 4128,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Gamal Abdel Nasser",
+          "fromId": 1653,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3140,
+      "batchFile": "batch-021.json",
+      "subpoint": "b.iii",
+      "text": "Which material is used in most solar panels?",
+      "answer": "D",
+      "correct": "Silicon",
+      "options": {
+        "A": "AUG",
+        "B": "ILO",
+        "C": "Sadequain",
+        "D": "Silicon"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "AUG",
+          "fromId": 4401,
+          "fromSp": "c.ii"
+        },
+        {
+          "letter": "B",
+          "text": "ILO",
+          "fromId": 4317,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Sadequain",
+          "fromId": 4222,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3142,
+      "batchFile": "batch-021.json",
+      "subpoint": "b.iii",
+      "text": "What is a 'wind corridor' region in Pakistan?",
+      "answer": "C",
+      "correct": "Gharo–Keti Bandar",
+      "options": {
+        "A": "Liberals under Mark Carney",
+        "B": "Yen",
+        "C": "Gharo–Keti Bandar",
+        "D": "Novak Djokovic and Eileen Gu"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Liberals under Mark Carney",
+          "fromId": 642,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Novak Djokovic and Eileen Gu",
+          "fromId": 536,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3143,
+      "batchFile": "batch-021.json",
+      "subpoint": "b.iii",
+      "text": "What is 'geothermal energy'?",
+      "answer": "A",
+      "correct": "Heat from inside the Earth",
+      "options": {
+        "A": "Heat from inside the Earth",
+        "B": "Daniyal Mueenuddin",
+        "C": "Won",
+        "D": "Practical, focused on results"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Daniyal Mueenuddin",
+          "fromId": 3916,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Practical, focused on results",
+          "fromId": 3811,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 3145,
+      "batchFile": "batch-021.json",
+      "subpoint": "b.iii",
+      "text": "What is 'green hydrogen'?",
+      "answer": "D",
+      "correct": "Hydrogen produced by electrolysis using renewable electricity",
+      "options": {
+        "A": "Functions and rules of procedure of the CCI",
+        "B": "Farthest humans have travelled from Earth",
+        "C": "A card for farmers to get inputs and subsidies",
+        "D": "Hydrogen produced by electrolysis using renewable electricity"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Functions and rules of procedure of the CCI",
+          "fromId": 1234,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Farthest humans have travelled from Earth",
+          "fromId": 415,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "A card for farmers to get inputs and subsidies",
+          "fromId": 3038,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 3146,
+      "batchFile": "batch-021.json",
+      "subpoint": "b.iii",
+      "text": "What is 'nuclear fission'?",
+      "answer": "C",
+      "correct": "Splitting of heavy atomic nuclei releasing energy",
+      "options": {
+        "A": "Warming of Pacific surface waters affecting global weather",
+        "B": "Hyperspectral earth-observation satellite",
+        "C": "Splitting of heavy atomic nuclei releasing energy",
+        "D": "President acts on the advice of the Cabinet/PM"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Warming of Pacific surface waters affecting global weather",
+          "fromId": 3060,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "President acts on the advice of the Cabinet/PM",
+          "fromId": 1222,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3147,
+      "batchFile": "batch-021.json",
+      "subpoint": "b.iii",
+      "text": "What is 'nuclear fusion'?",
+      "answer": "D",
+      "correct": "Joining of light nuclei releasing energy",
+      "options": {
+        "A": "Thar, Lakhra, Sonda, Jhimpir",
+        "B": "Shahdara, Lahore",
+        "C": "Free and compulsory education",
+        "D": "Joining of light nuclei releasing energy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Thar, Lakhra, Sonda, Jhimpir",
+          "fromId": 1368,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Shahdara, Lahore",
+          "fromId": 1285,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Free and compulsory education",
+          "fromId": 1215,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3150,
+      "batchFile": "batch-021.json",
+      "subpoint": "b.iii",
+      "text": "Which project aims for nuclear fusion in southern France?",
+      "answer": "A",
+      "correct": "ITER",
+      "options": {
+        "A": "ITER",
+        "B": "Wazirabad",
+        "C": "Kasur",
+        "D": "Museum"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Wazirabad",
+          "fromId": 1353,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Kasur",
+          "fromId": 1305,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Museum",
+          "fromId": 1294,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3151,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "What is a 'lithium-ion battery'?",
+      "answer": "C",
+      "correct": "Rechargeable battery moving lithium ions between electrodes",
+      "options": {
+        "A": "Third review of the EFF and second review of the RSF",
+        "B": "Temperature at which air becomes saturated and dew forms",
+        "C": "Rechargeable battery moving lithium ions between electrodes",
+        "D": "National Conference (Sheikh Abdullah) and Muslim Conference"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Third review of the EFF and second review of the RSF",
+          "fromId": 901,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Temperature at which air becomes saturated and dew forms",
+          "fromId": 3066,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "National Conference (Sheikh Abdullah) and Muslim Conference",
+          "fromId": 4448,
+          "fromSp": "a.vii"
+        }
+      ]
+    },
+    {
+      "id": 3152,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "Who shared the 2019 Nobel Prize in Chemistry for lithium-ion batteries?",
+      "answer": "A",
+      "correct": "Goodenough, Whittingham and Yoshino",
+      "options": {
+        "A": "Goodenough, Whittingham and Yoshino",
+        "B": "Calling (Caller) Line Identification",
+        "C": "Margaret Thatcher",
+        "D": "Martin Lings"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Calling (Caller) Line Identification",
+          "fromId": 4618,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Margaret Thatcher",
+          "fromId": 5113,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Martin Lings",
+          "fromId": 4477,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3154,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "What are 'semiconductors'?",
+      "answer": "A",
+      "correct": "Materials with conductivity between conductors and insulators",
+      "options": {
+        "A": "Materials with conductivity between conductors and insulators",
+        "B": "Franc",
+        "C": "Peso",
+        "D": "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago and Zimbabwe"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago and Zimbabwe",
+          "fromId": 813,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 3155,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "What is a 'transistor'?",
+      "answer": "B",
+      "correct": "A semiconductor device used to amplify or switch signals",
+      "options": {
+        "A": "Bases such as magnesium hydroxide or calcium carbonate",
+        "B": "A semiconductor device used to amplify or switch signals",
+        "C": "Delivering computing services over the internet",
+        "D": "John F. Kennedy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bases such as magnesium hydroxide or calcium carbonate",
+          "fromId": 2461,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "C",
+          "text": "Delivering computing services over the internet",
+          "fromId": 3564,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "D",
+          "text": "John F. Kennedy",
+          "fromId": 6341,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3156,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "What is a 'superconductor'?",
+      "answer": "D",
+      "correct": "Material with zero electrical resistance below a critical temperature",
+      "options": {
+        "A": "Ringgit",
+        "B": "Dinar",
+        "C": "Rupee",
+        "D": "Material with zero electrical resistance below a critical temperature"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ringgit",
+          "fromId": 1592,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Dinar",
+          "fromId": 2049,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3157,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "What is 'graphene'?",
+      "answer": "C",
+      "correct": "A single layer of carbon atoms in a hexagonal lattice",
+      "options": {
+        "A": "Devices work without manual driver installation",
+        "B": "International Year of Quantum Science and Technology",
+        "C": "A single layer of carbon atoms in a hexagonal lattice",
+        "D": "Security Council recommends; General Assembly appoints"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Devices work without manual driver installation",
+          "fromId": 5801,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "International Year of Quantum Science and Technology",
+          "fromId": 2015,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Security Council recommends; General Assembly appoints",
+          "fromId": 328,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3158,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "What is 'Bakelite'?",
+      "answer": "D",
+      "correct": "The first synthetic plastic",
+      "options": {
+        "A": "Anchorage, Alaska",
+        "B": "Chagai, Balochistan",
+        "C": "Neelum-Jhelum Hydropower Project",
+        "D": "The first synthetic plastic"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Anchorage, Alaska",
+          "fromId": 72,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Chagai, Balochistan",
+          "fromId": 14,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3159,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "What is 'polythene' made from?",
+      "answer": "C",
+      "correct": "Ethylene",
+      "options": {
+        "A": "USSR",
+        "B": "Sahiwal",
+        "C": "Ethylene",
+        "D": "Riyal"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "USSR",
+          "fromId": 1370,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Sahiwal",
+          "fromId": 1308,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Riyal",
+          "fromId": 2050,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 3160,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "Which plastic is used in water bottles?",
+      "answer": "B",
+      "correct": "PET",
+      "options": {
+        "A": "Kidney",
+        "B": "PET",
+        "C": "Antarctica",
+        "D": "Graphite"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Kidney",
+          "fromId": 2888,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Antarctica",
+          "fromId": 2793,
+          "fromSp": "d.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Graphite",
+          "fromId": 2740,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 3161,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "What is 'PVC' used for?",
+      "answer": "C",
+      "correct": "Pipes and cables",
+      "options": {
+        "A": "Equal representation of the five units",
+        "B": "Stroke volume",
+        "C": "Pipes and cables",
+        "D": "Radcliffe Commission"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Equal representation of the five units",
+          "fromId": 6142,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Stroke volume",
+          "fromId": 6049,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Radcliffe Commission",
+          "fromId": 5970,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3162,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "What is 'nylon'?",
+      "answer": "C",
+      "correct": "A synthetic polymer (polyamide) used in fabrics",
+      "options": {
+        "A": "A confident but false or made-up AI output",
+        "B": "Joseph Stalin",
+        "C": "A synthetic polymer (polyamide) used in fabrics",
+        "D": "Winston Churchill"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "A confident but false or made-up AI output",
+          "fromId": 3549,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "D",
+          "text": "Winston Churchill",
+          "fromId": 1871,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3164,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "What is the alloy of copper and zinc?",
+      "answer": "C",
+      "correct": "Brass",
+      "options": {
+        "A": "Hawaii",
+        "B": "Ovum",
+        "C": "Brass",
+        "D": "Qasida"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hawaii",
+          "fromId": 4385,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Ovum",
+          "fromId": 4294,
+          "fromSp": "c.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Qasida",
+          "fromId": 4207,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3165,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "What is 'stainless steel' mainly alloyed with?",
+      "answer": "C",
+      "correct": "Chromium",
+      "options": {
+        "A": "Mi'raj",
+        "B": "VisiCalc",
+        "C": "Chromium",
+        "D": "Kilimanjaro"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Mi'raj",
+          "fromId": 3603,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "VisiCalc",
+          "fromId": 3475,
+          "fromSp": "f.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Kilimanjaro",
+          "fromId": 3390,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3166,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "What is 'cement' mainly made from?",
+      "answer": "A",
+      "correct": "Limestone and clay",
+      "options": {
+        "A": "Limestone and clay",
+        "B": "Avoid the main point",
+        "C": "Akbar Allahabadi",
+        "D": "Data Ganj Bakhsh"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Avoid the main point",
+          "fromId": 3852,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Akbar Allahabadi",
+          "fromId": 3792,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Data Ganj Bakhsh",
+          "fromId": 3738,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 3167,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "Which mineral is the main source of aluminium?",
+      "answer": "A",
+      "correct": "Bauxite",
+      "options": {
+        "A": "Bauxite",
+        "B": "Malaria",
+        "C": "Octopus",
+        "D": "Neon"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Malaria",
+          "fromId": 2871,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Octopus",
+          "fromId": 2771,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Neon",
+          "fromId": 2717,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 3168,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.v",
+      "text": "Which is the best conductor of electricity among metals?",
+      "answer": "D",
+      "correct": "Silver",
+      "options": {
+        "A": "Copper",
+        "B": "Gold",
+        "C": "Aluminium",
+        "D": "Silver"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Copper",
+          "fromId": 2415,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Gold",
+          "fromId": 6304,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Aluminium",
+          "fromId": 4643,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3169,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "What is 'fibre optics' based on?",
+      "answer": "A",
+      "correct": "Total internal reflection of light",
+      "options": {
+        "A": "Total internal reflection of light",
+        "B": "Chao Phraya",
+        "C": "Queensland, Australia",
+        "D": "Bering Strait"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Chao Phraya",
+          "fromId": 3309,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Queensland, Australia",
+          "fromId": 3237,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Bering Strait",
+          "fromId": 2124,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3170,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "What is a 'laser'?",
+      "answer": "C",
+      "correct": "Light Amplification by Stimulated Emission of Radiation",
+      "options": {
+        "A": "Total internal reflection / refraction in hot air",
+        "B": "Malware that encrypts files and demands payment",
+        "C": "Light Amplification by Stimulated Emission of Radiation",
+        "D": "Galileo Galilei"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Total internal reflection / refraction in hot air",
+          "fromId": 2556,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Malware that encrypts files and demands payment",
+          "fromId": 3570,
+          "fromSp": "f.vi"
+        },
+        {
+          "letter": "D",
+          "text": "Galileo Galilei",
+          "fromId": 2953,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 3171,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "What does 'LED' stand for?",
+      "answer": "B",
+      "correct": "Light Emitting Diode",
+      "options": {
+        "A": "An unrealistic hope",
+        "B": "Light Emitting Diode",
+        "C": "Bangladeshi origin",
+        "D": "Primary treatment"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "An unrealistic hope",
+          "fromId": 4561,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Bangladeshi origin",
+          "fromId": 4482,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Primary treatment",
+          "fromId": 4412,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3176,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.i",
+      "text": "Which Pakistani cubesat travelled on China's Chang'e-6 mission in 2024?",
+      "answer": "A",
+      "correct": "ICUBE-Qamar",
+      "options": {
+        "A": "ICUBE-Qamar",
+        "B": "Hasan",
+        "C": "Al-Kawthar",
+        "D": "GPU"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Hasan",
+          "fromId": 3706,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Al-Kawthar",
+          "fromId": 3646,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "GPU",
+          "fromId": 3518,
+          "fromSp": "f.v"
+        }
+      ]
+    },
+    {
+      "id": 3177,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.i",
+      "text": "Chang'e-6 (2024) was the first mission to bring samples from which region?",
+      "answer": "A",
+      "correct": "Far side of the Moon",
+      "options": {
+        "A": "Far side of the Moon",
+        "B": "Quetta and Sibi",
+        "C": "Huron, Ontario, Michigan, Erie, Superior",
+        "D": "Somalia, Ethiopia, Eritrea, Djibouti"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Quetta and Sibi",
+          "fromId": 3412,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Huron, Ontario, Michigan, Erie, Superior",
+          "fromId": 3323,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Somalia, Ethiopia, Eritrea, Djibouti",
+          "fromId": 3247,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3178,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.i",
+      "text": "Which country's Chandrayaan-3 landed near the lunar south pole in August 2023?",
+      "answer": "A",
+      "correct": "India",
+      "options": {
+        "A": "India",
+        "B": "Cadillac",
+        "C": "IISD",
+        "D": "Geneva"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Cadillac",
+          "fromId": 524,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "IISD",
+          "fromId": 248,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Geneva",
+          "fromId": 70,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3182,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.i",
+      "text": "Who was the first human in space (1961)?",
+      "answer": "B",
+      "correct": "Yuri Gagarin",
+      "options": {
+        "A": "Alan Shepard",
+        "B": "Yuri Gagarin",
+        "C": "Neil Armstrong",
+        "D": "Valentina Tereshkova"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Neil Armstrong",
+          "fromId": 1958,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Valentina Tereshkova",
+          "fromId": 1957,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3186,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.i",
+      "text": "Which Mars rover landed in February 2021 in Jezero Crater?",
+      "answer": "D",
+      "correct": "Perseverance",
+      "options": {
+        "A": "Lesotho",
+        "B": "Pacific",
+        "C": "Moskva",
+        "D": "Perseverance"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lesotho",
+          "fromId": 3319,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Pacific",
+          "fromId": 3265,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Moskva",
+          "fromId": 2095,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3188,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.i",
+      "text": "What is a 'light-year'?",
+      "answer": "B",
+      "correct": "Distance light travels in one year",
+      "options": {
+        "A": "Nicolaus Copernicus",
+        "B": "Distance light travels in one year",
+        "C": "Operation Sherdil",
+        "D": "Human error"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Nicolaus Copernicus",
+          "fromId": 1623,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "C",
+          "text": "Operation Sherdil",
+          "fromId": 6245,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "D",
+          "text": "Human error",
+          "fromId": 6161,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 3191,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.i",
+      "text": "Which planet has the most known moons (2025 count)?",
+      "answer": "C",
+      "correct": "Saturn",
+      "options": {
+        "A": "California",
+        "B": "Swimming",
+        "C": "Saturn",
+        "D": "Madina"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "California",
+          "fromId": 4842,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Swimming",
+          "fromId": 4776,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Madina",
+          "fromId": 4681,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3193,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.i",
+      "text": "Which planet is known as the 'Red Planet'?",
+      "answer": "D",
+      "correct": "Mars",
+      "options": {
+        "A": "Saturn",
+        "B": "Chlorophyll",
+        "C": "Cerebrum",
+        "D": "Mars"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Chlorophyll",
+          "fromId": 2742,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Cerebrum",
+          "fromId": 2632,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 3194,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.i",
+      "text": "Which dwarf planet was reclassified in 2006?",
+      "answer": "D",
+      "correct": "Pluto",
+      "options": {
+        "A": "Chiniot",
+        "B": "Aurangzeb",
+        "C": "Services",
+        "D": "Pluto"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Chiniot",
+          "fromId": 1354,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Aurangzeb",
+          "fromId": 1283,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Services",
+          "fromId": 1110,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3195,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.i",
+      "text": "What is a 'black hole'?",
+      "answer": "A",
+      "correct": "A region of space with gravity so strong that not even light escapes",
+      "options": {
+        "A": "A region of space with gravity so strong that not even light escapes",
+        "B": "Seasonal reversal of winds bringing heavy rain",
+        "C": "Leonard D. White, 'Introduction to the Study of Public Administration'",
+        "D": "Protection of systems and data from digital attacks"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Seasonal reversal of winds bringing heavy rain",
+          "fromId": 3062,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Leonard D. White, 'Introduction to the Study of Public Administration'",
+          "fromId": 6015,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "D",
+          "text": "Protection of systems and data from digital attacks",
+          "fromId": 3568,
+          "fromSp": "f.vi"
+        }
+      ]
+    },
+    {
+      "id": 3196,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.i",
+      "text": "Which scientist first proposed the Big Bang theory (the 'primeval atom')?",
+      "answer": "B",
+      "correct": "Georges Lemaître",
+      "options": {
+        "A": "Czech koruna",
+        "B": "Georges Lemaître",
+        "C": "Holy League defeated the Ottoman navy",
+        "D": "European Economic Community"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Czech koruna",
+          "fromId": 2036,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Holy League defeated the Ottoman navy",
+          "fromId": 1929,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "European Economic Community",
+          "fromId": 1823,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3197,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.i",
+      "text": "Which Pakistani National Centre carries out physics research (NCP)?",
+      "answer": "D",
+      "correct": "National Centre for Physics, Islamabad",
+      "options": {
+        "A": "Ocean warming",
+        "B": "Ibn Sina",
+        "C": "Reduce, Reuse, Recycle",
+        "D": "National Centre for Physics, Islamabad"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ocean warming",
+          "fromId": 2612,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Ibn Sina",
+          "fromId": 2538,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "C",
+          "text": "Reduce, Reuse, Recycle",
+          "fromId": 2458,
+          "fromSp": "d.iv"
+        }
+      ]
+    },
+    {
+      "id": 3198,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.i",
+      "text": "Which Pakistani scientist led the Pakistan atomic programme as PAEC chair in the 1970s–90s?",
+      "answer": "A",
+      "correct": "Munir Ahmad Khan",
+      "options": {
+        "A": "Munir Ahmad Khan",
+        "B": "Muhammad Zahir Shah",
+        "C": "Bulleh Shah",
+        "D": "Israr Khan Kakar"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Muhammad Zahir Shah",
+          "fromId": 4781,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Bulleh Shah",
+          "fromId": 1061,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Israr Khan Kakar",
+          "fromId": 4447,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3199,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.i",
+      "text": "When was the Pakistan Atomic Energy Commission (PAEC) founded?",
+      "answer": "B",
+      "correct": "1956",
+      "options": {
+        "A": "1953",
+        "B": "1956",
+        "C": "1951",
+        "D": "1958"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1953",
+          "fromId": 4040,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "1951",
+          "fromId": 4631,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "1958",
+          "fromId": 988,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3200,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.i",
+      "text": "Which Pakistani regulator licenses medicines (DRAP)?",
+      "answer": "B",
+      "correct": "Drug Regulatory Authority of Pakistan",
+      "options": {
+        "A": "London, UK",
+        "B": "Drug Regulatory Authority of Pakistan",
+        "C": "Mikhail Gorbachev",
+        "D": "Indian and Eurasian plates"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "London, UK",
+          "fromId": 1534,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Mikhail Gorbachev",
+          "fromId": 1657,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Indian and Eurasian plates",
+          "fromId": 2369,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 3201,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iv",
+      "text": "Which research body is the apex agriculture research organisation in Pakistan (PARC)?",
+      "answer": "B",
+      "correct": "Pakistan Agricultural Research Council",
+      "options": {
+        "A": "It had no Indian member",
+        "B": "Pakistan Agricultural Research Council",
+        "C": "Canada, France, Germany, Italy, Japan, UK and USA",
+        "D": "New Jersey, USA"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "It had no Indian member",
+          "fromId": 965,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Canada, France, Germany, Italy, Japan, UK and USA",
+          "fromId": 2182,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "New Jersey, USA",
+          "fromId": 5361,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3214,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Khunjerab Pass connects Pakistan with?",
+      "answer": "B",
+      "correct": "China",
+      "options": {
+        "A": "Revive",
+        "B": "China",
+        "C": "Travelling",
+        "D": "Fitnah"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Revive",
+          "fromId": 5726,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Travelling",
+          "fromId": 5601,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Fitnah",
+          "fromId": 5504,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 3215,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "The Wakhan Corridor separates Pakistan from?",
+      "answer": "D",
+      "correct": "Tajikistan",
+      "options": {
+        "A": "Transcription",
+        "B": "Azerbaijan",
+        "C": "Centre",
+        "D": "Tajikistan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Transcription",
+          "fromId": 4467,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "B",
+          "text": "Azerbaijan",
+          "fromId": 4393,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Centre",
+          "fromId": 4295,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3216,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "The Lowari Pass/Tunnel connects Chitral with?",
+      "answer": "D",
+      "correct": "Dir",
+      "options": {
+        "A": "Toronto",
+        "B": "PARCO",
+        "C": "Maldives",
+        "D": "Dir"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Toronto",
+          "fromId": 6158,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "PARCO",
+          "fromId": 5992,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Maldives",
+          "fromId": 5851,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3218,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Tarbela Dam is built on which river?",
+      "answer": "A",
+      "correct": "Indus",
+      "options": {
+        "A": "Indus",
+        "B": "Ilm-e-Bayan",
+        "C": "CENTCOM",
+        "D": "Jamuna"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Ilm-e-Bayan",
+          "fromId": 5508,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "CENTCOM",
+          "fromId": 5410,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Jamuna",
+          "fromId": 5366,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3219,
+      "batchFile": "batch-022.json",
+      "subpoint": "b.iii",
+      "text": "Pakistan's largest coal reserve is at?",
+      "answer": "D",
+      "correct": "Thar coalfield, Sindh",
+      "options": {
+        "A": "Mohsin Hamid",
+        "B": "Feeling ill",
+        "C": "Rajab Ali Baig Suroor",
+        "D": "Thar coalfield, Sindh"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Mohsin Hamid",
+          "fromId": 3911,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "B",
+          "text": "Feeling ill",
+          "fromId": 3856,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Rajab Ali Baig Suroor",
+          "fromId": 3795,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 3220,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Khewra Salt Mine (Jhelum district) is famous as?",
+      "answer": "A",
+      "correct": "One of the world's largest salt mines",
+      "options": {
+        "A": "One of the world's largest salt mines",
+        "B": "Sanae Takaichi",
+        "C": "Operation Bunyan-um-Marsoos",
+        "D": "Palk Strait"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Sanae Takaichi",
+          "fromId": 99,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Operation Bunyan-um-Marsoos",
+          "fromId": 47,
+          "fromSp": "a.vii"
+        }
+      ]
+    },
+    {
+      "id": 3223,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Largest desert in the world?",
+      "answer": "B",
+      "correct": "Antarctica",
+      "options": {
+        "A": "At-Tawbah",
+        "B": "Antarctica",
+        "C": "Router",
+        "D": "RAM"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "At-Tawbah",
+          "fromId": 3647,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Router",
+          "fromId": 3486,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "RAM",
+          "fromId": 3428,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 3224,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Deepest point in the oceans?",
+      "answer": "B",
+      "correct": "Challenger Deep, Mariana Trench",
+      "options": {
+        "A": "Alexander Fleming",
+        "B": "Challenger Deep, Mariana Trench",
+        "C": "Munshi Premchand",
+        "D": "Czech koruna"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Alexander Fleming",
+          "fromId": 2274,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Munshi Premchand",
+          "fromId": 4305,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Czech koruna",
+          "fromId": 2036,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3225,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Most populous country in the world?",
+      "answer": "A",
+      "correct": "India",
+      "options": {
+        "A": "India",
+        "B": "Paleozoic",
+        "C": "Kashmir",
+        "D": "Ameeran"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Paleozoic",
+          "fromId": 4413,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Kashmir",
+          "fromId": 4346,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Ameeran",
+          "fromId": 4253,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3226,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "The Strait of Gibraltar separates?",
+      "answer": "A",
+      "correct": "Europe (Spain) and Africa",
+      "options": {
+        "A": "Europe (Spain) and Africa",
+        "B": "Federal Constitutional Court",
+        "C": "Deterring outside intervention",
+        "D": "Operation Midnight Hammer"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Federal Constitutional Court",
+          "fromId": 449,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Deterring outside intervention",
+          "fromId": 377,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Operation Midnight Hammer",
+          "fromId": 315,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3227,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "The Prime Meridian (0° longitude) passes through?",
+      "answer": "B",
+      "correct": "Greenwich, London",
+      "options": {
+        "A": "Elon Musk",
+        "B": "Greenwich, London",
+        "C": "Laura Wolvaardt",
+        "D": "Rafael Grossi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Elon Musk",
+          "fromId": 602,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "C",
+          "text": "Laura Wolvaardt",
+          "fromId": 539,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Rafael Grossi",
+          "fromId": 474,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3229,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Largest island in the world?",
+      "answer": "A",
+      "correct": "Greenland",
+      "options": {
+        "A": "Greenland",
+        "B": "Eratosthenes",
+        "C": "Adjective",
+        "D": "IPS"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Eratosthenes",
+          "fromId": 4579,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Adjective",
+          "fromId": 4511,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "IPS",
+          "fromId": 4418,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3230,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Largest lake in the world by area?",
+      "answer": "C",
+      "correct": "Caspian Sea",
+      "options": {
+        "A": "Lake Superior",
+        "B": "Delay",
+        "C": "Caspian Sea",
+        "D": "Lake Baikal"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lake Superior",
+          "fromId": 2113,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Delay",
+          "fromId": 5245,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Lake Baikal",
+          "fromId": 2114,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3231,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "World's highest waterfall?",
+      "answer": "C",
+      "correct": "Angel Falls",
+      "options": {
+        "A": "Protium, deuterium, tritium",
+        "B": "A New World",
+        "C": "Angel Falls",
+        "D": "René Laennec"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Protium, deuterium, tritium",
+          "fromId": 2420,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "A New World",
+          "fromId": 5610,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "René Laennec",
+          "fromId": 2315,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 3232,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Longest mountain range in the world (above sea)?",
+      "answer": "B",
+      "correct": "Andes",
+      "options": {
+        "A": "Polaris",
+        "B": "Andes",
+        "C": "Chloroplast",
+        "D": "Larynx"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Polaris",
+          "fromId": 2824,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Chloroplast",
+          "fromId": 2743,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Larynx",
+          "fromId": 2634,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 3234,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Largest country by area / smallest?",
+      "answer": "A",
+      "correct": "Russia / Vatican City",
+      "options": {
+        "A": "Russia / Vatican City",
+        "B": "Sir George Cunningham",
+        "C": "High to low pressure",
+        "D": "Allotropes of carbon"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Sir George Cunningham",
+          "fromId": 5529,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "High to low pressure",
+          "fromId": 5428,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Allotropes of carbon",
+          "fromId": 5340,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3238,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "The Gulf Stream is a?",
+      "answer": "A",
+      "correct": "Warm Atlantic ocean current",
+      "options": {
+        "A": "Warm Atlantic ocean current",
+        "B": "Norwegian Academy of Science and Letters",
+        "C": "Johannes Høsflot Klæbo",
+        "D": "Antalya Pact"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Norwegian Academy of Science and Letters",
+          "fromId": 190,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Johannes Høsflot Klæbo",
+          "fromId": 146,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Antalya Pact",
+          "fromId": 81,
+          "fromSp": "a.vi"
+        }
+      ]
+    },
+    {
+      "id": 3239,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Babusar Pass connects?",
+      "answer": "C",
+      "correct": "Kaghan Valley (Naran) with Chilas",
+      "options": {
+        "A": "Ahmed al-Sharaa",
+        "B": "Rastriya Swatantra Party",
+        "C": "Kaghan Valley (Naran) with Chilas",
+        "D": "Mark Carney"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ahmed al-Sharaa",
+          "fromId": 209,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "B",
+          "text": "Rastriya Swatantra Party",
+          "fromId": 164,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Mark Carney",
+          "fromId": 101,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3240,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Kohat Tunnel (Indus Highway) was built with help from?",
+      "answer": "C",
+      "correct": "Japan",
+      "options": {
+        "A": "Malik",
+        "B": "Ghanche",
+        "C": "Japan",
+        "D": "Percolation"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Malik",
+          "fromId": 4264,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Percolation",
+          "fromId": 4140,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3242,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "River that flows through the most countries?",
+      "answer": "A",
+      "correct": "Danube",
+      "options": {
+        "A": "Danube",
+        "B": "Africa",
+        "C": "Sensitive",
+        "D": "Steadfast"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Sensitive",
+          "fromId": 5730,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Steadfast",
+          "fromId": 5632,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 3244,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Largest lake in Africa, a source of the White Nile?",
+      "answer": "A",
+      "correct": "Lake Victoria",
+      "options": {
+        "A": "Lake Victoria",
+        "B": "Octopus",
+        "C": "Mojtaba Khamenei",
+        "D": "Gloria Steinem"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Octopus",
+          "fromId": 2771,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Mojtaba Khamenei",
+          "fromId": 275,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Gloria Steinem",
+          "fromId": 204,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3245,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Highest navigable lake in the world?",
+      "answer": "D",
+      "correct": "Lake Titicaca",
+      "options": {
+        "A": "Australia and Papua New Guinea",
+        "B": "Washing",
+        "C": "Adam Smith",
+        "D": "Lake Titicaca"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Australia and Papua New Guinea",
+          "fromId": 1799,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Washing",
+          "fromId": 4513,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Adam Smith",
+          "fromId": 1649,
+          "fromSp": "h.i"
+        }
+      ]
+    },
+    {
+      "id": 3246,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Driest non-polar desert in the world?",
+      "answer": "B",
+      "correct": "Atacama Desert",
+      "options": {
+        "A": "Switch",
+        "B": "Atacama Desert",
+        "C": "Qiyas",
+        "D": "Chemical energy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Switch",
+          "fromId": 5306,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Qiyas",
+          "fromId": 3704,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Chemical energy",
+          "fromId": 4975,
+          "fromSp": "b.iii"
+        }
+      ]
+    },
+    {
+      "id": 3247,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Countries of the 'Horn of Africa'?",
+      "answer": "D",
+      "correct": "Somalia, Ethiopia, Eritrea, Djibouti",
+      "options": {
+        "A": "Joseph Aoun",
+        "B": "Tarique Rahman",
+        "C": "Peripheral immune tolerance",
+        "D": "Somalia, Ethiopia, Eritrea, Djibouti"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Joseph Aoun",
+          "fromId": 210,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Tarique Rahman",
+          "fromId": 162,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Peripheral immune tolerance",
+          "fromId": 95,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3248,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "'Sick Man of Europe' (19th century) referred to?",
+      "answer": "D",
+      "correct": "Ottoman Empire",
+      "options": {
+        "A": "North Macedonia",
+        "B": "To bribe",
+        "C": "Mir Hasan Dehlvi",
+        "D": "Ottoman Empire"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "North Macedonia",
+          "fromId": 5168,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "To bribe",
+          "fromId": 5099,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Mir Hasan Dehlvi",
+          "fromId": 4991,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3249,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Kiel Canal connects?",
+      "answer": "D",
+      "correct": "North Sea and Baltic Sea",
+      "options": {
+        "A": "Babar Azam",
+        "B": "David Szalay, 'Flesh'",
+        "C": "South Africa",
+        "D": "North Sea and Baltic Sea"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Babar Azam",
+          "fromId": 224,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "David Szalay, 'Flesh'",
+          "fromId": 182,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "South Africa",
+          "fromId": 128,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3250,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "The Great Rift Valley runs through?",
+      "answer": "C",
+      "correct": "East Africa",
+      "options": {
+        "A": "Four moons of Jupiter",
+        "B": "Mirza Hadi Ruswa",
+        "C": "East Africa",
+        "D": "Costly but useless possession"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Four moons of Jupiter",
+          "fromId": 3984,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "B",
+          "text": "Mirza Hadi Ruswa",
+          "fromId": 3929,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Costly but useless possession",
+          "fromId": 3868,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 3251,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Mouth of the River Nile?",
+      "answer": "B",
+      "correct": "Mediterranean Sea",
+      "options": {
+        "A": "To flatter a person rising to power",
+        "B": "Mediterranean Sea",
+        "C": "Haseena Moin",
+        "D": "off"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "To flatter a person rising to power",
+          "fromId": 4828,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Haseena Moin",
+          "fromId": 4756,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "off",
+          "fromId": 4672,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3252,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Largest hot desert / largest desert overall?",
+      "answer": "D",
+      "correct": "Sahara / Antarctica",
+      "options": {
+        "A": "Peter Mutharika",
+        "B": "Adrenaline",
+        "C": "Javokhir Sindarov",
+        "D": "Sahara / Antarctica"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Peter Mutharika",
+          "fromId": 647,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Adrenaline",
+          "fromId": 2260,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Javokhir Sindarov",
+          "fromId": 540,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3253,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Largest lake by area?",
+      "answer": "D",
+      "correct": "Caspian Sea",
+      "options": {
+        "A": "Surah At-Tawbah",
+        "B": "Karel Čapek's play R.U.R",
+        "C": "Linus Torvalds",
+        "D": "Caspian Sea"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Surah At-Tawbah",
+          "fromId": 3586,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "Karel Čapek's play R.U.R",
+          "fromId": 3504,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "C",
+          "text": "Linus Torvalds",
+          "fromId": 3441,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 3255,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Largest island?",
+      "answer": "D",
+      "correct": "Greenland",
+      "options": {
+        "A": "Swimming",
+        "B": "Madina",
+        "C": "Cirque",
+        "D": "Greenland"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Swimming",
+          "fromId": 4776,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Madina",
+          "fromId": 4681,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3257,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Lowest land point on Earth?",
+      "answer": "C",
+      "correct": "Dead Sea shore",
+      "options": {
+        "A": "Internet Service Provider",
+        "B": "Network hardware (NIC), permanently",
+        "C": "Dead Sea shore",
+        "D": "Light Emitting Diode"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Internet Service Provider",
+          "fromId": 3524,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "B",
+          "text": "Network hardware (NIC), permanently",
+          "fromId": 3461,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "Light Emitting Diode",
+          "fromId": 3171,
+          "fromSp": "b.iii"
+        }
+      ]
+    },
+    {
+      "id": 3258,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Country with the longest coastline?",
+      "answer": "A",
+      "correct": "Canada",
+      "options": {
+        "A": "Canada",
+        "B": "Iodine",
+        "C": "Superconductor",
+        "D": "Transpiration"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Iodine",
+          "fromId": 2476,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Superconductor",
+          "fromId": 2411,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Transpiration",
+          "fromId": 2341,
+          "fromSp": "c.viii"
+        }
+      ]
+    },
+    {
+      "id": 3260,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Largest delta?",
+      "answer": "B",
+      "correct": "Ganges–Brahmaputra",
+      "options": {
+        "A": "Sukarno",
+        "B": "Ganges–Brahmaputra",
+        "C": "SpaceX",
+        "D": "Kamra"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sukarno",
+          "fromId": 1655,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "SpaceX",
+          "fromId": 1584,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Kamra",
+          "fromId": 1373,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3263,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "River carrying the most water?",
+      "answer": "B",
+      "correct": "Amazon",
+      "options": {
+        "A": "Trimmu",
+        "B": "Amazon",
+        "C": "Cadillac",
+        "D": "Timor-Leste"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Trimmu",
+          "fromId": 731,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Cadillac",
+          "fromId": 524,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Timor-Leste",
+          "fromId": 215,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3265,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Largest ocean?",
+      "answer": "B",
+      "correct": "Pacific",
+      "options": {
+        "A": "Zimbabwe",
+        "B": "Pacific",
+        "C": "Ammonia",
+        "D": "Luminosity"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Zimbabwe",
+          "fromId": 4323,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Ammonia",
+          "fromId": 4241,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Luminosity",
+          "fromId": 4139,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3266,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Longest mountain range on land / highest?",
+      "answer": "A",
+      "correct": "Andes / Himalayas",
+      "options": {
+        "A": "Andes / Himalayas",
+        "B": "Low melting point",
+        "C": "Mount Kilimanjaro",
+        "D": "Nelson defeated the French–Spanish fleet"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Low melting point",
+          "fromId": 2239,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "C",
+          "text": "Mount Kilimanjaro",
+          "fromId": 2099,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Nelson defeated the French–Spanish fleet",
+          "fromId": 1934,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3267,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Nanga Parbat (8,126 m), called 'Killer Mountain', is in the?",
+      "answer": "A",
+      "correct": "Himalayas",
+      "options": {
+        "A": "Himalayas",
+        "B": "Lahore–Islamabad",
+        "C": "Chiniot",
+        "D": "Museum"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Lahore–Islamabad",
+          "fromId": 1389,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Chiniot",
+          "fromId": 1354,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Museum",
+          "fromId": 1294,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3269,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Khunjerab Pass (about 4,693 m) connects Pakistan with?",
+      "answer": "C",
+      "correct": "China",
+      "options": {
+        "A": "Venice",
+        "B": "Bern",
+        "C": "China",
+        "D": "Ankara"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Venice",
+          "fromId": 1787,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Bern",
+          "fromId": 1688,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Ankara",
+          "fromId": 1603,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3270,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Khyber Pass links Peshawar with?",
+      "answer": "D",
+      "correct": "Afghanistan",
+      "options": {
+        "A": "Paleozoic",
+        "B": "Hawaii",
+        "C": "Zimbabwe",
+        "D": "Afghanistan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Paleozoic",
+          "fromId": 4413,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Hawaii",
+          "fromId": 4385,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Zimbabwe",
+          "fromId": 4323,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3271,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Gomal Pass connects Pakistan with Afghanistan near?",
+      "answer": "B",
+      "correct": "South Waziristan / D.I. Khan",
+      "options": {
+        "A": "General Ayub Khan",
+        "B": "South Waziristan / D.I. Khan",
+        "C": "Idries Shah",
+        "D": "Habibullah Khan Marwat"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "General Ayub Khan",
+          "fromId": 1346,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Idries Shah",
+          "fromId": 6188,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Habibullah Khan Marwat",
+          "fromId": 1331,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3272,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Largest freshwater lake in Pakistan?",
+      "answer": "A",
+      "correct": "Manchar Lake",
+      "options": {
+        "A": "Manchar Lake",
+        "B": "Nile",
+        "C": "Alaska",
+        "D": "Saif-ul-Malook Lake"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Nile",
+          "fromId": 2091,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Alaska",
+          "fromId": 5879,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3274,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Hanna Lake is near?",
+      "answer": "B",
+      "correct": "Quetta",
+      "options": {
+        "A": "Fe",
+        "B": "Quetta",
+        "C": "Decibel",
+        "D": "Cochlea"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Fe",
+          "fromId": 2976,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Decibel",
+          "fromId": 2927,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Cochlea",
+          "fromId": 2894,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 3275,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Largest desert in Pakistan?",
+      "answer": "C",
+      "correct": "Thar",
+      "options": {
+        "A": "Skin",
+        "B": "Mars",
+        "C": "Thar",
+        "D": "Ohm"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Skin",
+          "fromId": 2254,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Mars",
+          "fromId": 2244,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "D",
+          "text": "Ohm",
+          "fromId": 2238,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 3278,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Jhelum River rises at?",
+      "answer": "D",
+      "correct": "Verinag spring",
+      "options": {
+        "A": "Surah Taha",
+        "B": "Ctrl + Right Arrow",
+        "C": "Zohran Mamdani",
+        "D": "Verinag spring"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Surah Taha",
+          "fromId": 4257,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "Ctrl + Right Arrow",
+          "fromId": 4189,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Zohran Mamdani",
+          "fromId": 4132,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 3280,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Kabul River joins the Indus at?",
+      "answer": "A",
+      "correct": "Attock",
+      "options": {
+        "A": "Attock",
+        "B": "Cookies",
+        "C": "Smallpox",
+        "D": "Shale"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Cookies",
+          "fromId": 3464,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Smallpox",
+          "fromId": 3117,
+          "fromSp": "c.viii"
+        }
+      ]
+    },
+    {
+      "id": 3281,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.i",
+      "text": "Panjnad is where?",
+      "answer": "C",
+      "correct": "The five Punjab rivers meet before joining the Indus",
+      "options": {
+        "A": "A synthetic polymer (polyamide) used in fabrics",
+        "B": "Common visa and passport-free travel zone in Europe",
+        "C": "The five Punjab rivers meet before joining the Indus",
+        "D": "Gravitational pull of the Moon (mainly) and the Sun"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "A synthetic polymer (polyamide) used in fabrics",
+          "fromId": 3162,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Common visa and passport-free travel zone in Europe",
+          "fromId": 6198,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Gravitational pull of the Moon (mainly) and the Sun",
+          "fromId": 5034,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3284,
+      "batchFile": "batch-022.json",
+      "subpoint": "d.iii",
+      "text": "Lal Suhanra (a UNESCO biosphere reserve) is near?",
+      "answer": "C",
+      "correct": "Bahawalpur",
+      "options": {
+        "A": "Jumla-e-Mo'tarza",
+        "B": "Jhelum",
+        "C": "Bahawalpur",
+        "D": "Cryogenics"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Jumla-e-Mo'tarza",
+          "fromId": 5098,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Jhelum",
+          "fromId": 5018,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Cryogenics",
+          "fromId": 4922,
+          "fromSp": "a.xi"
+        }
+      ]
+    }
+  ]
+}

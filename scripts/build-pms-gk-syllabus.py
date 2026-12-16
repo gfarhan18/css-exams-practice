@@ -22,6 +22,7 @@ BANK_PATH = os.path.join(HERE, "data/practice/pms-gk-mcqs/pms-gk-mcqs-practice.j
 OUT_DIR = os.path.join(HERE, "data/practice/pms-gk-syllabus")
 PASS4_DIR = os.path.join(OUT_DIR, "pass4")
 MANUAL_MAP_PATH = os.path.join(OUT_DIR, "manual-map.json")
+PASS4_COMBINED = os.path.join(OUT_DIR, "pass4", "pass4-combined.json")
 SET_SIZE = 25
 STATS_PATH = os.path.join(HERE, "scripts/pms-gk-syllabus-build-stats.json")
 LETTERS = "ABCD"

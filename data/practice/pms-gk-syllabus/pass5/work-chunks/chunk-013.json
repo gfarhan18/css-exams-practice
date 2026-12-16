@@ -1,0 +1,3411 @@
+{
+  "chunk": 13,
+  "ids": [
+    2871,
+    2872,
+    2873,
+    2874,
+    2875,
+    2876,
+    2878,
+    2880,
+    2881,
+    2882,
+    2883,
+    2884,
+    2885,
+    2886,
+    2888,
+    2889,
+    2891,
+    2893,
+    2894,
+    2897,
+    2898,
+    2899,
+    2900,
+    2901,
+    2902,
+    2903,
+    2904,
+    2905,
+    2907,
+    2908,
+    2909,
+    2910,
+    2911,
+    2912,
+    2913,
+    2914,
+    2915,
+    2916,
+    2917,
+    2918,
+    2919,
+    2921,
+    2922,
+    2923,
+    2924,
+    2925,
+    2926,
+    2927,
+    2928,
+    2929,
+    2930,
+    2931,
+    2932,
+    2933,
+    2935,
+    2936,
+    2937,
+    2938,
+    2939,
+    2940,
+    2941,
+    2942,
+    2943,
+    2944,
+    2945,
+    2946,
+    2948,
+    2949,
+    2950,
+    2951,
+    2952,
+    2954,
+    2955,
+    2956,
+    2957,
+    2958,
+    2959,
+    2960,
+    2961,
+    2962,
+    2963,
+    2964,
+    2965,
+    2966,
+    2967,
+    2969,
+    2970,
+    2971,
+    2972,
+    2973,
+    2975,
+    2976,
+    2977,
+    2978,
+    2979,
+    2980,
+    2981,
+    2984,
+    2985,
+    2986
+  ],
+  "items": [
+    {
+      "id": 2871,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which disease is caused by Plasmodium and spread by Anopheles mosquito?",
+      "answer": "A",
+      "correct": "Malaria",
+      "options": {
+        "A": "Malaria",
+        "B": "Textiles",
+        "C": "Ten",
+        "D": "Iceland"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Textiles",
+          "fromId": 1004,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Ten",
+          "fromId": 871,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Iceland",
+          "fromId": 745,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2872,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which mosquito spreads dengue fever?",
+      "answer": "D",
+      "correct": "Aedes aegypti",
+      "options": {
+        "A": "Yoon Suk Yeol",
+        "B": "Chukar partridge",
+        "C": "Brazil, Russia, India, China",
+        "D": "Aedes aegypti"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Yoon Suk Yeol",
+          "fromId": 643,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Chukar partridge",
+          "fromId": 5060,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Brazil, Russia, India, China",
+          "fromId": 1537,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2873,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which virus causes AIDS?",
+      "answer": "D",
+      "correct": "HIV",
+      "options": {
+        "A": "Five",
+        "B": "Textiles",
+        "C": "Switzerland",
+        "D": "HIV"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Five",
+          "fromId": 1150,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Textiles",
+          "fromId": 1004,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Switzerland",
+          "fromId": 779,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2874,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which disease is caused by Mycobacterium tuberculosis?",
+      "answer": "C",
+      "correct": "Tuberculosis",
+      "options": {
+        "A": "Bern",
+        "B": "Ankara",
+        "C": "Tuberculosis",
+        "D": "Khaur"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bern",
+          "fromId": 1688,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Ankara",
+          "fromId": 1603,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Khaur",
+          "fromId": 1496,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2875,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which disease is caused by the virus spread by dog bites?",
+      "answer": "C",
+      "correct": "Rabies",
+      "options": {
+        "A": "Zero",
+        "B": "Speak",
+        "C": "Rabies",
+        "D": "Cryptocurrencies"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Zero",
+          "fromId": 5228,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Speak",
+          "fromId": 5151,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Cryptocurrencies",
+          "fromId": 5052,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2876,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Polio is caused by?",
+      "answer": "C",
+      "correct": "Poliovirus",
+      "options": {
+        "A": "Circle",
+        "B": "Din-i-Ilahi",
+        "C": "Poliovirus",
+        "D": "Khabar-e-Ahad"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Circle",
+          "fromId": 5549,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Din-i-Ilahi",
+          "fromId": 5497,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Khabar-e-Ahad",
+          "fromId": 5402,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 2878,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Typhoid is caused by?",
+      "answer": "D",
+      "correct": "Salmonella typhi",
+      "options": {
+        "A": "Arithmetic Logic Unit",
+        "B": "John McCarthy",
+        "C": "Mount Kosciuszko",
+        "D": "Salmonella typhi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Arithmetic Logic Unit",
+          "fromId": 3520,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "B",
+          "text": "John McCarthy",
+          "fromId": 3450,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "C",
+          "text": "Mount Kosciuszko",
+          "fromId": 3393,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2880,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Cancer of the blood is called?",
+      "answer": "D",
+      "correct": "Leukaemia",
+      "options": {
+        "A": "Handouts",
+        "B": "Paleozoic",
+        "C": "Kashmir",
+        "D": "Leukaemia"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Handouts",
+          "fromId": 4503,
+          "fromSp": "f.ii"
+        },
+        {
+          "letter": "B",
+          "text": "Paleozoic",
+          "fromId": 4413,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Kashmir",
+          "fromId": 4346,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2881,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "The study of tissues is called?",
+      "answer": "D",
+      "correct": "Histology",
+      "options": {
+        "A": "Chagai",
+        "B": "Potomac",
+        "C": "Gobi",
+        "D": "Histology"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Chagai",
+          "fromId": 3339,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Potomac",
+          "fromId": 3299,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Gobi",
+          "fromId": 2107,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2882,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "The study of heredity is called?",
+      "answer": "D",
+      "correct": "Genetics",
+      "options": {
+        "A": "Zuhr",
+        "B": "Rubai",
+        "C": "Khilji",
+        "D": "Genetics"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Zuhr",
+          "fromId": 4892,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Rubai",
+          "fromId": 4836,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Khilji",
+          "fromId": 4792,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2883,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Who is the father of genetics?",
+      "answer": "B",
+      "correct": "Gregor Mendel",
+      "options": {
+        "A": "Military affairs",
+        "B": "Gregor Mendel",
+        "C": "Ibn Arabi",
+        "D": "Lord Dalhousie"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Military affairs",
+          "fromId": 5988,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Ibn Arabi",
+          "fromId": 5913,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Lord Dalhousie",
+          "fromId": 5820,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2884,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Who discovered the structure of DNA (1953)?",
+      "answer": "D",
+      "correct": "Watson and Crick",
+      "options": {
+        "A": "Umera Ahmed",
+        "B": "Avoid the main point",
+        "C": "Akbar Allahabadi",
+        "D": "Watson and Crick"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Umera Ahmed",
+          "fromId": 3900,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "B",
+          "text": "Avoid the main point",
+          "fromId": 3852,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Akbar Allahabadi",
+          "fromId": 3792,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 2885,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Human chromosome number?",
+      "answer": "B",
+      "correct": "46",
+      "options": {
+        "A": "49",
+        "B": "46",
+        "C": "47",
+        "D": "41"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "47",
+          "fromId": 1434,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "41",
+          "fromId": 5186,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2886,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which part of the brain controls balance?",
+      "answer": "D",
+      "correct": "Cerebellum",
+      "options": {
+        "A": "Ornithology",
+        "B": "Decibels",
+        "C": "First",
+        "D": "Cerebellum"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ornithology",
+          "fromId": 2278,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Decibels",
+          "fromId": 2241,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "C",
+          "text": "First",
+          "fromId": 6327,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2888,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which organ filters blood to form urine?",
+      "answer": "C",
+      "correct": "Kidney",
+      "options": {
+        "A": "Distance",
+        "B": "Hydrogen",
+        "C": "Kidney",
+        "D": "Ramallah"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Distance",
+          "fromId": 2248,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "B",
+          "text": "Hydrogen",
+          "fromId": 2207,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Ramallah",
+          "fromId": 6197,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2889,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which gas do humans exhale in larger proportion than inhale?",
+      "answer": "D",
+      "correct": "Carbon dioxide",
+      "options": {
+        "A": "Oxygen",
+        "B": "Nitrogen",
+        "C": "Argon",
+        "D": "Carbon dioxide"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Oxygen",
+          "fromId": 3034,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Nitrogen",
+          "fromId": 2206,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "C",
+          "text": "Argon",
+          "fromId": 6104,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2891,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which cells in the retina detect colour?",
+      "answer": "C",
+      "correct": "Cones",
+      "options": {
+        "A": "Damascus",
+        "B": "Sagarmatha",
+        "C": "Cones",
+        "D": "Palaeontology"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Damascus",
+          "fromId": 5251,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "Sagarmatha",
+          "fromId": 5189,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Palaeontology",
+          "fromId": 5083,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2893,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Defect of the eye where near objects look blurred?",
+      "answer": "A",
+      "correct": "Hypermetropia",
+      "options": {
+        "A": "Hypermetropia",
+        "B": "Al-Razi",
+        "C": "AlphaFold",
+        "D": "Kernel"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Al-Razi",
+          "fromId": 3725,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "AlphaFold",
+          "fromId": 3558,
+          "fromSp": "c.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Kernel",
+          "fromId": 3471,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 2894,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which part of the ear converts sound vibrations to nerve signals?",
+      "answer": "B",
+      "correct": "Cochlea",
+      "options": {
+        "A": "Ruby",
+        "B": "Cochlea",
+        "C": "Al-Musta'sim",
+        "D": "Mercenary"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ruby",
+          "fromId": 5261,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Al-Musta'sim",
+          "fromId": 5207,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Mercenary",
+          "fromId": 5093,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 2897,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which instrument measures blood pressure?",
+      "answer": "A",
+      "correct": "Sphygmomanometer",
+      "options": {
+        "A": "Sphygmomanometer",
+        "B": "Venus",
+        "C": "Tungsten",
+        "D": "Riyal"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Venus",
+          "fromId": 2242,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Tungsten",
+          "fromId": 2211,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Riyal",
+          "fromId": 2050,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 2898,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "ECG measures the activity of?",
+      "answer": "A",
+      "correct": "Heart",
+      "options": {
+        "A": "Heart",
+        "B": "Buner",
+        "C": "PAEC",
+        "D": "Limestone"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Buner",
+          "fromId": 41,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "PAEC",
+          "fromId": 3107,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Limestone",
+          "fromId": 3044,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2899,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "EEG records activity of?",
+      "answer": "C",
+      "correct": "Brain",
+      "options": {
+        "A": "Ganymede",
+        "B": "Aorta",
+        "C": "Brain",
+        "D": "Stratosphere"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ganymede",
+          "fromId": 2375,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "B",
+          "text": "Aorta",
+          "fromId": 2333,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Stratosphere",
+          "fromId": 2283,
+          "fromSp": "d.ii"
+        }
+      ]
+    },
+    {
+      "id": 2900,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which organ makes bile?",
+      "answer": "D",
+      "correct": "Liver",
+      "options": {
+        "A": "Gobi",
+        "B": "Real",
+        "C": "Euro",
+        "D": "Liver"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Gobi",
+          "fromId": 2107,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Real",
+          "fromId": 2062,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Euro",
+          "fromId": 2041,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2901,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which enzyme in saliva digests starch?",
+      "answer": "D",
+      "correct": "Amylase",
+      "options": {
+        "A": "Cuba",
+        "B": "Tehran",
+        "C": "Taka",
+        "D": "Amylase"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Cuba",
+          "fromId": 1770,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Tehran",
+          "fromId": 1673,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Taka",
+          "fromId": 1591,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2902,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which enzyme in the stomach digests proteins?",
+      "answer": "D",
+      "correct": "Pepsin",
+      "options": {
+        "A": "Hryvnia",
+        "B": "Ashoka",
+        "C": "Britain",
+        "D": "Pepsin"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hryvnia",
+          "fromId": 2033,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Ashoka",
+          "fromId": 1879,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Britain",
+          "fromId": 1705,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2903,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Main acid in the stomach?",
+      "answer": "C",
+      "correct": "Hydrochloric acid",
+      "options": {
+        "A": "C. Rajagopalachari",
+        "B": "Princess Reema bint Bandar",
+        "C": "Hydrochloric acid",
+        "D": "Text group"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "C. Rajagopalachari",
+          "fromId": 4226,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Princess Reema bint Bandar",
+          "fromId": 4165,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Text group",
+          "fromId": 4105,
+          "fromSp": "f.ii"
+        }
+      ]
+    },
+    {
+      "id": 2904,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Where does most nutrient absorption occur?",
+      "answer": "A",
+      "correct": "Small intestine",
+      "options": {
+        "A": "Small intestine",
+        "B": "Dollar",
+        "C": "Granada, Spain",
+        "D": "Albert Einstein"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Granada, Spain",
+          "fromId": 5684,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Albert Einstein",
+          "fromId": 2949,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 2905,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which blood vessel carries blood away from the heart?",
+      "answer": "D",
+      "correct": "Arteries",
+      "options": {
+        "A": "Tabuk",
+        "B": "Al-Fatiha",
+        "C": "DDoS",
+        "D": "Arteries"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Tabuk",
+          "fromId": 3766,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "Al-Fatiha",
+          "fromId": 3648,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "DDoS",
+          "fromId": 3491,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 2907,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Largest artery of the body?",
+      "answer": "B",
+      "correct": "Aorta",
+      "options": {
+        "A": "Batavia",
+        "B": "Aorta",
+        "C": "Bal-e-Jibril",
+        "D": "Eratosthenes"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Batavia",
+          "fromId": 4770,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Bal-e-Jibril",
+          "fromId": 4675,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Eratosthenes",
+          "fromId": 4579,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2908,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which is the powerhouse of the cell?",
+      "answer": "B",
+      "correct": "Mitochondria",
+      "options": {
+        "A": "Sahara",
+        "B": "Mitochondria",
+        "C": "Sol",
+        "D": "Denar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sahara",
+          "fromId": 2106,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Sol",
+          "fromId": 2061,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Denar",
+          "fromId": 2039,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2909,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which cell organelle has genetic material in humans?",
+      "answer": "A",
+      "correct": "Nucleus",
+      "options": {
+        "A": "Nucleus",
+        "B": "Vacuum",
+        "C": "Aristotle",
+        "D": "Anaemia"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Vacuum",
+          "fromId": 2660,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Aristotle",
+          "fromId": 1882,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2910,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which cell organelle does photosynthesis in plants?",
+      "answer": "A",
+      "correct": "Chloroplast",
+      "options": {
+        "A": "Chloroplast",
+        "B": "D₂O",
+        "C": "Parthenocarpy",
+        "D": "Cataract"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "D₂O",
+          "fromId": 2509,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Cataract",
+          "fromId": 2394,
+          "fromSp": "c.v"
+        }
+      ]
+    },
+    {
+      "id": 2911,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Who discovered penicillin (1928)?",
+      "answer": "B",
+      "correct": "Alexander Fleming",
+      "options": {
+        "A": "The modern idea of state sovereignty",
+        "B": "Alexander Fleming",
+        "C": "Jawaharlal Nehru",
+        "D": "Astola Island"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "The modern idea of state sovereignty",
+          "fromId": 1635,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Jawaharlal Nehru",
+          "fromId": 1559,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Astola Island",
+          "fromId": 1491,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2912,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Who developed the first smallpox vaccine (1796)?",
+      "answer": "C",
+      "correct": "Edward Jenner",
+      "options": {
+        "A": "Andrej Babiš",
+        "B": "Glacier collapse / landslide flash flood",
+        "C": "Edward Jenner",
+        "D": "Deepti Sharma"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Andrej Babiš",
+          "fromId": 645,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Glacier collapse / landslide flash flood",
+          "fromId": 601,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Deepti Sharma",
+          "fromId": 538,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2913,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Who developed the polio vaccine (injected, 1955)?",
+      "answer": "A",
+      "correct": "Jonas Salk",
+      "options": {
+        "A": "Jonas Salk",
+        "B": "Albert Sabin",
+        "C": "Edward Jenner",
+        "D": "Louis Pasteur"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Edward Jenner",
+          "fromId": 2328,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Louis Pasteur",
+          "fromId": 2296,
+          "fromSp": "e.ii"
+        }
+      ]
+    },
+    {
+      "id": 2914,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Who is known as the father of modern medicine?",
+      "answer": "B",
+      "correct": "Hippocrates",
+      "options": {
+        "A": "Scurvy",
+        "B": "Hippocrates",
+        "C": "Becquerel",
+        "D": "Tennis"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Scurvy",
+          "fromId": 2268,
+          "fromSp": "c.v"
+        },
+        {
+          "letter": "C",
+          "text": "Becquerel",
+          "fromId": 2226,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Tennis",
+          "fromId": 6262,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2915,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which Muslim scientist wrote 'Al-Qanun fi al-Tibb' (The Canon of Medicine)?",
+      "answer": "C",
+      "correct": "Ibn Sina",
+      "options": {
+        "A": "Speed of ships/aircraft",
+        "B": "Liver; gallbladder",
+        "C": "Ibn Sina",
+        "D": "Alfred Wegener"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Speed of ships/aircraft",
+          "fromId": 2497,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Alfred Wegener",
+          "fromId": 2368,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2916,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Al-Razi (Rhazes) is known for?",
+      "answer": "C",
+      "correct": "Distinguishing smallpox from measles",
+      "options": {
+        "A": "CDU/CSU led by Friedrich Merz",
+        "B": "Elon Musk",
+        "C": "Distinguishing smallpox from measles",
+        "D": "José Antonio Kast"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "CDU/CSU led by Friedrich Merz",
+          "fromId": 641,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Elon Musk",
+          "fromId": 602,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "D",
+          "text": "José Antonio Kast",
+          "fromId": 543,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2917,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Who wrote the 'Book of Optics' (Kitab al-Manazir)?",
+      "answer": "D",
+      "correct": "Ibn al-Haytham",
+      "options": {
+        "A": "Al-Khwarizmi",
+        "B": "Ibn Sina",
+        "C": "Al-Biruni",
+        "D": "Ibn al-Haytham"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Al-Khwarizmi",
+          "fromId": 6092,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "B",
+          "text": "Ibn Sina",
+          "fromId": 2538,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "C",
+          "text": "Al-Biruni",
+          "fromId": 1751,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2918,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Who is called the father of algebra?",
+      "answer": "D",
+      "correct": "Al-Khwarizmi",
+      "options": {
+        "A": "Anaemia",
+        "B": "Fluorine",
+        "C": "Eutrophication",
+        "D": "Al-Khwarizmi"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Fluorine",
+          "fromId": 2417,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Eutrophication",
+          "fromId": 2357,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2919,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Jabir ibn Hayyan is known as the father of?",
+      "answer": "D",
+      "correct": "Chemistry",
+      "options": {
+        "A": "Wahshi",
+        "B": "At-Tawbah",
+        "C": "Router",
+        "D": "Chemistry"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Wahshi",
+          "fromId": 3757,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "At-Tawbah",
+          "fromId": 3647,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Router",
+          "fromId": 3486,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 2921,
+      "batchFile": "batch-020.json",
+      "subpoint": "c.iv",
+      "text": "Which Pakistani scientist is known as the father of Pakistan's nuclear programme?",
+      "answer": "C",
+      "correct": "Dr Abdul Qadeer Khan",
+      "options": {
+        "A": "Bulleh Shah",
+        "B": "Israr Khan Kakar",
+        "C": "Dr Abdul Qadeer Khan",
+        "D": "Sir Aga Khan III"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bulleh Shah",
+          "fromId": 1061,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Israr Khan Kakar",
+          "fromId": 4447,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Sir Aga Khan III",
+          "fromId": 959,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2922,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "SI unit of energy?",
+      "answer": "A",
+      "correct": "Joule",
+      "options": {
+        "A": "Joule",
+        "B": "Paris",
+        "C": "Afghani",
+        "D": "Gwadar"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Paris",
+          "fromId": 1667,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Afghani",
+          "fromId": 1587,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Gwadar",
+          "fromId": 1385,
+          "fromSp": "a.v"
+        }
+      ]
+    },
+    {
+      "id": 2923,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "SI unit of electric current?",
+      "answer": "A",
+      "correct": "Ampere",
+      "options": {
+        "A": "Ampere",
+        "B": "Đồng",
+        "C": "Frankfurt",
+        "D": "Scotland"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Đồng",
+          "fromId": 2045,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Frankfurt",
+          "fromId": 1914,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Scotland",
+          "fromId": 1774,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2924,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "SI unit of temperature?",
+      "answer": "C",
+      "correct": "Kelvin",
+      "options": {
+        "A": "Hasan",
+        "B": "DeepSeek",
+        "C": "Kelvin",
+        "D": "AVERAGE()"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hasan",
+          "fromId": 3706,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "DeepSeek",
+          "fromId": 3545,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "D",
+          "text": "AVERAGE()",
+          "fromId": 3467,
+          "fromSp": "f.ii"
+        }
+      ]
+    },
+    {
+      "id": 2925,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "SI unit of luminous intensity?",
+      "answer": "D",
+      "correct": "Candela",
+      "options": {
+        "A": "Denmark",
+        "B": "Antimony",
+        "C": "Japan",
+        "D": "Candela"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Denmark",
+          "fromId": 774,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Antimony",
+          "fromId": 573,
+          "fromSp": "a.v"
+        },
+        {
+          "letter": "C",
+          "text": "Japan",
+          "fromId": 267,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2926,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "SI unit of amount of substance?",
+      "answer": "C",
+      "correct": "Mole",
+      "options": {
+        "A": "Spleen",
+        "B": "Huroof-e-Muqatta'at",
+        "C": "Mole",
+        "D": "Diwan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Spleen",
+          "fromId": 6027,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Huroof-e-Muqatta'at",
+          "fromId": 5872,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Diwan",
+          "fromId": 5782,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2927,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Unit of loudness (sound level)?",
+      "answer": "A",
+      "correct": "Decibel",
+      "options": {
+        "A": "Decibel",
+        "B": "Mukatabat",
+        "C": "PAN",
+        "D": "Decreases"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Mukatabat",
+          "fromId": 5356,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "PAN",
+          "fromId": 5309,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Decreases",
+          "fromId": 5239,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2928,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Unit of radioactivity (SI)?",
+      "answer": "D",
+      "correct": "Becquerel",
+      "options": {
+        "A": "Carbon",
+        "B": "Eye",
+        "C": "Marathas",
+        "D": "Becquerel"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Carbon",
+          "fromId": 6283,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Eye",
+          "fromId": 6117,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Marathas",
+          "fromId": 5969,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2929,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Instrument to measure atmospheric pressure?",
+      "answer": "B",
+      "correct": "Barometer",
+      "options": {
+        "A": "Museum",
+        "B": "Barometer",
+        "C": "Stagflation",
+        "D": "Multan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Museum",
+          "fromId": 1294,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Stagflation",
+          "fromId": 1112,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Multan",
+          "fromId": 1020,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2930,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Instrument to measure humidity?",
+      "answer": "B",
+      "correct": "Hygrometer",
+      "options": {
+        "A": "Antarctica",
+        "B": "Hygrometer",
+        "C": "Theophrastus",
+        "D": "Haematite"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Antarctica",
+          "fromId": 2793,
+          "fromSp": "d.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Theophrastus",
+          "fromId": 2759,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Haematite",
+          "fromId": 2726,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 2931,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Instrument to measure earthquake intensity waves?",
+      "answer": "C",
+      "correct": "Seismograph",
+      "options": {
+        "A": "IPS",
+        "B": "Maqta",
+        "C": "Seismograph",
+        "D": "Malik"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "IPS",
+          "fromId": 4418,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Maqta",
+          "fromId": 4359,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Malik",
+          "fromId": 4264,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2932,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Instrument to measure wind speed?",
+      "answer": "B",
+      "correct": "Anemometer",
+      "options": {
+        "A": "Sindh",
+        "B": "Anemometer",
+        "C": "Aconcagua",
+        "D": "Lempira"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sindh",
+          "fromId": 3294,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Aconcagua",
+          "fromId": 2102,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Lempira",
+          "fromId": 2060,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2933,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Instrument to measure rainfall?",
+      "answer": "B",
+      "correct": "Rain gauge",
+      "options": {
+        "A": "Sirimavo Bandaranaike",
+        "B": "Rain gauge",
+        "C": "Mustafa Kemal Atatürk",
+        "D": "Beijing's imperial palace"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sirimavo Bandaranaike",
+          "fromId": 1952,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Mustafa Kemal Atatürk",
+          "fromId": 1859,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Beijing's imperial palace",
+          "fromId": 1790,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2935,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Instrument that measures radiation?",
+      "answer": "B",
+      "correct": "Geiger counter",
+      "options": {
+        "A": "Speaker of the National Assembly",
+        "B": "Geiger counter",
+        "C": "Jhelum River",
+        "D": "Arif Masoud"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Speaker of the National Assembly",
+          "fromId": 1426,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Jhelum River",
+          "fromId": 1376,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Arif Masoud",
+          "fromId": 1291,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2936,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Instrument used to see very small objects?",
+      "answer": "B",
+      "correct": "Microscope",
+      "options": {
+        "A": "Questionnaire",
+        "B": "Microscope",
+        "C": "Uhud",
+        "D": "Fitnah"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Questionnaire",
+          "fromId": 5633,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Uhud",
+          "fromId": 5558,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Fitnah",
+          "fromId": 5504,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 2937,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Instrument used to view distant stars?",
+      "answer": "D",
+      "correct": "Telescope",
+      "options": {
+        "A": "Microprocessors",
+        "B": "Jerusalem",
+        "C": "Bogotá",
+        "D": "Telescope"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Microprocessors",
+          "fromId": 4656,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "B",
+          "text": "Jerusalem",
+          "fromId": 4566,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Bogotá",
+          "fromId": 4497,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2938,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who invented the telephone (1876)?",
+      "answer": "C",
+      "correct": "Alexander Graham Bell",
+      "options": {
+        "A": "Jogendra Nath Mandal",
+        "B": "Public Sector Development Programme",
+        "C": "Alexander Graham Bell",
+        "D": "Khwaja Ghulam Farid"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Jogendra Nath Mandal",
+          "fromId": 1185,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Public Sector Development Programme",
+          "fromId": 1107,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Khwaja Ghulam Farid",
+          "fromId": 1062,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2939,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who invented the electric bulb (practical)?",
+      "answer": "C",
+      "correct": "Thomas Edison",
+      "options": {
+        "A": "Alexander Graham Bell",
+        "B": "Nikola Tesla",
+        "C": "Thomas Edison",
+        "D": "Alessandro Volta"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Alexander Graham Bell",
+          "fromId": 1579,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Alessandro Volta",
+          "fromId": 3999,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 2940,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who invented the radio (wireless telegraph)?",
+      "answer": "A",
+      "correct": "Guglielmo Marconi",
+      "options": {
+        "A": "Guglielmo Marconi",
+        "B": "Alexander Graham Bell",
+        "C": "Samuel Morse",
+        "D": "Lee de Forest"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Alexander Graham Bell",
+          "fromId": 1579,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Samuel Morse",
+          "fromId": 4012,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 2941,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who invented the World Wide Web?",
+      "answer": "D",
+      "correct": "Tim Berners-Lee",
+      "options": {
+        "A": "Ctrl+Z / Ctrl+Y",
+        "B": "Lake Tanganyika",
+        "C": "Tibetan Plateau",
+        "D": "Tim Berners-Lee"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ctrl+Z / Ctrl+Y",
+          "fromId": 3432,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "B",
+          "text": "Lake Tanganyika",
+          "fromId": 3359,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Tibetan Plateau",
+          "fromId": 3261,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2942,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who invented the printing press with movable type in Europe?",
+      "answer": "A",
+      "correct": "Johannes Gutenberg",
+      "options": {
+        "A": "Johannes Gutenberg",
+        "B": "Liquefied natural gas",
+        "C": "World Food Day",
+        "D": "James Watt"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Liquefied natural gas",
+          "fromId": 3136,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "C",
+          "text": "World Food Day",
+          "fromId": 3040,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "James Watt",
+          "fromId": 3950,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 2943,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who invented the steam engine (improved)?",
+      "answer": "A",
+      "correct": "James Watt",
+      "options": {
+        "A": "James Watt",
+        "B": "Kunar province",
+        "C": "John Dramani Mahama",
+        "D": "Keir Starmer"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Kunar province",
+          "fromId": 666,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "John Dramani Mahama",
+          "fromId": 626,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Keir Starmer",
+          "fromId": 562,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2944,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who invented dynamite?",
+      "answer": "B",
+      "correct": "Alfred Nobel",
+      "options": {
+        "A": "Pressler Amendment",
+        "B": "Alfred Nobel",
+        "C": "Fossils and ancient life",
+        "D": "Legal-rational authority"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Pressler Amendment",
+          "fromId": 6201,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Fossils and ancient life",
+          "fromId": 6108,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Legal-rational authority",
+          "fromId": 6017,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2945,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who discovered X-rays?",
+      "answer": "A",
+      "correct": "Wilhelm Röntgen",
+      "options": {
+        "A": "Wilhelm Röntgen",
+        "B": "Chilam Joshi",
+        "C": "Provincial autonomy",
+        "D": "World Economic Forum"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Chilam Joshi",
+          "fromId": 1058,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Provincial autonomy",
+          "fromId": 970,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "World Economic Forum",
+          "fromId": 914,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2946,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who discovered radioactivity?",
+      "answer": "D",
+      "correct": "Henri Becquerel",
+      "options": {
+        "A": "Sceptical / suspicious",
+        "B": "Ctrl + L",
+        "C": "Yawm al-'Aruba",
+        "D": "Henri Becquerel"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sceptical / suspicious",
+          "fromId": 4743,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Ctrl + L",
+          "fromId": 4653,
+          "fromSp": "f.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Yawm al-'Aruba",
+          "fromId": 4574,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2948,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who discovered the neutron?",
+      "answer": "C",
+      "correct": "James Chadwick",
+      "options": {
+        "A": "West Indies",
+        "B": "Nickolay Mladenov",
+        "C": "James Chadwick",
+        "D": "Special Investment Facilitation Council"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "West Indies",
+          "fromId": 131,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Nickolay Mladenov",
+          "fromId": 67,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Special Investment Facilitation Council",
+          "fromId": 13,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2949,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who proposed the theory of relativity?",
+      "answer": "B",
+      "correct": "Albert Einstein",
+      "options": {
+        "A": "Bahawalpur division",
+        "B": "Albert Einstein",
+        "C": "Speaker of the National Assembly",
+        "D": "Jhelum River"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bahawalpur division",
+          "fromId": 1499,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Speaker of the National Assembly",
+          "fromId": 1426,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Jhelum River",
+          "fromId": 1376,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2950,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who proposed the law of universal gravitation?",
+      "answer": "A",
+      "correct": "Isaac Newton",
+      "options": {
+        "A": "Isaac Newton",
+        "B": "Galileo Galilei",
+        "C": "Johannes Kepler",
+        "D": "Robert Hooke"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Galileo Galilei",
+          "fromId": 3993,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Johannes Kepler",
+          "fromId": 5137,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Robert Hooke",
+          "fromId": 2336,
+          "fromSp": "c.viii"
+        }
+      ]
+    },
+    {
+      "id": 2951,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who proposed heliocentric theory?",
+      "answer": "B",
+      "correct": "Nicolaus Copernicus",
+      "options": {
+        "A": "Neelum-Jhelum Hydropower Project",
+        "B": "Nicolaus Copernicus",
+        "C": "Indus Basin Irrigation System",
+        "D": "Alexander Graham Bell"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Neelum-Jhelum Hydropower Project",
+          "fromId": 3130,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Indus Basin Irrigation System",
+          "fromId": 1196,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Alexander Graham Bell",
+          "fromId": 1579,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2952,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who discovered the laws of planetary motion?",
+      "answer": "C",
+      "correct": "Johannes Kepler",
+      "options": {
+        "A": "Galileo Galilei",
+        "B": "Nicolaus Copernicus",
+        "C": "Johannes Kepler",
+        "D": "Isaac Newton"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Galileo Galilei",
+          "fromId": 3993,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "B",
+          "text": "Nicolaus Copernicus",
+          "fromId": 1623,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "D",
+          "text": "Isaac Newton",
+          "fromId": 1578,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2954,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who formulated the periodic table (1869)?",
+      "answer": "D",
+      "correct": "Dmitri Mendeleev",
+      "options": {
+        "A": "John Dalton",
+        "B": "Antoine Lavoisier",
+        "C": "Henry Cavendish",
+        "D": "Dmitri Mendeleev"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "John Dalton",
+          "fromId": 3971,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "B",
+          "text": "Antoine Lavoisier",
+          "fromId": 3974,
+          "fromSp": "h.i"
+        }
+      ]
+    },
+    {
+      "id": 2955,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who proposed the theory of evolution by natural selection?",
+      "answer": "A",
+      "correct": "Charles Darwin",
+      "options": {
+        "A": "Charles Darwin",
+        "B": "Mary Howitt's 'The Spider and the Fly'",
+        "C": "Lahore and Sialkot",
+        "D": "Confused / puzzled"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Mary Howitt's 'The Spider and the Fly'",
+          "fromId": 5046,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "Lahore and Sialkot",
+          "fromId": 4968,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Confused / puzzled",
+          "fromId": 4881,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 2956,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who discovered oxygen?",
+      "answer": "A",
+      "correct": "Joseph Priestley",
+      "options": {
+        "A": "Joseph Priestley",
+        "B": "Dinar",
+        "C": "Jørgen Watne Frydnes",
+        "D": "No Security Without Food Security"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Dinar",
+          "fromId": 2049,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Jørgen Watne Frydnes",
+          "fromId": 849,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "No Security Without Food Security",
+          "fromId": 788,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2957,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who discovered hydrogen?",
+      "answer": "B",
+      "correct": "Antoine Lavoisier",
+      "options": {
+        "A": "Contaminated food and water",
+        "B": "Antoine Lavoisier",
+        "C": "Dmitri Mendeleev",
+        "D": "Henry Cavendish"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Contaminated food and water",
+          "fromId": 2480,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Dmitri Mendeleev",
+          "fromId": 2317,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2958,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who invented the dynamo / electromagnetic induction?",
+      "answer": "B",
+      "correct": "Michael Faraday",
+      "options": {
+        "A": "Palk Strait",
+        "B": "Michael Faraday",
+        "C": "Australia / Asia",
+        "D": "Yangtze / Volga"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Palk Strait",
+          "fromId": 3417,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Australia / Asia",
+          "fromId": 3325,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Yangtze / Volga",
+          "fromId": 3243,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2959,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who invented the first computer design (Analytical Engine)?",
+      "answer": "C",
+      "correct": "Charles Babbage",
+      "options": {
+        "A": "Alan Turing",
+        "B": "Blaise Pascal",
+        "C": "Charles Babbage",
+        "D": "Ringgit"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Alan Turing",
+          "fromId": 3451,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "B",
+          "text": "Blaise Pascal",
+          "fromId": 6329,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Ringgit",
+          "fromId": 1592,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2960,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Who is called the first computer programmer?",
+      "answer": "B",
+      "correct": "Ada Lovelace",
+      "options": {
+        "A": "Javokhir Sindarov",
+        "B": "Ada Lovelace",
+        "C": "Rafael Grossi",
+        "D": "Alexander Zverev / Mirra Andreeva"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Javokhir Sindarov",
+          "fromId": 540,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Rafael Grossi",
+          "fromId": 474,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Alexander Zverev / Mirra Andreeva",
+          "fromId": 392,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2961,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Which scientist developed the theory of quantum mechanics ('Planck constant')?",
+      "answer": "B",
+      "correct": "Max Planck",
+      "options": {
+        "A": "Olympus Mons",
+        "B": "Max Planck",
+        "C": "Depth of water",
+        "D": "Pulmonary artery"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Olympus Mons",
+          "fromId": 2581,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Depth of water",
+          "fromId": 2498,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Pulmonary artery",
+          "fromId": 2434,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 2962,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Which scientist discovered the law of buoyancy?",
+      "answer": "D",
+      "correct": "Archimedes",
+      "options": {
+        "A": "Naypyidaw",
+        "B": "Attock",
+        "C": "Chiniot",
+        "D": "Archimedes"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Naypyidaw",
+          "fromId": 1601,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Attock",
+          "fromId": 1487,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Chiniot",
+          "fromId": 1354,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2963,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Which gas is most abundant in the atmosphere?",
+      "answer": "C",
+      "correct": "Nitrogen",
+      "options": {
+        "A": "Chelsea",
+        "B": "Ringgit",
+        "C": "Nitrogen",
+        "D": "PET"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Chelsea",
+          "fromId": 308,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Ringgit",
+          "fromId": 1592,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "PET",
+          "fromId": 3160,
+          "fromSp": "b.iii"
+        }
+      ]
+    },
+    {
+      "id": 2964,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Which gas is used in fire extinguishers?",
+      "answer": "C",
+      "correct": "Carbon dioxide",
+      "options": {
+        "A": "Carbon monoxide",
+        "B": "Hydrogen",
+        "C": "Carbon dioxide",
+        "D": "Methane"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Hydrogen",
+          "fromId": 2207,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Methane",
+          "fromId": 2222,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 2965,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Which gas is known as laughing gas?",
+      "answer": "A",
+      "correct": "Nitrous oxide",
+      "options": {
+        "A": "Nitrous oxide",
+        "B": "Nervous system",
+        "C": "Ethyl mercaptan",
+        "D": "Blue carbon"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Nervous system",
+          "fromId": 2479,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Ethyl mercaptan",
+          "fromId": 2425,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Blue carbon",
+          "fromId": 2363,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2966,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Which gas is used in balloons because it is light and non-flammable?",
+      "answer": "B",
+      "correct": "Helium",
+      "options": {
+        "A": "Joule",
+        "B": "Helium",
+        "C": "Rabies",
+        "D": "Poikilotherms"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Rabies",
+          "fromId": 2875,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Poikilotherms",
+          "fromId": 2773,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 2967,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Chemical formula of table salt?",
+      "answer": "D",
+      "correct": "NaCl",
+      "options": {
+        "A": "Manila",
+        "B": "Astana",
+        "C": "Zarb-e-Azb",
+        "D": "NaCl"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Manila",
+          "fromId": 1680,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Astana",
+          "fromId": 1600,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Zarb-e-Azb",
+          "fromId": 1480,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2969,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Chemical formula of marble/limestone?",
+      "answer": "A",
+      "correct": "CaCO₃",
+      "options": {
+        "A": "CaCO₃",
+        "B": "Two",
+        "C": "Nvidia",
+        "D": "Belarus"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Two",
+          "fromId": 872,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Nvidia",
+          "fromId": 682,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Belarus",
+          "fromId": 438,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2970,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Main component of natural gas?",
+      "answer": "B",
+      "correct": "Methane",
+      "options": {
+        "A": "Bolívar",
+        "B": "Methane",
+        "C": "Hryvnia",
+        "D": "Ashoka"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bolívar",
+          "fromId": 2056,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Hryvnia",
+          "fromId": 2033,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Ashoka",
+          "fromId": 1879,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2971,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Heaviest (densest) natural element?",
+      "answer": "C",
+      "correct": "Osmium",
+      "options": {
+        "A": "Two",
+        "B": "Nvidia",
+        "C": "Osmium",
+        "D": "Belarus"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Two",
+          "fromId": 872,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Nvidia",
+          "fromId": 682,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Belarus",
+          "fromId": 438,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2972,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Best conductor of electricity among metals?",
+      "answer": "A",
+      "correct": "Silver",
+      "options": {
+        "A": "Silver",
+        "B": "OSCE",
+        "C": "Majlis",
+        "D": "Literature"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "OSCE",
+          "fromId": 1826,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Majlis",
+          "fromId": 1695,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Literature",
+          "fromId": 1627,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2973,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Atomic number of carbon?",
+      "answer": "C",
+      "correct": "6",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "6",
+        "D": "9"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "5",
+          "fromId": 2149,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "4",
+          "fromId": 523,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "9",
+          "fromId": 6014,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 2975,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Symbol of silver?",
+      "answer": "D",
+      "correct": "Ag",
+      "options": {
+        "A": "Sindh",
+        "B": "Aconcagua",
+        "C": "Lempira",
+        "D": "Ag"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sindh",
+          "fromId": 3294,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Aconcagua",
+          "fromId": 2102,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Lempira",
+          "fromId": 2060,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2976,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Symbol of iron?",
+      "answer": "B",
+      "correct": "Fe",
+      "options": {
+        "A": "Diamond",
+        "B": "Fe",
+        "C": "Khowar",
+        "D": "Spleen"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Diamond",
+          "fromId": 2209,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "C",
+          "text": "Khowar",
+          "fromId": 6202,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Spleen",
+          "fromId": 6027,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 2977,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Symbol of sodium?",
+      "answer": "B",
+      "correct": "Na",
+      "options": {
+        "A": "Hygrometer",
+        "B": "Na",
+        "C": "Genetics",
+        "D": "Gharo–Jhimpir"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Genetics",
+          "fromId": 2882,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Gharo–Jhimpir",
+          "fromId": 2789,
+          "fromSp": "d.ii"
+        }
+      ]
+    },
+    {
+      "id": 2978,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Symbol of potassium?",
+      "answer": "B",
+      "correct": "K",
+      "options": {
+        "A": "Dullness",
+        "B": "K",
+        "C": "Rekhta",
+        "D": "Linguist"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Dullness",
+          "fromId": 5285,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Rekhta",
+          "fromId": 5214,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Linguist",
+          "fromId": 5111,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2979,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Symbol of lead?",
+      "answer": "C",
+      "correct": "Pb",
+      "options": {
+        "A": "Meta",
+        "B": "Cookies",
+        "C": "Pb",
+        "D": "Tharparkar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Meta",
+          "fromId": 3544,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "B",
+          "text": "Cookies",
+          "fromId": 3464,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "Tharparkar",
+          "fromId": 3349,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2980,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Alloy of copper and tin?",
+      "answer": "C",
+      "correct": "Bronze",
+      "options": {
+        "A": "Copper",
+        "B": "Brass",
+        "C": "Bronze",
+        "D": "Steel"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Copper",
+          "fromId": 2415,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Brass",
+          "fromId": 3164,
+          "fromSp": "b.iii"
+        }
+      ]
+    },
+    {
+      "id": 2981,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Alloy of copper and zinc?",
+      "answer": "D",
+      "correct": "Brass",
+      "options": {
+        "A": "Pakpattan",
+        "B": "Burushaski",
+        "C": "Egypt",
+        "D": "Brass"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Pakpattan",
+          "fromId": 1302,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Burushaski",
+          "fromId": 1065,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Egypt",
+          "fromId": 894,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2984,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Which layer of the atmosphere contains the ozone layer?",
+      "answer": "B",
+      "correct": "Stratosphere",
+      "options": {
+        "A": "Cerebellum",
+        "B": "Stratosphere",
+        "C": "O₃",
+        "D": "Blood"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Cerebellum",
+          "fromId": 2631,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "O₃",
+          "fromId": 2531,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Blood",
+          "fromId": 2481,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 2985,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Which layer of the atmosphere is closest to Earth?",
+      "answer": "A",
+      "correct": "Troposphere",
+      "options": {
+        "A": "Troposphere",
+        "B": "Cirrus",
+        "C": "Chlorofluorocarbons",
+        "D": "Mole"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Cirrus",
+          "fromId": 3064,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Chlorofluorocarbons",
+          "fromId": 6065,
+          "fromSp": "d.ii"
+        }
+      ]
+    },
+    {
+      "id": 2986,
+      "batchFile": "batch-020.json",
+      "subpoint": "h.iii",
+      "text": "Which gas is mainly responsible for the greenhouse effect (human-added)?",
+      "answer": "A",
+      "correct": "Carbon dioxide",
+      "options": {
+        "A": "Carbon dioxide",
+        "B": "Two different proofs",
+        "C": "Guido van Rossum",
+        "D": "North America"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Two different proofs",
+          "fromId": 3492,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Guido van Rossum",
+          "fromId": 3442,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "North America",
+          "fromId": 3399,
+          "fromSp": "d.i"
+        }
+      ]
+    }
+  ]
+}

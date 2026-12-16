@@ -1,0 +1,3315 @@
+{
+  "chunk": 21,
+  "ids": [
+    3961,
+    3962,
+    3963,
+    3964,
+    3965,
+    3967,
+    3968,
+    3972,
+    3973,
+    3974,
+    3975,
+    3976,
+    3977,
+    3978,
+    3979,
+    3980,
+    3981,
+    3982,
+    3983,
+    3984,
+    3985,
+    3986,
+    3987,
+    3988,
+    3989,
+    3990,
+    3991,
+    3992,
+    3993,
+    3995,
+    3996,
+    3997,
+    3998,
+    3999,
+    4000,
+    4001,
+    4002,
+    4003,
+    4005,
+    4006,
+    4007,
+    4008,
+    4009,
+    4010,
+    4011,
+    4012,
+    4013,
+    4014,
+    4015,
+    4016,
+    4017,
+    4018,
+    4019,
+    4020,
+    4021,
+    4024,
+    4025,
+    4026,
+    4027,
+    4028,
+    4029,
+    4030,
+    4031,
+    4032,
+    4033,
+    4034,
+    4035,
+    4036,
+    4037,
+    4038,
+    4039,
+    4040,
+    4041,
+    4043,
+    4044,
+    4045,
+    4046,
+    4047,
+    4048,
+    4049,
+    4050,
+    4052,
+    4053,
+    4056,
+    4057,
+    4058,
+    4059,
+    4060,
+    4063,
+    4064,
+    4065,
+    4068,
+    4071,
+    4072,
+    4073,
+    4074,
+    4075,
+    4076,
+    4078,
+    4080
+  ],
+  "items": [
+    {
+      "id": 3961,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Microwave oven was invented by?",
+      "answer": "D",
+      "correct": "Percy Spencer",
+      "options": {
+        "A": "Thomas Edison",
+        "B": "Alexander Graham Bell",
+        "C": "Nikola Tesla",
+        "D": "Percy Spencer"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Thomas Edison",
+          "fromId": 2939,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Alexander Graham Bell",
+          "fromId": 1579,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3962,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Air conditioner was invented by?",
+      "answer": "D",
+      "correct": "Willis Carrier",
+      "options": {
+        "A": "Michael Faraday",
+        "B": "James Watt",
+        "C": "Henry Greathead",
+        "D": "Willis Carrier"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Michael Faraday",
+          "fromId": 2958,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "B",
+          "text": "James Watt",
+          "fromId": 2943,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Henry Greathead",
+          "fromId": 5975,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3963,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Radar was developed (1935) by?",
+      "answer": "C",
+      "correct": "Robert Watson-Watt",
+      "options": {
+        "A": "Pay one debt by creating another",
+        "B": "Separate electorates for Muslims",
+        "C": "Robert Watson-Watt",
+        "D": "Red Sea"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Pay one debt by creating another",
+          "fromId": 4880,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Separate electorates for Muslims",
+          "fromId": 4808,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Red Sea",
+          "fromId": 4727,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3964,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Atomic bomb was developed under the Manhattan Project led scientifically by?",
+      "answer": "A",
+      "correct": "J. Robert Oppenheimer",
+      "options": {
+        "A": "J. Robert Oppenheimer",
+        "B": "Thirty Years' War",
+        "C": "Nuclear fission",
+        "D": "Jawaharlal Nehru"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Thirty Years' War",
+          "fromId": 1701,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Nuclear fission",
+          "fromId": 2694,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Jawaharlal Nehru",
+          "fromId": 1559,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3965,
+      "batchFile": "batch-027.json",
+      "subpoint": "g.ii",
+      "text": "Speed of ships and aircraft is measured in?",
+      "answer": "C",
+      "correct": "Knots",
+      "options": {
+        "A": "Uzbekistan",
+        "B": "Ahad",
+        "C": "Knots",
+        "D": "Xinjiang"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Uzbekistan",
+          "fromId": 4463,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Ahad",
+          "fromId": 4372,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Xinjiang",
+          "fromId": 4292,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3967,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.iii",
+      "text": "Angstrom is a unit of?",
+      "answer": "B",
+      "correct": "Length",
+      "options": {
+        "A": "Ajrak",
+        "B": "Length",
+        "C": "Afghanistan",
+        "D": "Trimmu"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ajrak",
+          "fromId": 1068,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Afghanistan",
+          "fromId": 920,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Trimmu",
+          "fromId": 731,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 3968,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.iii",
+      "text": "Parsec is a unit of?",
+      "answer": "C",
+      "correct": "Distance",
+      "options": {
+        "A": "Sahiwal",
+        "B": "Karachi",
+        "C": "Distance",
+        "D": "Islamabad"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sahiwal",
+          "fromId": 1308,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Karachi",
+          "fromId": 1123,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Islamabad",
+          "fromId": 987,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3972,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.i",
+      "text": "Father of quantum theory?",
+      "answer": "A",
+      "correct": "Max Planck",
+      "options": {
+        "A": "Max Planck",
+        "B": "Gulf Stream",
+        "C": "Sonar / Fathometer",
+        "D": "Three Gorges Dam"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Gulf Stream",
+          "fromId": 3074,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Sonar / Fathometer",
+          "fromId": 2934,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Three Gorges Dam",
+          "fromId": 2810,
+          "fromSp": "d.ii"
+        }
+      ]
+    },
+    {
+      "id": 3973,
+      "batchFile": "batch-027.json",
+      "subpoint": "b.i",
+      "text": "Who showed that the universe is expanding (1929)?",
+      "answer": "B",
+      "correct": "Edwin Hubble",
+      "options": {
+        "A": "Operation Searchlight",
+        "B": "Edwin Hubble",
+        "C": "To make false promises",
+        "D": "Euro"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Operation Searchlight",
+          "fromId": 5943,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "C",
+          "text": "To make false promises",
+          "fromId": 5847,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Euro",
+          "fromId": 2041,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3974,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.i",
+      "text": "'Father of modern chemistry', who named oxygen?",
+      "answer": "C",
+      "correct": "Antoine Lavoisier",
+      "options": {
+        "A": "Hippocrates",
+        "B": "Henry Cavendish",
+        "C": "Antoine Lavoisier",
+        "D": "Henry Greathead"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hippocrates",
+          "fromId": 2914,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Henry Greathead",
+          "fromId": 5975,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3975,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Gas law: at constant temperature, pressure × volume is constant?",
+      "answer": "D",
+      "correct": "Boyle's law",
+      "options": {
+        "A": "Bubonic plague",
+        "B": "Nahj al-Balagha",
+        "C": "Henry Greathead",
+        "D": "Boyle's law"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bubonic plague",
+          "fromId": 6145,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Nahj al-Balagha",
+          "fromId": 6053,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Henry Greathead",
+          "fromId": 5975,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3976,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.i",
+      "text": "'Father of Geometry'?",
+      "answer": "B",
+      "correct": "Euclid",
+      "options": {
+        "A": "Dinar",
+        "B": "Euclid",
+        "C": "Tögrög",
+        "D": "Belgium"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Dinar",
+          "fromId": 2049,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Tögrög",
+          "fromId": 2026,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Belgium",
+          "fromId": 1785,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3977,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.i",
+      "text": "Muslim scientist called the 'father of chemistry'?",
+      "answer": "C",
+      "correct": "Jabir ibn Hayyan",
+      "options": {
+        "A": "Ibn Sina",
+        "B": "Habib Jalib",
+        "C": "Jabir ibn Hayyan",
+        "D": "Dr Jamil Jalibi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ibn Sina",
+          "fromId": 2915,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Habib Jalib",
+          "fromId": 3940,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Dr Jamil Jalibi",
+          "fromId": 4748,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3978,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.i",
+      "text": "Scholar who first distinguished smallpox from measles?",
+      "answer": "D",
+      "correct": "Abu Bakr al-Razi",
+      "options": {
+        "A": "Strong magnetic fields and radio waves",
+        "B": "Hazrat Dawood",
+        "C": "Macroeconomic stabilisation",
+        "D": "Abu Bakr al-Razi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Strong magnetic fields and radio waves",
+          "fromId": 2396,
+          "fromSp": "c.v"
+        },
+        {
+          "letter": "B",
+          "text": "Hazrat Dawood",
+          "fromId": 4758,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Macroeconomic stabilisation",
+          "fromId": 855,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 3979,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.i",
+      "text": "'Father of surgery' in the Islamic world?",
+      "answer": "A",
+      "correct": "Abu al-Qasim al-Zahrawi",
+      "options": {
+        "A": "Abu al-Qasim al-Zahrawi",
+        "B": "Abu Jahl",
+        "C": "Hazrat Bilal",
+        "D": "Imam Malik"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Abu Jahl",
+          "fromId": 3754,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Hazrat Bilal",
+          "fromId": 3600,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Imam Malik",
+          "fromId": 5560,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3980,
+      "batchFile": "batch-027.json",
+      "subpoint": "c.iv",
+      "text": "Who first described pulmonary (lung) circulation (13th century)?",
+      "answer": "D",
+      "correct": "Ibn al-Nafis",
+      "options": {
+        "A": "Carolyn Rodrigues-Birkett",
+        "B": "Multidimensional Poverty Index",
+        "C": "Institute for Economics and Peace",
+        "D": "Ibn al-Nafis"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Carolyn Rodrigues-Birkett",
+          "fromId": 866,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Multidimensional Poverty Index",
+          "fromId": 795,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Institute for Economics and Peace",
+          "fromId": 739,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3981,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.i",
+      "text": "Mathematician-poet who reformed the Persian (Jalali) calendar?",
+      "answer": "C",
+      "correct": "Omar Khayyam",
+      "options": {
+        "A": "John Blankenbaker",
+        "B": "Rand",
+        "C": "Omar Khayyam",
+        "D": "Abu Rayhan al-Biruni"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "John Blankenbaker",
+          "fromId": 5234,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "B",
+          "text": "Rand",
+          "fromId": 1691,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3982,
+      "batchFile": "batch-027.json",
+      "subpoint": "b.i",
+      "text": "Scientist who built the Maragha observatory (13th century)?",
+      "answer": "C",
+      "correct": "Nasir al-Din al-Tusi",
+      "options": {
+        "A": "Begum Shaista Suhrawardy Ikramullah",
+        "B": "Teri Yaad",
+        "C": "Nasir al-Din al-Tusi",
+        "D": "Ismat Chughtai"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Begum Shaista Suhrawardy Ikramullah",
+          "fromId": 4182,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Teri Yaad",
+          "fromId": 4123,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Ismat Chughtai",
+          "fromId": 3944,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 3983,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Discoverer of the law of the lever and buoyancy?",
+      "answer": "A",
+      "correct": "Archimedes",
+      "options": {
+        "A": "Archimedes",
+        "B": "Kazakhstan",
+        "C": "Chomolungma",
+        "D": "Beta-carotene"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Kazakhstan",
+          "fromId": 3317,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Chomolungma",
+          "fromId": 3241,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Beta-carotene",
+          "fromId": 3098,
+          "fromSp": "c.viii"
+        }
+      ]
+    },
+    {
+      "id": 3984,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Galileo's telescope discovered?",
+      "answer": "B",
+      "correct": "Four moons of Jupiter",
+      "options": {
+        "A": "Slide Master",
+        "B": "Four moons of Jupiter",
+        "C": "Allama Rashid-ul-Khairi",
+        "D": "Canis Major Dwarf"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Slide Master",
+          "fromId": 5750,
+          "fromSp": "f.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Allama Rashid-ul-Khairi",
+          "fromId": 5680,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Canis Major Dwarf",
+          "fromId": 5626,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 3985,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Practical incandescent light bulb?",
+      "answer": "B",
+      "correct": "Thomas Edison",
+      "options": {
+        "A": "Thatta, Sindh",
+        "B": "Thomas Edison",
+        "C": "Radiation dose",
+        "D": "Nawab Mohsin-ul-Mulk"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Thatta, Sindh",
+          "fromId": 4958,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Radiation dose",
+          "fromId": 4876,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Nawab Mohsin-ul-Mulk",
+          "fromId": 4806,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3986,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Radio (wireless telegraphy) is credited to?",
+      "answer": "B",
+      "correct": "Guglielmo Marconi",
+      "options": {
+        "A": "Riyadh",
+        "B": "Guglielmo Marconi",
+        "C": "Acetic (ethanoic) acid",
+        "D": "Gall bladder"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Riyadh",
+          "fromId": 1889,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Acetic (ethanoic) acid",
+          "fromId": 2704,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Gall bladder",
+          "fromId": 2636,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 3987,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Movable-type printing press (Europe)?",
+      "answer": "A",
+      "correct": "Johannes Gutenberg",
+      "options": {
+        "A": "Johannes Gutenberg",
+        "B": "Corruption Perceptions Index",
+        "C": "Vienna",
+        "D": "Bern"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Corruption Perceptions Index",
+          "fromId": 910,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Vienna",
+          "fromId": 1670,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Bern",
+          "fromId": 1688,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3988,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Improved (efficient) steam engine?",
+      "answer": "B",
+      "correct": "James Watt",
+      "options": {
+        "A": "Radio waves",
+        "B": "James Watt",
+        "C": "Javed Miandad",
+        "D": "Majeed Amjad"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Radio waves",
+          "fromId": 4187,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Javed Miandad",
+          "fromId": 4127,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Majeed Amjad",
+          "fromId": 3947,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 3989,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "First powered aeroplane flight?",
+      "answer": "A",
+      "correct": "Wright brothers",
+      "options": {
+        "A": "Wright brothers",
+        "B": "Very small",
+        "C": "Climax community",
+        "D": "Peso"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Very small",
+          "fromId": 4192,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Climax community",
+          "fromId": 4141,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3990,
+      "batchFile": "batch-027.json",
+      "subpoint": "c.v",
+      "text": "Smallpox vaccine?",
+      "answer": "B",
+      "correct": "Edward Jenner",
+      "options": {
+        "A": "Bern",
+        "B": "Edward Jenner",
+        "C": "Arif Masoud",
+        "D": "Principles of Policy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bern",
+          "fromId": 1688,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Arif Masoud",
+          "fromId": 1291,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Principles of Policy",
+          "fromId": 1218,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3991,
+      "batchFile": "batch-027.json",
+      "subpoint": "b.iv",
+      "text": "Electron was discovered by?",
+      "answer": "C",
+      "correct": "J.J. Thomson",
+      "options": {
+        "A": "Asia (Russia) and North America",
+        "B": "Pearl Harbor",
+        "C": "J.J. Thomson",
+        "D": "Chilam Joshi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Asia (Russia) and North America",
+          "fromId": 1795,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Pearl Harbor",
+          "fromId": 1709,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Chilam Joshi",
+          "fromId": 1058,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3992,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.iii",
+      "text": "Mercury barometer was invented by?",
+      "answer": "C",
+      "correct": "Evangelista Torricelli",
+      "options": {
+        "A": "Cairo",
+        "B": "Archimedes",
+        "C": "Evangelista Torricelli",
+        "D": "Thomas Edison"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Cairo",
+          "fromId": 1884,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Archimedes",
+          "fromId": 3983,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Thomas Edison",
+          "fromId": 3985,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 3993,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Telescope was first used for astronomy by?",
+      "answer": "D",
+      "correct": "Galileo Galilei",
+      "options": {
+        "A": "Nicolaus Copernicus",
+        "B": "Albert Einstein",
+        "C": "Krishan Chander",
+        "D": "Galileo Galilei"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Nicolaus Copernicus",
+          "fromId": 1623,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "B",
+          "text": "Albert Einstein",
+          "fromId": 2949,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Krishan Chander",
+          "fromId": 3943,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 3995,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "First email (1971) was sent by?",
+      "answer": "D",
+      "correct": "Ray Tomlinson",
+      "options": {
+        "A": "Imran Khan",
+        "B": "Dirham",
+        "C": "Pete Hegseth",
+        "D": "Ray Tomlinson"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Imran Khan",
+          "fromId": 1563,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Dirham",
+          "fromId": 2051,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Pete Hegseth",
+          "fromId": 76,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3996,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "First handheld mobile phone call (1973)?",
+      "answer": "B",
+      "correct": "Martin Cooper",
+      "options": {
+        "A": "Peso",
+        "B": "Martin Cooper",
+        "C": "A harmful secondary pollutant",
+        "D": "Wheat, barley and rye"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "A harmful secondary pollutant",
+          "fromId": 2360,
+          "fromSp": "d.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Wheat, barley and rye",
+          "fromId": 2300,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 3997,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Jet engine was developed by?",
+      "answer": "D",
+      "correct": "Frank Whittle (UK) / Hans von Ohain",
+      "options": {
+        "A": "Toulouse, France",
+        "B": "Barcelona, Spain; won by Pakistan",
+        "C": "Beijing, China",
+        "D": "Frank Whittle (UK) / Hans von Ohain"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Toulouse, France",
+          "fromId": 4686,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Barcelona, Spain; won by Pakistan",
+          "fromId": 141,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Beijing, China",
+          "fromId": 1531,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3998,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Practical helicopter (VS-300)?",
+      "answer": "C",
+      "correct": "Igor Sikorsky",
+      "options": {
+        "A": "Johannes Gutenberg",
+        "B": "VisiCalc",
+        "C": "Igor Sikorsky",
+        "D": "Wright brothers"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Johannes Gutenberg",
+          "fromId": 2942,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "B",
+          "text": "VisiCalc",
+          "fromId": 3475,
+          "fromSp": "f.ii"
+        }
+      ]
+    },
+    {
+      "id": 3999,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Electric battery (voltaic pile)?",
+      "answer": "D",
+      "correct": "Alessandro Volta",
+      "options": {
+        "A": "Ampere",
+        "B": "Luigi Galvani",
+        "C": "Michael Faraday",
+        "D": "Alessandro Volta"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ampere",
+          "fromId": 2665,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Michael Faraday",
+          "fromId": 2958,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 4000,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Electromagnetic induction / dynamo?",
+      "answer": "C",
+      "correct": "Michael Faraday",
+      "options": {
+        "A": "Paris, France",
+        "B": "Inter-provincial trade",
+        "C": "Michael Faraday",
+        "D": "Badaber near Peshawar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Paris, France",
+          "fromId": 1518,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Inter-provincial trade",
+          "fromId": 1232,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Badaber near Peshawar",
+          "fromId": 1168,
+          "fromSp": "a.v"
+        }
+      ]
+    },
+    {
+      "id": 4001,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Laws of motion and universal gravitation?",
+      "answer": "D",
+      "correct": "Isaac Newton",
+      "options": {
+        "A": "Krishan Chander",
+        "B": "Faiz Ahmed Faiz",
+        "C": "One of the world's largest salt mines",
+        "D": "Isaac Newton"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Krishan Chander",
+          "fromId": 3943,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "B",
+          "text": "Faiz Ahmed Faiz",
+          "fromId": 3905,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "One of the world's largest salt mines",
+          "fromId": 3220,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 4002,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Theory of relativity?",
+      "answer": "A",
+      "correct": "Albert Einstein",
+      "options": {
+        "A": "Albert Einstein",
+        "B": "Isaac Newton",
+        "C": "Krishan Chander",
+        "D": "Faiz Ahmed Faiz"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Isaac Newton",
+          "fromId": 1578,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Krishan Chander",
+          "fromId": 3943,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Faiz Ahmed Faiz",
+          "fromId": 3905,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 4003,
+      "batchFile": "batch-027.json",
+      "subpoint": "c.viii",
+      "text": "Double-helix structure of DNA (1953)?",
+      "answer": "C",
+      "correct": "Watson and Crick",
+      "options": {
+        "A": "Majeed Amjad",
+        "B": "Bano Qudsia",
+        "C": "Watson and Crick",
+        "D": "Philately / numismatics"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Majeed Amjad",
+          "fromId": 3947,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "B",
+          "text": "Bano Qudsia",
+          "fromId": 3897,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Philately / numismatics",
+          "fromId": 3846,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 4005,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Radium and polonium were discovered by?",
+      "answer": "C",
+      "correct": "Marie and Pierre Curie",
+      "options": {
+        "A": "Luiz Inácio Lula da Silva",
+        "B": "Andy Burnham",
+        "C": "Marie and Pierre Curie",
+        "D": "Norwegian Academy of Science and Letters"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Luiz Inácio Lula da Silva",
+          "fromId": 322,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Andy Burnham",
+          "fromId": 246,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Norwegian Academy of Science and Letters",
+          "fromId": 190,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 4006,
+      "batchFile": "batch-027.json",
+      "subpoint": "g.i",
+      "text": "Father of Algebra?",
+      "answer": "C",
+      "correct": "Muhammad ibn Musa al-Khwarizmi",
+      "options": {
+        "A": "Canada, France, Germany, Italy, Japan, UK and USA",
+        "B": "'Jinnah: Creator of Pakistan' by Hector Bolitho",
+        "C": "Muhammad ibn Musa al-Khwarizmi",
+        "D": "Naypyidaw"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Canada, France, Germany, Italy, Japan, UK and USA",
+          "fromId": 2182,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "'Jinnah: Creator of Pakistan' by Hector Bolitho",
+          "fromId": 4967,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Naypyidaw",
+          "fromId": 1601,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4007,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.i",
+      "text": "Father of Optics (Book of Optics, camera obscura)?",
+      "answer": "C",
+      "correct": "Ibn al-Haytham",
+      "options": {
+        "A": "Series; parallel",
+        "B": "Mercury pollution",
+        "C": "Ibn al-Haytham",
+        "D": "Mexico City"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Series; parallel",
+          "fromId": 2409,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Mercury pollution",
+          "fromId": 2353,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 4008,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Paper was invented in China by?",
+      "answer": "A",
+      "correct": "Cai Lun",
+      "options": {
+        "A": "Cai Lun",
+        "B": "African penguins",
+        "C": "Shrew / virago",
+        "D": "straw"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "African penguins",
+          "fromId": 5492,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Shrew / virago",
+          "fromId": 5351,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "straw",
+          "fromId": 5287,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4009,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Concept of zero as a number was developed in?",
+      "answer": "D",
+      "correct": "India",
+      "options": {
+        "A": "Iltutmish",
+        "B": "Mawdu'",
+        "C": "Humiliation",
+        "D": "India"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Iltutmish",
+          "fromId": 5788,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Mawdu'",
+          "fromId": 5720,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Humiliation",
+          "fromId": 5595,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 4010,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Ballpoint pen?",
+      "answer": "C",
+      "correct": "László Bíró",
+      "options": {
+        "A": "Lewis Waterman",
+        "B": "Peso",
+        "C": "László Bíró",
+        "D": "Convex lens"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lewis Waterman",
+          "fromId": 6265,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Convex lens",
+          "fromId": 4733,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4011,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Sewing machine (lockstitch patent, 1846)?",
+      "answer": "C",
+      "correct": "Elias Howe",
+      "options": {
+        "A": "World Press Freedom Index",
+        "B": "Islamic State (IS) and its affiliates",
+        "C": "Elias Howe",
+        "D": "Kunar province"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "World Press Freedom Index",
+          "fromId": 797,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Islamic State (IS) and its affiliates",
+          "fromId": 742,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "D",
+          "text": "Kunar province",
+          "fromId": 666,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 4012,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Morse code and electric telegraph?",
+      "answer": "B",
+      "correct": "Samuel Morse",
+      "options": {
+        "A": "Byzantines, under Khalid bin Walid",
+        "B": "Samuel Morse",
+        "C": "Hazrat Ali (RA) and Hazrat Muawiya",
+        "D": "IBM Deep Blue"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Byzantines, under Khalid bin Walid",
+          "fromId": 3684,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Hazrat Ali (RA) and Hazrat Muawiya",
+          "fromId": 3629,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "IBM Deep Blue",
+          "fromId": 3556,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 4013,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Reading system for the blind?",
+      "answer": "D",
+      "correct": "Louis Braille",
+      "options": {
+        "A": "Blaise Pascal",
+        "B": "Samuel Morse",
+        "C": "Thomas Edison",
+        "D": "Louis Braille"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Blaise Pascal",
+          "fromId": 6329,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Thomas Edison",
+          "fromId": 2939,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 4014,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Diesel engine?",
+      "answer": "B",
+      "correct": "Rudolf Diesel",
+      "options": {
+        "A": "James Watt",
+        "B": "Rudolf Diesel",
+        "C": "Karl Benz",
+        "D": "Nikolaus Otto"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "James Watt",
+          "fromId": 2943,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Karl Benz",
+          "fromId": 4644,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4015,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Cinematograph (early motion pictures, 1895)?",
+      "answer": "D",
+      "correct": "Lumière brothers",
+      "options": {
+        "A": "Thomas Edison",
+        "B": "MICR",
+        "C": "Martin Luther King Jr",
+        "D": "Lumière brothers"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Thomas Edison",
+          "fromId": 2939,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "B",
+          "text": "MICR",
+          "fromId": 3529,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Martin Luther King Jr",
+          "fromId": 1626,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 4016,
+      "batchFile": "batch-027.json",
+      "subpoint": "c.iii",
+      "text": "First cloned mammal (1996)?",
+      "answer": "C",
+      "correct": "Dolly the sheep",
+      "options": {
+        "A": "The Mediterranean",
+        "B": "Athens",
+        "C": "Dolly the sheep",
+        "D": "Earth comes between the Sun and Moon"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "The Mediterranean",
+          "fromId": 4371,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "Athens",
+          "fromId": 4903,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Earth comes between the Sun and Moon",
+          "fromId": 2372,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 4017,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Atomic bomb was developed under the?",
+      "answer": "B",
+      "correct": "Manhattan Project",
+      "options": {
+        "A": "Constitutional monarchy",
+        "B": "Manhattan Project",
+        "C": "پاؤں",
+        "D": "Lira"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Constitutional monarchy",
+          "fromId": 5363,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "پاؤں",
+          "fromId": 5292,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Lira",
+          "fromId": 1590,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4018,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.i",
+      "text": "Dynamo-electric 'father of electricity'?",
+      "answer": "C",
+      "correct": "Michael Faraday",
+      "options": {
+        "A": "Peso",
+        "B": "Namibia, Angola and South Africa",
+        "C": "Michael Faraday",
+        "D": "Justice Sir Abdul Rashid"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Namibia, Angola and South Africa",
+          "fromId": 5190,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Justice Sir Abdul Rashid",
+          "fromId": 5122,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4019,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "First ascent of Mount Everest?",
+      "answer": "B",
+      "correct": "Edmund Hillary & Tenzing Norgay",
+      "options": {
+        "A": "Reinhold Messner & Peter Habeler",
+        "B": "Edmund Hillary & Tenzing Norgay",
+        "C": "Roald Amundsen",
+        "D": "Neil Armstrong"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Roald Amundsen",
+          "fromId": 1959,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Neil Armstrong",
+          "fromId": 1958,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4020,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "First woman to climb Everest?",
+      "answer": "B",
+      "correct": "Junko Tabei",
+      "options": {
+        "A": "Samina Baig",
+        "B": "Junko Tabei",
+        "C": "Wanda Rutkiewicz",
+        "D": "Naseem Hameed"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Samina Baig",
+          "fromId": 518,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Naseem Hameed",
+          "fromId": 509,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 4021,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "First Pakistani to summit K2?",
+      "answer": "A",
+      "correct": "Ashraf Aman",
+      "options": {
+        "A": "Ashraf Aman",
+        "B": "Synthetic fibre",
+        "C": "Light travels faster than sound",
+        "D": "The Moon comes between the Sun and Earth"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Synthetic fibre",
+          "fromId": 2737,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "C",
+          "text": "Light travels faster than sound",
+          "fromId": 2664,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "The Moon comes between the Sun and Earth",
+          "fromId": 2595,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 4024,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Pakistan won the Champions Trophy in?",
+      "answer": "C",
+      "correct": "2017",
+      "options": {
+        "A": "2022",
+        "B": "2021",
+        "C": "2017",
+        "D": "2020"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "2022",
+          "fromId": 2606,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "2021",
+          "fromId": 1166,
+          "fromSp": "a.v"
+        },
+        {
+          "letter": "D",
+          "text": "2020",
+          "fromId": 6140,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4025,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "First Pakistani individual Olympic medal?",
+      "answer": "D",
+      "correct": "Muhammad Bashir",
+      "options": {
+        "A": "Jawaharlal Nehru",
+        "B": "Hingol National Park",
+        "C": "Madrid",
+        "D": "Muhammad Bashir"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Jawaharlal Nehru",
+          "fromId": 1559,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Hingol National Park",
+          "fromId": 1492,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 4026,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Pakistan's first female fighter pilot (combat-ready)?",
+      "answer": "D",
+      "correct": "Ayesha Farooq",
+      "options": {
+        "A": "Eligibility of the CEC and ECP members",
+        "B": "Ministry of IT & Telecom",
+        "C": "Nasreddin Murat-Khan",
+        "D": "Ayesha Farooq"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Eligibility of the CEC and ECP members",
+          "fromId": 1148,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Ministry of IT & Telecom",
+          "fromId": 3481,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Nasreddin Murat-Khan",
+          "fromId": 1032,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4027,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "First female Governor of the State Bank?",
+      "answer": "B",
+      "correct": "Dr Shamshad Akhtar",
+      "options": {
+        "A": "Louise Brown",
+        "B": "Dr Shamshad Akhtar",
+        "C": "Mehmed II 'the Conqueror'",
+        "D": "South Korea and Japan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Louise Brown",
+          "fromId": 1966,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Mehmed II 'the Conqueror'",
+          "fromId": 1876,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "South Korea and Japan",
+          "fromId": 1804,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4028,
+      "batchFile": "batch-027.json",
+      "subpoint": "a.ix",
+      "text": "First Muslim Nobel laureate?",
+      "answer": "B",
+      "correct": "Anwar Sadat",
+      "options": {
+        "A": "Shan-ul-Haq Haqqi",
+        "B": "Anwar Sadat",
+        "C": "Kasur and Ferozepur",
+        "D": "Abdullah bin Ubayy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Shan-ul-Haq Haqqi",
+          "fromId": 5637,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Kasur and Ferozepur",
+          "fromId": 5577,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Abdullah bin Ubayy",
+          "fromId": 5505,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4029,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "First country to give women the vote nationally?",
+      "answer": "B",
+      "correct": "New Zealand",
+      "options": {
+        "A": "Umera Ahmed",
+        "B": "New Zealand",
+        "C": "Very expensive",
+        "D": "Practical, focused on results"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Umera Ahmed",
+          "fromId": 3900,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "Very expensive",
+          "fromId": 3859,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Practical, focused on results",
+          "fromId": 3811,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 4030,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "First man to walk on the Moon?",
+      "answer": "D",
+      "correct": "Neil Armstrong",
+      "options": {
+        "A": "Novelist / short-story writer",
+        "B": "Jaun Elia",
+        "C": "Careful / precise",
+        "D": "Neil Armstrong"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Novelist / short-story writer",
+          "fromId": 4110,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Jaun Elia",
+          "fromId": 3939,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "Careful / precise",
+          "fromId": 3878,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 4031,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "NADRA was established in?",
+      "answer": "D",
+      "correct": "2000",
+      "options": {
+        "A": "2002",
+        "B": "1985",
+        "C": "2008",
+        "D": "2000"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "2002",
+          "fromId": 1504,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "1985",
+          "fromId": 2359,
+          "fromSp": "d.ii"
+        }
+      ]
+    },
+    {
+      "id": 4032,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "NEPRA (power regulator) was created in?",
+      "answer": "A",
+      "correct": "1997",
+      "options": {
+        "A": "1997",
+        "B": "2000",
+        "C": "1995",
+        "D": "1982"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "2000",
+          "fromId": 1503,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "1982",
+          "fromId": 1813,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4033,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "WAPDA was created in?",
+      "answer": "A",
+      "correct": "1958",
+      "options": {
+        "A": "1958",
+        "B": "1938",
+        "C": "1955",
+        "D": "1964"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "1955",
+          "fromId": 1634,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "1964",
+          "fromId": 1646,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 4034,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Pakistan Atomic Energy Commission (PAEC) was set up in?",
+      "answer": "B",
+      "correct": "1956",
+      "options": {
+        "A": "1936",
+        "B": "1956",
+        "C": "1952",
+        "D": "1951"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "1952",
+          "fromId": 1170,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "D",
+          "text": "1951",
+          "fromId": 4631,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 4035,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Khan Research Laboratories (Kahuta) began in?",
+      "answer": "C",
+      "correct": "1976",
+      "options": {
+        "A": "1956",
+        "B": "1975",
+        "C": "1976",
+        "D": "1980"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1956",
+          "fromId": 1476,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "1975",
+          "fromId": 1728,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "1980",
+          "fromId": 1116,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 4036,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "SUPARCO was established (as a committee) in?",
+      "answer": "B",
+      "correct": "1961",
+      "options": {
+        "A": "1953",
+        "B": "1961",
+        "C": "1964",
+        "D": "1976"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1953",
+          "fromId": 4040,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "1964",
+          "fromId": 1646,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "1976",
+          "fromId": 5068,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 4037,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "National Accountability Bureau (NAB) was created in?",
+      "answer": "B",
+      "correct": "1999",
+      "options": {
+        "A": "2005",
+        "B": "1999",
+        "C": "2019",
+        "D": "1979"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "2019",
+          "fromId": 4901,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "1979",
+          "fromId": 1275,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4038,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "FIA (Federal Investigation Agency) was formed in?",
+      "answer": "A",
+      "correct": "1975",
+      "options": {
+        "A": "1975",
+        "B": "1960",
+        "C": "1977",
+        "D": "1985"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "1960",
+          "fromId": 4051,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "1985",
+          "fromId": 2359,
+          "fromSp": "d.ii"
+        }
+      ]
+    },
+    {
+      "id": 4039,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "NDMA (disaster authority) was set up in?",
+      "answer": "C",
+      "correct": "2007",
+      "options": {
+        "A": "1999",
+        "B": "2015",
+        "C": "2007",
+        "D": "2012"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1999",
+          "fromId": 1102,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "2015",
+          "fromId": 1000,
+          "fromSp": "a.v"
+        }
+      ]
+    },
+    {
+      "id": 4040,
+      "batchFile": "batch-027.json",
+      "subpoint": "a.ix",
+      "text": "PCSIR (scientific & industrial research) was founded in?",
+      "answer": "D",
+      "correct": "1953",
+      "options": {
+        "A": "1973",
+        "B": "1968",
+        "C": "1957",
+        "D": "1953"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1973",
+          "fromId": 4544,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "1968",
+          "fromId": 1808,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "1957",
+          "fromId": 5000,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4041,
+      "batchFile": "batch-027.json",
+      "subpoint": "a.ix",
+      "text": "ISI was founded in 1948 by?",
+      "answer": "B",
+      "correct": "Major General R. Cawthome",
+      "options": {
+        "A": "Bulleh Shah",
+        "B": "Major General R. Cawthome",
+        "C": "United Kingdom",
+        "D": "Sir Aga Khan III"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bulleh Shah",
+          "fromId": 1061,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "United Kingdom",
+          "fromId": 4440,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Sir Aga Khan III",
+          "fromId": 959,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4043,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Quaid-i-Azam University, Islamabad, was established in?",
+      "answer": "D",
+      "correct": "1967",
+      "options": {
+        "A": "1977",
+        "B": "1970",
+        "C": "1962",
+        "D": "1967"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "1970",
+          "fromId": 991,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "1962",
+          "fromId": 2842,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 4044,
+      "batchFile": "batch-027.json",
+      "subpoint": "a.ix",
+      "text": "NUST was founded in?",
+      "answer": "B",
+      "correct": "1991",
+      "options": {
+        "A": "1990",
+        "B": "1991",
+        "C": "1987",
+        "D": "2006"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1990",
+          "fromId": 2589,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "D",
+          "text": "2006",
+          "fromId": 2247,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 4045,
+      "batchFile": "batch-027.json",
+      "subpoint": "f.iv",
+      "text": "PTA (telecom regulator) was established in?",
+      "answer": "C",
+      "correct": "1996",
+      "options": {
+        "A": "2000",
+        "B": "2006",
+        "C": "1996",
+        "D": "2004"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "2000",
+          "fromId": 1503,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "2006",
+          "fromId": 2247,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "D",
+          "text": "2004",
+          "fromId": 1156,
+          "fromSp": "a.vii"
+        }
+      ]
+    },
+    {
+      "id": 4046,
+      "batchFile": "batch-027.json",
+      "subpoint": "h.ii",
+      "text": "Aga Khan University (Karachi) was chartered in?",
+      "answer": "A",
+      "correct": "1983",
+      "options": {
+        "A": "1983",
+        "B": "2003",
+        "C": "1973",
+        "D": "1986"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "2003",
+          "fromId": 2443,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "1973",
+          "fromId": 4544,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4047,
+      "batchFile": "batch-027.json",
+      "subpoint": "a.ix",
+      "text": "LUMS was founded in?",
+      "answer": "C",
+      "correct": "1984",
+      "options": {
+        "A": "1980",
+        "B": "1989",
+        "C": "1984",
+        "D": "1986"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1980",
+          "fromId": 1116,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "1989",
+          "fromId": 1035,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4048,
+      "batchFile": "batch-027.json",
+      "subpoint": "a.vi",
+      "text": "Theme of the International Day of Forests 2022?",
+      "answer": "A",
+      "correct": "Forests and sustainable production and consumption",
+      "options": {
+        "A": "Forests and sustainable production and consumption",
+        "B": "Refraction, reflection and dispersion in raindrops",
+        "C": "Won",
+        "D": "Ahmad Shah Abdali's Afghans and the Marathas"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Refraction, reflection and dispersion in raindrops",
+          "fromId": 2993,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Ahmad Shah Abdali's Afghans and the Marathas",
+          "fromId": 4585,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4049,
+      "batchFile": "batch-027.json",
+      "subpoint": "a.xii",
+      "text": "Winter Olympics 2022 were held in?",
+      "answer": "C",
+      "correct": "China",
+      "options": {
+        "A": "Plutocracy",
+        "B": "Al-Qadr",
+        "C": "China",
+        "D": "ELIZA"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Plutocracy",
+          "fromId": 3805,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Al-Qadr",
+          "fromId": 3652,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "ELIZA",
+          "fromId": 3503,
+          "fromSp": "f.v"
+        }
+      ]
+    },
+    {
+      "id": 4050,
+      "batchFile": "batch-027.json",
+      "subpoint": "a.xii",
+      "text": "2023 FIFA Women's World Cup was co-hosted by?",
+      "answer": "D",
+      "correct": "Australia and New Zealand",
+      "options": {
+        "A": "Khalid Bin Sayeed",
+        "B": "Justice Jawwad S. Khawaja's judgment",
+        "C": "Baghdad",
+        "D": "Australia and New Zealand"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Justice Jawwad S. Khawaja's judgment",
+          "fromId": 1455,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Baghdad",
+          "fromId": 5370,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4052,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.xi",
+      "text": "London stands on the banks of which river?",
+      "answer": "C",
+      "correct": "Thames",
+      "options": {
+        "A": "Uruguay",
+        "B": "Australia",
+        "C": "Thames",
+        "D": "Mohenjo-daro"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Uruguay",
+          "fromId": 117,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Australia",
+          "fromId": 389,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 4053,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.xi",
+      "text": "World Happiness Report 2022 ranked which country happiest?",
+      "answer": "B",
+      "correct": "Finland",
+      "options": {
+        "A": "Liver",
+        "B": "Finland",
+        "C": "Bal-e-Jibril",
+        "D": "Syria"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Liver",
+          "fromId": 2277,
+          "fromSp": "c.v"
+        },
+        {
+          "letter": "C",
+          "text": "Bal-e-Jibril",
+          "fromId": 4675,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 4056,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.xi",
+      "text": "Indira Gandhi imposed an Emergency in India in?",
+      "answer": "D",
+      "correct": "1975",
+      "options": {
+        "A": "1978",
+        "B": "1983",
+        "C": "1990",
+        "D": "1975"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "1983",
+          "fromId": 4046,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "C",
+          "text": "1990",
+          "fromId": 2589,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 4057,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.iii",
+      "text": "Chinese Foreign Minister who was special guest at the OIC FMs' meeting in Islamabad (March 2022)?",
+      "answer": "D",
+      "correct": "Wang Yi",
+      "options": {
+        "A": "Peso",
+        "B": "William Shakespeare",
+        "C": "Azad Kashmir and Khyber Pakhtunkhwa",
+        "D": "Wang Yi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "William Shakespeare",
+          "fromId": 1556,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Azad Kashmir and Khyber Pakhtunkhwa",
+          "fromId": 1478,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4058,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.xi",
+      "text": "KUNA is the state news agency of?",
+      "answer": "A",
+      "correct": "Kuwait",
+      "options": {
+        "A": "Kuwait",
+        "B": "Fedchenko",
+        "C": "Fashion",
+        "D": "Rawalpindi"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Fedchenko",
+          "fromId": 5225,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Fashion",
+          "fromId": 5148,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Rawalpindi",
+          "fromId": 1392,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 4059,
+      "batchFile": "batch-028.json",
+      "subpoint": "h.i",
+      "text": "'Father of History'?",
+      "answer": "C",
+      "correct": "Herodotus",
+      "options": {
+        "A": "Himala",
+        "B": "Jamaica",
+        "C": "Herodotus",
+        "D": "Quetta–Sibi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Himala",
+          "fromId": 4752,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "B",
+          "text": "Jamaica",
+          "fromId": 4690,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Quetta–Sibi",
+          "fromId": 4633,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4060,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.xi",
+      "text": "Painter of the Mona Lisa?",
+      "answer": "D",
+      "correct": "Leonardo da Vinci",
+      "options": {
+        "A": "Deng Xiaoping",
+        "B": "Mikhail Gorbachev",
+        "C": "Joseph Stalin",
+        "D": "Leonardo da Vinci"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Deng Xiaoping",
+          "fromId": 1656,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Mikhail Gorbachev",
+          "fromId": 1657,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 4063,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.xi",
+      "text": "How many US Presidents have been assassinated?",
+      "answer": "C",
+      "correct": "4",
+      "options": {
+        "A": "7",
+        "B": "12",
+        "C": "4",
+        "D": "14"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "7",
+          "fromId": 395,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "12",
+          "fromId": 3749,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "14",
+          "fromId": 264,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 4064,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.xi",
+      "text": "Christopher Columbus was from?",
+      "answer": "D",
+      "correct": "Italy",
+      "options": {
+        "A": "Wazirabad",
+        "B": "Devaluation",
+        "C": "Yashar",
+        "D": "Italy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Wazirabad",
+          "fromId": 1353,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Devaluation",
+          "fromId": 1113,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Yashar",
+          "fromId": 931,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 4065,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.i",
+      "text": "First Chief Justice of Pakistan?",
+      "answer": "B",
+      "correct": "Sir Abdul Rashid",
+      "options": {
+        "A": "Hur Mujahideen",
+        "B": "Sir Abdul Rashid",
+        "C": "Dhaka",
+        "D": "than"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hur Mujahideen",
+          "fromId": 5566,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Dhaka",
+          "fromId": 1648,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "than",
+          "fromId": 5397,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4068,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.xi",
+      "text": "The Gandhara school of art flourished under the?",
+      "answer": "B",
+      "correct": "Kushans",
+      "options": {
+        "A": "Peso",
+        "B": "Kushans",
+        "C": "Pacemaker",
+        "D": "SCARP"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Pacemaker",
+          "fromId": 3105,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "D",
+          "text": "SCARP",
+          "fromId": 3014,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 4071,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.xii",
+      "text": "'Flying Horse' was the nickname of which Pakistani hockey player?",
+      "answer": "B",
+      "correct": "Samiullah Khan",
+      "options": {
+        "A": "Bhit Shah",
+        "B": "Samiullah Khan",
+        "C": "Abdullah Qutb Shah",
+        "D": "Khan Abdul Qayyum Khan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bhit Shah",
+          "fromId": 1301,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Abdullah Qutb Shah",
+          "fromId": 5097,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Khan Abdul Qayyum Khan",
+          "fromId": 1182,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 4072,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.i",
+      "text": "First Pakistani to win a Grammy Award (2022)?",
+      "answer": "A",
+      "correct": "Arooj Aftab",
+      "options": {
+        "A": "Arooj Aftab",
+        "B": "George Orwell",
+        "C": "Basic Democracies",
+        "D": "Riyadh"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "George Orwell",
+          "fromId": 1554,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Basic Democracies",
+          "fromId": 1473,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Riyadh",
+          "fromId": 1889,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 4073,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.xi",
+      "text": "Number of Nishan-e-Haider recipients?",
+      "answer": "B",
+      "correct": "11",
+      "options": {
+        "A": "16",
+        "B": "11",
+        "C": "6",
+        "D": "5"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "16",
+          "fromId": 889,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "6",
+          "fromId": 478,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "5",
+          "fromId": 2149,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 4074,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.i",
+      "text": "Kaavan the elephant was relocated from Islamabad Zoo (2020) to?",
+      "answer": "B",
+      "correct": "Cambodia",
+      "options": {
+        "A": "Carbon",
+        "B": "Cambodia",
+        "C": "Toronto",
+        "D": "Dhaka"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Carbon",
+          "fromId": 6283,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Toronto",
+          "fromId": 6158,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Dhaka",
+          "fromId": 1648,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 4075,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.xii",
+      "text": "'Akbarnama' was written by?",
+      "answer": "D",
+      "correct": "Abul Fazl",
+      "options": {
+        "A": "Faizi",
+        "B": "Mumtaz Mufti",
+        "C": "An-Nahl",
+        "D": "Abul Fazl"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Mumtaz Mufti",
+          "fromId": 3899,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "An-Nahl",
+          "fromId": 3655,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 4076,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.i",
+      "text": "Pakistan's first (and only) civilian Chief Martial Law Administrator?",
+      "answer": "A",
+      "correct": "Zulfikar Ali Bhutto",
+      "options": {
+        "A": "Zulfikar Ali Bhutto",
+        "B": "Molecular mirror images",
+        "C": "No Security Without Food Security",
+        "D": "Peso"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Molecular mirror images",
+          "fromId": 853,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4078,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.i",
+      "text": "First Commander-in-Chief of the Pakistan Army?",
+      "answer": "C",
+      "correct": "General Sir Frank Messervy",
+      "options": {
+        "A": "Reid Wiseman",
+        "B": "Antalya, Türkiye",
+        "C": "General Sir Frank Messervy",
+        "D": "Jaffar Express"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Reid Wiseman",
+          "fromId": 158,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Antalya, Türkiye",
+          "fromId": 79,
+          "fromSp": "a.vi"
+        }
+      ]
+    },
+    {
+      "id": 4080,
+      "batchFile": "batch-028.json",
+      "subpoint": "a.xi",
+      "text": "First Governor of East Bengal after independence?",
+      "answer": "B",
+      "correct": "Sir Frederick Bourne",
+      "options": {
+        "A": "Alassane Ouattara",
+        "B": "Sir Frederick Bourne",
+        "C": "Recep Tayyip Erdoğan",
+        "D": "Naseem Hameed"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Alassane Ouattara",
+          "fromId": 630,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Recep Tayyip Erdoğan",
+          "fromId": 566,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Naseem Hameed",
+          "fromId": 509,
+          "fromSp": "a.xii"
+        }
+      ]
+    }
+  ]
+}

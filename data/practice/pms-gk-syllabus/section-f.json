@@ -4936,9 +4936,9 @@
    "srcId": "pms-gk-5234",
    "text": "Credited with the first personal computer (Kenbak-1, 1971)?",
    "options": {
-    "A": "Steve Wozniak",
-    "B": "Ed Roberts",
-    "C": "Jack Kilby",
+    "A": "Nikola Tesla",
+    "B": "John von Neumann",
+    "C": "Grace Hopper",
     "D": "John Blankenbaker"
    },
    "answer": "D",
@@ -5201,9 +5201,9 @@
    "text": "Virtual memory uses ___ to extend RAM?",
    "options": {
     "A": "Disk space",
-    "B": "CPU cache",
-    "C": "Network bandwidth",
-    "D": "Processor registers"
+    "B": "Ultraviolet light",
+    "C": "Phosphorus",
+    "D": "Friction"
    },
    "answer": "A",
    "explanation": "Correct answer: Disk space. Too much paging slows the computer ('thrashing'). Source: PMS GK PDF p.291.",
