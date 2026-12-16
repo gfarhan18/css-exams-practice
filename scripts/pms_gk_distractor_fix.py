@@ -4,10 +4,14 @@ import re
 
 LETTERS = "ABCD"
 
+PLACEHOLDER = re.compile(r"^Option [A-D]$", re.I)
+
 GARBAGE = re.compile(
     r"(himalayan brown bear|high treason|about \d+ million|be patient|john dalton|"
     r"policy rate|transparency international|yesha jalal|equinox|madar-e-millat|"
-    r"raised the policy rate)",
+    r"raised the policy rate|photosynthesis|customs moratorium|calcium hypochlorite|"
+    r"sinoatrial|\bsa node\b|qubit|\bspree\b|volodymyr zelensky|mount everest|tangshan|"
+    r"switzerland of pakistan|quaid-e-azam(?! solar))",
     re.I,
 )
 
@@ -51,6 +55,8 @@ def needs_fix(q):
         if L == ans:
             continue
         v = opts[L] or ""
+        if PLACEHOLDER.match(v.strip()):
+            return True
         if GARBAGE.search(v):
             return True
         if "alternative a" in v.lower() or "alternative b" in v.lower():
@@ -95,7 +101,7 @@ def _pool_for_question(q):
     if _type_of(ans) == "temp":
         return ["−180 °C", "−210 °C", "−150 °C", "−100 °C"]
     if _type_of(ans) == "phrase":
-        return ["Alternative A", "Alternative B", "Alternative C"]
+        return []
     return []
 
 
@@ -164,7 +170,7 @@ def ensure_unique_options(q):
         if k in seen and L != ans:
             while ei < len(extras) and extras[ei].lower() in seen:
                 ei += 1
-            nv = extras[ei] if ei < len(extras) else f"Alt {L}"
+            nv = extras[ei] if ei < len(extras) else f"Distractor {L}"
             ei += 1
             opts[L] = nv
             seen.add(nv.lower())

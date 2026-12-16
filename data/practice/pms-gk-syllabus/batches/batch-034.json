@@ -1,0 +1,1707 @@
+{
+ "batch": 34,
+ "ids": [
+  3301,
+  3302,
+  3303,
+  3304,
+  3305,
+  3306,
+  3307,
+  3308,
+  3309,
+  3310,
+  3311,
+  3312,
+  3313,
+  3314,
+  3315,
+  3316,
+  3317,
+  3318,
+  3319,
+  3320,
+  3321,
+  3322,
+  3323,
+  3324,
+  3325,
+  3326,
+  3327,
+  3328,
+  3329,
+  3330,
+  3331,
+  3332,
+  3333,
+  3334,
+  3335,
+  3336,
+  3337,
+  3338,
+  3339,
+  3340,
+  3341,
+  3342,
+  3343,
+  3344,
+  3345,
+  3346,
+  3347,
+  3348,
+  3349,
+  3350,
+  3351,
+  3352,
+  3353,
+  3354,
+  3355,
+  3356,
+  3357,
+  3358,
+  3359,
+  3360,
+  3361,
+  3362,
+  3363,
+  3364,
+  3365,
+  3366,
+  3367,
+  3368,
+  3369,
+  3370,
+  3371,
+  3372,
+  3373,
+  3374,
+  3375,
+  3376,
+  3377,
+  3378,
+  3379,
+  3380,
+  3381,
+  3382,
+  3383,
+  3384,
+  3385,
+  3386,
+  3387,
+  3388,
+  3389,
+  3390,
+  3391,
+  3392,
+  3393,
+  3394,
+  3395,
+  3396,
+  3397,
+  3398,
+  3399,
+  3400
+ ],
+ "questions": [
+  {
+   "id": 3301,
+   "text": "Berlin stands on the?",
+   "options": {
+    "A": "Tharparkar",
+    "B": "Spree",
+    "C": "Tagus",
+    "D": "Pacific"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Spree. Hamburg is on the Elbe. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3302,
+   "text": "Kolkata stands on the?",
+   "options": {
+    "A": "Transpiration",
+    "B": "Liver",
+    "C": "Ohm",
+    "D": "Hooghly"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Hooghly. It is a distributary of the Ganges. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3303,
+   "text": "Delhi stands on the?",
+   "options": {
+    "A": "UAE",
+    "B": "Anandamath",
+    "C": "Epicureanism",
+    "D": "Yamuna"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Yamuna. Agra is also on the Yamuna. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3304,
+   "text": "Dhaka stands on the?",
+   "options": {
+    "A": "Gaza",
+    "B": "MICR",
+    "C": "Buriganga",
+    "D": "Modem"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Buriganga. It is part of the Ganges delta. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3305,
+   "text": "Lahore stands on the?",
+   "options": {
+    "A": "Mazi-e-Baeed",
+    "B": "Mechanical",
+    "C": "Libya",
+    "D": "Ravi"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Ravi. water is limited under the Indus Waters Treaty. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3306,
+   "text": "Khartoum is at the confluence of?",
+   "options": {
+    "A": "Alternative A",
+    "B": "Blue Nile and White Nile",
+    "C": "About Rs533,629",
+    "D": "CDU/CSU led by Friedrich Merz"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Blue Nile and White Nile. It is the capital of Sudan. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3307,
+   "text": "Lisbon stands on the?",
+   "options": {
+    "A": "Gerund",
+    "B": "Din-i-Ilahi",
+    "C": "Barcelona",
+    "D": "Tagus"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Tagus. Madrid is on the Manzanares. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3308,
+   "text": "Prague stands on the?",
+   "options": {
+    "A": "Jamuna",
+    "B": "DHCP",
+    "C": "Completely",
+    "D": "Vltava"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Vltava. Charles Bridge crosses it. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3309,
+   "text": "Bangkok stands on the?",
+   "options": {
+    "A": "3 AH",
+    "B": "A Muslim who met a Companion",
+    "C": "Chao Phraya",
+    "D": "Alternative A"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Chao Phraya. It is known for floating markets. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3310,
+   "text": "'China's Sorrow'?",
+   "options": {
+    "A": "Shanghai",
+    "B": "Yangtze",
+    "C": "Huang He",
+    "D": "Ho Chi Minh"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Huang He. It has caused devastating floods. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3311,
+   "text": "'Sorrow of Bengal' / 'Sorrow of Bihar'?",
+   "options": {
+    "A": "Nankana Sahib",
+    "B": "Directions to provinces in certain cases",
+    "C": "Mutual Defence Assistance Agreement",
+    "D": "Damodar / Kosi"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Damodar / Kosi. Both are prone to flooding. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3312,
+   "text": "River crossing the Equator twice?",
+   "options": {
+    "A": "Sublimation",
+    "B": "Congo",
+    "C": "Viruses",
+    "D": "Protons"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Congo. It is the deepest river. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3313,
+   "text": "New Orleans stands on the?",
+   "options": {
+    "A": "Beta-carotene",
+    "B": "Loam",
+    "C": "Mississippi",
+    "D": "Microscope"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Mississippi. St Louis is also on the Mississippi. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3314,
+   "text": "Shanghai stands on the?",
+   "options": {
+    "A": "Huangpu",
+    "B": "Congo",
+    "C": "Quetta",
+    "D": "UAE"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Huangpu. The Yangtze is Asia's longest river. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3315,
+   "text": "Amsterdam is named after the?",
+   "options": {
+    "A": "Amstel",
+    "B": "Qaydar",
+    "C": "Alaska",
+    "D": "Mixture"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Amstel. Its dam on the Amstel gave the name. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3316,
+   "text": "Montreal stands on the?",
+   "options": {
+    "A": "The Houthis",
+    "B": "Jasprit Bumrah",
+    "C": "António José Seguro",
+    "D": "St Lawrence River"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-6 · World Cities & Their Rivers",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: St Lawrence River. Ottawa is on the Ottawa River. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3317,
+   "text": "Largest landlocked country?",
+   "options": {
+    "A": "Denmark",
+    "B": "Shenzhou-23",
+    "C": "Kazakhstan",
+    "D": "Johannesburg"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-7 · Countries, Borders & Continents",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Kazakhstan. Mongolia is second. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3318,
+   "text": "'Doubly landlocked' countries?",
+   "options": {
+    "A": "The Big Board",
+    "B": "Uzbekistan and Liechtenstein",
+    "C": "Charity begins at home",
+    "D": "Munir Niazi"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-7 · Countries, Borders & Continents",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Uzbekistan and Liechtenstein. Their neighbours are also landlocked. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3319,
+   "text": "Country entirely surrounded by South Africa?",
+   "options": {
+    "A": "Seismograph",
+    "B": "Kidney",
+    "C": "Lesotho",
+    "D": "Gharo–Jhimpir"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-7 · Countries, Borders & Continents",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Lesotho. Eswatini is almost surrounded. Source: PMS GK PDF p.186."
+  },
+  {
+   "id": 3320,
+   "text": "Countries enclaved within Italy?",
+   "options": {
+    "A": "About 8 minutes 20 seconds",
+    "B": "Pure gold",
+    "C": "Vatican City and San Marino",
+    "D": "Light travels faster than sound"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-7 · Countries, Borders & Continents",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Vatican City and San Marino. San Marino is the oldest republic. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3321,
+   "text": "Country with the longest north–south extent?",
+   "options": {
+    "A": "Affluent",
+    "B": "Coal",
+    "C": "Encrypted",
+    "D": "Chile"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-7 · Countries, Borders & Continents",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Chile. It averages about 177 km wide. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3322,
+   "text": "Japan's largest island?",
+   "options": {
+    "A": "Incorrigible",
+    "B": "Honshu",
+    "C": "Muwatta",
+    "D": "TSMC"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-7 · Countries, Borders & Continents",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Honshu. Tokyo is on Honshu. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3323,
+   "text": "The five Great Lakes (HOMES)?",
+   "options": {
+    "A": "622 CE",
+    "B": "Huron, Ontario, Michigan, Erie, Superior",
+    "C": "Arithmetic Logic Unit",
+    "D": "John McCarthy"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-7 · Countries, Borders & Continents",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Huron, Ontario, Michigan, Erie, Superior. Lake Michigan is entirely in the US. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3324,
+   "text": "Largest country in South America?",
+   "options": {
+    "A": "Meesaq-e-Madina",
+    "B": "Ally",
+    "C": "Assume",
+    "D": "Brazil"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-7 · Countries, Borders & Continents",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Brazil. It is the only Portuguese-speaking country there. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3325,
+   "text": "Smallest continent / largest?",
+   "options": {
+    "A": "About 343 m/s",
+    "B": "6; 8",
+    "C": "CERN's Large Hadron Collider",
+    "D": "Australia / Asia"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-7 · Countries, Borders & Continents",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Australia / Asia. Antarctica is fifth largest. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3326,
+   "text": "Gobi Desert lies in?",
+   "options": {
+    "A": "Dubai, UAE",
+    "B": "Nepal, Bhutan, Afghanistan",
+    "C": "Yangjiang Seashore Launch Centre, China",
+    "D": "Mongolia and China"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-7 · Countries, Borders & Continents",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Mongolia and China. It is a cold desert. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3327,
+   "text": "Kalahari Desert is mainly in?",
+   "options": {
+    "A": "Plato",
+    "B": "Hala",
+    "C": "KANUPP-1",
+    "D": "Botswana"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-7 · Countries, Borders & Continents",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Botswana. The Namib is on the coast. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3328,
+   "text": "Countries with the most land neighbours (14 each)?",
+   "options": {
+    "A": "India and Sri Lanka",
+    "B": "Jeddah, Saudi Arabia",
+    "C": "China and Russia",
+    "D": "A thousand months"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-7 · Countries, Borders & Continents",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: China and Russia. Brazil has 10. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3329,
+   "text": "Pakistan's neighbours?",
+   "options": {
+    "A": "India's Balakot strike",
+    "B": "India, China, Afghanistan, Iran",
+    "C": "Miami (Trump National Doral), USA",
+    "D": "England and France"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-7 · Countries, Borders & Continents",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: India, China, Afghanistan, Iran. Tajikistan is near, across the Wakhan corridor. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3330,
+   "text": "Country containing the Equator, Tropic of Capricorn and on two hemispheres in S. America?",
+   "options": {
+    "A": "O3",
+    "B": "Brazil",
+    "C": "Ganymede",
+    "D": "Osmosis"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-7 · Countries, Borders & Continents",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Brazil. Ecuador is named after the Equator. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3331,
+   "text": "Four nations of the United Kingdom?",
+   "options": {
+    "A": "A series of large ocean waves from undersea disturbances",
+    "B": "England, Scotland, Wales, Northern Ireland",
+    "C": "Alternative A",
+    "D": "Land monitoring and precision agriculture"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-7 · Countries, Borders & Continents",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: England, Scotland, Wales, Northern Ireland. Great Britain excludes Northern Ireland. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3332,
+   "text": "Largest province by area / by population?",
+   "options": {
+    "A": "Angel Falls, Venezuela",
+    "B": "Blaise Pascal",
+    "C": "Rabat, Morocco",
+    "D": "Balochistan / Punjab"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Balochistan / Punjab. Islamabad is the federal capital. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3333,
+   "text": "Capital of Gilgit-Baltistan?",
+   "options": {
+    "A": "Qausain",
+    "B": "Ijma",
+    "C": "Meerut",
+    "D": "Gilgit"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Gilgit. GB got provincial-like status in 2009. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3334,
+   "text": "Capital of Azad Jammu & Kashmir?",
+   "options": {
+    "A": "Ally",
+    "B": "Muzaffarabad",
+    "C": "Assume",
+    "D": "Wahdat-ul-Shuhood"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vii",
+   "explanation": "Correct answer: Muzaffarabad. It sits at the confluence of the Neelum and Jhelum. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3335,
+   "text": "Number of divisions in Balochistan (2025)?",
+   "options": {
+    "A": "18",
+    "B": "7",
+    "C": "11",
+    "D": "8"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: 8. Quetta is the largest city. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3336,
+   "text": "Highest peak in Balochistan?",
+   "options": {
+    "A": "Hazrat Juwairiyah",
+    "B": "Qutbuddin Aibak",
+    "C": "Zarghun Ghar",
+    "D": "Stop the spread of nuclear weapons"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Zarghun Ghar. Takht-e-Sulaiman is in the Sulaiman range. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3337,
+   "text": "Ziarat (Balochistan) is famous for?",
+   "options": {
+    "A": "Juniper forests and the Quaid-e-Azam Residency",
+    "B": "American Standard Code for Information Interchange",
+    "C": "Genetic disorder of haemoglobin production",
+    "D": "Bilateral cooperative approaches and carbon trading"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Juniper forests and the Quaid-e-Azam Residency. Jinnah spent his last days there. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3338,
+   "text": "Province called 'Bab-ul-Islam'?",
+   "options": {
+    "A": "Sindh",
+    "B": "Chukar",
+    "C": "Isoprene",
+    "D": "Ampere"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Sindh. Its capital is Karachi. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3339,
+   "text": "Largest district of Pakistan by area?",
+   "options": {
+    "A": "Sindh",
+    "B": "Antarctica",
+    "C": "Chagai",
+    "D": "Sutlej"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Chagai. The nuclear test site is there. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3340,
+   "text": "Murree is in which district?",
+   "options": {
+    "A": "Murree district",
+    "B": "Alternative A",
+    "C": "Granada, Spain",
+    "D": "Alternative B"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Murree district. It is known as the 'Queen of Hills'. Source: PMS GK PDF p.187."
+  },
+  {
+   "id": 3341,
+   "text": "Hunza's largest town?",
+   "options": {
+    "A": "Mazi-e-Baeed",
+    "B": "Mechanical",
+    "C": "Karimabad",
+    "D": "Libya"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Karimabad. Baltit and Altit forts are there. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3342,
+   "text": "Skardu is the main town of?",
+   "options": {
+    "A": "Scarcity",
+    "B": "Baltistan",
+    "C": "Kashgar",
+    "D": "Athens"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Baltistan. Shangrila Resort and Kachura lakes are nearby. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3343,
+   "text": "Swat valley is called?",
+   "options": {
+    "A": "New Delhi, India",
+    "B": "Brazil, Russia, India, China",
+    "C": "Shaukat Siddiqui",
+    "D": "Switzerland of Pakistan"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Switzerland of Pakistan. 'Switzerland of Pakistan' (Switzerland of the East). The Swat River flows through it. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3344,
+   "text": "Kalash valleys are in?",
+   "options": {
+    "A": "Freetown",
+    "B": "Reserved",
+    "C": "Fe'l-e-Muzare",
+    "D": "Chitral"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Chitral. The Kalash are an ancient people. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3345,
+   "text": "Cholistan desert is in?",
+   "options": {
+    "A": "The blind to write",
+    "B": "Bahawalpur division",
+    "C": "Solidify / clot",
+    "D": "Disk Operating System"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Bahawalpur division. Derawar Fort is there. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3346,
+   "text": "Sindh's largest lake and wetland near Jamshoro?",
+   "options": {
+    "A": "LAN",
+    "B": "ENIAC",
+    "C": "Tropopause",
+    "D": "Manchar"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Manchar. It is threatened by pollution. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3347,
+   "text": "Number of seats in the Punjab Assembly?",
+   "options": {
+    "A": "371",
+    "B": "220",
+    "C": "190",
+    "D": "300"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: 371. The Sindh Assembly has 168, KP 145 and Balochistan 65. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3348,
+   "text": "Peshawar is traditionally nicknamed?",
+   "options": {
+    "A": "Solid carbon dioxide",
+    "B": "City of Flowers",
+    "C": "Penicillium fungus",
+    "D": "Barred spiral galaxy"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: City of Flowers. It is one of the oldest living cities in South Asia. Qissa Khwani Bazaar is famous there. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3349,
+   "text": "Thar coalfield is in district?",
+   "options": {
+    "A": "France",
+    "B": "Uruguay",
+    "C": "Tharparkar",
+    "D": "PRSS-1"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Tharparkar. Islamkot is the hub town. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3350,
+   "text": "Ormara and Pasni are ports in?",
+   "options": {
+    "A": "Istanbul",
+    "B": "Defence",
+    "C": "Balochistan",
+    "D": "Houthis"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-8 · Pakistan's Provinces & Regions",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Balochistan. There is a naval base at Ormara. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3351,
+   "text": "Largest and deepest ocean?",
+   "options": {
+    "A": "Copper and gold",
+    "B": "Atacama Desert",
+    "C": "Arnold Raphel",
+    "D": "Pacific Ocean"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Pacific Ocean. Challenger Deep (Mariana Trench) is about 10,935 m deep. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3352,
+   "text": "Ocean shaped like the letter 'S'?",
+   "options": {
+    "A": "Petroleum and LNG",
+    "B": "Removed Article 58(2)(b)",
+    "C": "Atlantic Ocean",
+    "D": "Article 184(3)"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Atlantic Ocean. The Mid-Atlantic Ridge runs down its middle. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3353,
+   "text": "Only ocean named after a country?",
+   "options": {
+    "A": "Indian Ocean",
+    "B": "Pakistan Council for Science and Technology",
+    "C": "D. Gukesh (India)",
+    "D": "'Jinnah: Creator of Pakistan' by Hector Bolitho"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Indian Ocean. It is the third-largest ocean. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3354,
+   "text": "Smallest and shallowest ocean?",
+   "options": {
+    "A": "Arctic Ocean",
+    "B": "Iskander Mirza",
+    "C": "Alternative A",
+    "D": "Molecular mirror images"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Arctic Ocean. It is ice-covered for most of the year. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3355,
+   "text": "Sea with no coastline?",
+   "options": {
+    "A": "Sargasso Sea",
+    "B": "The Moon's gravitational pull",
+    "C": "Oxygen and water",
+    "D": "Bifocal / convex lenses"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Sargasso Sea. It is bounded by ocean currents and known for sargassum seaweed. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3356,
+   "text": "Largest inland body of water (lake)?",
+   "options": {
+    "A": "165 of 166",
+    "B": "Caspian Sea",
+    "C": "Dick Schoof",
+    "D": "Gustavo Petro"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Caspian Sea. It borders Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3357,
+   "text": "Deepest and oldest lake?",
+   "options": {
+    "A": "About 1.5–3.5",
+    "B": "Rayleigh scattering of short wavelengths",
+    "C": "Magnetic north",
+    "D": "Lake Baikal"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Lake Baikal. It is about 1,642 m deep and holds about 20% of the world's unfrozen fresh water. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3358,
+   "text": "Largest lake in Africa?",
+   "options": {
+    "A": "Alternative A",
+    "B": "Global Peace Index",
+    "C": "About 4.7 million",
+    "D": "Lake Victoria"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Lake Victoria. It is the source of the White Nile, shared by Uganda, Kenya and Tanzania. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3359,
+   "text": "Longest freshwater lake?",
+   "options": {
+    "A": "Javier Milei",
+    "B": "Shigeru Ishiba",
+    "C": "Navi Pillay",
+    "D": "Lake Tanganyika"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Lake Tanganyika. It is the second-deepest lake. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3360,
+   "text": "Highest navigable lake?",
+   "options": {
+    "A": "Convex mirror",
+    "B": "Alternative A",
+    "C": "Lake Titicaca",
+    "D": "Mount Everest"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Lake Titicaca. It lies at about 3,812 m. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3361,
+   "text": "Second-largest island?",
+   "options": {
+    "A": "Chief Justice Iftikhar Muhammad Chaudhry",
+    "B": "New Guinea",
+    "C": "Chaudhry Rahmat Ali, 'Now or Never'",
+    "D": "20.0–34.9"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: New Guinea. Borneo is third and Madagascar fourth. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3362,
+   "text": "Island shared by three countries?",
+   "options": {
+    "A": "Borneo",
+    "B": "Brass",
+    "C": "Kelvin",
+    "D": "Poliovirus"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Borneo. It is the third-largest island. Source: PMS GK PDF p.188."
+  },
+  {
+   "id": 3363,
+   "text": "'Island of Cloves'?",
+   "options": {
+    "A": "Zanzibar",
+    "B": "Zuhr",
+    "C": "Akbar",
+    "D": "Bicameral"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Zanzibar. Pemba is also famous for cloves. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3364,
+   "text": "'Emerald Isle'?",
+   "options": {
+    "A": "Ireland",
+    "B": "Binary",
+    "C": "Uracil",
+    "D": "Urea"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Ireland. Its capital is Dublin. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3365,
+   "text": "'Pearl of the Indian Ocean'?",
+   "options": {
+    "A": "Hazrat Bilal",
+    "B": "Sri Lanka",
+    "C": "Graphics Interchange Format",
+    "D": "EU AI Act"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Sri Lanka. It was formerly called Ceylon. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3366,
+   "text": "Largest archipelago country?",
+   "options": {
+    "A": "M-3",
+    "B": "Nucleolus",
+    "C": "Indonesia",
+    "D": "Zimbabwe"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Indonesia. It has about 17,000 islands. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3367,
+   "text": "Strait separating Asia from North America?",
+   "options": {
+    "A": "Strait of Gibraltar",
+    "B": "Ural Mountains",
+    "C": "Australia and Papua New Guinea",
+    "D": "Bering Strait"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Bering Strait. The International Date Line runs through it. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3368,
+   "text": "Sea between Europe and Africa?",
+   "options": {
+    "A": "Mediterranean Sea",
+    "B": "Sir Arthur Conan Doyle",
+    "C": "The Gambia",
+    "D": "About 101"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Mediterranean Sea. It connects to the Atlantic via the Strait of Gibraltar. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3369,
+   "text": "Black Sea connects to the Mediterranean via?",
+   "options": {
+    "A": "Alternative A",
+    "B": "Carolyn Rodrigues-Birkett",
+    "C": "Bosporus, Sea of Marmara, Dardanelles",
+    "D": "Multidimensional Poverty Index"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Bosporus, Sea of Marmara, Dardanelles. Istanbul sits on the Bosporus. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3370,
+   "text": "Red Sea connects to the Gulf of Aden via?",
+   "options": {
+    "A": "Khairpur",
+    "B": "Thatta",
+    "C": "Dentist",
+    "D": "Bab-el-Mandeb"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Bab-el-Mandeb. Suez links the Red Sea to the Mediterranean. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3371,
+   "text": "Aral Sea has shrunk mainly because of?",
+   "options": {
+    "A": "Alternative A",
+    "B": "It is the anniversary of Alfred Nobel's death",
+    "C": "Diversion of the Amu Darya and Syr Darya for irrigation",
+    "D": "Alternative B"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Diversion of the Amu Darya and Syr Darya for irrigation. It lies between Kazakhstan and Uzbekistan. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3372,
+   "text": "Largest lake in Pakistan (freshwater)?",
+   "options": {
+    "A": "NASA, Roscosmos, ESA, JAXA, CSA",
+    "B": "Synthetic fibre",
+    "C": "Light travels faster than sound",
+    "D": "Manchar Lake"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Manchar Lake. Keenjhar supplies Karachi's water. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3373,
+   "text": "Highest lake in Pakistan (popular key)?",
+   "options": {
+    "A": "Gerd Faltings",
+    "B": "Karambar Lake",
+    "C": "South Africa, Zimbabwe and Namibia",
+    "D": "Anchorage, Alaska"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Karambar Lake. Sheosar (Deosai) is another high lake. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3374,
+   "text": "Saiful Muluk lake is in?",
+   "options": {
+    "A": "Rouble / Lira",
+    "B": "Alternative A",
+    "C": "Kaghan Valley",
+    "D": "The photoelectric effect"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Kaghan Valley. Malika Parbat is near it. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3375,
+   "text": "Pakistan's coastline length?",
+   "options": {
+    "A": "About 1,046 km",
+    "B": "About 780 km",
+    "C": "About 1,300 km",
+    "D": "About 2,100 km"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: About 1,046 km. Most of it (about 770 km) is in Balochistan. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3376,
+   "text": "Astola (Haft Talar) island is in?",
+   "options": {
+    "A": "Balochistan",
+    "B": "Galvanometer",
+    "C": "Monday",
+    "D": "POP3"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Balochistan. It is Pakistan's first Marine Protected Area (2017). Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3377,
+   "text": "Manora is an island near?",
+   "options": {
+    "A": "Completely",
+    "B": "Karachi",
+    "C": "Diwan-e-Hali",
+    "D": "Gaggle"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Karachi. It has a lighthouse and a naval base. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3378,
+   "text": "Churna Island is known for?",
+   "options": {
+    "A": "175 years",
+    "B": "Deliberate / systematic",
+    "C": "Diving and snorkelling",
+    "D": "Comedian / actor"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-9 · Oceans, Seas, Islands & Lakes",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Diving and snorkelling. It lies close to the Sindh–Balochistan border. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3379,
+   "text": "Largest hot desert?",
+   "options": {
+    "A": "Hydropower",
+    "B": "Isoprene",
+    "C": "Insulin",
+    "D": "Sahara"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Sahara. Antarctica is the largest desert overall (cold). Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3380,
+   "text": "Largest desert in Asia?",
+   "options": {
+    "A": "Gobi",
+    "B": "Coulomb",
+    "C": "O3",
+    "D": "Ganymede"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Gobi. The Arabian Desert is larger if counted as part of Asia. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3381,
+   "text": "Kalahari Desert is in?",
+   "options": {
+    "A": "Botswana, Namibia and South Africa",
+    "B": "120/80 mmHg",
+    "C": "Nuclear fusion of hydrogen into helium",
+    "D": "Formic (methanoic) acid"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Botswana, Namibia and South Africa. It is home to the San people. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3382,
+   "text": "Thar (Great Indian) Desert lies in?",
+   "options": {
+    "A": "Pakistan (Sindh, Punjab) and India",
+    "B": "Boundary of the Indian and Eurasian plates",
+    "C": "Sir Fazl-i-Husain",
+    "D": "Ahmedabad, India"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Pakistan (Sindh, Punjab) and India. In Pakistan it is called Thar or Cholistan. Source: PMS GK PDF p.189."
+  },
+  {
+   "id": 3383,
+   "text": "Rub' al Khali ('Empty Quarter') is in?",
+   "options": {
+    "A": "Kunar province",
+    "B": "Arabian Peninsula",
+    "C": "John Dramani Mahama",
+    "D": "Keir Starmer"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Arabian Peninsula. It is the largest continuous sand desert. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3384,
+   "text": "Taklamakan Desert is in?",
+   "options": {
+    "A": "Yoon Suk Yeol",
+    "B": "Collision of Indian and Eurasian plates",
+    "C": "Ali brothers — Maulana Muhammad Ali Jauhar & Shaukat Ali",
+    "D": "Xinjiang, China"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Xinjiang, China. Its name is often rendered 'place of no return'. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3385,
+   "text": "Namib Desert, one of the oldest deserts, is in?",
+   "options": {
+    "A": "Glasgow",
+    "B": "Napoleon",
+    "C": "Namibia",
+    "D": "Huroof-e-Muqatta'at"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Namibia. It is a coastal fog desert. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3386,
+   "text": "Death Valley (lowest point in North America) is in?",
+   "options": {
+    "A": "California, USA",
+    "B": "Federal Republic: 'Islamic Republic of Pakistan'",
+    "C": "Indian and Eurasian plates",
+    "D": "Abd al-Aziz bin Musa bin Nusair"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: California, USA. It holds the record of 56.7 °C (1913). Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3387,
+   "text": "Second-highest mountain?",
+   "options": {
+    "A": "Ashraf Aman",
+    "B": "Wright brothers",
+    "C": "Mumtaz Mufti",
+    "D": "K2 / Godwin-Austen"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: K2 / Godwin-Austen. It is in the Karakoram (Pakistan–China) and called the 'Savage Mountain'. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3388,
+   "text": "Number of peaks over 8,000 m in the world / in Pakistan?",
+   "options": {
+    "A": "17 / 8",
+    "B": "12 / 3",
+    "C": "6 / 4",
+    "D": "14 / 5"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: 14 / 5. Pakistan's are K2, Nanga Parbat, Gasherbrum I, Broad Peak and Gasherbrum II. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3389,
+   "text": "Longest mountain range?",
+   "options": {
+    "A": "Kalabagh",
+    "B": "Drunk",
+    "C": "Disgrace",
+    "D": "Andes"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Andes. The longest range overall is the undersea Mid-Ocean Ridge. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3390,
+   "text": "Highest peak in Africa?",
+   "options": {
+    "A": "Scotland",
+    "B": "Kilimanjaro",
+    "C": "Beijing",
+    "D": "Ringgit"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Kilimanjaro. It is a dormant volcano. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3391,
+   "text": "Highest peak in Europe (commonly)?",
+   "options": {
+    "A": "About 1,000–1,050 km",
+    "B": "Mount Elbrus",
+    "C": "C. Wright Mills",
+    "D": "Article 31"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Mount Elbrus. Mont Blanc is the highest in the Alps. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3392,
+   "text": "Highest peak in South America?",
+   "options": {
+    "A": "Encrypted",
+    "B": "Aconcagua",
+    "C": "Baseball",
+    "D": "Ferdowsi"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Aconcagua. It is the highest outside Asia. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3393,
+   "text": "Highest peak in Australia (mainland)?",
+   "options": {
+    "A": "Mount Kosciuszko",
+    "B": "Article 97",
+    "C": "Alexander Zverev / Mirra Andreeva",
+    "D": "Yair Lapid"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Mount Kosciuszko. It is 2,228 m high and lies in the Snowy Mountains of New South Wales. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3394,
+   "text": "Highest peak in Antarctica?",
+   "options": {
+    "A": "Mount Erebus",
+    "B": "Mount Elbrus",
+    "C": "Mount Kosciuszko",
+    "D": "Vinson Massif"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Vinson Massif. It is about 4,892 m high, in the Ellsworth Mountains. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3395,
+   "text": "Mountains separating Europe from Asia?",
+   "options": {
+    "A": "≈101.3 kPa",
+    "B": "Concave (diverging) lens",
+    "C": "Dead Sea",
+    "D": "Ural Mountains"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Ural Mountains. The Caucasus forms another boundary. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3396,
+   "text": "Alps' highest peak?",
+   "options": {
+    "A": "Mont Blanc",
+    "B": "General Muhammad Shariff",
+    "C": "Kachhi plain, Bolan",
+    "D": "Among the top 5"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Mont Blanc. It lies on the France–Italy border. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3397,
+   "text": "Atlas Mountains are in?",
+   "options": {
+    "A": "Bosnia and Herzegovina",
+    "B": "Northwest Africa",
+    "C": "732 AD",
+    "D": "Fidel Castro"
+   },
+   "answer": "B",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Northwest Africa. Their highest peak is Toubkal (4,167 m) in Morocco. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3398,
+   "text": "Pyrenees separate?",
+   "options": {
+    "A": "France and Spain",
+    "B": "Shanghai, China",
+    "C": "Washington DC, USA",
+    "D": "Yayoi Kusama"
+   },
+   "answer": "A",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: France and Spain. Andorra lies in them. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3399,
+   "text": "Appalachians and Rockies are in?",
+   "options": {
+    "A": "Abu Bakr, Umar, Usman, Ali",
+    "B": "Subscriber Identity Module",
+    "C": "North America",
+    "D": "Ministry of IT & Telecom"
+   },
+   "answer": "C",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: North America. The Rockies run from Canada to New Mexico. Source: PMS GK PDF p.190."
+  },
+  {
+   "id": 3400,
+   "text": "River with the largest basin and discharge?",
+   "options": {
+    "A": "Basketball",
+    "B": "Iraq",
+    "C": "UNFPA",
+    "D": "Amazon"
+   },
+   "answer": "D",
+   "category": "Geography",
+   "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Amazon. It flows into the Atlantic. Source: PMS GK PDF p.190."
+  }
+ ]
+}

@@ -1190,11 +1190,12 @@
     setMode("pms");
     document.title = "Section " + secId.toUpperCase() + " · " + sec.title;
     const sc = loadPgkScores();
+    const visSub = sec.subPoints.filter(sp => sp.count > 0);
     app.innerHTML = `
       <nav class="crumbs" aria-label="Breadcrumb"><a href="#pms/gk-syllabus">PMS GK Syllabus</a><span>›</span><b>Section ${sec.id.toUpperCase()}: ${esc(sec.title)}</b></nav>
       <section class="hero compact">
         <h1><span aria-hidden="true">📋</span> ${sec.id.toUpperCase()}. ${esc(sec.title)}</h1>
-        <p>${sec.count} MCQs across ${sec.subPoints.length} syllabus sub-points · sets of ${PGK.setSize}.</p>
+        <p>${sec.count} MCQs across ${visSub.length} syllabus sub-points · sets of ${PGK.setSize}.</p>
       </section>
       <h2 class="sec-title">Whole section <small>${sec.sectionSets.length} mixed sets of ~${PGK.setSize} (all sub-points)</small></h2>
       <section class="set-grid">${sec.sectionSets.map(p => pgkPackBtn(p, sc, "set-card")).join("")}</section>

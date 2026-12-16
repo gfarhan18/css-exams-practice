@@ -1,0 +1,1707 @@
+{
+ "batch": 22,
+ "ids": [
+  2101,
+  2102,
+  2103,
+  2104,
+  2105,
+  2106,
+  2107,
+  2108,
+  2109,
+  2110,
+  2111,
+  2112,
+  2113,
+  2114,
+  2115,
+  2116,
+  2117,
+  2118,
+  2119,
+  2120,
+  2121,
+  2122,
+  2123,
+  2124,
+  2125,
+  2126,
+  2127,
+  2128,
+  2129,
+  2130,
+  2131,
+  2132,
+  2133,
+  2134,
+  2135,
+  2136,
+  2137,
+  2138,
+  2139,
+  2140,
+  2141,
+  2142,
+  2143,
+  2144,
+  2145,
+  2146,
+  2147,
+  2148,
+  2149,
+  2150,
+  2151,
+  2152,
+  2153,
+  2154,
+  2155,
+  2156,
+  2157,
+  2158,
+  2159,
+  2160,
+  2161,
+  2162,
+  2163,
+  2164,
+  2165,
+  2166,
+  2167,
+  2168,
+  2169,
+  2170,
+  2171,
+  2172,
+  2173,
+  2174,
+  2175,
+  2176,
+  2177,
+  2178,
+  2179,
+  2180,
+  2181,
+  2182,
+  2183,
+  2184,
+  2185,
+  2186,
+  2187,
+  2188,
+  2189,
+  2190,
+  2191,
+  2192,
+  2193,
+  2194,
+  2195,
+  2196,
+  2197,
+  2198,
+  2199,
+  2200
+ ],
+ "questions": [
+  {
+   "id": 2101,
+   "text": "Highest mountain in North America?",
+   "options": {
+    "A": "MS-DOS",
+    "B": "Percolation",
+    "C": "Denali",
+    "D": "Herodotus"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Denali. Formerly Mount McKinley, in Alaska. Source: PMS GK PDF p.123."
+  },
+  {
+   "id": 2102,
+   "text": "Highest mountain in South America?",
+   "options": {
+    "A": "Ethiopia",
+    "B": "Bosphorus",
+    "C": "Aconcagua",
+    "D": "Amazon"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Aconcagua. In Argentina. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2103,
+   "text": "Highest peak in Oceania (Australia continent)?",
+   "options": {
+    "A": "Supreme Leader Ayatollah Ali Khamenei",
+    "B": "Puncak Jaya",
+    "C": "FIH Pro League",
+    "D": "Underground uranium enrichment site"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Puncak Jaya. In Indonesian New Guinea. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2104,
+   "text": "Highest mountain in Antarctica?",
+   "options": {
+    "A": "Mount Erebus",
+    "B": "Vinson Massif",
+    "C": "Mount Everest",
+    "D": "Denali"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Vinson Massif. In the Ellsworth Mountains. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2105,
+   "text": "Largest desert in the world (including polar)?",
+   "options": {
+    "A": "Antarctic Desert",
+    "B": "Attaining Escape Velocity",
+    "C": "Alternative A",
+    "D": "Alternative B"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Antarctic Desert. The Sahara is the largest hot desert. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2106,
+   "text": "Largest hot desert in the world?",
+   "options": {
+    "A": "Sahara",
+    "B": "Thames",
+    "C": "Kwacha",
+    "D": "Dram"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Sahara. It covers about 9.2 million sq km. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2107,
+   "text": "Which desert is in Mongolia and northern China?",
+   "options": {
+    "A": "Stagflation",
+    "B": "Yashar",
+    "C": "Nvidia",
+    "D": "Gobi"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Gobi. Its name means 'waterless place' in Mongolian. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2108,
+   "text": "Which desert is in Chile and is the driest non-polar desert?",
+   "options": {
+    "A": "Manila",
+    "B": "Abuja",
+    "C": "Nowshera",
+    "D": "Atacama"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Atacama. Some weather stations there have had no rain for years. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2109,
+   "text": "Which desert covers much of Saudi Arabia's south?",
+   "options": {
+    "A": "Sehwan Sharif",
+    "B": "Rub' al Khali",
+    "C": "Alternative A",
+    "D": "Fazal Ilahi Chaudhry"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Rub' al Khali. It is the largest continuous sand desert. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2110,
+   "text": "Which desert is in southwestern Africa along Namibia's coast?",
+   "options": {
+    "A": "Three",
+    "B": "Ilm-e-Bayan",
+    "C": "Namib",
+    "D": "CENTCOM"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Namib. It is among the world's oldest deserts. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2111,
+   "text": "Which desert is in Punjab and Sindh, Pakistan, near India's border?",
+   "options": {
+    "A": "Thar",
+    "B": "Dentist",
+    "C": "Mehrgarh",
+    "D": "Asbab-e-Baghawat-e-Hind"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Thar. Also called the Great Indian Desert. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2112,
+   "text": "Which is the largest lake in the world by area?",
+   "options": {
+    "A": "Peace Prize",
+    "B": "2 and −1/2",
+    "C": "Supple / agile",
+    "D": "Caspian Sea"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Caspian Sea. A saltwater lake of about 371,000 sq km. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2113,
+   "text": "Largest freshwater lake by area?",
+   "options": {
+    "A": "Citric acid",
+    "B": "Banting and Best",
+    "C": "About 17 m",
+    "D": "Lake Superior"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Lake Superior. One of the Great Lakes of North America. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2114,
+   "text": "Deepest lake in the world?",
+   "options": {
+    "A": "Operation Silence",
+    "B": "Lake Baikal",
+    "C": "Alternative A",
+    "D": "Volker Türk"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Lake Baikal. In Siberia, Russia. It holds about 20% of the world's unfrozen fresh water. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2115,
+   "text": "Which lake is the lowest-lying and saltiest natural lake, bordered by Jordan and Israel?",
+   "options": {
+    "A": "Obstacle / hindrance",
+    "B": "Dead Sea",
+    "C": "eXtensible Markup Language",
+    "D": "Sulphur dioxide"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "viii",
+   "explanation": "Correct answer: Dead Sea. About 430 m below sea level. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2116,
+   "text": "Which is the largest lake in Africa?",
+   "options": {
+    "A": "بی بی",
+    "B": "Lake Victoria",
+    "C": "in",
+    "D": "Bell Laboratories"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Lake Victoria. Shared by Uganda, Kenya and Tanzania. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2117,
+   "text": "Which lake lies on the border of Peru and Bolivia and is the highest navigable lake?",
+   "options": {
+    "A": "11: 3",
+    "B": "High pressure to low pressure",
+    "C": "Lake Titicaca",
+    "D": "Arooj Aftab"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Lake Titicaca. At about 3,812 m. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2118,
+   "text": "Which is the world's largest island?",
+   "options": {
+    "A": "Al-Mamun",
+    "B": "Greenland",
+    "C": "Adobe",
+    "D": "Zambezi"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Greenland. An autonomous territory of Denmark. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2119,
+   "text": "Which strait separates Europe and Africa?",
+   "options": {
+    "A": "Surah An-Naml",
+    "B": "Aziz Ahmad",
+    "C": "About 909 km",
+    "D": "Strait of Gibraltar"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Strait of Gibraltar. About 13 km wide at the narrowest. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2120,
+   "text": "Which strait connects the Persian Gulf and the Gulf of Oman?",
+   "options": {
+    "A": "Gamal Abdel Nasser",
+    "B": "Strait of Hormuz",
+    "C": "Tim Berners-Lee",
+    "D": "Brussels / Euro"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Strait of Hormuz. About 20% of the world's oil passes through it. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2121,
+   "text": "Which strait connects the Red Sea and the Indian Ocean?",
+   "options": {
+    "A": "Kashgar",
+    "B": "Gilgit-Baltistan",
+    "C": "Khilji",
+    "D": "Bab-el-Mandeb"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Bab-el-Mandeb. Between Yemen and Djibouti/Eritrea. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2122,
+   "text": "Which canal connects the Mediterranean and Red Sea?",
+   "options": {
+    "A": "Operation Epic Fury",
+    "B": "Suez Canal",
+    "C": "Pete Hegseth",
+    "D": "Fitna al-Hindustan"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Suez Canal. Opened in 1869. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2123,
+   "text": "Which canal connects the Atlantic and Pacific Oceans?",
+   "options": {
+    "A": "Vienna, Bratislava, Budapest, Belgrade",
+    "B": "Asia / Australia",
+    "C": "Hualong One",
+    "D": "Panama Canal"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Panama Canal. Opened in 1914. Source: PMS GK PDF p.124."
+  },
+  {
+   "id": 2124,
+   "text": "Which strait separates Asia and North America?",
+   "options": {
+    "A": "Bering Strait",
+    "B": "Harry S. Truman",
+    "C": "Alternative A",
+    "D": "North Macedonia"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Bering Strait. Between Russia and Alaska. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2125,
+   "text": "Which waterway separates the Asian and European parts of Turkey?",
+   "options": {
+    "A": "Becquerel",
+    "B": "Rawalpindi",
+    "C": "Sahiwal",
+    "D": "Bosphorus"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Bosphorus. Istanbul straddles it. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2126,
+   "text": "Which is the deepest point in the oceans?",
+   "options": {
+    "A": "Ctrl +;",
+    "B": "Paul Villard",
+    "C": "(4x + 3)²",
+    "D": "Mariana Trench"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Mariana Trench. About 10,900 m deep. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2127,
+   "text": "Which is the largest ocean?",
+   "options": {
+    "A": "Edge computing",
+    "B": "Pacific Ocean",
+    "C": "Google researchers",
+    "D": "Quetta and Sibi"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Pacific Ocean. It covers about a third of Earth's surface. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2128,
+   "text": "Which is the smallest ocean?",
+   "options": {
+    "A": "Arctic Ocean",
+    "B": "Calcium and magnesium",
+    "C": "Beta cells of the islets of Langerhans",
+    "D": "Alternative A"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Arctic Ocean. It is mostly covered by sea ice. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2129,
+   "text": "The Tropic of Cancer passes through which South Asian country (main one)?",
+   "options": {
+    "A": "Rufiyaa",
+    "B": "India",
+    "C": "Frankfurt",
+    "D": "Switzerland"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: India. It does not pass through Pakistan. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2130,
+   "text": "The Equator passes through which of these: Kenya, Egypt, Nigeria, Tanzania?",
+   "options": {
+    "A": "Himalayas",
+    "B": "Electrocardiograph",
+    "C": "Kenya",
+    "D": "Basmati"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Kenya. It also crosses Uganda, Somalia, Gabon, DRC and others. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2131,
+   "text": "The Prime Meridian passes through which city?",
+   "options": {
+    "A": "Chromosome 21",
+    "B": "Henry Cavendish",
+    "C": "Greenwich, London",
+    "D": "Karl Landsteiner"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Greenwich, London. It is 0° longitude. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2132,
+   "text": "The International Date Line is roughly along which longitude?",
+   "options": {
+    "A": "160°",
+    "B": "200°",
+    "C": "180°",
+    "D": "220°"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 180°. It zigzags to avoid splitting countries. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2133,
+   "text": "Which country has the most time zones (including territories)?",
+   "options": {
+    "A": "France",
+    "B": "Luminosity",
+    "C": "Euclid",
+    "D": "Autobiography"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: France. Because of overseas territories. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2134,
+   "text": "Which country is the largest by area?",
+   "options": {
+    "A": "Ladakh",
+    "B": "Kazakhstan",
+    "C": "Russia",
+    "D": "Chomolungma"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Russia. About 17 million sq km. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2135,
+   "text": "Which country is the smallest by area?",
+   "options": {
+    "A": "Zaynab and Muzoon",
+    "B": "10⁻⁶ m",
+    "C": "Khwaja Moinuddin",
+    "D": "Vatican City"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Vatican City. About 0.44 sq km. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2136,
+   "text": "Which country has the largest population (2024–25)?",
+   "options": {
+    "A": "Spam",
+    "B": "Namibia",
+    "C": "Mississippi",
+    "D": "India"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: India. It passed China in 2023. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2137,
+   "text": "Which is the most densely populated country (excluding micro-states)?",
+   "options": {
+    "A": "Bangladesh",
+    "B": "Cellulose",
+    "C": "Vacuum",
+    "D": "Nucleus"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Bangladesh. Monaco and Singapore are denser city-states. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2138,
+   "text": "Which country has the longest coastline?",
+   "options": {
+    "A": "Larkana",
+    "B": "Canada",
+    "C": "Falls",
+    "D": "Amritsar"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Canada. About 202,000 km. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2139,
+   "text": "Which are the two doubly-landlocked countries?",
+   "options": {
+    "A": "Czech koruna",
+    "B": "The British defeated the Sikhs",
+    "C": "Liechtenstein and Uzbekistan",
+    "D": "Kristalina Georgieva / Ajay Banga"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Liechtenstein and Uzbekistan. Their neighbours are all landlocked too. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2140,
+   "text": "Which is the largest country in Africa by area (since 2011)?",
+   "options": {
+    "A": "Sedimentary",
+    "B": "Outdated",
+    "C": "Algeria",
+    "D": "Illegible"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Algeria. Sudan was larger until South Sudan split. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2141,
+   "text": "Which is the largest country in South America?",
+   "options": {
+    "A": "Barometer",
+    "B": "Four",
+    "C": "Brazil",
+    "D": "Aditya-L1"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Brazil. Its capital is Brasília. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2142,
+   "text": "Which is the least populated country in the world?",
+   "options": {
+    "A": "Vatican City",
+    "B": "Multan and Mirpur Khas",
+    "C": "Cholistan desert",
+    "D": "The Federal Cabinet / Prime Minister"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Vatican City. About 800 residents. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2143,
+   "text": "The Himalayas lie along which mountain-building boundary?",
+   "options": {
+    "A": "Collision of Indian and Eurasian plates",
+    "B": "Shaukat Siddiqui",
+    "C": "Yayoi Kusama",
+    "D": "National Archives of Pakistan, Islamabad"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Collision of Indian and Eurasian plates. The range is still rising. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2144,
+   "text": "The Hindu Kush range mainly lies in?",
+   "options": {
+    "A": "Muhammad ibn Musa al-Khwarizmi",
+    "B": "Tangshan, China",
+    "C": "India's Balakot strike",
+    "D": "Afghanistan and Pakistan"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Afghanistan and Pakistan. The Khyber Pass crosses its southern edge. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2145,
+   "text": "The Karakoram Highway links Pakistan with?",
+   "options": {
+    "A": "Literature",
+    "B": "Alternative A",
+    "C": "Khowar",
+    "D": "China"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: China. Khunjerab is at 4,693 m, one of the highest paved border crossings. Source: PMS GK PDF p.125."
+  },
+  {
+   "id": 2146,
+   "text": "Highest paved international border crossing in the world?",
+   "options": {
+    "A": "Khunjerab Pass",
+    "B": "Napoleon Hill",
+    "C": "Abdul Malik bin Marwan",
+    "D": "Urdu and Bengali"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-23 · World Geography: Rivers, Mountains, Deserts,",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Khunjerab Pass. Between Pakistan and China. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2147,
+   "text": "Where is the UN headquarters?",
+   "options": {
+    "A": "Gianni Infantino",
+    "B": "New York City",
+    "C": "Donald Trump",
+    "D": "Debt servicing / markup"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: New York City. Other major UN offices are in Geneva, Vienna and Nairobi. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2148,
+   "text": "UN was founded in which year?",
+   "options": {
+    "A": "1965",
+    "B": "1930",
+    "C": "1937",
+    "D": "1945"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "ix",
+   "explanation": "Correct answer: 1945. The UN Charter came into force on 24 October 1945. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2149,
+   "text": "How many permanent members does the UN Security Council have?",
+   "options": {
+    "A": "3",
+    "B": "6",
+    "C": "5",
+    "D": "2"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 5. China, France, Russia, UK and USA, each with veto power. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2150,
+   "text": "How many non-permanent members does the UNSC have?",
+   "options": {
+    "A": "18",
+    "B": "20",
+    "C": "2",
+    "D": "10"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 10. Elected for two-year terms. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2151,
+   "text": "Where is the International Court of Justice (ICJ) located?",
+   "options": {
+    "A": "Bahawalpur division",
+    "B": "Article 242",
+    "C": "The Hague, Netherlands",
+    "D": "Hasan Abdal to Khunjerab"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: The Hague, Netherlands. It is the UN's principal judicial organ. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2152,
+   "text": "Where is the International Criminal Court (ICC) located?",
+   "options": {
+    "A": "Hit record highs",
+    "B": "Dr Muhammad Yunus",
+    "C": "The Hague, Netherlands",
+    "D": "Francis Halzen"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: The Hague, Netherlands. The Rome Statute (1998) created it. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2153,
+   "text": "Where is the WHO headquartered?",
+   "options": {
+    "A": "Geneva, Switzerland",
+    "B": "Trojan horse",
+    "C": "The Hindu press",
+    "D": "To tempt with false promises"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Geneva, Switzerland. Founded 7 April 1948 (World Health Day). Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2154,
+   "text": "Where is UNESCO headquartered?",
+   "options": {
+    "A": "Paris, France",
+    "B": "Oman (Musandam peninsula) and the UAE",
+    "C": "Indian mathematicians",
+    "D": "Beijing, China"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Paris, France. Founded in 1945. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2155,
+   "text": "Where is the World Bank headquartered?",
+   "options": {
+    "A": "MS Publisher",
+    "B": "Washington, D.C",
+    "C": "(4x + 3)²",
+    "D": "Army camp"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Washington, D.C. C. C. C. C. C. C. C. The IMF is also in Washington, D.C. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2156,
+   "text": "Where is the WTO headquartered?",
+   "options": {
+    "A": "Khunjerab–Sost crossing",
+    "B": "Ali Shaath",
+    "C": "Geneva, Switzerland",
+    "D": "Joseph Aoun"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "x",
+   "explanation": "Correct answer: Geneva, Switzerland. Founded in 1995, replacing GATT. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2157,
+   "text": "Where is the OPEC headquarters?",
+   "options": {
+    "A": "Bloodiest British battle of World War I",
+    "B": "Mahmoud Ali Youssouf",
+    "C": "Article 51",
+    "D": "Vienna, Austria"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "viii",
+   "explanation": "Correct answer: Vienna, Austria. Founded in Baghdad in 1960. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2158,
+   "text": "Where is the ILO headquartered?",
+   "options": {
+    "A": "Mickey Arthur",
+    "B": "Kaghan Valley with Chilas",
+    "C": "Geneva, Switzerland",
+    "D": "Input device"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Geneva, Switzerland. Founded in 1919. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2159,
+   "text": "Where is the OIC headquartered?",
+   "options": {
+    "A": "Jeddah, Saudi Arabia",
+    "B": "National Archives of Pakistan, Islamabad",
+    "C": "Federal Republic: 'Islamic Republic of Pakistan'",
+    "D": "USA and USSR"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iii",
+   "explanation": "Correct answer: Jeddah, Saudi Arabia. Founded in 1969 after the Al-Aqsa fire in Jerusalem. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2160,
+   "text": "OIC was formed in which year?",
+   "options": {
+    "A": "1971",
+    "B": "1969",
+    "C": "1964",
+    "D": "1970"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iii",
+   "explanation": "Correct answer: 1969. It has 57 member states. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2161,
+   "text": "Where is the Arab League headquartered?",
+   "options": {
+    "A": "Cairo, Egypt",
+    "B": "Beijing, China",
+    "C": "Yangjiang Seashore Launch Centre, China",
+    "D": "Pakistan Agricultural Research Council"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iii",
+   "explanation": "Correct answer: Cairo, Egypt. Founded in 1945. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2162,
+   "text": "Where is the African Union headquartered?",
+   "options": {
+    "A": "Shah Waliullah Dehlvi",
+    "B": "Impact printer",
+    "C": "Addis Ababa, Ethiopia",
+    "D": "Begum Shaista Suhrawardy Ikramullah"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Addis Ababa, Ethiopia. It replaced the OAU in 2002. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2163,
+   "text": "Where is ASEAN headquartered?",
+   "options": {
+    "A": "Jakarta, Indonesia",
+    "B": "Michelle Bachelet (Chile) and Macky Sall",
+    "C": "Alternative A",
+    "D": "Norwegian Academy of Science and Letters"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Jakarta, Indonesia. Founded in 1967 in Bangkok. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2164,
+   "text": "Where is SAARC's secretariat?",
+   "options": {
+    "A": "More than 832,000",
+    "B": "About 49,651 MW",
+    "C": "Annulled by the Constitutional Court",
+    "D": "Kathmandu, Nepal"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Kathmandu, Nepal. Founded in 1985 in Dhaka. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2165,
+   "text": "Where is NATO headquartered?",
+   "options": {
+    "A": "Depth of water",
+    "B": "Brussels, Belgium",
+    "C": "Pulmonary artery",
+    "D": "Igneous rocks"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Brussels, Belgium. Founded in 1949. Source: PMS GK PDF p.126."
+  },
+  {
+   "id": 2166,
+   "text": "Where is the EU Commission headquartered?",
+   "options": {
+    "A": "Indus Basin Irrigation System",
+    "B": "Brussels, Belgium",
+    "C": "Fiscal deficit",
+    "D": "Objectives Resolution"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Brussels, Belgium. The European Parliament has seats in Strasbourg and Brussels. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2167,
+   "text": "Where is the European Central Bank located?",
+   "options": {
+    "A": "Miami (Trump National Doral), USA",
+    "B": "Frankfurt, Germany",
+    "C": "Switzerland of Pakistan",
+    "D": "Kyrgyzstan, Tajikistan, Afghanistan, Pakistan"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Frankfurt, Germany. It sets monetary policy for the Eurozone. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2168,
+   "text": "Where is the Asian Development Bank headquartered?",
+   "options": {
+    "A": "Manila, Philippines",
+    "B": "711 AD",
+    "C": "Hazrat Sulaiman",
+    "D": "Alternative A"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Manila, Philippines. Founded in 1966. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2169,
+   "text": "Where is the Asian Infrastructure Investment Bank (AIIB) headquartered?",
+   "options": {
+    "A": "Beijing, China",
+    "B": "Tangshan, China",
+    "C": "Mongolia and China",
+    "D": "Republic of China"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Beijing, China. Started operating in 2016. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2170,
+   "text": "Where is the New Development Bank (BRICS bank) headquartered?",
+   "options": {
+    "A": "Pakistan Agricultural Research Council",
+    "B": "New Jersey, USA",
+    "C": "Collision of Indian and Eurasian plates",
+    "D": "Shanghai, China"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Shanghai, China. Founded in 2014. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2171,
+   "text": "Where is the IAEA headquartered?",
+   "options": {
+    "A": "Vienna, Austria",
+    "B": "Shahdara, Lahore",
+    "C": "Free and compulsory education",
+    "D": "Removed Article 58(2)(b)"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Vienna, Austria. Founded in 1957. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2172,
+   "text": "Where is the UNHCR headquartered?",
+   "options": {
+    "A": "Hazrat Zaid bin Thabit",
+    "B": "State Bank's instant payment system",
+    "C": "Machine learning",
+    "D": "Geneva, Switzerland"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Geneva, Switzerland. It was founded in 1950. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2173,
+   "text": "Where is UNICEF headquartered?",
+   "options": {
+    "A": "Pacific Ocean",
+    "B": "Czech koruna",
+    "C": "Ottoman victory over the Allies",
+    "D": "New York City"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: New York City. It was set up in 1946. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2174,
+   "text": "Where is the FAO headquartered?",
+   "options": {
+    "A": "Kylian Mbappé",
+    "B": "Viktor Orbán",
+    "C": "Venezuela 'doublet' quakes",
+    "D": "Rome, Italy"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Rome, Italy. It was founded in 1945. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2175,
+   "text": "Where is the Interpol headquarters?",
+   "options": {
+    "A": "Lyon, France",
+    "B": "Cambridge, UK",
+    "C": "Riyadh, Saudi Arabia",
+    "D": "Shenzhen, China"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Lyon, France. Founded in 1923. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2176,
+   "text": "Where is the International Olympic Committee headquartered?",
+   "options": {
+    "A": "California, USA",
+    "B": "All India Trinamool Congress",
+    "C": "Lausanne, Switzerland",
+    "D": "iCube-Qamar, on China's Chang'e-6"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Lausanne, Switzerland. Founded in 1894. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2177,
+   "text": "Where is FIFA headquartered?",
+   "options": {
+    "A": "Robben Island",
+    "B": "19 countries + EU + African Union",
+    "C": "Zurich, Switzerland",
+    "D": "Jalaluddin Firuz Khalji's victories"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "xii",
+   "explanation": "Correct answer: Zurich, Switzerland. Founded in 1904. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2178,
+   "text": "Where is the ICC (International Cricket Council) headquartered?",
+   "options": {
+    "A": "Cairo, Egypt",
+    "B": "Dubai, UAE",
+    "C": "Karnal (East Punjab, now Haryana, India), 1895",
+    "D": "Cambridge, UK"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Dubai, UAE. Moved from London in 2005. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2179,
+   "text": "Where is the Commonwealth Secretariat?",
+   "options": {
+    "A": "Muhammad ibn Musa al-Khwarizmi",
+    "B": "Lyon, France",
+    "C": "London, UK",
+    "D": "Jiuquan Satellite Launch Centre, China"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: London, UK. The Commonwealth is a group of 56 states. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2180,
+   "text": "Where is the Shanghai Cooperation Organisation (SCO) secretariat?",
+   "options": {
+    "A": "Abu Dhabi, UAE",
+    "B": "Indian Ocean",
+    "C": "Seljuks of Rum",
+    "D": "Beijing, China"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Beijing, China. Pakistan joined in 2017. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2181,
+   "text": "When did Pakistan become a full SCO member?",
+   "options": {
+    "A": "2023",
+    "B": "2017",
+    "C": "2022",
+    "D": "2009"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: 2017. India joined at the same time. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2182,
+   "text": "Which international group is called G7?",
+   "options": {
+    "A": "India, China, Afghanistan, Iran",
+    "B": "India's Balakot strike",
+    "C": "Canada, France, Germany, Italy, Japan, UK and USA",
+    "D": "Shanghai, China"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Canada, France, Germany, Italy, Japan, UK and USA. The EU also attends. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2183,
+   "text": "The G20 includes the European Union and which new member since 2023?",
+   "options": {
+    "A": "About 19 of the past 30 years",
+    "B": "African Union",
+    "C": "More than 832,000",
+    "D": "Alternative A"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: African Union. It joined at the New Delhi summit in September 2023. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2184,
+   "text": "BRICS originally stood for?",
+   "options": {
+    "A": "USA, UK, France, Russia, China",
+    "B": "Evian-les-Bains, France",
+    "C": "Brazil, Russia, India, China",
+    "D": "Sukkur Barrage"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Brazil, Russia, India, China. The original four were 'BRIC'. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2185,
+   "text": "Which country hosted the BRICS summit in 2024?",
+   "options": {
+    "A": "Đồng",
+    "B": "Russia",
+    "C": "India",
+    "D": "Bangkok"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Russia. Held 22–24 October 2024. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2186,
+   "text": "Which country hosted the BRICS summit in 2025?",
+   "options": {
+    "A": "Brazil",
+    "B": "Na",
+    "C": "Al-Khwarizmi",
+    "D": "Malaria"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Brazil. Held in July 2025. Source: PMS GK PDF p.127."
+  },
+  {
+   "id": 2187,
+   "text": "Where is the Commonwealth of Independent States headquartered?",
+   "options": {
+    "A": "Commander, National Strategic Command",
+    "B": "Assam, Kerala, Tamil Nadu, West Bengal",
+    "C": "Nicolás Maduro",
+    "D": "Minsk, Belarus"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Minsk, Belarus. It was formed after the Soviet breakup in 1991. Source: PMS GK PDF p.128."
+  },
+  {
+   "id": 2188,
+   "text": "Where is the International Maritime Organization (IMO) headquartered?",
+   "options": {
+    "A": "Collision of Indian and Eurasian plates",
+    "B": "Pakistan and Afghanistan's Taliban government",
+    "C": "Frank Whittle (UK) / Hans von Ohain",
+    "D": "London, UK"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: London, UK. It is a UN agency. Source: PMS GK PDF p.128."
+  },
+  {
+   "id": 2189,
+   "text": "Where is the International Telecommunication Union headquartered?",
+   "options": {
+    "A": "Geneva, Switzerland",
+    "B": "Global Innovation Index",
+    "C": "Alternative A",
+    "D": "Alternative B"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Geneva, Switzerland. One of the UN's oldest agencies, founded 1865. Source: PMS GK PDF p.128."
+  },
+  {
+   "id": 2190,
+   "text": "Where is the World Intellectual Property Organization (WIPO)?",
+   "options": {
+    "A": "NASA, Roscosmos, ESA, JAXA, CSA",
+    "B": "Geneva, Switzerland",
+    "C": "Synthetic fibre",
+    "D": "Light travels faster than sound"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Geneva, Switzerland. Founded in 1967. Source: PMS GK PDF p.128."
+  },
+  {
+   "id": 2191,
+   "text": "Where is the Universal Postal Union located?",
+   "options": {
+    "A": "8.5–10.5 mg/dL",
+    "B": "Jalaluddin Firoz Khalji",
+    "C": "Bern, Switzerland",
+    "D": "Broome, Western Australia"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Bern, Switzerland. Founded in 1874. Source: PMS GK PDF p.128."
+  },
+  {
+   "id": 2192,
+   "text": "Where is the UN Environment Programme (UNEP) headquartered?",
+   "options": {
+    "A": "Article 203A–203J",
+    "B": "Dr Fehmida Mirza",
+    "C": "National language: Urdu",
+    "D": "Nairobi, Kenya"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Nairobi, Kenya. Founded in 1972. Source: PMS GK PDF p.128."
+  },
+  {
+   "id": 2193,
+   "text": "Where is the UN Development Programme (UNDP)?",
+   "options": {
+    "A": "Arif Habib",
+    "B": "Alternative A",
+    "C": "Leaving without permission",
+    "D": "New York City"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: New York City. It publishes the Human Development Report. Source: PMS GK PDF p.128."
+  },
+  {
+   "id": 2194,
+   "text": "Where is the Bank for International Settlements?",
+   "options": {
+    "A": "Basel, Switzerland",
+    "B": "Wind speed",
+    "C": "Alternative A",
+    "D": "Granada, Spain"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Basel, Switzerland. Founded in 1930. Source: PMS GK PDF p.128."
+  },
+  {
+   "id": 2195,
+   "text": "Where is Amnesty International headquartered?",
+   "options": {
+    "A": "Alternative A",
+    "B": "India, China, Afghanistan, Iran",
+    "C": "India's Balakot strike",
+    "D": "London, UK"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "ix",
+   "explanation": "Correct answer: London, UK. Founded in 1961. Source: PMS GK PDF p.128."
+  },
+  {
+   "id": 2196,
+   "text": "Where is Transparency International headquartered?",
+   "options": {
+    "A": "Yayoi Kusama",
+    "B": "Drug Regulatory Authority of Pakistan",
+    "C": "Nepal, Bhutan, Afghanistan",
+    "D": "Berlin, Germany"
+   },
+   "answer": "D",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Berlin, Germany. It publishes the Corruption Perceptions Index. Source: PMS GK PDF p.128."
+  },
+  {
+   "id": 2197,
+   "text": "Where is the Organisation for the Prohibition of Chemical Weapons (OPCW)?",
+   "options": {
+    "A": "Beijing's imperial palace",
+    "B": "The Hague, Netherlands",
+    "C": "Pearl Harbor",
+    "D": "12 nautical miles"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: The Hague, Netherlands. It won the 2013 Nobel Peace Prize. Source: PMS GK PDF p.128."
+  },
+  {
+   "id": 2198,
+   "text": "Where is the World Economic Forum headquartered?",
+   "options": {
+    "A": "Geneva (Cologny), Switzerland",
+    "B": "Waqar Younis",
+    "C": "About 300",
+    "D": "Alternative A"
+   },
+   "answer": "A",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Geneva (Cologny), Switzerland. It meets annually in Davos. Source: PMS GK PDF p.128."
+  },
+  {
+   "id": 2199,
+   "text": "Where is the Economic Cooperation Organisation (ECO) secretariat?",
+   "options": {
+    "A": "New Delhi, India",
+    "B": "Pakistan Meteorological Department",
+    "C": "Tehran, Iran",
+    "D": "Washington DC, USA"
+   },
+   "answer": "C",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Tehran, Iran. Pakistan, Iran and Turkey founded it as RCD (1964). Source: PMS GK PDF p.128."
+  },
+  {
+   "id": 2200,
+   "text": "What was ECO's predecessor formed by Pakistan, Iran and Turkey in 1964?",
+   "options": {
+    "A": "Uninterruptible Power Supply",
+    "B": "Regional Cooperation for Development",
+    "C": "Has no moving parts and is much faster",
+    "D": "Quetta and Sibi"
+   },
+   "answer": "B",
+   "category": "World GK",
+   "section": "World GK · C-24 · International Organisations: HQs, Founding and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "viii",
+   "explanation": "Correct answer: Regional Cooperation for Development. It was renamed ECO in 1985. Source: PMS GK PDF p.128."
+  }
+ ]
+}

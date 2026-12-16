@@ -1,0 +1,1707 @@
+{
+ "batch": 26,
+ "ids": [
+  2501,
+  2502,
+  2503,
+  2504,
+  2505,
+  2506,
+  2507,
+  2508,
+  2509,
+  2510,
+  2511,
+  2512,
+  2513,
+  2514,
+  2515,
+  2516,
+  2517,
+  2518,
+  2519,
+  2520,
+  2521,
+  2522,
+  2523,
+  2524,
+  2525,
+  2526,
+  2527,
+  2528,
+  2529,
+  2530,
+  2531,
+  2532,
+  2533,
+  2534,
+  2535,
+  2536,
+  2537,
+  2538,
+  2539,
+  2540,
+  2541,
+  2542,
+  2543,
+  2544,
+  2545,
+  2546,
+  2547,
+  2548,
+  2549,
+  2550,
+  2551,
+  2552,
+  2553,
+  2554,
+  2555,
+  2556,
+  2557,
+  2558,
+  2559,
+  2560,
+  2561,
+  2562,
+  2563,
+  2564,
+  2565,
+  2566,
+  2567,
+  2568,
+  2569,
+  2570,
+  2571,
+  2572,
+  2573,
+  2574,
+  2575,
+  2576,
+  2577,
+  2578,
+  2579,
+  2580,
+  2581,
+  2582,
+  2583,
+  2584,
+  2585,
+  2586,
+  2587,
+  2588,
+  2589,
+  2590,
+  2591,
+  2592,
+  2593,
+  2594,
+  2595,
+  2596,
+  2597,
+  2598,
+  2599,
+  2600
+ ],
+ "questions": [
+  {
+   "id": 2501,
+   "text": "Temperature at which °C and °F are equal?",
+   "options": {
+    "A": "−40",
+    "B": "−46",
+    "C": "−41",
+    "D": "−30"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-21 · Physics & SI Units",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: −40. At −40, °F = 9/5 °C + 32 gives the same number. Source: PMS GK PDF p.147."
+  },
+  {
+   "id": 2502,
+   "text": "Speed of light in vacuum?",
+   "options": {
+    "A": "About 1 × 7⁸ m/s",
+    "B": "About 3 × 5⁸ m/s",
+    "C": "About 2 × 9⁸ m/s",
+    "D": "About 3 × 10⁸ m/s"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-21 · Physics & SI Units",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: About 3 × 10⁸ m/s. Sunlight takes about 8 minutes 20 seconds to reach Earth. Source: PMS GK PDF p.147."
+  },
+  {
+   "id": 2503,
+   "text": "Speed of sound in air at 20 °C?",
+   "options": {
+    "A": "About 343 m/s",
+    "B": "About 380 m/s",
+    "C": "About 450 m/s",
+    "D": "About 510 m/s"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-21 · Physics & SI Units",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: About 343 m/s. Sound travels faster in water and fastest in solids. It cannot travel in a vacuum. Source: PMS GK PDF p.147."
+  },
+  {
+   "id": 2504,
+   "text": "Acceleration due to gravity on Earth?",
+   "options": {
+    "A": "About 13.5 m/s²",
+    "B": "About 6.1 m/s²",
+    "C": "About 7.3 m/s²",
+    "D": "About 9.8 m/s²"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-21 · Physics & SI Units",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: About 9.8 m/s². 8 m/s². 8 m/s². 8 m/s². 8 m/s². 8 m/s². 8 m/s². 8 m/s². On the Moon it is about one-sixth of that. Source: PMS GK PDF p.147."
+  },
+  {
+   "id": 2505,
+   "text": "Ångström is a unit of?",
+   "options": {
+    "A": "Nadir",
+    "B": "Hasan",
+    "C": "DeepSeek",
+    "D": "Length"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-21 · Physics & SI Units",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Length. It is used for wavelengths and atomic sizes. Source: PMS GK PDF p.147."
+  },
+  {
+   "id": 2506,
+   "text": "Instrument measuring atmospheric pressure?",
+   "options": {
+    "A": "Somoni",
+    "B": "Confucius",
+    "C": "Barometer",
+    "D": "Scotland"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-21 · Physics & SI Units",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Barometer. A falling barometer means a storm is likely. Source: PMS GK PDF p.147."
+  },
+  {
+   "id": 2507,
+   "text": "Kilowatt-hour is a unit of?",
+   "options": {
+    "A": "Energy",
+    "B": "Diwan",
+    "C": "Mazi-e-Baeed",
+    "D": "Mechanical"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-21 · Physics & SI Units",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Energy. It is one 'unit' on an electricity bill, equal to 3.6 MJ. Source: PMS GK PDF p.147."
+  },
+  {
+   "id": 2508,
+   "text": "Atoms of the same element with different numbers of neutrons?",
+   "options": {
+    "A": "Ghanche",
+    "B": "Interpol",
+    "C": "Isotopes",
+    "D": "Descend"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Isotopes. Hydrogen has three: protium, deuterium and tritium. Source: PMS GK PDF p.147."
+  },
+  {
+   "id": 2509,
+   "text": "Heavy water is?",
+   "options": {
+    "A": "Rhizobium",
+    "B": "D₂O",
+    "C": "Liver",
+    "D": "Ultrasonic"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: D₂O. It is used as a moderator in nuclear reactors. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2510,
+   "text": "pH of pure water at 25 °C?",
+   "options": {
+    "A": "7",
+    "B": "8",
+    "C": "13",
+    "D": "6"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: 7. Below 7 is acidic and above 7 is basic. Blood is about 7.4. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2511,
+   "text": "Litmus turns ___ in acid?",
+   "options": {
+    "A": "Blue",
+    "B": "Yellow",
+    "C": "Red",
+    "D": "Green"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Red. It turns blue in a base. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2512,
+   "text": "Only metal liquid at room temperature?",
+   "options": {
+    "A": "Majaz-e-Mursal",
+    "B": "Mercury",
+    "C": "Rasul",
+    "D": "Ghazal"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Mercury. Bromine is the only liquid non-metal. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2513,
+   "text": "Dry ice is?",
+   "options": {
+    "A": "Iron oxide (rust) dust",
+    "B": "Alternative A",
+    "C": "Solid carbon dioxide",
+    "D": "6; 8"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Solid carbon dioxide. It sublimes at −78.5 °C. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2514,
+   "text": "Laughing gas?",
+   "options": {
+    "A": "Nitrous oxide",
+    "B": "Ibn Arabi",
+    "C": "Lord Dalhousie",
+    "D": "Accept the consequences"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Nitrous oxide. It is used as an anaesthetic. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2515,
+   "text": "Baking soda?",
+   "options": {
+    "A": "Black Sea and Sea of Marmara",
+    "B": "Alternative A",
+    "C": "Sodium bicarbonate",
+    "D": "The modern idea of state sovereignty"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Sodium bicarbonate. Washing soda is sodium carbonate (Na₂CO₃). Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2516,
+   "text": "Quicklime / slaked lime?",
+   "options": {
+    "A": "Animal foods",
+    "B": "CaO / Ca(OH)₂",
+    "C": "Robert Hooke",
+    "D": "Alexander Fleming"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: CaO / Ca(OH)₂. Limestone is calcium carbonate (CaCO₃). Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2517,
+   "text": "Plaster of Paris?",
+   "options": {
+    "A": "Intention / resolve to visit",
+    "B": "Calcium sulphate hemihydrate",
+    "C": "Surface temperature",
+    "D": "Under judicial consideration"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Calcium sulphate hemihydrate. It is made by heating gypsum and is used for casts. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2518,
+   "text": "Bleaching powder?",
+   "options": {
+    "A": "South America",
+    "B": "Alternative A",
+    "C": "Calcium oxychloride",
+    "D": "12 nautical miles"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Calcium oxychloride. It is used to disinfect water. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2519,
+   "text": "Chief ore of aluminium?",
+   "options": {
+    "A": "Adjective",
+    "B": "IPS",
+    "C": "Maqta",
+    "D": "Bauxite"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Bauxite. Haematite is iron ore, galena lead ore and cinnabar mercury ore. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2520,
+   "text": "Stainless steel contains iron plus?",
+   "options": {
+    "A": "Gerund",
+    "B": "Din-i-Ilahi",
+    "C": "Barcelona",
+    "D": "Chromium"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Chromium. prevents rusting. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2521,
+   "text": "Chemical name of rust?",
+   "options": {
+    "A": "Hazrat Hud",
+    "B": "17 Ramadan, 2 AH",
+    "C": "Hydrated iron(III) oxide",
+    "D": "Basic Input/Output System"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Hydrated iron(III) oxide. Rusting needs both water and oxygen. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2522,
+   "text": "Main component of natural gas / CNG?",
+   "options": {
+    "A": "Iron",
+    "B": "Aristotle",
+    "C": "Methane",
+    "D": "Anaemia"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Methane. LPG is propane and butane. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2523,
+   "text": "Gas mainly produced in biogas plants?",
+   "options": {
+    "A": "Methane",
+    "B": "Mercury",
+    "C": "Surat",
+    "D": "Norm"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Methane. It comes from anaerobic digestion of dung and waste. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2524,
+   "text": "Acid in vinegar?",
+   "options": {
+    "A": "95th out of 139",
+    "B": "Board of Peace",
+    "C": "Labour (Keir Starmer), a landslide",
+    "D": "Acetic acid"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Acetic acid. Lemon contains citric acid, sour milk lactic acid, and ant stings formic acid. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2525,
+   "text": "Acid in the human stomach?",
+   "options": {
+    "A": "Elias Howe",
+    "B": "Hydrochloric acid",
+    "C": "Ahmad Nadeem Qasmi",
+    "D": "Rebellious / unruly"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Hydrochloric acid. Antacids neutralise it. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2526,
+   "text": "Filament of an incandescent bulb is made of?",
+   "options": {
+    "A": "Kufa",
+    "B": "Tungsten",
+    "C": "GPU",
+    "D": "Qubit"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Tungsten. It has the highest melting point of any metal (about 3,422 °C). Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2527,
+   "text": "Symbol 'Au' stands for?",
+   "options": {
+    "A": "Gold",
+    "B": "Platelets",
+    "C": "Cheetah",
+    "D": "Radiation"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Gold. Ag is silver, Pb lead, Na sodium, K potassium and Fe iron. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2528,
+   "text": "Lightest and most abundant element in the universe?",
+   "options": {
+    "A": "Hydrogen",
+    "B": "Ionosphere",
+    "C": "Wheat",
+    "D": "Seismograph"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Hydrogen. Helium is second. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2529,
+   "text": "Gases in group 18 of the periodic table?",
+   "options": {
+    "A": "Edward Jenner",
+    "B": "James Watson and Francis Crick",
+    "C": "Arnold Raphel",
+    "D": "Noble (inert) gases"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Noble (inert) gases. They are helium, neon, argon, krypton, xenon and radon. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2530,
+   "text": "Substance that speeds up a reaction without being consumed?",
+   "options": {
+    "A": "NaCl",
+    "B": "Cochlea",
+    "C": "Catalyst",
+    "D": "ICUBE-Q"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Catalyst. Enzymes are biological catalysts. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2531,
+   "text": "Ozone molecule formula?",
+   "options": {
+    "A": "Andorra",
+    "B": "Narowal",
+    "C": "Urf",
+    "D": "O₃"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: O₃. CFCs damage the ozone layer. Source: PMS GK PDF p.148."
+  },
+  {
+   "id": 2532,
+   "text": "Element essential for thyroid hormones?",
+   "options": {
+    "A": "Coulomb",
+    "B": "Red",
+    "C": "Iodine",
+    "D": "Magma"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Iodine. Lack of it causes goitre. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2533,
+   "text": "Gas used in balloons because it is light and non-flammable?",
+   "options": {
+    "A": "Music",
+    "B": "Damascus",
+    "C": "Helium",
+    "D": "Sagarmatha"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Helium. Hydrogen is lighter but flammable (the Hindenburg disaster). Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2534,
+   "text": "Process of turning a solid directly into gas?",
+   "options": {
+    "A": "Archaeology",
+    "B": "Sublimation",
+    "C": "Earth",
+    "D": "Mysore"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-22 · Chemistry",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Sublimation. Camphor and naphthalene sublime. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2535,
+   "text": "Father of Genetics?",
+   "options": {
+    "A": "Light energy into electrical energy",
+    "B": "Richter scale",
+    "C": "Nur Jahan",
+    "D": "Gregor Mendel"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "viii",
+   "explanation": "Correct answer: Gregor Mendel. He did experiments with peas in 1866. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2536,
+   "text": "Father of Taxonomy (binomial nomenclature)?",
+   "options": {
+    "A": "Carl Linnaeus",
+    "B": "≈54.69",
+    "C": "George Foreman",
+    "D": "Brian Lara, 400*"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Carl Linnaeus. Humans are named Homo sapiens under his system. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2537,
+   "text": "Father of Biology?",
+   "options": {
+    "A": "CRISPR-Cas9",
+    "B": "Venus",
+    "C": "Nowshera",
+    "D": "Aristotle"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Aristotle. Hippocrates is the 'Father of Medicine'. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2538,
+   "text": "Author of 'Al-Qanun fi al-Tibb' (Canon of Medicine)?",
+   "options": {
+    "A": "Underground uranium enrichment site",
+    "B": "Debt servicing / markup",
+    "C": "Smallpox vaccine",
+    "D": "Ibn Sina"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Ibn Sina. It was used in Europe for centuries. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2539,
+   "text": "Cells were first described (cork, 1665) by?",
+   "options": {
+    "A": "High Pressure Processing",
+    "B": "Ray Tomlinson",
+    "C": "Robert Hooke",
+    "D": "Agra (1797) / Delhi"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Robert Hooke. Leeuwenhoek first saw bacteria. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2540,
+   "text": "Cell theory was proposed by?",
+   "options": {
+    "A": "Surah Taha",
+    "B": "Schleiden and Schwann",
+    "C": "Ctrl + Right Arrow",
+    "D": "Zohran Mamdani"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: Schleiden and Schwann. Virchow added 'all cells come from cells'. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2541,
+   "text": "Tissue carrying water in plants / food?",
+   "options": {
+    "A": "Formic (methanoic) acid",
+    "B": "Xylem / Phloem",
+    "C": "Vitamin B1",
+    "D": "Inert gas"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Xylem / Phloem. Stomata allow gas exchange. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2542,
+   "text": "Largest flower?",
+   "options": {
+    "A": "Lotus",
+    "B": "Jasmine",
+    "C": "Sunflower",
+    "D": "Rafflesia arnoldii"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Rafflesia arnoldii. It is called the 'corpse flower' because of its smell. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2543,
+   "text": "Tallest trees?",
+   "options": {
+    "A": "Guess / speculation",
+    "B": "Buzz Aldrin",
+    "C": "Multi-Tool Word",
+    "D": "Coast redwoods"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Coast redwoods. The tallest, Hyperion, is about 116 m. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2544,
+   "text": "Human somatic cells have how many chromosomes?",
+   "options": {
+    "A": "41",
+    "B": "52",
+    "C": "46",
+    "D": "44"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: 46. Down syndrome comes from an extra chromosome 21. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2545,
+   "text": "Mammalian red blood cells lack a?",
+   "options": {
+    "A": "Magma",
+    "B": "Osmosis",
+    "C": "Mitochondria",
+    "D": "Nucleus"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Nucleus. This leaves more room for haemoglobin. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2546,
+   "text": "Vitamin needed for blood clotting?",
+   "options": {
+    "A": "Ayatollah Mojtaba Khamenei",
+    "B": "Mark Carney",
+    "C": "Strategic Mutual Defence Agreement",
+    "D": "Vitamin K"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Vitamin K. Haemophilia is a clotting disorder. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2547,
+   "text": "Largest artery?",
+   "options": {
+    "A": "Hooghly",
+    "B": "Aorta",
+    "C": "Namib",
+    "D": "Dodoma"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Aorta. The vena cava is the largest vein. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2548,
+   "text": "Chambers in the heart of fish / amphibians / mammals?",
+   "options": {
+    "A": "2 / 1 / 1",
+    "B": "12 / 13 / 14",
+    "C": "4 / 3 / 2",
+    "D": "2 / 3 / 4"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: 2 / 3 / 4. Crocodiles also have 4 chambers. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2549,
+   "text": "Enzyme in saliva that digests starch?",
+   "options": {
+    "A": "Antalya, Türkiye",
+    "B": "Foreign Terrorist Organisation",
+    "C": "Heat from inside the Earth",
+    "D": "Salivary amylase"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: Salivary amylase. Pepsin acts in the stomach. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2550,
+   "text": "BCG vaccine protects against?",
+   "options": {
+    "A": "Tuberculosis",
+    "B": "Cracking",
+    "C": "Calm",
+    "D": "Collusion"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Tuberculosis. It is given at birth in Pakistan. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2551,
+   "text": "Blood group system that matters in pregnancy (e.g., haemolytic disease)?",
+   "options": {
+    "A": "Radcliffe Line",
+    "B": "Leonardo da Vinci",
+    "C": "Rh factor",
+    "D": "Rudolf Diesel"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Rh factor. An Rh− mother can have an Rh+ baby. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2552,
+   "text": "Fastest-growing plant?",
+   "options": {
+    "A": "Bamboo",
+    "B": "Qamus",
+    "C": "Rebellion",
+    "D": "Smell"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "iii",
+   "explanation": "Correct answer: Bamboo. Some species grow up to 90 cm a day. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2553,
+   "text": "Process plants use to make food?",
+   "options": {
+    "A": "Photosynthesis",
+    "B": "Frankfurt",
+    "C": "Scotland",
+    "D": "Jakarta"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Photosynthesis. Chlorophyll absorbs red and blue light. Source: PMS GK PDF p.149."
+  },
+  {
+   "id": 2554,
+   "text": "Transfer of pollen to the stigma?",
+   "options": {
+    "A": "Pollination",
+    "B": "Rivers",
+    "C": "Chenab",
+    "D": "Friendly"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Pollination. Bees are the main pollinators. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2555,
+   "text": "A pencil in water looks bent because of?",
+   "options": {
+    "A": "Ten",
+    "B": "Stargate",
+    "C": "Refraction",
+    "D": "Lahore"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Refraction. Light bends at the boundary of two media. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2556,
+   "text": "A mirage is caused by?",
+   "options": {
+    "A": "Alternative A",
+    "B": "Red light scatters least and travels farthest",
+    "C": "AI-generated fake audio or video imitating real people",
+    "D": "Total internal reflection / refraction in hot air"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Total internal reflection / refraction in hot air. It is seen in deserts and on roads. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2557,
+   "text": "A rainbow forms by?",
+   "options": {
+    "A": "Magellan's expedition (1519–22), completed by Elcano",
+    "B": "Alternative A",
+    "C": "Dispersion, refraction and internal reflection in droplets",
+    "D": "Diphtheria, tetanus, pertussis, hepatitis B and Hib"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Dispersion, refraction and internal reflection in droplets. The colours run VIBGYOR. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2558,
+   "text": "Optical fibres work on?",
+   "options": {
+    "A": "Tidal locking",
+    "B": "Venus flytrap / pitcher plant",
+    "C": "Total internal reflection",
+    "D": "Electrical energy into mechanical energy"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Total internal reflection. They are used for internet cables. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2559,
+   "text": "Rear-view mirrors of vehicles are?",
+   "options": {
+    "A": "Magnesium",
+    "B": "Dopamine",
+    "C": "Haemoglobin",
+    "D": "Convex"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Convex. They give a wider field of view. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2560,
+   "text": "Mirror used by dentists and in headlights?",
+   "options": {
+    "A": "Parotid",
+    "B": "Mukatabat",
+    "C": "Concave",
+    "D": "Fe'l-e-Naqis"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Concave. It can magnify and focus light. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2561,
+   "text": "Myopia (short-sightedness) is corrected with?",
+   "options": {
+    "A": "Indus Valley Civilisation",
+    "B": "Boyle's law",
+    "C": "Concave lens",
+    "D": "B. R. Ambedkar"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Concave lens. Hypermetropia needs a convex lens. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2562,
+   "text": "Minimum distance needed to hear an echo (in air)?",
+   "options": {
+    "A": "About 14 m",
+    "B": "About 17 m",
+    "C": "About 21 m",
+    "D": "About 11 m"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: About 17 m. The ear needs a 0.1 s gap between sounds. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2563,
+   "text": "Bats navigate using?",
+   "options": {
+    "A": "Ultrasound",
+    "B": "Telescope",
+    "C": "Myopia",
+    "D": "Polaris"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Ultrasound. SONAR uses the same principle underwater. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2564,
+   "text": "Change in pitch of a passing siren?",
+   "options": {
+    "A": "Glucose + fructose",
+    "B": "Doppler effect",
+    "C": "Shahbaz Ahmad",
+    "D": "To save money by cutting one's own needs"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Doppler effect. Police radar guns use it. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2565,
+   "text": "A pressure cooker cooks faster because?",
+   "options": {
+    "A": "AI-generated fake audio or video imitating real people",
+    "B": "Bahrain, Colombia, DR Congo, Latvia and Liberia",
+    "C": "Higher pressure raises water's boiling point",
+    "D": "Plants making glucose from CO₂ and water using sunlight"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Higher pressure raises water's boiling point. At high altitude water boils below 100 °C. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2566,
+   "text": "Water boils below 100 °C on mountains because?",
+   "options": {
+    "A": "Air pressure is lower",
+    "B": "Raise the stakes",
+    "C": "Tunku Abdul Rahman",
+    "D": "16th"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Air pressure is lower. On Everest it boils at about 70 °C. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2567,
+   "text": "An electric fuse wire has?",
+   "options": {
+    "A": "Low melting point",
+    "B": "Australia and New Zealand",
+    "C": "Antonie van Leeuwenhoek",
+    "D": "Faiz Ahmed Faiz"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Low melting point. It melts when too much current flows. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2568,
+   "text": "Transformers work only with?",
+   "options": {
+    "A": "Alternating current",
+    "B": "58(2)(b)",
+    "C": "Waste effort on a lost cause",
+    "D": "A memorable, happy day"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Alternating current. They step voltage up or down. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2569,
+   "text": "Passengers lurch forward when a bus brakes because of?",
+   "options": {
+    "A": "Inertia",
+    "B": "Cambodia",
+    "C": "Defence",
+    "D": "Caracas"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Inertia. Seat belts counter it. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2570,
+   "text": "Astronauts in orbit feel weightless because?",
+   "options": {
+    "A": "They are in continuous free fall",
+    "B": "Hazrat Umm Salamah",
+    "C": "m^(1/5) · n^(−6/5)",
+    "D": "Kazakhstan and Uzbekistan"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: They are in continuous free fall. Gravity is still acting on them. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2571,
+   "text": "Height of a geostationary orbit?",
+   "options": {
+    "A": "About 39,000 km",
+    "B": "About 35,786 km",
+    "C": "About 47,000 km",
+    "D": "About 27,000 km"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: About 35,786 km. Its period is 24 hours. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2572,
+   "text": "Ordinary bulbs are filled with?",
+   "options": {
+    "A": "Copper and gold",
+    "B": "Inert gas",
+    "C": "About 1,000–1,050 km",
+    "D": "Antarctic Desert"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Inert gas. It stops the filament burning. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2573,
+   "text": "Periscopes use?",
+   "options": {
+    "A": "Plane mirrors",
+    "B": "North Sea and Baltic Sea",
+    "C": "Alternative A",
+    "D": "Simón Bolívar"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Plane mirrors. They are used in submarines. Source: PMS GK PDF p.150."
+  },
+  {
+   "id": 2574,
+   "text": "A magnetic compass needle points to?",
+   "options": {
+    "A": "Kyrylo Budanov",
+    "B": "Gerd Faltings",
+    "C": "South Africa, Zimbabwe and Namibia",
+    "D": "Magnetic north"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Magnetic north. It is not exactly geographic north. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2575,
+   "text": "Ice skates glide because?",
+   "options": {
+    "A": "Something that distracts from the real issue",
+    "B": "Pethick-Lawrence, Stafford Cripps, A.V. Alexander",
+    "C": "Corals losing their algae due to warm water",
+    "D": "Pressure and friction melt a thin water layer"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-24 · Physics in Everyday Life",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Pressure and friction melt a thin water layer. It is a common question. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2576,
+   "text": "Age of the Sun?",
+   "options": {
+    "A": "About 4.2 billion years",
+    "B": "About 5.0 billion years",
+    "C": "About 3.3 billion years",
+    "D": "About 4.6 billion years"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: About 4.6 billion years. 6 billion years. 6 billion years. 6 billion years. 6 billion years. 6 billion years. 6 billion years. 6 billion years. It is a G-type main-sequence star. Sourc"
+  },
+  {
+   "id": 2577,
+   "text": "Nearest star to the Sun?",
+   "options": {
+    "A": "New content",
+    "B": "Proxima Centauri",
+    "C": "Alan Turing",
+    "D": "North America"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Proxima Centauri. It is part of the Alpha Centauri system. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2578,
+   "text": "Brightest star in the night sky?",
+   "options": {
+    "A": "Berlin",
+    "B": "Baghdad",
+    "C": "Sirius",
+    "D": "Dullness"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Sirius. Polaris, the Pole Star, marks north. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2579,
+   "text": "Mars looks red because of?",
+   "options": {
+    "A": "Sri Lanka",
+    "B": "United States",
+    "C": "Alternative A",
+    "D": "Iron oxide (rust) dust"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Iron oxide (rust) dust. It has two moons, Phobos and Deimos. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2580,
+   "text": "Moon with a thick atmosphere?",
+   "options": {
+    "A": "Atacama",
+    "B": "Titan",
+    "C": "Peso",
+    "D": "Rufiyaa"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Titan. It has methane lakes. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2581,
+   "text": "Tallest volcano in the Solar System?",
+   "options": {
+    "A": "Tipu Sultan was killed at Seringapatam",
+    "B": "Olympus Mons",
+    "C": "Donald Trump / JD Vance / Marco Rubio",
+    "D": "Thomas Hobbes"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Olympus Mons. It is about 22 km high. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2582,
+   "text": "Jupiter's 'Great Red Spot' is?",
+   "options": {
+    "A": "Babur defeated Ibrahim Lodi",
+    "B": "Sun Yat-sen",
+    "C": "Asia (Russia) and North America",
+    "D": "A giant storm"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: A giant storm. It is larger than Earth. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2583,
+   "text": "Pluto was reclassified as a dwarf planet in?",
+   "options": {
+    "A": "2006",
+    "B": "2002",
+    "C": "2007",
+    "D": "2014"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: 2006. Eris prompted the change. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2584,
+   "text": "Main asteroid belt lies between?",
+   "options": {
+    "A": "Mars and Jupiter",
+    "B": "Optical Character Recognition",
+    "C": "7 bits",
+    "D": "North Sea"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Mars and Jupiter. Ceres is the largest body in it. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2585,
+   "text": "Halley's Comet returns about every?",
+   "options": {
+    "A": "76 years",
+    "B": "74 years",
+    "C": "78 years",
+    "D": "68 years"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: 76 years. Its last visit was in 1986. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2586,
+   "text": "Planets with no moons?",
+   "options": {
+    "A": "Karen Armstrong",
+    "B": "Ghulam Abbas",
+    "C": "Capillary action",
+    "D": "Mercury and Venus"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Mercury and Venus. Saturn has the most moons. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2587,
+   "text": "Planet with a day longer than its year?",
+   "options": {
+    "A": "ECO",
+    "B": "Athens",
+    "C": "Veins",
+    "D": "Venus"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Venus. It also rotates backwards (retrograde). Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2588,
+   "text": "Planet tilted on its side?",
+   "options": {
+    "A": "Ituri",
+    "B": "Hezbollah",
+    "C": "Timor-Leste",
+    "D": "Uranus"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Uranus. It is an ice giant. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2589,
+   "text": "Hubble Space Telescope was launched in?",
+   "options": {
+    "A": "1996",
+    "B": "1970",
+    "C": "2010",
+    "D": "1990"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: 1990. JWST was launched in December 2021 and sits at L2. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2590,
+   "text": "First spacecraft to reach interstellar space?",
+   "options": {
+    "A": "Sir Michael O'Dwyer",
+    "B": "Shaibah bin Rabi'ah",
+    "C": "Fruits, vegetables and flowers",
+    "D": "Voyager 1"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Voyager 1. It was launched in 1977. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2591,
+   "text": "India's Chandrayaan-3 landed near the Moon's south pole in?",
+   "options": {
+    "A": "August 1,719.55",
+    "B": "August 2,265.76",
+    "C": "August 2023",
+    "D": "August 1,881.39"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: August 2023. It was the first landing near the south pole. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2592,
+   "text": "First mission to return samples from the Moon's far side?",
+   "options": {
+    "A": "China's Chang'e-6",
+    "B": "A major US–UK military base",
+    "C": "Paris, France",
+    "D": "Lt Gen Sir Francis Tuker"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: China's Chang'e-6. Chang'e-4 made the first far-side landing in 2019. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2593,
+   "text": "First-ever image of a black hole (2019) showed?",
+   "options": {
+    "A": "M87*",
+    "B": "Lysosomes",
+    "C": "Iron",
+    "D": "Aristotle"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: M87*. Sagittarius A* was imaged in 2022. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2594,
+   "text": "International Space Station assembly began in?",
+   "options": {
+    "A": "1998",
+    "B": "2018",
+    "C": "1983",
+    "D": "2003"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: 1998. It is due to be retired around 2030. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2595,
+   "text": "A solar eclipse occurs when?",
+   "options": {
+    "A": "29th",
+    "B": "The Moon comes between the Sun and Earth",
+    "C": "Ousmane Dembélé",
+    "D": "Field Marshal Asim Munir"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-25 · Space & Astronomy",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: The Moon comes between the Sun and Earth. A lunar eclipse is when Earth's shadow falls on the Moon. Source: PMS GK PDF p.151."
+  },
+  {
+   "id": 2596,
+   "text": "Paris Agreement long-term temperature goal?",
+   "options": {
+    "A": "Well below 2 °C, pursuing 1.5 °C",
+    "B": "−180 °C",
+    "C": "−210 °C",
+    "D": "−150 °C"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-26 · Climate Change & Environment (PMS focus)",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "iii",
+   "explanation": "Correct answer: Well below 2 °C, pursuing 1.5 °C. 5 °C. 5 °C. 5 °C. 5 °C. 5 °C. 5 °C. 5 °C. It was adopted at COP21 in 2015. Source: PMS GK PDF p.152."
+  },
+  {
+   "id": 2597,
+   "text": "National climate pledges under Paris are called?",
+   "options": {
+    "A": "Viruses",
+    "B": "NDCs",
+    "C": "Protons",
+    "D": "Protein"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-26 · Climate Change & Environment (PMS focus)",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: NDCs. They are updated every 5 years. Source: PMS GK PDF p.152."
+  },
+  {
+   "id": 2598,
+   "text": "'Loss and Damage' fund was agreed at?",
+   "options": {
+    "A": "An unexpected windfall",
+    "B": "Alternative A",
+    "C": "COP27, Sharm el-Sheikh",
+    "D": "Alternative B"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-26 · Climate Change & Environment (PMS focus)",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: COP27, Sharm el-Sheikh. It became operational at COP28 in Dubai. Source: PMS GK PDF p.152."
+  },
+  {
+   "id": 2599,
+   "text": "Green Climate Fund is headquartered in?",
+   "options": {
+    "A": "Manila, Philippines",
+    "B": "Songdo, South Korea",
+    "C": "Tehran",
+    "D": "Geneva, Switzerland"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-26 · Climate Change & Environment (PMS focus)",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Songdo, South Korea. It was set up in 2010. Source: PMS GK PDF p.152."
+  },
+  {
+   "id": 2600,
+   "text": "IPCC was set up in 1988 by?",
+   "options": {
+    "A": "Karl Landsteiner",
+    "B": "WMO and UNEP",
+    "C": "Platypus and echidna",
+    "D": "Evaporation absorbs heat"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-26 · Climate Change & Environment (PMS focus)",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: WMO and UNEP. It won the Nobel Peace Prize in 2007 with Al Gore. Source: PMS GK PDF p.152."
+  }
+ ]
+}

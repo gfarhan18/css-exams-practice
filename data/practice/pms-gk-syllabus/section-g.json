@@ -1,338 +1,8 @@
 {
  "section": "g",
  "title": "Basic Mathematics",
- "count": 78,
+ "count": 60,
  "questions": [
-  {
-   "id": 16,
-   "srcId": "pms-gk-0016",
-   "text": "Which consortium won the bid for 75% of PIA in December 2025?",
-   "options": {
-    "A": "Jørgen Watne Frydnes",
-    "B": "Arif Habib-led consortium",
-    "C": "Global Hunger Index",
-    "D": "Islamic State (IS) and its affiliates"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: Arif Habib-led consortium. This was Pakistan's first major privatisation in years, and a long-standing IMF demand to stop losses at state-owned enterprises. Source: PMS GK PDF p.3.",
-   "section": "Current Affairs · CA-1 · Pakistan Economy, Budget & IMF",
-   "sources": [
-    "PMS GK PDF p.3"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Current Affairs",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 21,
-   "srcId": "pms-gk-0021",
-   "text": "Which train was hijacked by the BLA in March 2025?",
-   "options": {
-    "A": "Global Hunger Index",
-    "B": "Court of Arbitration",
-    "C": "Anwar Ibrahim",
-    "D": "Jaffar Express"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: Jaffar Express. It was hijacked on 11 March 2025 in Bolan (Kachhi district) after a tunnel blast. Hundreds of passengers were held before a military rescue. Source: PMS GK PDF p.3.",
-   "section": "Current Affairs · CA-2 · Pakistan Internal Security (Balochistan & KP)",
-   "sources": [
-    "PMS GK PDF p.3"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Current Affairs",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 22,
-   "srcId": "pms-gk-0022",
-   "text": "The deadliest attack in Pakistan in the first half of 2026, a train bombing, happened in which city?",
-   "options": {
-    "A": "MS-DOS",
-    "B": "Türkiye",
-    "C": "Quetta",
-    "D": "Faster"
-   },
-   "answer": "C",
-   "explanation": "Correct answer: Quetta. The BLA claimed it in early June 2026, timed with PM Shehbaz Sharif's China visit to signal that CPEC projects were not safe. Most victims were security personnel and their families. Source: PMS GK PDF p.4.",
-   "section": "Current Affairs · CA-2 · Pakistan Internal Security (Balochistan & KP)",
-   "sources": [
-    "PMS GK PDF p.4"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Current Affairs",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 371,
-   "srcId": "pms-gk-0371",
-   "text": "Export tax in FY27 budget was cut from 2% to?",
-   "options": {
-    "A": "0.87%",
-    "B": "1.25%",
-    "C": "1.71%",
-    "D": "1.48%"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: 1.25%. 25%. 25%. 25%. 25%. 25%. 25%. 25%. The Export Development Surcharge was abolished. Source: PMS GK PDF p.30.",
-   "section": "Current Affairs · CA-38 · Pakistan 2026: Budget, Security & Region",
-   "sources": [
-    "PMS GK PDF p.30"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Current Affairs",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 417,
-   "srcId": "pms-gk-0417",
-   "text": "Total distance flown by Artemis II?",
-   "options": {
-    "A": "About 350,000 miles",
-    "B": "About 1,400,000 miles",
-    "C": "About 490,000 miles",
-    "D": "About 695,081 miles"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: About 695,081 miles. Artemis III is to land astronauts in 2028. Source: PMS GK PDF p.32.",
-   "section": "Current Affairs · CA-40 · 2026 Sports, Space & Nobel Details (verified)",
-   "sources": [
-    "PMS GK PDF p.32"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Current Affairs",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 587,
-   "srcId": "pms-gk-0587",
-   "text": "Winning bidder for 75% of PIA (23 December 2025)?",
-   "options": {
-    "A": "Democracy Index",
-    "B": "152nd out of 163",
-    "C": "Firefly's Blue Ghost",
-    "D": "Arif Habib Corporation-led consortium"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: Arif Habib Corporation-led consortium. Lucky Cement bid Rs134bn and Airblue also took part. It was Pakistan's first major privatisation in about two decades. Source: PMS GK PDF p.42.",
-   "section": "Current Affairs · CA-48 · Economy, Energy & Europe 2026 (verified)",
-   "sources": [
-    "PMS GK PDF p.42"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Current Affairs",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 706,
-   "srcId": "pms-gk-0706",
-   "text": "Markup (interest) payments in Budget FY27?",
-   "options": {
-    "A": "About Rs10,000 billion",
-    "B": "About Rs5,600 billion",
-    "C": "About Rs4,000 billion",
-    "D": "About Rs8,045 billion"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: About Rs8,045 billion. It is about 43% of current spending. Source: PMS GK PDF p.48.",
-   "section": "Current Affairs · CA-52 · Pakistan Economic Survey 2025–26 & Budget",
-   "sources": [
-    "PMS GK PDF p.48"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Current Affairs",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 712,
-   "srcId": "pms-gk-0712",
-   "text": "Housing scheme with a 5% mortgage facility in Budget FY27?",
-   "options": {
-    "A": "Computerised National Identity Card",
-    "B": "John Hopfield and Geoffrey Hinton",
-    "C": "Translate domain names into IP addresses",
-    "D": "PM's Apna Ghar scheme"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: PM's Apna Ghar scheme. It targets low-cost housing. Source: PMS GK PDF p.48.",
-   "section": "Current Affairs · CA-52 · Pakistan Economic Survey 2025–26 & Budget",
-   "sources": [
-    "PMS GK PDF p.48"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Current Affairs",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 879,
-   "srcId": "pms-gk-0879",
-   "text": "What probability did WMO give for El Niño in March–May 2027?",
-   "options": {
-    "A": "About 78%",
-    "B": "About 80%",
-    "C": "About 83%",
-    "D": "About 76%"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: About 80%. February–April 2027 is about 90%. Source: PMS GK PDF p.58.",
-   "section": "Current Affairs · CA-56 · Latest to 12 Dec 2026: UN Secretary-General",
-   "sources": [
-    "PMS GK PDF p.58"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Current Affairs",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 894,
-   "srcId": "pms-gk-0894",
-   "text": "Which country raised fuel prices by 9–10% on 9 December 2026, its second hike of the year?",
-   "options": {
-    "A": "Lebanon",
-    "B": "Egypt",
-    "C": "Majlis",
-    "D": "Literature"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: Egypt. Reuters reported it. Source: PMS GK PDF p.59.",
-   "section": "Current Affairs · CA-56 · Latest to 12 Dec 2026: UN Secretary-General",
-   "sources": [
-    "PMS GK PDF p.59"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Current Affairs",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 1082,
-   "srcId": "pms-gk-1082",
-   "text": "Supreme Court's original (suo motu) jurisdiction for public-interest rights matters?",
-   "options": {
-    "A": "Viktor Orbán",
-    "B": "Article 184(3)",
-    "C": "Alternative A",
-    "D": "El Fasher"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: Article 184(3). High Courts' writ jurisdiction is under Article 199. Source: PMS GK PDF p.71.",
-   "section": "Pakistan Affairs · PK-H7 · 1973 Constitution: Articles & Schedules",
-   "sources": [
-    "PMS GK PDF p.71"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Pakistan Affairs",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 1104,
-   "srcId": "pms-gk-1104",
-   "text": "Body that sets Pakistan's policy (interest) rate?",
-   "options": {
-    "A": "Wild poliovirus type 1",
-    "B": "Mexican dwarf wheat",
-    "C": "Medulla oblongata",
-    "D": "SBP Monetary Policy Committee"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: SBP Monetary Policy Committee. The SBP Act was amended in 2022 to give the bank more autonomy. Source: PMS GK PDF p.72.",
-   "section": "Pakistan Affairs · PK-E3 · Pakistan Economy: Basics & Terms",
-   "sources": [
-    "PMS GK PDF p.72"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Pakistan Affairs",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 1414,
-   "srcId": "pms-gk-1414",
-   "text": "Which NFC award gave the provinces 57.5% of the divisible pool?",
-   "options": {
-    "A": "7th NFC Award",
-    "B": "Central Treaty Organization",
-    "C": "Alternative A",
-    "D": "Banu Saad"
-   },
-   "answer": "A",
-   "explanation": "Correct answer: 7th NFC Award. The Punjab share is 51.74%. Source: PMS GK PDF p.88.",
-   "section": "Pakistan Affairs · PK-H12 · Constitution, Parliament & Judiciary: Articles",
-   "sources": [
-    "PMS GK PDF p.88"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Pakistan Affairs",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 1485,
-   "srcId": "pms-gk-1485",
-   "text": "Official area of Pakistan (excluding AJK and GB)?",
-   "options": {
-    "A": "1,200,000 km²",
-    "B": "796,096 km²",
-    "C": "1,000,000 km²",
-    "D": "560,000 km²"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: 796,096 km². Balochistan alone is about 44% of the area. Pakistan is the world's 33rd largest country by area. Source: PMS GK PDF p.92.",
-   "section": "Pakistan Affairs · PK-G2 · Pakistan Geography & Resources",
-   "sources": [
-    "PMS GK PDF p.92"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Pakistan Affairs",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 2227,
-   "srcId": "pms-gk-2227",
-   "text": "Approximate speed of light in vacuum?",
-   "options": {
-    "A": "3 × 10^8 m/s",
-    "B": "8 × 1^3 m/s",
-    "C": "6 × 2^1 m/s",
-    "D": "2 × 6^4 m/s"
-   },
-   "answer": "A",
-   "explanation": "Correct answer: 3 × 10^8 m/s. Sunlight takes about 8 minutes 20 seconds to reach Earth. Nothing with mass can reach light speed. Source: PMS GK PDF p.130.",
-   "section": "Everyday Science · D-2 · Physical Sciences: Physics, Units & Instruments",
-   "sources": [
-    "PMS GK PDF p.130"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
   {
    "id": 2313,
    "srcId": "pms-gk-2313",
@@ -344,7 +14,7 @@
     "D": "≈8.6 billion years / ≈2.91 billion years"
    },
    "answer": "B",
-   "explanation": "Correct answer: ≈13.8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. The age comes from the Big Bang model and the cosmic microwave background. Source: PMS GK PDF p.136.",
+   "explanation": "Correct answer: ≈13.8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. The age comes from the Big Bang model and the cosmic microwave background. Source: PMS GK PDF p.136.",
    "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
    "sources": [
     "PMS GK PDF p.136"
@@ -444,165 +114,11 @@
    "syllabusSubPoint": "ii"
   },
   {
-   "id": 2562,
-   "srcId": "pms-gk-2562",
-   "text": "Minimum distance needed to hear an echo (in air)?",
-   "options": {
-    "A": "About 14 m",
-    "B": "About 17 m",
-    "C": "About 21 m",
-    "D": "About 11 m"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: About 17 m. The ear needs a 0.1 s gap between sounds. Source: PMS GK PDF p.150.",
-   "section": "Everyday Science · D-24 · Physics in Everyday Life",
-   "sources": [
-    "PMS GK PDF p.150"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 2576,
-   "srcId": "pms-gk-2576",
-   "text": "Age of the Sun?",
-   "options": {
-    "A": "About 4.2 billion years",
-    "B": "About 5.0 billion years",
-    "C": "About 3.3 billion years",
-    "D": "About 4.6 billion years"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: About 4.6 billion years. 6 billion years. 6 billion years. 6 billion years. 6 billion years. 6 billion years. 6 billion years. 6 billion years. It is a G-type main-sequence star. Source: PMS GK PDF p.151.",
-   "section": "Everyday Science · D-25 · Space & Astronomy",
-   "sources": [
-    "PMS GK PDF p.151"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 2659,
-   "srcId": "pms-gk-2659",
-   "text": "Speed of sound in air (at 20 °C)?",
-   "options": {
-    "A": "About 210 m/s",
-    "B": "About 410 m/s",
-    "C": "About 343 m/s",
-    "D": "About 310 m/s"
-   },
-   "answer": "C",
-   "explanation": "Correct answer: About 343 m/s. Sound travels faster in water (~1,480 m/s) and in steel (~5,000 m/s). Source: PMS GK PDF p.155.",
-   "section": "Everyday Science · D-28 · Physics in Daily Life (PMS pattern)",
-   "sources": [
-    "PMS GK PDF p.155"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 2826,
-   "srcId": "pms-gk-2826",
-   "text": "One light-year is the distance light travels in?",
-   "options": {
-    "A": "One year",
-    "B": "Army camp",
-    "C": "A sudden, unexpected event",
-    "D": "Dennis Ritchie"
-   },
-   "answer": "A",
-   "explanation": "Correct answer: One year. It is a unit of distance, not time. Source: PMS GK PDF p.162.",
-   "section": "Everyday Science · D-32 · Space & Astronomy (static facts)",
-   "sources": [
-    "PMS GK PDF p.162"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 2918,
-   "srcId": "pms-gk-2918",
-   "text": "Who is called the father of algebra?",
-   "options": {
-    "A": "Anaemia",
-    "B": "Fluorine",
-    "C": "Eutrophication",
-    "D": "Al-Khwarizmi"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: Al-Khwarizmi. The word 'algorithm' derives from his name. Source: PMS GK PDF p.166.",
-   "section": "Everyday Science · D-33 · Human Body, Health & Diseases (PMS",
-   "sources": [
-    "PMS GK PDF p.166"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 2932,
-   "srcId": "pms-gk-2932",
-   "text": "Instrument to measure wind speed?",
-   "options": {
-    "A": "Sindh",
-    "B": "Anemometer",
-    "C": "Aconcagua",
-    "D": "Lempira"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: Anemometer. A wind vane shows direction. Source: PMS GK PDF p.167.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.167"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 3114,
-   "srcId": "pms-gk-3114",
-   "text": "What does 'antibiotic resistance' mean?",
-   "options": {
-    "A": "Protection of systems and data from digital attacks",
-    "B": "Two-thirds of the members present and voting",
-    "C": "Plants making glucose from CO₂ and water using sunlight",
-    "D": "Bacteria evolving to survive antibiotic drugs"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: Bacteria evolving to survive antibiotic drugs. Misuse of antibiotics accelerates it. Source: PMS GK PDF p.176.",
-   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
-   "sources": [
-    "PMS GK PDF p.176"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "iii"
-  },
-  {
    "id": 3470,
    "srcId": "pms-gk-3470",
    "text": "Bandwidth/data speed is measured in?",
    "options": {
-    "A": "Alternative A",
+    "A": "Asif Ali Zardari",
     "B": "About 1,046 km",
     "C": "Bits per second",
     "D": "Indus and Jhelum rivers"
@@ -762,7 +278,7 @@
     "D": "27.005 km"
    },
    "answer": "A",
-   "explanation": "Correct answer: 42.195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. . It commemorates the run from Marathon to Athens in ancient Greece. Source: PMS GK PDF p.233.",
+   "explanation": "Correct answer: 42.195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. . It commemorates the run from Marathon to Athens in ancient Greece. Source: PMS GK PDF p.233.",
    "section": "PMS/PPSC Past Papers · J-4 · PPSC Assistant Director (BS-17) S&GAD 2020",
    "sources": [
     "PMS GK PDF p.233"
@@ -1026,7 +542,7 @@
     "D": "7.7 cm × 12.6 cm"
    },
    "answer": "D",
-   "explanation": "Correct answer: 7.7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. Multiply each side by 1.4. Source: PMS GK PDF p.253.",
+   "explanation": "Correct answer: 7.7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. Multiply each side by 1.4. Source: PMS GK PDF p.253.",
    "section": "PMS/PPSC Past Papers · J-12 · PPSC Assistant (BS-16) 2022 (Explained Paper):",
    "sources": [
     "PMS GK PDF p.253"
@@ -1114,7 +630,7 @@
     "D": "79.2 km/h"
    },
    "answer": "D",
-   "explanation": "Correct answer: 79.2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. L/8 = (L+264)/20 gives L = 176 m. Speed is 22 m/s, which is 79.2 km/h. Source: PMS GK PDF p.265.",
+   "explanation": "Correct answer: 79.2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. L/8 = (L+264)/20 gives L = 176 m. Speed is 22 m/s, which is 79.2 km/h. Source: PMS GK PDF p.265.",
    "section": "PMS/PPSC Past Papers · J-15 · PPSC Assistant (S&GAD) 2019 – Paper 2",
    "sources": [
     "PMS GK PDF p.265"
@@ -1214,6 +730,28 @@
    "syllabusSubPoint": "ii"
   },
   {
+   "id": 5240,
+   "srcId": "pms-gk-5240",
+   "text": "Volume of a cone (r = 10 cm, h = 30 cm)?",
+   "options": {
+    "A": "1000π cm³",
+    "B": "1005π cm³",
+    "C": "997π cm³",
+    "D": "995π cm³"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 1000π cm³. V = (1/3)πr²h. Source: PMS GK PDF p.286.",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "sources": [
+    "PMS GK PDF p.286"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 5242,
    "srcId": "pms-gk-5242",
    "text": "Distance between (0, 5) and (−5, 0)?",
@@ -1290,7 +828,7 @@
     "D": "About 25.13 cm²"
    },
    "answer": "C",
-   "explanation": "Correct answer: About 50.27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². . The radius is 4. Source: PMS GK PDF p.291.",
+   "explanation": "Correct answer: About 50.27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². . The radius is 4. Source: PMS GK PDF p.291.",
    "section": "PMS/PPSC Past Papers · J-26 · PPSC Assistant 2026 (Paper 5)",
    "sources": [
     "PMS GK PDF p.291"
@@ -1478,6 +1016,28 @@
    "syllabusSubPoint": "ii"
   },
   {
+   "id": 5590,
+   "srcId": "pms-gk-5590",
+   "text": "Volume of a cylinder with r = 4 cm, h = 10 cm?",
+   "options": {
+    "A": "About 553.0 cm³",
+    "B": "About 502.7 cm³",
+    "C": "About 628.4 cm³",
+    "D": "About 754.0 cm³"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: About 502.7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. . V = πr²h. Source: PMS GK PDF p.303.",
+   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
+   "sources": [
+    "PMS GK PDF p.303"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 5591,
    "srcId": "pms-gk-5591",
    "text": "Time for Rs 450 to earn Rs 81 at 4.5% simple interest?",
@@ -1489,6 +1049,28 @@
    },
    "answer": "B",
    "explanation": "Correct answer: 4 years. 81 = 450 × 4.5 × t / 100. Source: PMS GK PDF p.303.",
+   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
+   "sources": [
+    "PMS GK PDF p.303"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5592,
+   "srcId": "pms-gk-5592",
+   "text": "Volume of a sphere with r = 3 cm?",
+   "options": {
+    "A": "36π cm³",
+    "B": "26π cm³",
+    "C": "41π cm³",
+    "D": "38π cm³"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 36π cm³. π × 27. Source: PMS GK PDF p.303.",
    "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
    "sources": [
     "PMS GK PDF p.303"
@@ -1544,6 +1126,28 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 5709,
+   "srcId": "pms-gk-5709",
+   "text": "Volume of a sphere with radius 2r?",
+   "options": {
+    "A": "(4/3)π(2r)³",
+    "B": "(8/3)πr³",
+    "C": "(16/3)πr³",
+    "D": "(32/3)πr³"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: (32/3)πr³. π(2r)³. Source: PMS GK PDF p.308.",
+   "section": "PMS/PPSC Past Papers · J-35 · PPSC Assistant BS-16 2025",
+   "sources": [
+    "PMS GK PDF p.308"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 5752,
    "srcId": "pms-gk-5752",
    "text": "220% of X is 44. 44% of X?",
@@ -1554,7 +1158,7 @@
     "D": "7.1"
    },
    "answer": "C",
-   "explanation": "Correct answer: 8.8. 8. 8. 8. 8. 8. 8. 8. X = 20. Source: PMS GK PDF p.310.",
+   "explanation": "Correct answer: 8.8. 8. 8. 8. 8. 8. 8. 8. 8. 8. 8. 8. 8. 8. X = 20. Source: PMS GK PDF p.310.",
    "section": "PMS/PPSC Past Papers · J-36 · PPSC Sub-Inspector (Punjab Police) 2025",
    "sources": [
     "PMS GK PDF p.310"
@@ -1576,7 +1180,7 @@
     "D": "Rs 1,051.65"
    },
    "answer": "B",
-   "explanation": "Correct answer: Rs 1,168.50. 50. 50. 50. 50. 50. 50. 50. 15,580 × 0.05 × 1.5. Source: PMS GK PDF p.312.",
+   "explanation": "Correct answer: Rs 1,168.50. 50. 50. 50. 50. 50. 50. 50. 50. 50. 50. 50. 50. 50. 15,580 × 0.05 × 1.5. Source: PMS GK PDF p.312.",
    "section": "PMS/PPSC Past Papers · J-37 · PPSC Junior Clerk 2025 (Paper 2)",
    "sources": [
     "PMS GK PDF p.312"
@@ -1632,11 +1236,33 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 6049,
+   "srcId": "pms-gk-6049",
+   "text": "Volume of blood pumped per heartbeat?",
+   "options": {
+    "A": "19th century",
+    "B": "Stroke volume",
+    "C": "Fix bugs and security holes",
+    "D": "Punjab Civil Secretariat, Lahore"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Stroke volume. Cardiac output = stroke volume × heart rate. Source: PMS GK PDF p.325.",
+   "section": "PMS/PPSC Past Papers · J-42 · PMS-relevant GK from BS-17 Papers",
+   "sources": [
+    "PMS GK PDF p.325"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 6074,
    "srcId": "pms-gk-6074",
    "text": "Area of Khyber Pakhtunkhwa (after the FATA merger)?",
    "options": {
-    "A": "Alternative A",
+    "A": "1 July to 30 June",
     "B": "About 74,521 km²",
     "C": "About 101,741 km²",
     "D": "1 July 1970"
@@ -1668,28 +1294,6 @@
    "section": "PMS/PPSC Past Papers · J-43 · PMS-relevant GK from BS-17 Papers 2025 (AD",
    "sources": [
     "PMS GK PDF p.327"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 6154,
-   "srcId": "pms-gk-6154",
-   "text": "Approximate area of the Islamic state under Hazrat Umar (RA)?",
-   "options": {
-    "A": "About 22 lakh square miles",
-    "B": "About 30 lakh square miles",
-    "C": "About 12 lakh square miles",
-    "D": "About 18 lakh square miles"
-   },
-   "answer": "A",
-   "explanation": "Correct answer: About 22 lakh square miles. It included Iraq, Persia, Syria, Palestine and Egypt. Source: PMS GK PDF p.330.",
-   "section": "PMS/PPSC Past Papers · J-44 · PMS-relevant GK from BS-17 Papers (Media",
-   "sources": [
-    "PMS GK PDF p.330"
    ],
    "caveat": "",
    "alreadyCorrect": false,

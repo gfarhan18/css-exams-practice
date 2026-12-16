@@ -1,184 +1,8 @@
 {
  "section": "f",
  "title": "Computer Science & IT",
- "count": 213,
+ "count": 210,
  "questions": [
-  {
-   "id": 39,
-   "srcId": "pms-gk-0039",
-   "text": "GLOF stands for?",
-   "options": {
-    "A": "Swiss franc",
-    "B": "Karl Marx",
-    "C": "Operation Fair Play",
-    "D": "Glacial Lake Outburst Flood"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: Glacial Lake Outburst Flood. Glacier melt fills lakes that burst suddenly. Pakistan has over 7,000 glaciers (Gilgit-Baltistan and Chitral). UNDP runs the GLOF-II project there. Source: PMS GK PDF p.5.",
-   "section": "Current Affairs · CA-4 · Pakistan Disasters & Climate",
-   "sources": [
-    "PMS GK PDF p.5"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Current Affairs",
-   "syllabusSection": "f",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 702,
-   "srcId": "pms-gk-0702",
-   "text": "Telecom subscriptions in Pakistan (FY26 Survey)?",
-   "options": {
-    "A": "Alternative A",
-    "B": "Alternative B",
-    "C": "About 207 million",
-    "D": "Alternative C"
-   },
-   "answer": "C",
-   "explanation": "Correct answer: About 207 million. Broadband subscribers reached about 161 million. Source: PMS GK PDF p.48.",
-   "section": "Current Affairs · CA-52 · Pakistan Economic Survey 2025–26 & Budget",
-   "sources": [
-    "PMS GK PDF p.48"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Current Affairs",
-   "syllabusSection": "f",
-   "syllabusSubPoint": "iv"
-  },
-  {
-   "id": 891,
-   "srcId": "pms-gk-0891",
-   "text": "Which tech company announced installing a quantum computer at MIT in December 2026?",
-   "options": {
-    "A": "Sargodha",
-    "B": "Google",
-    "C": "Halite",
-    "D": "Majlis-e-Shoora"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: Google. It was reported as its first on-premises deployment. Source: PMS GK PDF p.59.",
-   "section": "Current Affairs · CA-56 · Latest to 12 Dec 2026: UN Secretary-General",
-   "sources": [
-    "PMS GK PDF p.59"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Current Affairs",
-   "syllabusSection": "f",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 1107,
-   "srcId": "pms-gk-1107",
-   "text": "PSDP stands for?",
-   "options": {
-    "A": "Public Sector Development Programme",
-    "B": "CD4 T-helper cells",
-    "C": "Alternative A",
-    "D": "Minsk, Belarus"
-   },
-   "answer": "A",
-   "explanation": "Correct answer: Public Sector Development Programme. It is the federal development budget, approved by the National Economic Council. Source: PMS GK PDF p.73.",
-   "section": "Pakistan Affairs · PK-E3 · Pakistan Economy: Basics & Terms",
-   "sources": [
-    "PMS GK PDF p.73"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Pakistan Affairs",
-   "syllabusSection": "f",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 1503,
-   "srcId": "pms-gk-1503",
-   "text": "NADRA (CNIC database) was established in?",
-   "options": {
-    "A": "2000",
-    "B": "2002",
-    "C": "1994",
-    "D": "2006"
-   },
-   "answer": "A",
-   "explanation": "Correct answer: 2000. It is among the world's largest national biometric databases. Source: PMS GK PDF p.93.",
-   "section": "Pakistan Affairs · PK-E2 · Pakistan's Institutions",
-   "sources": [
-    "PMS GK PDF p.93"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Pakistan Affairs",
-   "syllabusSection": "f",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 2805,
-   "srcId": "pms-gk-2805",
-   "text": "AQI stands for?",
-   "options": {
-    "A": "Air Quality Index",
-    "B": "Accept / agree",
-    "C": "Lord Minto",
-    "D": "Vladimir Lenin"
-   },
-   "answer": "A",
-   "explanation": "Correct answer: Air Quality Index. PM2.5 particles are the most harmful. Source: PMS GK PDF p.161.",
-   "section": "Everyday Science · D-31 · Environment, Energy & Climate",
-   "sources": [
-    "PMS GK PDF p.161"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "f",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 2959,
-   "srcId": "pms-gk-2959",
-   "text": "Who invented the first computer design (Analytical Engine)?",
-   "options": {
-    "A": "(4x + 3)²",
-    "B": "Army camp",
-    "C": "Charles Babbage",
-    "D": "Alternative A"
-   },
-   "answer": "C",
-   "explanation": "Correct answer: Charles Babbage. Called the father of the computer. Source: PMS GK PDF p.168.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.168"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "f",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 2960,
-   "srcId": "pms-gk-2960",
-   "text": "Who is called the first computer programmer?",
-   "options": {
-    "A": "Javokhir Sindarov",
-    "B": "Ada Lovelace",
-    "C": "Rafael Grossi",
-    "D": "Alexander Zverev / Mirra Andreeva"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: Ada Lovelace. She wrote notes on the Analytical Engine. Source: PMS GK PDF p.168.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.168"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "f",
-   "syllabusSubPoint": "i"
-  },
   {
    "id": 3426,
    "srcId": "pms-gk-3426",
@@ -318,7 +142,7 @@
    "options": {
     "A": "New Zealand",
     "B": "Brussels, Belgium",
-    "C": "Alternative A",
+    "C": "Clostridium tetani",
     "D": "Ctrl+Z / Ctrl+Y"
    },
    "answer": "D",
@@ -361,7 +185,7 @@
    "text": "Every Excel formula begins with?",
    "options": {
     "A": "#",
-    "B": "Alternative A",
+    "B": "Azad Kashmir and Khyber Pakhtunkhwa",
     "C": "$",
     "D": "="
    },
@@ -429,7 +253,7 @@
     "A": "Second Anglo-Afghan War",
     "B": "10th",
     "C": "Markup language",
-    "D": "Alternative A"
+    "D": "Aisam-ul-Haq Qureshi"
    },
    "answer": "C",
    "explanation": "Correct answer: Markup language. It structures web pages, CSS styles them and JavaScript adds behaviour. HTTPS is HTTP encrypted with SSL/TLS. Source: PMS GK PDF p.192.",
@@ -559,9 +383,9 @@
    "text": "Moore's Law states that?",
    "options": {
     "A": "Forests and sustainable production and consumption",
-    "B": "Alternative A",
+    "B": "Cleaning of blood by a machine when kidneys fail",
     "C": "Transistors on a chip double about every two years",
-    "D": "Alternative B"
+    "D": "Total internal reflection / refraction in hot air"
    },
    "answer": "C",
    "explanation": "Correct answer: Transistors on a chip double about every two years. Gordon Moore, an Intel co-founder, made the prediction in 1965. Source: PMS GK PDF p.193.",
@@ -604,7 +428,7 @@
    "options": {
     "A": "Tedros Adhanom Ghebreyesus",
     "B": "Paetongtarn Shinawatra",
-    "C": "Alternative A",
+    "C": "Union victory in the US Civil War",
     "D": "Internet of Things"
    },
    "answer": "D",
@@ -737,7 +561,7 @@
     "A": "(4x + 3)²",
     "B": "Army camp",
     "C": "Google researchers",
-    "D": "Alternative A"
+    "D": "Chao Phraya"
    },
    "answer": "C",
    "explanation": "Correct answer: Google researchers. Transformers use 'attention' to process text and power GPT, Gemini and Claude. Source: PMS GK PDF p.193.",
@@ -778,9 +602,9 @@
    "srcId": "pms-gk-3455",
    "text": "Nobel Physics 2024 went to John Hopfield and Geoffrey Hinton for?",
    "options": {
-    "A": "Security Council recommends; General Assembly appoints",
-    "B": "W.A.J. Archbold, Principal of MAO College",
-    "C": "Binds haemoglobin far more strongly than oxygen",
+    "A": "Pioneering experiments on quark confinement and asymptotic freedom in nuclear physics",
+    "B": "Breakthrough observations of gravitational waves from merging neutron stars and black holes",
+    "C": "Landmark discoveries of superconductivity in twisted bilayer graphene and related materials",
     "D": "Foundational work on artificial neural networks / machine learning"
    },
    "answer": "D",
@@ -867,9 +691,9 @@
    "text": "Difference between compiler and interpreter?",
    "options": {
     "A": "A compiler translates the whole program at once; an interpreter translates line by line",
-    "B": "Official residence of the British Prime Minister",
-    "C": "Red light scatters least and travels farthest",
-    "D": "Health (life expectancy), education and income"
+    "B": "A region of space with gravity so strong that not even light escapes",
+    "C": "Security cooperation and an action plan against drug trafficking",
+    "D": "Gadi Eisenkot (Yashar party), a former IDF chief: Israel Defense Forces"
    },
    "answer": "A",
    "explanation": "Correct answer: A compiler translates the whole program at once; an interpreter translates line by line. C and C++ are compiled. Python and JavaScript are usually interpreted. Source: PMS GK PDF p.194.",
@@ -1000,11 +824,11 @@
    "options": {
     "A": "Hazrat Muawiya (RA), in the Mediterranean",
     "B": "A swarming grasshopper that damages crops",
-    "C": "Alternative A",
+    "C": "Bill Gates & Paul Allen / Steve Jobs & Steve Wozniak",
     "D": "Logging in with two different proofs, e.g. password + OTP"
    },
    "answer": "D",
-   "explanation": "Correct answer: Logging in with two different proofs, e.g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. It sharply reduces account hacking. Source: PMS GK PDF p.194.",
+   "explanation": "Correct answer: Logging in with two different proofs, e.g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. It sharply reduces account hacking. Source: PMS GK PDF p.194.",
    "section": "Computer & AI · F-3 · Computer Concepts",
    "sources": [
     "PMS GK PDF p.194"
@@ -1130,8 +954,8 @@
    "srcId": "pms-gk-3473",
    "text": "Difference between a web browser and a search engine?",
    "options": {
-    "A": "Captain Karnal Sher Khan and Havaldar Lalak Jan",
-    "B": "A series of large ocean waves from undersea disturbances",
+    "A": "An unspecialised cell that can develop into other cell types",
+    "B": "Supreme Court's original jurisdiction in matters of public importance",
     "C": "Article 58(2)(b) — presidential power to dissolve the National Assembly",
     "D": "A browser (Chrome) opens websites; a search engine (Google) finds them"
    },
@@ -1439,7 +1263,7 @@
    "text": "MAC address is?",
    "options": {
     "A": "Binds haemoglobin far more strongly than oxygen",
-    "B": "Alternative A",
+    "B": "Functions and rules of procedure of the CCI",
     "C": "A 48-bit hardware address of a network card",
     "D": "Newton's third law / conservation of momentum"
    },
@@ -1482,10 +1306,10 @@
    "srcId": "pms-gk-3489",
    "text": "Firewall's function?",
    "options": {
-    "A": "Alternative A",
+    "A": "Water delivered drop by drop near plant roots",
     "B": "Filtering network traffic by security rules",
-    "C": "Alternative B",
-    "D": "Alternative C"
+    "C": "Farthest humans have travelled from Earth",
+    "D": "Caretaker governments & Election Commission"
    },
    "answer": "B",
    "explanation": "Correct answer: Filtering network traffic by security rules. It can be hardware or software. Source: PMS GK PDF p.195.",
@@ -1504,9 +1328,9 @@
    "srcId": "pms-gk-3490",
    "text": "Phishing is?",
    "options": {
-    "A": "It tends to weaken it and bring drought and heat risk",
-    "B": "Compensating vulnerable countries for climate-related losses",
-    "C": "A low-pressure system with spiralling winds",
+    "A": "Encrypting sensitive files at rest using AES-256 on a corporate file server",
+    "B": "Scanning network ports with automated tools to map vulnerable services on a LAN",
+    "C": "Creating offline backups of critical data on encrypted removable storage media",
     "D": "Fraudulent messages tricking users into revealing credentials"
    },
    "answer": "D",
@@ -1658,7 +1482,7 @@
    "srcId": "pms-gk-3497",
    "text": "The Turing Test evaluates?",
    "options": {
-    "A": "Alternative A",
+    "A": "Delivers instructions to cells to make a viral protein",
     "B": "Socrates → Plato → Aristotle → Alexander the Great",
     "C": "Whether a machine's conversation can pass as human",
     "D": "Sufiyan Muqeem (Peshawar Zalmi), 22 wickets"
@@ -1702,7 +1526,7 @@
    "srcId": "pms-gk-3499",
    "text": "Subset of AI where systems learn patterns from data?",
    "options": {
-    "A": "Alternative A",
+    "A": "Bubonic plague",
     "B": "7th NFC Award",
     "C": "Machine learning",
     "D": "Sir Abdul Rashid"
@@ -1796,7 +1620,7 @@
     "D": "Karel Čapek's play R.U.R"
    },
    "answer": "D",
-   "explanation": "Correct answer: Karel Čapek's play R.U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. . Isaac Asimov wrote the 'Three Laws of Robotics'. Source: PMS GK PDF p.196.",
+   "explanation": "Correct answer: Karel Čapek's play R.U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. . Isaac Asimov wrote the 'Three Laws of Robotics'. Source: PMS GK PDF p.196.",
    "section": "Computer & AI · F-6 · AI & Emerging Technology",
    "sources": [
     "PMS GK PDF p.196"
@@ -1923,8 +1747,8 @@
    "text": "Moore's Law (1965) predicted?",
    "options": {
     "A": "Higher speed, lower latency, more connected devices",
-    "B": "Alternative A",
-    "C": "Alternative B",
+    "B": "Collapse of the Novi Sad railway station canopy",
+    "C": "Free and compulsory education for children aged 5–16",
     "D": "Transistors on a chip roughly double every two years"
    },
    "answer": "D",
@@ -1966,10 +1790,10 @@
    "srcId": "pms-gk-3513",
    "text": "VR vs AR?",
    "options": {
-    "A": "Institute for Economics and Peace (IEP), Sydney",
+    "A": "VR fully replaces the real environment; AR only adds small text labels on a phone screen",
     "B": "VR immerses in a virtual world; AR overlays digital content on the real world",
-    "C": "Lahore Fort (with Shalimar) and Rohtas Fort",
-    "D": "Violet, Indigo, Blue, Green, Yellow, Orange, Red"
+    "C": "Both VR and AR describe the exact same headset feature with no practical distinction",
+    "D": "VR is limited to video games while AR is limited to turn-by-turn driving navigation maps"
    },
    "answer": "B",
    "explanation": "Correct answer: VR immerses in a virtual world; AR overlays digital content on the real world. Pokémon Go is an example of AR. Source: PMS GK PDF p.197.",
@@ -2011,7 +1835,7 @@
    "text": "Processing data near its source rather than in a central cloud?",
    "options": {
     "A": "Edge computing",
-    "B": "Alternative A",
+    "B": "Fazal Mahmood",
     "C": "El Fasher",
     "D": "South Africa"
    },
@@ -2047,7 +1871,7 @@
    "alreadyCorrect": false,
    "category": "Computer & AI",
    "syllabusSection": "f",
-   "syllabusSubPoint": "v"
+   "syllabusSubPoint": "iv"
   },
   {
    "id": 3517,
@@ -2164,7 +1988,7 @@
    "srcId": "pms-gk-3522",
    "text": "URL stands for?",
    "options": {
-    "A": "Alternative A",
+    "A": "Formic (methanoic) acid",
     "B": "Lightning rod",
     "C": "Uniform Resource Locator",
     "D": "About 2 years"
@@ -2209,7 +2033,7 @@
    "text": "ISP stands for?",
    "options": {
     "A": "About 695,081 miles",
-    "B": "Alternative A",
+    "B": "Auto Outline",
     "C": "French Alps",
     "D": "Internet Service Provider"
    },
@@ -2232,7 +2056,7 @@
    "options": {
     "A": "Justice Ayesha Malik",
     "B": "Portable Document Format",
-    "C": "Alternative A",
+    "C": "Leonardo da Vinci",
     "D": "Michelle Bachelet"
    },
    "answer": "B",
@@ -2255,7 +2079,7 @@
     "A": "Atacama Desert",
     "B": "National Electric Vehicle Policy",
     "C": "Graphics Interchange Format",
-    "D": "Alternative A"
+    "D": "Calling (Caller) Line Identification"
    },
    "answer": "C",
    "explanation": "Correct answer: Graphics Interchange Format. It supports animation. Source: PMS GK PDF p.197.",
@@ -2384,9 +2208,9 @@
    "srcId": "pms-gk-3532",
    "text": "ASCII stands for?",
    "options": {
-    "A": "Alternative A",
-    "B": "Alternative B",
-    "C": "Alternative C",
+    "A": "Charles Martel stopped the Umayyad advance",
+    "B": "Nucleic acid (DNA or RNA) in a protein coat",
+    "C": "Transistors on a chip double about every two years",
     "D": "American Standard Code for Information Interchange"
    },
    "answer": "D",
@@ -2519,7 +2343,7 @@
     "A": "9th Amendment",
     "B": "Large Language Model",
     "C": "About 2,640 km",
-    "D": "Alternative A"
+    "D": "Dead Sea shore"
    },
    "answer": "B",
    "explanation": "Correct answer: Large Language Model. It is trained on huge text datasets to predict and generate language. Source: PMS GK PDF p.198.",
@@ -2541,7 +2365,7 @@
     "A": "No atmosphere to scatter sunlight",
     "B": "Generative Pre-trained Transformer",
     "C": "Conduction, convection and radiation",
-    "D": "Alternative A"
+    "D": "Robert Clive defeated Siraj-ud-Daula"
    },
    "answer": "B",
    "explanation": "Correct answer: Generative Pre-trained Transformer. The transformer architecture came from Google's 2017 paper. Source: PMS GK PDF p.198.",
@@ -2563,7 +2387,7 @@
     "A": "Gabriel García Márquez",
     "B": "Attention Is All You Need",
     "C": "Rouble / Lira",
-    "D": "Alternative A"
+    "D": "Boron or cadmium"
    },
    "answer": "B",
    "explanation": "Correct answer: Attention Is All You Need. It was written by Google researchers. Source: PMS GK PDF p.198.",
@@ -2738,7 +2562,7 @@
    "options": {
     "A": "AI that produces new text, images, audio or code",
     "B": "Vibrating water molecules with microwaves",
-    "C": "Alternative A",
+    "C": "Rapid Support Forces (RSF), led by Mohamed Hamdan Dagalo",
     "D": "Orangi Pilot Project (Karachi) and the Comilla model"
    },
    "answer": "A",
@@ -2761,7 +2585,7 @@
     "A": "Diversion of the Amu Darya and Syr Darya for irrigation",
     "B": "Binding greenhouse-gas cuts for developed countries",
     "C": "A confident but false or made-up AI output",
-    "D": "Alternative A"
+    "D": "International Non-Governmental Organisation"
    },
    "answer": "C",
    "explanation": "Correct answer: A confident but false or made-up AI output. Users should verify AI claims. Source: PMS GK PDF p.198.",
@@ -2780,7 +2604,7 @@
    "srcId": "pms-gk-3550",
    "text": "What is 'prompt engineering'?",
    "options": {
-    "A": "Alternative A",
+    "A": "Complaints about interference with water supplies",
     "B": "Karl Marx (and Engels), The Communist Manifesto",
     "C": "Photochemical and particulate (PM2.5) pollution",
     "D": "Crafting inputs to guide an AI model's output"
@@ -2978,7 +2802,7 @@
    "srcId": "pms-gk-3562",
    "text": "What is 'blockchain'?",
    "options": {
-    "A": "Alternative A",
+    "A": "Computing using qubits that can be in superposition",
     "B": "Newton's third law / conservation of momentum",
     "C": "A distributed, tamper-resistant ledger of linked blocks",
     "D": "Refraction, reflection and dispersion in raindrops"
@@ -2994,6 +2818,28 @@
    "category": "Computer & AI",
    "syllabusSection": "f",
    "syllabusSubPoint": "v"
+  },
+  {
+   "id": 3563,
+   "srcId": "pms-gk-3563",
+   "text": "Who created Bitcoin (pseudonym)?",
+   "options": {
+    "A": "Satoshi Nakamoto",
+    "B": "New Zealand",
+    "C": "Brussels, Belgium",
+    "D": "The Hague, Netherlands"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Satoshi Nakamoto. The white paper appeared in 2008. Source: PMS GK PDF p.199.",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "sources": [
+    "PMS GK PDF p.199"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Computer & AI",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "vii"
   },
   {
    "id": 3564,
@@ -3024,7 +2870,7 @@
    "options": {
     "A": "Higher speed, lower latency, more connected devices",
     "B": "An informal, secret, non-binding Security Council vote",
-    "C": "Alternative A",
+    "C": "A single layer of carbon atoms in a hexagonal lattice",
     "D": "Temperature at which air becomes saturated and dew forms"
    },
    "answer": "A",
@@ -3044,7 +2890,7 @@
    "srcId": "pms-gk-3566",
    "text": "What is 'quantum computing'?",
    "options": {
-    "A": "Alternative A",
+    "A": "A device converting sunlight directly to electricity",
     "B": "Computing using qubits that can be in superposition",
     "C": "International Year of Quantum Science and Technology",
     "D": "Security Council recommends; General Assembly appoints"
@@ -3069,7 +2915,7 @@
     "A": "AI-generated fake audio or video imitating real people",
     "B": "Malware that encrypts files and demands payment",
     "C": "National Technology Fund under the Ministry of IT",
-    "D": "Alternative A"
+    "D": "Allah's words conveyed in the Prophet's ﷺ wording"
    },
    "answer": "A",
    "explanation": "Correct answer: AI-generated fake audio or video imitating real people. It raises misinformation concerns. Source: PMS GK PDF p.199.",
@@ -3110,10 +2956,10 @@
    "srcId": "pms-gk-3569",
    "text": "What is 'phishing'?",
    "options": {
-    "A": "Something that distracts from the real issue",
-    "B": "International trade in endangered species of wild fauna and flora",
+    "A": "Sending large volumes of unsolicited commercial email to random addresses (spamming)",
+    "B": "Running automated password-guessing tools against a login page (brute-force attack)",
     "C": "Tricking people into giving sensitive information via fake messages",
-    "D": "Crown Prince Mohammed bin Salman, President Erdoğan and PM Shehbaz Sharif"
+    "D": "Installing a keylogger that records everything typed and sends it to an attacker"
    },
    "answer": "C",
    "explanation": "Correct answer: Tricking people into giving sensitive information via fake messages. Often by email or SMS. Source: PMS GK PDF p.199.",
@@ -3551,9 +3397,9 @@
    "text": "MS Word's original name (1983)?",
    "options": {
     "A": "Multi-Tool Word",
-    "B": "Chief Justice Iftikhar Muhammad Chaudhry",
-    "C": "25th Amendment",
-    "D": "Option B"
+    "B": "WordPerfect",
+    "C": "MS Write",
+    "D": "WordStar"
    },
    "answer": "A",
    "explanation": "Correct answer: Multi-Tool Word. It was developed by Charles Simonyi and Richard Brodie. Source: PMS GK PDF p.230.",
@@ -3618,8 +3464,8 @@
    "options": {
     "A": "Sanae Takaichi",
     "B": "Font dialog box",
-    "C": "Option B",
-    "D": "1556 to 1605"
+    "C": "Paragraph dialog box",
+    "D": "Find and Replace dialog"
    },
    "answer": "B",
    "explanation": "Correct answer: Font dialog box. Ctrl+B is bold, Ctrl+I italic and Ctrl+U underline. Source: PMS GK PDF p.235.",
@@ -3810,6 +3656,28 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 4648,
+   "srcId": "pms-gk-4648",
+   "text": "Electronic copy viewed on screen is called?",
+   "options": {
+    "A": "Jonas Salk (injected) and Albert Sabin",
+    "B": "Evaporation absorbs heat",
+    "C": "Soft copy",
+    "D": "Living Indus Initiative"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Soft copy. A printout is called a hard copy. Source: PMS GK PDF p.256.",
+   "section": "PMS/PPSC Past Papers · J-13 · PPSC Junior Clerk (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.256"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 4650,
    "srcId": "pms-gk-4650",
    "text": "DOS stands for?",
@@ -3876,6 +3744,28 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 4656,
+   "srcId": "pms-gk-4656",
+   "text": "Fourth-generation computers are associated with?",
+   "options": {
+    "A": "Zanjir-e-Adl",
+    "B": "Mohenjo-daro",
+    "C": "Microprocessors",
+    "D": "Mawdu'"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Microprocessors. The generations: 1st vacuum tubes, 2nd transistors, 3rd integrated circuits, 4th microprocessors, 5th AI. Source: PMS GK PDF p.257.",
+   "section": "PMS/PPSC Past Papers · J-13 · PPSC Junior Clerk (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.257"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 4658,
    "srcId": "pms-gk-4658",
    "text": "Default proofing language of MS Word (standard install)?",
@@ -3925,7 +3815,7 @@
    "text": "Malware disguised as useful software?",
    "options": {
     "A": "Trojan horse",
-    "B": "Alternative A",
+    "B": "Sedimentary rocks",
     "C": "Leo Tolstoy",
     "D": "Justice Jawwad S. Khawaja's judgment"
    },
@@ -4272,6 +4162,28 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 5141,
+   "srcId": "pms-gk-5141",
+   "text": "Word shortcut for superscript?",
+   "options": {
+    "A": "Joint Photographic Experts Group",
+    "B": "Network hardware (NIC), permanently",
+    "C": "Ctrl + Shift + =",
+    "D": "Mount Kosciuszko"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Ctrl + Shift + =. Ctrl + = gives subscript. Source: PMS GK PDF p.281.",
+   "section": "PMS/PPSC Past Papers · J-21 · PPSC Assistant (S&GAD) 2024 – Paper 3",
+   "sources": [
+    "PMS GK PDF p.281"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "ii"
+  },
+  {
    "id": 5173,
    "srcId": "pms-gk-5173",
    "text": "Telecom operator serving Gilgit-Baltistan and AJK?",
@@ -4298,10 +4210,10 @@
    "srcId": "pms-gk-5185",
    "text": "PEEDA stands for?",
    "options": {
-    "A": "Plants making glucose from CO₂ and water using sunlight",
+    "A": "98th (up from 103rd), with visa-free access to 31 destinations",
     "B": "A presidential system with indirect election via Basic Democrats",
     "C": "Punjab Employees Efficiency, Discipline and Accountability Act",
-    "D": "Adopting the title 'Quaid-e-Azam' for Jinnah"
+    "D": "The Security Council recommends; the General Assembly appoints"
    },
    "answer": "C",
    "explanation": "Correct answer: Punjab Employees Efficiency, Discipline and Accountability Act. It governs disciplinary action against civil servants. Source: PMS GK PDF p.283.",
@@ -4433,7 +4345,7 @@
     "A": "Multi-Tool Word",
     "B": "اکھاڑنا",
     "C": "Mirza Muhammad Hasan Qateel",
-    "D": "Alternative A"
+    "D": "Ankara, Türkiye"
    },
    "answer": "A",
    "explanation": "Correct answer: Multi-Tool Word. It started on Xenix and MS-DOS. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.295.",
@@ -4546,7 +4458,7 @@
     "D": "Krona / krone"
    },
    "answer": "C",
-   "explanation": "Correct answer: .xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. Macro-enabled workbooks use.xlsm. Source: PMS GK PDF p.303.",
+   "explanation": "Correct answer: .xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. Macro-enabled workbooks use.xlsm. Source: PMS GK PDF p.303.",
    "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
    "sources": [
     "PMS GK PDF p.303"
@@ -4585,7 +4497,7 @@
    "text": "Excel feature that keeps header rows visible while scrolling?",
    "options": {
     "A": "Global Terrorism Index",
-    "B": "Alternative A",
+    "B": "Third review",
     "C": "Freeze Panes",
     "D": "Economic Participation and Opportunity"
    },
@@ -4644,6 +4556,28 @@
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "f",
    "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5772,
+   "srcId": "pms-gk-5772",
+   "text": "Word shortcut to change text case?",
+   "options": {
+    "A": "to",
+    "B": "Munir Niazi",
+    "C": "Shift + F3",
+    "D": "Zhu Rongji"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Shift + F3. It cycles between lower, UPPER and Title case. Source: PMS GK PDF p.311.",
+   "section": "PMS/PPSC Past Papers · J-37 · PPSC Junior Clerk 2025 (Paper 2)",
+   "sources": [
+    "PMS GK PDF p.311"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "ii"
   },
   {
    "id": 5800,

@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-16 — PMS GK syllabus pass 3 (manual map, a.xif, distractors)
+
+### Changed
+- **Authoritative classification:** `data/practice/pms-gk-syllabus/manual-map.json` (6,346 id → `section.subpoint` decisions from batched manual review); build uses this map instead of regex classifiers.
+- **a.vi** trimmed to **~103** genuine global-issues items; **a.xif** added — “World countries: capitals, currencies, leaders & facts” (**~1,799** items).
+- **Distractors:** Hand overrides in `manual-map.json` plus automated type fixes; verifier rejects `Option [A-D]` placeholders and duplicate options.
+- **UI:** Section views hide empty sub-points; header counts only sub-points with MCQs.
+
 ## 2026-12-16 — PMS GK syllabus pass 2 (classification, explanations, distractors)
 
 ### Changed

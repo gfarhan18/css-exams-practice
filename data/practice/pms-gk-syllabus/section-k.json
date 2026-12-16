@@ -1,30 +1,8 @@
 {
  "section": "k",
  "title": "Islamic Studies",
- "count": 234,
+ "count": 322,
  "questions": [
-  {
-   "id": 1050,
-   "srcId": "pms-gk-1050",
-   "text": "Military operation against Lal Masjid (Islamabad), July 2007, was called?",
-   "options": {
-    "A": "Deng Xiaoping",
-    "B": "Robben Island",
-    "C": "Brussels, Belgium",
-    "D": "Operation Silence"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: Operation Silence. Its aftermath contributed to the rise of the TTP (formed December 2007). Source: PMS GK PDF p.69.",
-   "section": "Pakistan Affairs · PK-H6 · Pakistan 1958–2009: Milestones",
-   "sources": [
-    "PMS GK PDF p.69"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Pakistan Affairs",
-   "syllabusSection": "k",
-   "syllabusSubPoint": "all"
-  },
   {
    "id": 1116,
    "srcId": "pms-gk-1116",
@@ -121,7 +99,7 @@
     "A": "Surah At-Tawbah",
     "B": "Lok Virsa",
     "C": "Lord Wavell",
-    "D": "Alternative A"
+    "D": "Zohran Mamdani"
    },
    "answer": "A",
    "explanation": "Correct answer: Surah At-Tawbah. Surah An-Naml contains Bismillah twice, once at the start and once inside (verse 30). Source: PMS GK PDF p.200.",
@@ -520,7 +498,7 @@
     "D": "2.9%"
    },
    "answer": "C",
-   "explanation": "Correct answer: 2.5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. . The Nisab is 7.5 tola of gold or 52.5 tola of silver. Ushr on crops is 10% for rain-fed land and 5% for irrigated land. Source: PMS GK PDF p.202.",
+   "explanation": "Correct answer: 2.5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. . The Nisab is 7.5 tola of gold or 52.5 tola of silver. Ushr on crops is 10% for rain-fed land and 5% for irrigated land. Source: PMS GK PDF p.202.",
    "section": "Islamiat · G-3 · Fiqh, Hadith & Pillars",
    "sources": [
     "PMS GK PDF p.202"
@@ -582,7 +560,7 @@
    "options": {
     "A": "Imam Abu Hanifa",
     "B": "Calcium sulphate hemihydrate",
-    "C": "Alternative A",
+    "C": "Abu Sufyan",
     "D": "Myocardial infarction"
    },
    "answer": "A",
@@ -649,7 +627,7 @@
     "A": "Transistors on a chip roughly double every two years",
     "B": "Diphtheria, tetanus, pertussis, hepatitis B and Hib",
     "C": "Ten Companions given glad tidings of Paradise",
-    "D": "Alternative A"
+    "D": "Aam-ul-Feel (Year of the Elephant), about 570–571 AD"
    },
    "answer": "C",
    "explanation": "Correct answer: Ten Companions given glad tidings of Paradise. They include the four Caliphs, Talha, Zubair, Abdur Rahman bin Auf, Saad bin Abi Waqqas, Saeed bin Zaid and Abu Ubaidah bin Jarrah. Source: PMS GK PDF p.202.",
@@ -933,7 +911,7 @@
    "text": "Surah called 'Ahsan-ul-Qasas' (the best of stories)?",
    "options": {
     "A": "Hazrat Zainab bint Khuzaimah",
-    "B": "Alternative A",
+    "B": "Civil Disobedience Movement",
     "C": "Bernard Baruch",
     "D": "Surah Yusuf"
    },
@@ -1000,8 +978,8 @@
    "options": {
     "A": "Roger Federer and Novak Djokovic",
     "B": "Wuquf at Arafat",
-    "C": "Alternative A",
-    "D": "Alternative B"
+    "C": "Copper, zinc and nickel",
+    "D": "Stapes (stirrup), in the middle ear"
    },
    "answer": "B",
    "explanation": "Correct answer: Wuquf at Arafat. There are three types of Hajj: Ifrad, Qiran and Tamattu. Source: PMS GK PDF p.203.",
@@ -1126,6 +1104,28 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 3632,
+   "srcId": "pms-gk-3632",
+   "text": "Prophet who rebuilt the Kaaba with his son?",
+   "options": {
+    "A": "Hazrat Ibrahim with Hazrat Ismail",
+    "B": "Hazrat Zainab bint Khuzaimah",
+    "C": "Jack Kilby",
+    "D": "12th Amendment"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Hazrat Ibrahim with Hazrat Ismail. Maqam-e-Ibrahim, the stone he stood on, is near the Kaaba. Zamzam sprang for baby Ismail and his mother Hajra. Source: PMS GK PDF p.203.",
+   "section": "Islamiat · G-5 · Prophets in the Quran",
+   "sources": [
+    "PMS GK PDF p.203"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 3633,
    "srcId": "pms-gk-3633",
    "text": "Prophet to whom iron was made soft?",
@@ -1137,6 +1137,28 @@
    },
    "answer": "D",
    "explanation": "Correct answer: Hazrat Dawud. He made armour and received the Zabur. He killed Jalut (Goliath). Source: PMS GK PDF p.203.",
+   "section": "Islamiat · G-5 · Prophets in the Quran",
+   "sources": [
+    "PMS GK PDF p.203"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3634,
+   "srcId": "pms-gk-3634",
+   "text": "Prophet who controlled the wind and jinn and understood animals?",
+   "options": {
+    "A": "Daniel Noboa",
+    "B": "Hazrat Sulaiman",
+    "C": "Recep Tayyip Erdoğan",
+    "D": "Muhammad Bashir"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Hazrat Sulaiman. His story with the hoopoe and Queen Bilqis is in Surah An-Naml. Source: PMS GK PDF p.203.",
    "section": "Islamiat · G-5 · Prophets in the Quran",
    "sources": [
     "PMS GK PDF p.203"
@@ -1197,7 +1219,7 @@
    "text": "Prophet sent to the people of 'Aad'?",
    "options": {
     "A": "Khyber Pakhtunkhwa",
-    "B": "Alternative A",
+    "B": "Shahbaz Ahmad",
     "C": "53 of 120",
     "D": "Hazrat Hud"
    },
@@ -1240,8 +1262,8 @@
    "srcId": "pms-gk-3639",
    "text": "Prophet sent to Madyan, known for honest weights and measures?",
    "options": {
-    "A": "Alternative A",
-    "B": "Alternative B",
+    "A": "Abdul Qadir",
+    "B": "Amir Khusro",
     "C": "Hazrat Shuaib",
     "D": "Article 239"
    },
@@ -1313,6 +1335,28 @@
    },
    "answer": "C",
    "explanation": "Correct answer: Six. (Yunus, Hud, Yusuf, Ibrahim, Nuh, Muhammad). Surah Maryam is named after the mother of Isa (AS), not a prophet. Source: PMS GK PDF p.204.",
+   "section": "Islamiat · G-5 · Prophets in the Quran",
+   "sources": [
+    "PMS GK PDF p.204"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3643,
+   "srcId": "pms-gk-3643",
+   "text": "Prophet who received revelation at Mount Tur (Sinai)?",
+   "options": {
+    "A": "Hazrat Musa",
+    "B": "Muhammad ibn Musa al-Khwarizmi",
+    "C": "Name and territories: Islamic Republic of Pakistan",
+    "D": "Kyrgyzstan, Tajikistan, Afghanistan, Pakistan"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Hazrat Musa. His title is 'Kalimullah'. His brother Haroon (AS) was also a prophet. Source: PMS GK PDF p.204.",
    "section": "Islamiat · G-5 · Prophets in the Quran",
    "sources": [
     "PMS GK PDF p.204"
@@ -1528,7 +1572,7 @@
    "options": {
     "A": "Hazrat Abu Bakr (RA), led by Zaid bin Thabit",
     "B": "Replacing a failed organ with a donor organ",
-    "C": "Alternative A",
+    "C": "A distributed, tamper-resistant ledger of linked blocks",
     "D": "It is the anniversary of Alfred Nobel's death"
    },
    "answer": "A",
@@ -1614,7 +1658,7 @@
    "srcId": "pms-gk-3657",
    "text": "The Prophet ﷺ was born in?",
    "options": {
-    "A": "Alternative A",
+    "A": "Hyperspectral earth-observation satellite",
     "B": "Aam-ul-Feel (Year of the Elephant), about 570–571 AD",
     "C": "A confident but false or made-up AI output",
     "D": "Can reproduce only inside living host cells"
@@ -1792,7 +1836,7 @@
    "options": {
     "A": "Hazrat Abu Ayyub Ansari",
     "B": "Masjid Quba",
-    "C": "Alternative A",
+    "C": "To die",
     "D": "insult"
    },
    "answer": "B",
@@ -2101,7 +2145,7 @@
     "A": "Ahsan Iqbal",
     "B": "Anne Carson",
     "C": "Harun al-Rashid and especially al-Ma'mun",
-    "D": "Alternative A"
+    "D": "Yeast (fermentation) / Lactobacillus"
    },
    "answer": "C",
    "explanation": "Correct answer: Harun al-Rashid and especially al-Ma'mun. Greek works were translated into Arabic there. Source: PMS GK PDF p.206.",
@@ -2121,7 +2165,7 @@
    "text": "Founder of Umayyad rule in Spain (756)?",
    "options": {
     "A": "Khyber Pakhtunkhwa",
-    "B": "Alternative A",
+    "B": "Ibn Arabi",
     "C": "Abd al-Rahman I",
     "D": "53 of 120"
    },
@@ -2188,7 +2232,7 @@
    "options": {
     "A": "Under the skin (subcutaneous) and around organs",
     "B": "Persians (Sassanids), under Sa'd bin Abi Waqqas",
-    "C": "Alternative A",
+    "C": "The dead are soon forgotten; life is transient",
     "D": "Third review of the EFF and second review of the RSF"
    },
    "answer": "B",
@@ -2292,13 +2336,35 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 3688,
+   "srcId": "pms-gk-3688",
+   "text": "Fatimids founded Cairo in?",
+   "options": {
+    "A": "969 AD",
+    "B": "480 AD",
+    "C": "680 AD",
+    "D": "730 AD"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 969 AD. Al-Azhar was founded in 970. Source: PMS GK PDF p.206.",
+   "section": "Islamiat · G-8 · Islamic History: Caliphates & Dynasties",
+   "sources": [
+    "PMS GK PDF p.206"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 3689,
    "srcId": "pms-gk-3689",
    "text": "Founder of the Seljuk empire?",
    "options": {
     "A": "Primary data",
     "B": "Hazrat Mus'ab bin Umair",
-    "C": "Alternative A",
+    "C": "Article 31",
     "D": "Tughril Beg"
    },
    "answer": "D",
@@ -2452,7 +2518,7 @@
    "options": {
     "A": "Stop the spread of nuclear weapons",
     "B": "A Muslim who met a Companion",
-    "C": "Alternative A",
+    "C": "To tempt with false promises",
     "D": "Mulla Wajhi"
    },
    "answer": "B",
@@ -2760,11 +2826,33 @@
    "options": {
     "A": "Roger Federer and Novak Djokovic",
     "B": "Hazrat Maymunah",
-    "C": "Alternative A",
-    "D": "Alternative B"
+    "C": "4 years",
+    "D": "Hingol River"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Maymunah. They married in 7 AH. Source: PMS GK PDF p.207.",
+   "section": "Islamiat · G-10 · Family & Companions of the Prophet ‫ﷺ‬",
+   "sources": [
+    "PMS GK PDF p.207"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3712,
+   "srcId": "pms-gk-3712",
+   "text": "Mother of the Believers who was Umar's daughter?",
+   "options": {
+    "A": "Abu Bakr, Umar, Usman, Ali",
+    "B": "661 AD",
+    "C": "Purna Swaraj",
+    "D": "Hazrat Hafsa"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Hazrat Hafsa. She kept the Mushaf. Source: PMS GK PDF p.207.",
    "section": "Islamiat · G-10 · Family & Companions of the Prophet ‫ﷺ‬",
    "sources": [
     "PMS GK PDF p.207"
@@ -2802,7 +2890,7 @@
    "srcId": "pms-gk-3714",
    "text": "First free adult man to accept Islam?",
    "options": {
-    "A": "Alternative A",
+    "A": "Extended military courts by 2 years",
     "B": "Multidimensional Poverty Index",
     "C": "Hazrat Abu Bakr",
     "D": "Sub-Saharan Africa"
@@ -2974,6 +3062,28 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 3722,
+   "srcId": "pms-gk-3722",
+   "text": "Prophet's ﷺ wet-nurse in the desert?",
+   "options": {
+    "A": "Hazrat Halima Sa'diyah",
+    "B": "Umar bin Abdul Aziz",
+    "C": "Marka-e-Haq",
+    "D": "Surah At-Tawbah"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Hazrat Halima Sa'diyah. She was from Banu Sa'd. Source: PMS GK PDF p.208.",
+   "section": "Islamiat · G-10 · Family & Companions of the Prophet ‫ﷺ‬",
+   "sources": [
+    "PMS GK PDF p.208"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 3723,
    "srcId": "pms-gk-3723",
    "text": "Prophet's ﷺ foster mother/caretaker after Aminah?",
@@ -2986,6 +3096,182 @@
    "answer": "C",
    "explanation": "Correct answer: Umm Ayman. She was the mother of Usama bin Zaid. Source: PMS GK PDF p.208.",
    "section": "Islamiat · G-10 · Family & Companions of the Prophet ‫ﷺ‬",
+   "sources": [
+    "PMS GK PDF p.208"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3725,
+   "srcId": "pms-gk-3725",
+   "text": "Physician who wrote 'Al-Hawi' and distinguished smallpox from measles?",
+   "options": {
+    "A": "Liver",
+    "B": "Al-Razi",
+    "C": "Ohm",
+    "D": "Namib"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Al-Razi. He headed a hospital in Baghdad. Source: PMS GK PDF p.208.",
+   "section": "Islamiat · G-11 · Muslim Scholars & Scientists",
+   "sources": [
+    "PMS GK PDF p.208"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3726,
+   "srcId": "pms-gk-3726",
+   "text": "Polymath who measured the Earth's radius and wrote 'Kitab al-Hind'?",
+   "options": {
+    "A": "Sunan",
+    "B": "Kalat",
+    "C": "Al-Biruni",
+    "D": "EEG"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Al-Biruni. He was born in Khwarazm. Source: PMS GK PDF p.208.",
+   "section": "Islamiat · G-11 · Muslim Scholars & Scientists",
+   "sources": [
+    "PMS GK PDF p.208"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3727,
+   "srcId": "pms-gk-3727",
+   "text": "Philosopher who commented on Aristotle ('The Commentator')?",
+   "options": {
+    "A": "Chao Phraya",
+    "B": "Henry Kissinger",
+    "C": "Ibn Rushd",
+    "D": "Soviet Union"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Ibn Rushd. He was from Cordoba. Source: PMS GK PDF p.208.",
+   "section": "Islamiat · G-11 · Muslim Scholars & Scientists",
+   "sources": [
+    "PMS GK PDF p.208"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3728,
+   "srcId": "pms-gk-3728",
+   "text": "Theologian who wrote 'Ihya Ulum al-Din'?",
+   "options": {
+    "A": "Vitamin C",
+    "B": "Protium, deuterium, tritium",
+    "C": "Gland, Switzerland",
+    "D": "Imam al-Ghazali"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Imam al-Ghazali. He also wrote 'Tahafut al-Falasifa'. Source: PMS GK PDF p.208.",
+   "section": "Islamiat · G-11 · Muslim Scholars & Scientists",
+   "sources": [
+    "PMS GK PDF p.208"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3729,
+   "srcId": "pms-gk-3729",
+   "text": "Traveller who wrote the 'Rihla' and visited India?",
+   "options": {
+    "A": "Rodrigo Paz",
+    "B": "Ibn Battuta",
+    "C": "Elon Musk",
+    "D": "Laura Wolvaardt"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Ibn Battuta. He served as a qazi under Muhammad bin Tughlaq. Source: PMS GK PDF p.208.",
+   "section": "Islamiat · G-11 · Muslim Scholars & Scientists",
+   "sources": [
+    "PMS GK PDF p.208"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3730,
+   "srcId": "pms-gk-3730",
+   "text": "Historian who founded the study of civilisation ('Muqaddimah')?",
+   "options": {
+    "A": "Edwin Hubble",
+    "B": "G. Allana",
+    "C": "Ibn Khaldun",
+    "D": "Lose an opportunity"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Ibn Khaldun. He was from Tunis. Source: PMS GK PDF p.208.",
+   "section": "Islamiat · G-11 · Muslim Scholars & Scientists",
+   "sources": [
+    "PMS GK PDF p.208"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3731,
+   "srcId": "pms-gk-3731",
+   "text": "Mathematician-poet who reformed the calendar (Jalali)?",
+   "options": {
+    "A": "Using military force to seize it",
+    "B": "More than 832,000",
+    "C": "About 49,651 MW",
+    "D": "Omar Khayyam"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Omar Khayyam. He also solved cubic equations. Source: PMS GK PDF p.208.",
+   "section": "Islamiat · G-11 · Muslim Scholars & Scientists",
+   "sources": [
+    "PMS GK PDF p.208"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3732,
+   "srcId": "pms-gk-3732",
+   "text": "Physician who described pulmonary circulation?",
+   "options": {
+    "A": "Imam Shafi'i",
+    "B": "Ibn al-Nafis",
+    "C": "Andreas Vesalius",
+    "D": "Archimedes"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Ibn al-Nafis. He lived in 13th-century Damascus and Cairo. Source: PMS GK PDF p.208.",
+   "section": "Islamiat · G-11 · Muslim Scholars & Scientists",
    "sources": [
     "PMS GK PDF p.208"
    ],
@@ -3062,6 +3348,28 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 3737,
+   "srcId": "pms-gk-3737",
+   "text": "Geographer who made a world map for Roger II of Sicily?",
+   "options": {
+    "A": "Al-Idrisi",
+    "B": "Tenge",
+    "C": "Venice",
+    "D": "Bern"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Al-Idrisi. It was made in 1154. Source: PMS GK PDF p.209.",
+   "section": "Islamiat · G-11 · Muslim Scholars & Scientists",
+   "sources": [
+    "PMS GK PDF p.209"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 3738,
    "srcId": "pms-gk-3738",
    "text": "Sufi master of Lahore, author of 'Kashf al-Mahjub'?",
@@ -3073,6 +3381,50 @@
    },
    "answer": "B",
    "explanation": "Correct answer: Data Ganj Bakhsh. It is the oldest Persian treatise on Sufism. Source: PMS GK PDF p.209.",
+   "section": "Islamiat · G-11 · Muslim Scholars & Scientists",
+   "sources": [
+    "PMS GK PDF p.209"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3739,
+   "srcId": "pms-gk-3739",
+   "text": "Subcontinent reformer who opposed Akbar's Din-i-Ilahi?",
+   "options": {
+    "A": "Charles Babbage",
+    "B": "Sheikh Ahmad Sirhindi",
+    "C": "Diabetes mellitus",
+    "D": "Platypus and echidna"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Sheikh Ahmad Sirhindi. He belonged to the Naqshbandi order. Source: PMS GK PDF p.209.",
+   "section": "Islamiat · G-11 · Muslim Scholars & Scientists",
+   "sources": [
+    "PMS GK PDF p.209"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3740,
+   "srcId": "pms-gk-3740",
+   "text": "18th-century Delhi scholar who wrote 'Hujjat Allah al-Baligha'?",
+   "options": {
+    "A": "Chandra and Bhaga",
+    "B": "One of the world's largest salt mines",
+    "C": "C-1 to C-5",
+    "D": "Shah Waliullah"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Shah Waliullah. He invited Abdali against the Marathas. Source: PMS GK PDF p.209.",
    "section": "Islamiat · G-11 · Muslim Scholars & Scientists",
    "sources": [
     "PMS GK PDF p.209"
@@ -3161,6 +3513,28 @@
    },
    "answer": "C",
    "explanation": "Correct answer: 5th year of Prophethood. There were 11 men and 4 women, including Usman (RA) and Ruqayyah (RA). Source: PMS GK PDF p.209.",
+   "section": "Islamiat · G-12 · Seerah: Campaigns, Pledges & Milestones",
+   "sources": [
+    "PMS GK PDF p.209"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3745,
+   "srcId": "pms-gk-3745",
+   "text": "King of Abyssinia who sheltered the Muslims?",
+   "options": {
+    "A": "SUPARCO",
+    "B": "Cirrus",
+    "C": "Brass",
+    "D": "Najashi"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Najashi. Ja'far bin Abi Talib (RA) recited Surah Maryam before him. Source: PMS GK PDF p.209.",
    "section": "Islamiat · G-12 · Seerah: Campaigns, Pledges & Milestones",
    "sources": [
     "PMS GK PDF p.209"
@@ -3308,7 +3682,7 @@
    "srcId": "pms-gk-3752",
    "text": "Change of Qibla from Bait-ul-Maqdis to the Ka'bah took place in?",
    "options": {
-    "A": "Alternative A",
+    "A": "Suleiman the Magnificent",
     "B": "2 AH",
     "C": "Lord Minto",
     "D": "Central Treaty Organization"
@@ -3502,6 +3876,28 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 3761,
+   "srcId": "pms-gk-3761",
+   "text": "Who wrote the Treaty of Hudaybiyyah?",
+   "options": {
+    "A": "Valentina Tereshkova",
+    "B": "Mehmed II 'the Conqueror'",
+    "C": "European Economic Community",
+    "D": "Hazrat Ali"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Hazrat Ali. Suhail objected to 'Rasulullah'. Source: PMS GK PDF p.210.",
+   "section": "Islamiat · G-12 · Seerah: Campaigns, Pledges & Milestones",
+   "sources": [
+    "PMS GK PDF p.210"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Islamiat",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 3762,
    "srcId": "pms-gk-3762",
    "text": "Letters inviting kings to Islam were sent in?",
@@ -3638,10 +4034,10 @@
    "srcId": "pms-gk-3768",
    "text": "Who led the Hajj of 9 AH?",
    "options": {
-    "A": "Alternative A",
+    "A": "Abu Bakr, Umar, Usman, Ali",
     "B": "m^(1/5) · n^(−6/5)",
     "C": "Hazrat Abu Bakr",
-    "D": "Alternative B"
+    "D": "Calling (Caller) Line Identification"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Abu Bakr. Ali (RA) proclaimed the opening of Surah Bara'ah. Source: PMS GK PDF p.210.",
@@ -3920,6 +4316,28 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4208,
+   "srcId": "pms-gk-4208",
+   "text": "How many Surahs begin with Huroof-e-Muqatta'at (disjointed letters)?",
+   "options": {
+    "A": "35",
+    "B": "23",
+    "C": "29",
+    "D": "33"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 29. Examples are Alif-Lam-Mim (Al-Baqarah) and Ya-Sin. Their meaning is known only to Allah. Source: PMS GK PDF p.233.",
+   "section": "PMS/PPSC Past Papers · J-3 · PPSC Various Posts (BS-17 & BS-18) 2022 Paper:",
+   "sources": [
+    "PMS GK PDF p.233"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4256,
    "srcId": "pms-gk-4256",
    "text": "Surah Al-Mu'min (Ghafir) is in which Para?",
@@ -3991,7 +4409,7 @@
    "text": "Cousin of the Prophet ﷺ called 'Tarjuman-ul-Quran'?",
    "options": {
     "A": "Hazrat Abdullah bin Abbas",
-    "B": "Alternative A",
+    "B": "Sohail Mahmood",
     "C": "Christina Lamb",
     "D": "280 Articles and 12 Schedules"
    },
@@ -4000,6 +4418,116 @@
    "section": "PMS/PPSC Past Papers · J-4 · PPSC Assistant Director (BS-17) S&GAD 2020",
    "sources": [
     "PMS GK PDF p.236"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4308,
+   "srcId": "pms-gk-4308",
+   "text": "Prophet born after Hazrat Zakariya (AS) prayed for a child?",
+   "options": {
+    "A": "Calcium oxychloride",
+    "B": "Urban heat island effect",
+    "C": "Blood-forming tissues",
+    "D": "Hazrat Yahya"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Hazrat Yahya. His story is in Surah Maryam. Hazrat Isa (AS) was his cousin. Source: PMS GK PDF p.238.",
+   "section": "PMS/PPSC Past Papers · J-5 · PPSC Assistant Director Archives (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.238"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4309,
+   "srcId": "pms-gk-4309",
+   "text": "Abu Jahl was killed in?",
+   "options": {
+    "A": "Battle of Badr",
+    "B": "Battle of Uhud",
+    "C": "Battle of the Trench",
+    "D": "Battle of Hunayn"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Battle of Badr. He was struck down by two young Ansar brothers, Mu'adh and Mu'awwidh. Source: PMS GK PDF p.238.",
+   "section": "PMS/PPSC Past Papers · J-5 · PPSC Assistant Director Archives (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.238"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4310,
+   "srcId": "pms-gk-4310",
+   "text": "False claimant to prophethood during the Prophet's ﷺ lifetime, in Yemen?",
+   "options": {
+    "A": "Aswad Ansi",
+    "B": "2 years",
+    "C": "Soft copy",
+    "D": "United States"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Aswad Ansi. Musaylimah (al-Kadhdhab) was killed at Yamamah under Abu Bakr. Source: PMS GK PDF p.238.",
+   "section": "PMS/PPSC Past Papers · J-5 · PPSC Assistant Director Archives (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.238"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4312,
+   "srcId": "pms-gk-4312",
+   "text": "First Jewish tribe expelled from Madinah (after Badr)?",
+   "options": {
+    "A": "Ahmad Faraz",
+    "B": "One's former school or university",
+    "C": "Davos, Switzerland",
+    "D": "Banu Qaynuqa"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Banu Qaynuqa. Banu Nadir was expelled after Uhud and Banu Qurayza was punished after Khandaq. Source: PMS GK PDF p.239.",
+   "section": "PMS/PPSC Past Papers · J-5 · PPSC Assistant Director Archives (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.239"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4335,
+   "srcId": "pms-gk-4335",
+   "text": "First president of Anjuman-e-Himayat-e-Islam, Lahore (1884)?",
+   "options": {
+    "A": "Khalifa Hamid-ud-Din",
+    "B": "12 nautical miles",
+    "C": "Niccolò Machiavelli",
+    "D": "Siachen Glacier"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Khalifa Hamid-ud-Din. It ran Islamia College Lahore, and Iqbal recited poems at its annual sessions. Source: PMS GK PDF p.240.",
+   "section": "PMS/PPSC Past Papers · J-6 · PPSC Protocol Officer (S&GAD) 2019 Paper:",
+   "sources": [
+    "PMS GK PDF p.240"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -4030,14 +4558,58 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4361,
+   "srcId": "pms-gk-4361",
+   "text": "In Mawakhat (brotherhood) at Madinah, Hazrat Abu Ayyub Ansari's brother was?",
+   "options": {
+    "A": "Roosevelt Hotel",
+    "B": "Hazrat Mus'ab bin Umair",
+    "C": "LCM 144, HCF 18",
+    "D": "17/12"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Hazrat Mus'ab bin Umair. The Prophet ﷺ stayed at Abu Ayyub's house when he first arrived in Madinah. Source: PMS GK PDF p.241.",
+   "section": "PMS/PPSC Past Papers · J-6 · PPSC Protocol Officer (S&GAD) 2019 Paper:",
+   "sources": [
+    "PMS GK PDF p.241"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4362,
+   "srcId": "pms-gk-4362",
+   "text": "Umayyad caliph who made Arabic the official language of administration?",
+   "options": {
+    "A": "Mushtaq Ahmad Yousufi",
+    "B": "Hazrat Maymunah",
+    "C": "Abdul Malik bin Marwan",
+    "D": "12th Nabawi"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Abdul Malik bin Marwan. He also built the Dome of the Rock (691) and introduced Islamic coins (dinar). Source: PMS GK PDF p.241.",
+   "section": "PMS/PPSC Past Papers · J-6 · PPSC Protocol Officer (S&GAD) 2019 Paper:",
+   "sources": [
+    "PMS GK PDF p.241"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4368,
    "srcId": "pms-gk-4368",
    "text": "'Hadith Qudsi' is?",
    "options": {
-    "A": "A saying of a Successor (Tabi'i) about a Companion",
+    "A": "A saying reported only from a Companion with no link back to divine revelation or the Prophet ﷺ",
     "B": "A saying whose meaning is from Allah and wording from the Prophet ﷺ",
-    "C": "A saying whose meaning and wording are both from the Prophet ﷺ",
-    "D": "A saying of a Companion about the Prophet ﷺ"
+    "C": "A saying whose wording and meaning are both attributed solely to the Prophet ﷺ, not to Allah",
+    "D": "A legal ruling inferred by analogy (qiyas) without any supporting Quranic or prophetic text"
    },
    "answer": "B",
    "explanation": "Correct answer: A saying whose meaning is from Allah and wording from the Prophet ﷺ. It differs from the Quran, whose words and meaning are both from Allah. Source: PMS GK PDF p.242.",
@@ -4058,11 +4630,55 @@
    "options": {
     "A": "Larry Fink",
     "B": "More than 832,000",
-    "C": "Alternative A",
+    "C": "Boron or cadmium",
     "D": "Treaty of Hudaybiyyah"
    },
    "answer": "D",
    "explanation": "Correct answer: Treaty of Hudaybiyyah. She advised him to sacrifice his animal and shave his head first, and the Companions then followed. Source: PMS GK PDF p.242.",
+   "section": "PMS/PPSC Past Papers · J-7 · PPSC PMS (S&GAD) 2026 Paper: Additional",
+   "sources": [
+    "PMS GK PDF p.242"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4370,
+   "srcId": "pms-gk-4370",
+   "text": "The compiled Quranic manuscript of Abu Bakr's era was kept with?",
+   "options": {
+    "A": "Princess Reema bint Bandar",
+    "B": "Hazrat Hafsa",
+    "C": "Novelist / short-story writer",
+    "D": "Ayesha Farooq"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Hazrat Hafsa. Hazrat Usman (RA) used it to prepare the standard copies. Source: PMS GK PDF p.242.",
+   "section": "PMS/PPSC Past Papers · J-7 · PPSC PMS (S&GAD) 2026 Paper: Additional",
+   "sources": [
+    "PMS GK PDF p.242"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4371,
+   "srcId": "pms-gk-4371",
+   "text": "The first Islamic navy was established under Hazrat Muawiya (RA) in?",
+   "options": {
+    "A": "Formic (methanoic) acid",
+    "B": "Paris, France",
+    "C": "About 17 m",
+    "D": "The Mediterranean"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: The Mediterranean. It was set up during Hazrat Usman's caliphate. The Battle of the Masts (655) defeated the Byzantine fleet. Source: PMS GK PDF p.242.",
    "section": "PMS/PPSC Past Papers · J-7 · PPSC PMS (S&GAD) 2026 Paper: Additional",
    "sources": [
     "PMS GK PDF p.242"
@@ -4096,14 +4712,36 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4476,
+   "srcId": "pms-gk-4476",
+   "text": "Capital of the Caliphate before Damascus (under Hazrat Ali RA)?",
+   "options": {
+    "A": "Humiliation",
+    "B": "Kufa",
+    "C": "Fitnah",
+    "D": "Covalent"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Kufa. Madinah was the capital under the first three Caliphs. The Umayyads moved it to Damascus. Source: PMS GK PDF p.247.",
+   "section": "PMS/PPSC Past Papers · J-9 · PPSC PMS (S&GAD) 2024 Paper: Reconstructed",
+   "sources": [
+    "PMS GK PDF p.247"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4521,
    "srcId": "pms-gk-4521",
    "text": "The first Hajj of the Islamic state (9 AH) was led by?",
    "options": {
-    "A": "About 19 of the past 30 years",
-    "B": "15th",
+    "A": "Hazrat Ali",
+    "B": "Hazrat Usman",
     "C": "Hazrat Abu Bakr",
-    "D": "Option B"
+    "D": "Hazrat Umar"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Abu Bakr. The Prophet ﷺ performed Hajjat-ul-Wida in 10 AH. Source: PMS GK PDF p.249.",
@@ -4118,11 +4756,55 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4523,
+   "srcId": "pms-gk-4523",
+   "text": "'Israel' is the title of which Prophet?",
+   "options": {
+    "A": "Sulphur dioxide",
+    "B": "Cai Lun",
+    "C": "Agra (1797) / Delhi",
+    "D": "Hazrat Yaqub"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Hazrat Yaqub. His twelve sons became the tribes of Bani Israel. Source: PMS GK PDF p.250.",
+   "section": "PMS/PPSC Past Papers · J-10 · PPSC Assistant (BS-16) S&GAD 2024 Paper:",
+   "sources": [
+    "PMS GK PDF p.250"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4525,
+   "srcId": "pms-gk-4525",
+   "text": "The Ifk incident (slander against Hazrat Aisha RA) is mentioned in?",
+   "options": {
+    "A": "Hazrat Abu Ayyub Ansari",
+    "B": "Surah At-Tawbah",
+    "C": "75 lakh (Nanakshahi) rupees",
+    "D": "Surah An-Nur"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Surah An-Nur. also gives rules on hijab and on accusations of adultery. Source: PMS GK PDF p.250.",
+   "section": "PMS/PPSC Past Papers · J-10 · PPSC Assistant (BS-16) S&GAD 2024 Paper:",
+   "sources": [
+    "PMS GK PDF p.250"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4526,
    "srcId": "pms-gk-4526",
    "text": "Companion described as the best Quran reciter?",
    "options": {
-    "A": "Volodymyr Zelensky",
+    "A": "Paris, France",
     "B": "Thomas Hobbes",
     "C": "Hazrat Ubayy bin Ka'b",
     "D": "Charles de Gaulle"
@@ -4132,6 +4814,50 @@
    "section": "PMS/PPSC Past Papers · J-10 · PPSC Assistant (BS-16) S&GAD 2024 Paper:",
    "sources": [
     "PMS GK PDF p.250"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4563,
+   "srcId": "pms-gk-4563",
+   "text": "'Al-Farooq' (biography of Hazrat Umar) was written by?",
+   "options": {
+    "A": "Allama Shibli Nomani",
+    "B": "20th Asian Games, Aichi–Nagoya, Japan",
+    "C": "Operation Midnight Hammer",
+    "D": "Venezuela 'doublet' quakes"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Allama Shibli Nomani. He also wrote 'Seerat-un-Nabi', completed by Syed Sulaiman Nadvi. Source: PMS GK PDF p.252.",
+   "section": "PMS/PPSC Past Papers · J-11 · PPSC Assistant (BS-16) S&GAD 2022 (Paper 2):",
+   "sources": [
+    "PMS GK PDF p.252"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4570,
+   "srcId": "pms-gk-4570",
+   "text": "Duration of Hazrat Ali's (RA) caliphate?",
+   "options": {
+    "A": "About 4 years 9 months",
+    "B": "About 12 years 17 months",
+    "C": "About 10 years 15 months",
+    "D": "About 8 years 13 months"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: About 4 years 9 months. The Rightly Guided Caliphate lasted about 30 years in total. Source: PMS GK PDF p.252.",
+   "section": "PMS/PPSC Past Papers · J-11 · PPSC Assistant (BS-16) S&GAD 2022 (Paper 2):",
+   "sources": [
+    "PMS GK PDF p.252"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -4151,6 +4877,28 @@
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Aisha (RA). , about 2,210. Overall, Hazrat Abu Hurairah (RA) narrated the most. Source: PMS GK PDF p.252.",
+   "section": "PMS/PPSC Past Papers · J-11 · PPSC Assistant (BS-16) S&GAD 2022 (Paper 2):",
+   "sources": [
+    "PMS GK PDF p.252"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4574,
+   "srcId": "pms-gk-4574",
+   "text": "Pre-Islamic Arabic name for Friday?",
+   "options": {
+    "A": "Florence Nightingale",
+    "B": "Tim Berners-Lee",
+    "C": "The Hague, Netherlands",
+    "D": "Yawm al-'Aruba"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Yawm al-'Aruba. Ka'b bin Lu'ayy is said to have gathered people on that day. Source: PMS GK PDF p.252.",
    "section": "PMS/PPSC Past Papers · J-11 · PPSC Assistant (BS-16) S&GAD 2022 (Paper 2):",
    "sources": [
     "PMS GK PDF p.252"
@@ -4228,6 +4976,94 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4679,
+   "srcId": "pms-gk-4679",
+   "text": "The Prophet's ﷺ father Hazrat Abdullah died?",
+   "options": {
+    "A": "Multi-mission communication satellite",
+    "B": "661 AD",
+    "C": "Before the Prophet's birth",
+    "D": "Lawlessness / misrule"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Before the Prophet's birth. He died in Yathrib (Madina) on the way back from Syria. Source: PMS GK PDF p.258.",
+   "section": "PMS/PPSC Past Papers · J-13 · PPSC Junior Clerk (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.258"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4759,
+   "srcId": "pms-gk-4759",
+   "text": "Rightly-guided Caliph who died a natural death?",
+   "options": {
+    "A": "Dmitri Mendeleev",
+    "B": "Dr M.D. Taseer",
+    "C": "Hazrat Abu Bakr",
+    "D": "3 AH"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Hazrat Abu Bakr. Umar, Usman and Ali (RA) were all martyred. Source: PMS GK PDF p.262.",
+   "section": "PMS/PPSC Past Papers · J-14 · PPSC Assistant BS-16 (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.262"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4760,
+   "srcId": "pms-gk-4760",
+   "text": "Hazrat Hajra ran between Safa and Marwa ___ times?",
+   "options": {
+    "A": "Bern",
+    "B": "Seven",
+    "C": "Taka",
+    "D": "Indus"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Seven. This is the origin of the Sa'i in Hajj and Umrah. Source: PMS GK PDF p.262.",
+   "section": "PMS/PPSC Past Papers · J-14 · PPSC Assistant BS-16 (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.262"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4761,
+   "srcId": "pms-gk-4761",
+   "text": "Madani surahs mainly deal with?",
+   "options": {
+    "A": "Mediterranean Sea",
+    "B": "Semi-synthetic fibre made from cellulose",
+    "C": "Laws and social injunctions",
+    "D": "Gravitational pull of the Moon"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Laws and social injunctions. Makki surahs focus on faith: oneness of God, the hereafter and prophethood. Source: PMS GK PDF p.262.",
+   "section": "PMS/PPSC Past Papers · J-14 · PPSC Assistant BS-16 (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.262"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4763,
    "srcId": "pms-gk-4763",
    "text": "First wet-nurse of the Prophet ﷺ after his mother?",
@@ -4272,6 +5108,94 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4837,
+   "srcId": "pms-gk-4837",
+   "text": "Umayyad caliph whose four sons became caliphs?",
+   "options": {
+    "A": "Abdul Malik bin Marwan",
+    "B": "Lewis Hamilton",
+    "C": "Auguste Comte",
+    "D": "Emile Berliner"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Abdul Malik bin Marwan. His sons were Walid I, Sulaiman, Yazid II and Hisham. He built the Dome of the Rock. Source: PMS GK PDF p.266.",
+   "section": "PMS/PPSC Past Papers · J-15 · PPSC Assistant (S&GAD) 2019 – Paper 2",
+   "sources": [
+    "PMS GK PDF p.266"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4838,
+   "srcId": "pms-gk-4838",
+   "text": "Seventh Islamic month?",
+   "options": {
+    "A": "Kenya",
+    "B": "Dodoma",
+    "C": "Rajab",
+    "D": "Riel"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Rajab. It is one of the four sacred months. Isra and Mi'raj are commonly marked on 27 Rajab. Source: PMS GK PDF p.266.",
+   "section": "PMS/PPSC Past Papers · J-15 · PPSC Assistant (S&GAD) 2019 – Paper 2",
+   "sources": [
+    "PMS GK PDF p.266"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4840,
+   "srcId": "pms-gk-4840",
+   "text": "Hazrat Ali (RA) was martyred in?",
+   "options": {
+    "A": "Ramadan 40 AH",
+    "B": "SDR 914 million",
+    "C": "Iran and Oman",
+    "D": "143rd out of 145"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Ramadan 40 AH. He was struck by Ibn Muljam. His shrine is in Najaf. Source: PMS GK PDF p.266.",
+   "section": "PMS/PPSC Past Papers · J-15 · PPSC Assistant (S&GAD) 2019 – Paper 2",
+   "sources": [
+    "PMS GK PDF p.266"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4888,
+   "srcId": "pms-gk-4888",
+   "text": "Islamic tax on agricultural produce?",
+   "options": {
+    "A": "Kwacha",
+    "B": "Dram",
+    "C": "Ushr",
+    "D": "Belgium"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Ushr. Zakat is levied at 2.5% on savings. Source: PMS GK PDF p.268.",
+   "section": "PMS/PPSC Past Papers · J-16 · PPSC Junior Clerk (S&GAD) 2019 – Paper 2",
+   "sources": [
+    "PMS GK PDF p.268"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4890,
    "srcId": "pms-gk-4890",
    "text": "The Prophet ﷺ lived in his grandfather Abdul Muttalib's care for?",
@@ -4286,6 +5210,116 @@
    "section": "PMS/PPSC Past Papers · J-16 · PPSC Junior Clerk (S&GAD) 2019 – Paper 2",
    "sources": [
     "PMS GK PDF p.268"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4893,
+   "srcId": "pms-gk-4893",
+   "text": "Hazrat Umar (RA)'s father?",
+   "options": {
+    "A": "Denali",
+    "B": "Kwacha",
+    "C": "Dram",
+    "D": "Khattab"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Khattab. His title is Al-Farooq. He embraced Islam in 6 Nabawi. Source: PMS GK PDF p.269.",
+   "section": "PMS/PPSC Past Papers · J-16 · PPSC Junior Clerk (S&GAD) 2019 – Paper 2",
+   "sources": [
+    "PMS GK PDF p.269"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4913,
+   "srcId": "pms-gk-4913",
+   "text": "First president of Anjuman-e-Himayat-e-Islam, Lahore (1884)?",
+   "options": {
+    "A": "Qazi Hameeduddin",
+    "B": "Syed Ameer Ali",
+    "C": "Sir Syed Ahmad Khan",
+    "D": "Khwaja Nazimuddin"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Qazi Hameeduddin. The Anjuman runs Islamia College Lahore. The Lahore Resolution was moved at its annual gathering. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.270.",
+   "section": "PMS/PPSC Past Papers · J-17 · PPSC Personal Assistant & Assistant (S&GAD)",
+   "sources": [
+    "PMS GK PDF p.270"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4939,
+   "srcId": "pms-gk-4939",
+   "text": "Hazrat Halima Saadia (RA) belonged to the tribe of?",
+   "options": {
+    "A": "Alfred Nobel",
+    "B": "Banu Saad",
+    "C": "Average Earth–Sun distance",
+    "D": "Tartaric acid"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Banu Saad. The Prophet ﷺ spent his early childhood in the desert with her. Source: PMS GK PDF p.271.",
+   "section": "PMS/PPSC Past Papers · J-17 · PPSC Personal Assistant & Assistant (S&GAD)",
+   "sources": [
+    "PMS GK PDF p.271"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4940,
+   "srcId": "pms-gk-4940",
+   "text": "'Al-Bidaya wan-Nihaya' (history of Islam) is by?",
+   "options": {
+    "A": "About 2,640 km",
+    "B": "Ibn Kathir",
+    "C": "Habib Bourguiba",
+    "D": "Imam Shafi'i"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Ibn Kathir. He also wrote 'Tafsir Ibn Kathir'. Source: PMS GK PDF p.271.",
+   "section": "PMS/PPSC Past Papers · J-17 · PPSC Personal Assistant & Assistant (S&GAD)",
+   "sources": [
+    "PMS GK PDF p.271"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4941,
+   "srcId": "pms-gk-4941",
+   "text": "Third source of Islamic law?",
+   "options": {
+    "A": "Ijma",
+    "B": "Argentina",
+    "C": "Chishtiyya",
+    "D": "Charbeta"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Ijma. The four sources are Quran, Sunnah, Ijma and Qiyas. Source: PMS GK PDF p.271.",
+   "section": "PMS/PPSC Past Papers · J-17 · PPSC Personal Assistant & Assistant (S&GAD)",
+   "sources": [
+    "PMS GK PDF p.271"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -4326,7 +5360,29 @@
     "D": "Ahad"
    },
    "answer": "B",
-   "explanation": "Correct answer: A.J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. The Quran concordance was made by Fuad Abdul Baqi. Source: PMS GK PDF p.271.",
+   "explanation": "Correct answer: A.J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. The Quran concordance was made by Fuad Abdul Baqi. Source: PMS GK PDF p.271.",
+   "section": "PMS/PPSC Past Papers · J-17 · PPSC Personal Assistant & Assistant (S&GAD)",
+   "sources": [
+    "PMS GK PDF p.271"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4944,
+   "srcId": "pms-gk-4944",
+   "text": "Hazrat Hamza (RA) killed whom in single combat at Badr?",
+   "options": {
+    "A": "Shaibah bin Rabi'ah",
+    "B": "Chagai, Balochistan",
+    "C": "Dead Sea",
+    "D": "Neil Armstrong"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Shaibah bin Rabi'ah. Hazrat Ali killed Walid, and Ubaidah fought Utbah. Source: PMS GK PDF p.271.",
    "section": "PMS/PPSC Past Papers · J-17 · PPSC Personal Assistant & Assistant (S&GAD)",
    "sources": [
     "PMS GK PDF p.271"
@@ -4360,6 +5416,72 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4995,
+   "srcId": "pms-gk-4995",
+   "text": "Companion whose pre-Islamic name was Abd al-Ka'bah?",
+   "options": {
+    "A": "Kunar province",
+    "B": "Hazrat Abu Bakr",
+    "C": "Catherine Connolly",
+    "D": "Lai Ka-ying"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Hazrat Abu Bakr. His titles were Siddiq and 'Atiq'. Source: PMS GK PDF p.274.",
+   "section": "PMS/PPSC Past Papers · J-18 · PPSC Assistant BS-16 (S&GAD & Punjab Police)",
+   "sources": [
+    "PMS GK PDF p.274"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4996,
+   "srcId": "pms-gk-4996",
+   "text": "Hazrat Khalid bin Walid (RA) earned the title 'Saifullah' at?",
+   "options": {
+    "A": "Mu'tah",
+    "B": "Atta-ur-Rahman",
+    "C": "Whitefly",
+    "D": "Archimedes"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Mu'tah. was a sariya, not a ghazwa, because the Prophet ﷺ did not take part. Source: PMS GK PDF p.274.",
+   "section": "PMS/PPSC Past Papers · J-18 · PPSC Assistant BS-16 (S&GAD & Punjab Police)",
+   "sources": [
+    "PMS GK PDF p.274"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4997,
+   "srcId": "pms-gk-4997",
+   "text": "Prophet sent to the Thamud?",
+   "options": {
+    "A": "Paris, France",
+    "B": "Bloodiest British battle of World War I",
+    "C": "Rome, Italy",
+    "D": "Hazrat Salih"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Hazrat Salih. The Thamud were tested with the she-camel. Hud was sent to the 'Ad. Source: PMS GK PDF p.274.",
+   "section": "PMS/PPSC Past Papers · J-18 · PPSC Assistant BS-16 (S&GAD & Punjab Police)",
+   "sources": [
+    "PMS GK PDF p.274"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4999,
    "srcId": "pms-gk-4999",
    "text": "Surah describing itself as 'Ahsan-ul-Qasas' (best of stories)?",
@@ -4374,6 +5496,28 @@
    "section": "PMS/PPSC Past Papers · J-18 · PPSC Assistant BS-16 (S&GAD & Punjab Police)",
    "sources": [
     "PMS GK PDF p.274"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5026,
+   "srcId": "pms-gk-5026",
+   "text": "Khilafat Movement was led by?",
+   "options": {
+    "A": "Tawrat–Musa, Zabur–Dawud, Injil–Isa, Quran–Muhammad ﷺ",
+    "B": "China's National People's Congress",
+    "C": "Karnal (East Punjab, now Haryana, India), 1895",
+    "D": "Ali brothers — Maulana Muhammad Ali Jauhar & Shaukat Ali"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Ali brothers — Maulana Muhammad Ali Jauhar & Shaukat Ali. It ran from 1919 to 1924 and ended when Türkiye abolished the caliphate in 1924. Source: PMS GK PDF p.275.",
+   "section": "PMS/PPSC Past Papers · J-19 · PPSC Protocol Assistant BS-12 (S&GAD) 2024",
+   "sources": [
+    "PMS GK PDF p.275"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -4514,6 +5658,50 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 5105,
+   "srcId": "pms-gk-5105",
+   "text": "First commander at Mu'tah?",
+   "options": {
+    "A": "Hazrat Zaid bin Harithah",
+    "B": "General Sir Frank Messervy",
+    "C": "Hazrat Khalid bin Walid",
+    "D": "Harun al-Rashid and especially al-Ma'mun"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Hazrat Zaid bin Harithah. Ja'far and then Abdullah bin Rawaha took over, followed by Khalid. Source: PMS GK PDF p.279.",
+   "section": "PMS/PPSC Past Papers · J-20 · PPSC Assistant BS-16 (S&GAD & Police) 2024 –",
+   "sources": [
+    "PMS GK PDF p.279"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5157,
+   "srcId": "pms-gk-5157",
+   "text": "Companion buried in Istanbul?",
+   "options": {
+    "A": "Hazrat Abu Ayyub Ansari",
+    "B": "Muhammad bin Tughlaq",
+    "C": "Purna Swaraj",
+    "D": "Maulana Muhammad Qasim Nanautawi"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Hazrat Abu Ayyub Ansari. He was the Prophet's ﷺ host in Madina. Source: PMS GK PDF p.282.",
+   "section": "PMS/PPSC Past Papers · J-21 · PPSC Assistant (S&GAD) 2024 – Paper 3",
+   "sources": [
+    "PMS GK PDF p.282"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 5158,
    "srcId": "pms-gk-5158",
    "text": "Surah containing punishments for zina and qazf?",
@@ -4528,6 +5716,116 @@
    "section": "PMS/PPSC Past Papers · J-21 · PPSC Assistant (S&GAD) 2024 – Paper 3",
    "sources": [
     "PMS GK PDF p.282"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5159,
+   "srcId": "pms-gk-5159",
+   "text": "Hazrat Bilal (RA) was the slave of?",
+   "options": {
+    "A": "Bell Laboratories",
+    "B": "Umayyah bin Khalaf",
+    "C": "Fitna al-Hindustan",
+    "D": "Hyderabad Kingsmen"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Umayyah bin Khalaf. Abu Bakr freed him, and Umayyah was killed at Badr. Source: PMS GK PDF p.282.",
+   "section": "PMS/PPSC Past Papers · J-21 · PPSC Assistant (S&GAD) 2024 – Paper 3",
+   "sources": [
+    "PMS GK PDF p.282"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5160,
+   "srcId": "pms-gk-5160",
+   "text": "Muslim strength at Uhud?",
+   "options": {
+    "A": "About 1000",
+    "B": "About 700",
+    "C": "About 840",
+    "D": "About 420"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: About 700. Abdullah bin Ubayy withdrew 300 men. Source: PMS GK PDF p.282.",
+   "section": "PMS/PPSC Past Papers · J-21 · PPSC Assistant (S&GAD) 2024 – Paper 3",
+   "sources": [
+    "PMS GK PDF p.282"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5205,
+   "srcId": "pms-gk-5205",
+   "text": "Hazrat Umar (RA) was stabbed while leading?",
+   "options": {
+    "A": "Excessively eager to please; servile",
+    "B": "Fajr prayer",
+    "C": "Ibn al-Nafis",
+    "D": "Imam Hasan (RA) made peace with Muawiya"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Fajr prayer. Abu Lu'lu'a carried out the attack in 23 AH. Source: PMS GK PDF p.284.",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "sources": [
+    "PMS GK PDF p.284"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5207,
+   "srcId": "pms-gk-5207",
+   "text": "Last Abbasid caliph of Baghdad?",
+   "options": {
+    "A": "Iltutmish",
+    "B": "Al-Musta'sim",
+    "C": "Revive",
+    "D": "Steadfast"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Al-Musta'sim. Hulagu sacked Baghdad. Abbasid caliphs continued in name in Cairo afterwards. Source: PMS GK PDF p.284.",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "sources": [
+    "PMS GK PDF p.284"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5208,
+   "srcId": "pms-gk-5208",
+   "text": "Who mediated between Hazrat Usman (RA) and the rebels?",
+   "options": {
+    "A": "شہر",
+    "B": "Jaime Ferrán",
+    "C": "Zhu Rongji",
+    "D": "Hazrat Ali"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Hazrat Ali. Hasan and Husain guarded Usman's house. Source: PMS GK PDF p.284.",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "sources": [
+    "PMS GK PDF p.284"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -4558,13 +5856,35 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 5251,
+   "srcId": "pms-gk-5251",
+   "text": "Umayyad capital?",
+   "options": {
+    "A": "Mountaineer",
+    "B": "Skardu",
+    "C": "Damascus",
+    "D": "Tin"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Damascus. The Abbasid capital was Baghdad (762). Source: PMS GK PDF p.286.",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "sources": [
+    "PMS GK PDF p.286"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 5252,
    "srcId": "pms-gk-5252",
    "text": "Who did the Prophet ﷺ leave in charge of Madina during Tabuk?",
    "options": {
     "A": "Hazrat Ali",
     "B": "Arundhati Roy",
-    "C": "Alternative A",
+    "C": "Zhu Rongji",
     "D": "Bernard Baruch"
    },
    "answer": "A",
@@ -4624,6 +5944,28 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 5354,
+   "srcId": "pms-gk-5354",
+   "text": "Hazrat Usman (RA) was martyred while reciting?",
+   "options": {
+    "A": "Charles Napier defeated the Talpur Mirs",
+    "B": "Xi Jinping / Li Qiang",
+    "C": "The Quran",
+    "D": "Jean-Jacques Rousseau"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: The Quran. He was martyred in 35 AH. Source: PMS GK PDF p.291.",
+   "section": "PMS/PPSC Past Papers · J-26 · PPSC Assistant 2026 (Paper 5)",
+   "sources": [
+    "PMS GK PDF p.291"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 5355,
    "srcId": "pms-gk-5355",
    "text": "First translation of the Quran in the subcontinent was into?",
@@ -4651,9 +5993,9 @@
    "text": "Hadith Qudsi is?",
    "options": {
     "A": "Newton's third law / conservation of momentum",
-    "B": "Alternative A",
+    "B": "Pahalgam (Indian-occupied Kashmir), 22 April 2025",
     "C": "Allah's words conveyed in the Prophet's ﷺ wording",
-    "D": "Alternative B"
+    "D": "National Committee for the Administration of Gaza"
    },
    "answer": "C",
    "explanation": "Correct answer: Allah's words conveyed in the Prophet's ﷺ wording. It is not part of the Quran. Source: PMS GK PDF p.293.",
@@ -4679,6 +6021,28 @@
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Umm Salamah. The Companions then followed. Source: PMS GK PDF p.293.",
+   "section": "PMS/PPSC Past Papers · J-27 · PPSC Assistant BS-16 2026",
+   "sources": [
+    "PMS GK PDF p.293"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5400,
+   "srcId": "pms-gk-5400",
+   "text": "The Mushaf compiled under Abu Bakr (RA) was kept with?",
+   "options": {
+    "A": "Baking soda",
+    "B": "Pascal's law",
+    "C": "Rafflesia arnoldii",
+    "D": "Hazrat Hafsa"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Hazrat Hafsa. Hazrat Usman (RA) borrowed it to make copies. Source: PMS GK PDF p.293.",
    "section": "PMS/PPSC Past Papers · J-27 · PPSC Assistant BS-16 2026",
    "sources": [
     "PMS GK PDF p.293"
@@ -4734,6 +6098,28 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 5524,
+   "srcId": "pms-gk-5524",
+   "text": "British PM during the Khilafat Movement (about 1920)?",
+   "options": {
+    "A": "Navanethem (Navi) Pillay",
+    "B": "Trygve Lie",
+    "C": "World Competitiveness Ranking",
+    "D": "David Lloyd George"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: David Lloyd George. The Treaty of Sèvres (1920) angered Muslims. Source: PMS GK PDF p.300.",
+   "section": "PMS/PPSC Past Papers · J-31 · PPSC Assistant Director (General Cadre) 2025 –",
+   "sources": [
+    "PMS GK PDF p.300"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 5559,
    "srcId": "pms-gk-5559",
    "text": "'Ghazwa al-Usrah' (expedition of hardship)?",
@@ -4770,6 +6156,72 @@
    "section": "PMS/PPSC Past Papers · J-31 · PPSC Assistant Director (General Cadre) 2025 –",
    "sources": [
     "PMS GK PDF p.301"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5578,
+   "srcId": "pms-gk-5578",
+   "text": "Province called 'Bab-ul-Islam'?",
+   "options": {
+    "A": "Tennis",
+    "B": "Sindh",
+    "C": "Anandamath",
+    "D": "Ringgit"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Sindh. It was the gateway of Islam in 712. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.302.",
+   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
+   "sources": [
+    "PMS GK PDF p.302"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5602,
+   "srcId": "pms-gk-5602",
+   "text": "Umayyad caliph who issued the first purely Islamic coinage?",
+   "options": {
+    "A": "Ethyl mercaptan",
+    "B": "Gland, Switzerland",
+    "C": "Abdul Malik bin Marwan",
+    "D": "Ethanol and carbon dioxide"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Abdul Malik bin Marwan. He also made Arabic the language of administration. Source: PMS GK PDF p.303.",
+   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
+   "sources": [
+    "PMS GK PDF p.303"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5603,
+   "srcId": "pms-gk-5603",
+   "text": "Number of sons of Hazrat Yaqub (AS)?",
+   "options": {
+    "A": "12",
+    "B": "14",
+    "C": "20",
+    "D": "9"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 12. They became the 12 tribes of Israel. Source: PMS GK PDF p.303.",
+   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
+   "sources": [
+    "PMS GK PDF p.303"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -4822,6 +6274,28 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 5641,
+   "srcId": "pms-gk-5641",
+   "text": "Mother of Hazrat Ali (RA)?",
+   "options": {
+    "A": "Calcium sulphate dihydrate",
+    "B": "Fatima bint Asad",
+    "C": "About 7.4",
+    "D": "Vitamin K"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Fatima bint Asad. She helped raise the Prophet ﷺ. Source: PMS GK PDF p.305.",
+   "section": "PMS/PPSC Past Papers · J-33 · PPSC General Knowledge & Subject Specific",
+   "sources": [
+    "PMS GK PDF p.305"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 5643,
    "srcId": "pms-gk-5643",
    "text": "Enemy the Prophet ﷺ personally killed at Uhud?",
@@ -4836,6 +6310,28 @@
    "section": "PMS/PPSC Past Papers · J-33 · PPSC General Knowledge & Subject Specific",
    "sources": [
     "PMS GK PDF p.305"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5719,
+   "srcId": "pms-gk-5719",
+   "text": "Companion who killed his own disbelieving father at Badr?",
+   "options": {
+    "A": "Mushtaq Ahmad Yousufi",
+    "B": "Hazrat Abu Ubaidah bin al-Jarrah",
+    "C": "Hazrat Hassan bin Thabit",
+    "D": "10 AH"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Hazrat Abu Ubaidah bin al-Jarrah. He is called 'Amin-ul-Ummah'. Source: PMS GK PDF p.309.",
+   "section": "PMS/PPSC Past Papers · J-35 · PPSC Assistant BS-16 2025",
+   "sources": [
+    "PMS GK PDF p.309"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -4888,6 +6384,28 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 5723,
+   "srcId": "pms-gk-5723",
+   "text": "First caliph titled 'Amir-ul-Mu'minin'?",
+   "options": {
+    "A": "Granada, Spain",
+    "B": "Iva Petrova",
+    "C": "Shahnaz Begum",
+    "D": "Hazrat Umar"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Hazrat Umar. Abu Bakr was 'Khalifat-u-Rasulillah'. Source: PMS GK PDF p.309.",
+   "section": "PMS/PPSC Past Papers · J-35 · PPSC Assistant BS-16 2025",
+   "sources": [
+    "PMS GK PDF p.309"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 5724,
    "srcId": "pms-gk-5724",
    "text": "Hadith with a single narrator at some level of the chain?",
@@ -4917,7 +6435,7 @@
     "A": "Cholistan desert",
     "B": "Free and compulsory education",
     "C": "Hazrat Hamza",
-    "D": "Alternative A"
+    "D": "Third review"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Hamza. He was the Prophet's foster brother. Source: PMS GK PDF p.314.",
@@ -4976,6 +6494,28 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 5869,
+   "srcId": "pms-gk-5869",
+   "text": "Father of Hazrat Hafsa (RA)?",
+   "options": {
+    "A": "Hazrat Umar",
+    "B": "Miguel de Cervantes",
+    "C": "Yen / Renminbi",
+    "D": "Zaheer-ud-Din Babur"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Hazrat Umar. She kept the compiled Mushaf. Source: PMS GK PDF p.316.",
+   "section": "PMS/PPSC Past Papers · J-40 · PMS-relevant GK from BS-16/17 PPSC Papers",
+   "sources": [
+    "PMS GK PDF p.316"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 5870,
    "srcId": "pms-gk-5870",
    "text": "Companion tasked with compiling the Quran under Abu Bakr (RA)?",
@@ -4990,6 +6530,94 @@
    "section": "PMS/PPSC Past Papers · J-40 · PMS-relevant GK from BS-16/17 PPSC Papers",
    "sources": [
     "PMS GK PDF p.316"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5871,
+   "srcId": "pms-gk-5871",
+   "text": "Fort of Khyber conquered by Hazrat Ali (RA)?",
+   "options": {
+    "A": "Qamus",
+    "B": "Algeria",
+    "C": "Saba",
+    "D": "Horse"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Qamus. Khyber was taken in 7 AH. Source: PMS GK PDF p.316.",
+   "section": "PMS/PPSC Past Papers · J-40 · PMS-relevant GK from BS-16/17 PPSC Papers",
+   "sources": [
+    "PMS GK PDF p.316"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5882,
+   "srcId": "pms-gk-5882",
+   "text": "Capital of the Umayyad Caliphate?",
+   "options": {
+    "A": "Damascus",
+    "B": "PRSS-1",
+    "C": "Venezuela",
+    "D": "Latin"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Damascus. The Abbasids moved the capital to Baghdad (762). Source: PMS GK PDF p.317.",
+   "section": "PMS/PPSC Past Papers · J-40 · PMS-relevant GK from BS-16/17 PPSC Papers",
+   "sources": [
+    "PMS GK PDF p.317"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5884,
+   "srcId": "pms-gk-5884",
+   "text": "Who destroyed the Abbasid Caliphate at Baghdad (1258)?",
+   "options": {
+    "A": "Martin Luther King Jr",
+    "B": "The Mongols under Hulagu Khan",
+    "C": "Justice Shahabuddin",
+    "D": "Prime Minister"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: The Mongols under Hulagu Khan. The last caliph was Al-Musta'sim. Source: PMS GK PDF p.317.",
+   "section": "PMS/PPSC Past Papers · J-40 · PMS-relevant GK from BS-16/17 PPSC Papers",
+   "sources": [
+    "PMS GK PDF p.317"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5949,
+   "srcId": "pms-gk-5949",
+   "text": "Day of the week Hazrat Abu Bakr (RA) died?",
+   "options": {
+    "A": "Sofia",
+    "B": "Laqab",
+    "C": "Boxer",
+    "D": "Monday"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Monday. He died in 13 AH and is buried beside the Prophet ﷺ. Source: PMS GK PDF p.320.",
+   "section": "PMS/PPSC Past Papers · J-41 · PMS-relevant GK from BS-17 Papers (AD Local",
+   "sources": [
+    "PMS GK PDF p.320"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -5020,6 +6648,28 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 5960,
+   "srcId": "pms-gk-5960",
+   "text": "Hazrat Khalid bin Walid (RA) embraced Islam in?",
+   "options": {
+    "A": "6 AH",
+    "B": "10 AH",
+    "C": "8 AH",
+    "D": "3 AH"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 8 AH. He was titled 'Saifullah'. Source: PMS GK PDF p.321.",
+   "section": "PMS/PPSC Past Papers · J-41 · PMS-relevant GK from BS-17 Papers (AD Local",
+   "sources": [
+    "PMS GK PDF p.321"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 5962,
    "srcId": "pms-gk-5962",
    "text": "Cave where the Prophet ﷺ and Abu Bakr (RA) hid during the Hijrah?",
@@ -5031,6 +6681,72 @@
    },
    "answer": "D",
    "explanation": "Correct answer: Cave of Thawr. Revelation began in Cave Hira. Source: PMS GK PDF p.321.",
+   "section": "PMS/PPSC Past Papers · J-41 · PMS-relevant GK from BS-17 Papers (AD Local",
+   "sources": [
+    "PMS GK PDF p.321"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5965,
+   "srcId": "pms-gk-5965",
+   "text": "Sister of Hazrat Umar whose recitation led to his conversion?",
+   "options": {
+    "A": "Fatimah bint al-Khattab",
+    "B": "Brice Oligui Nguema",
+    "C": "Lai Ka-ying",
+    "D": "Aisam-ul-Haq Qureshi"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Fatimah bint al-Khattab. She was reciting Surah Taha. Source: PMS GK PDF p.321.",
+   "section": "PMS/PPSC Past Papers · J-41 · PMS-relevant GK from BS-17 Papers (AD Local",
+   "sources": [
+    "PMS GK PDF p.321"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5966,
+   "srcId": "pms-gk-5966",
+   "text": "Master who tortured Hazrat Bilal (RA)?",
+   "options": {
+    "A": "Karakoram Range",
+    "B": "Umayyah bin Khalaf",
+    "C": "Solidify / clot",
+    "D": "Auto Outline"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Umayyah bin Khalaf. Abu Bakr (RA) bought and freed Bilal. Source: PMS GK PDF p.321.",
+   "section": "PMS/PPSC Past Papers · J-41 · PMS-relevant GK from BS-17 Papers (AD Local",
+   "sources": [
+    "PMS GK PDF p.321"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5967,
+   "srcId": "pms-gk-5967",
+   "text": "Najaf (shrine of Hazrat Ali RA) is in?",
+   "options": {
+    "A": "Satyagraha",
+    "B": "Khairpur",
+    "C": "Tarbela",
+    "D": "Iraq"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Iraq. Karbala is also in Iraq. Source: PMS GK PDF p.321.",
    "section": "PMS/PPSC Past Papers · J-41 · PMS-relevant GK from BS-17 Papers (AD Local",
    "sources": [
     "PMS GK PDF p.321"
@@ -5086,6 +6802,94 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 6004,
+   "srcId": "pms-gk-6004",
+   "text": "Prophet called 'Adam-e-Sani' (Second Adam)?",
+   "options": {
+    "A": "Hazrat Nuh",
+    "B": "Israeli strike on Doha, Qatar",
+    "C": "Muhammad Bashir",
+    "D": "Robert Hall and Michael Woodford"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Hazrat Nuh. Humanity descended through him after the Flood. Source: PMS GK PDF p.323.",
+   "section": "PMS/PPSC Past Papers · J-41 · PMS-relevant GK from BS-17 Papers (AD Local",
+   "sources": [
+    "PMS GK PDF p.323"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 6052,
+   "srcId": "pms-gk-6052",
+   "text": "Prophet titled 'Naji-Ullah'?",
+   "options": {
+    "A": "Rouble / Lira",
+    "B": "Hazrat Nuh",
+    "C": "Treaty of Versailles",
+    "D": "Anatol Lieven"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Hazrat Nuh. He was saved in the Ark. Source: PMS GK PDF p.325.",
+   "section": "PMS/PPSC Past Papers · J-42 · PMS-relevant GK from BS-17 Papers",
+   "sources": [
+    "PMS GK PDF p.325"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 6053,
+   "srcId": "pms-gk-6053",
+   "text": "Collection of Hazrat Ali's (RA) sermons and letters?",
+   "options": {
+    "A": "World War I",
+    "B": "Miscellaneous leftover items",
+    "C": "Nahj al-Balagha",
+    "D": "2/5"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Nahj al-Balagha. It was compiled by Sharif Razi. Source: PMS GK PDF p.325.",
+   "section": "PMS/PPSC Past Papers · J-42 · PMS-relevant GK from BS-17 Papers",
+   "sources": [
+    "PMS GK PDF p.325"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 6055,
+   "srcId": "pms-gk-6055",
+   "text": "Son of Hazrat Ismail (AS) from whose line the Quraysh descend?",
+   "options": {
+    "A": "Qaydar",
+    "B": "Mantle",
+    "C": "Markhor",
+    "D": "Ohm"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Qaydar. The Prophet ﷺ descends from Adnan, of this line. Source: PMS GK PDF p.325.",
+   "section": "PMS/PPSC Past Papers · J-42 · PMS-relevant GK from BS-17 Papers",
+   "sources": [
+    "PMS GK PDF p.325"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 6066,
    "srcId": "pms-gk-6066",
    "text": "Surah called the 'Preface of the Quran'?",
@@ -5108,17 +6912,83 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 6151,
+   "srcId": "pms-gk-6151",
+   "text": "Who led Hazrat Umar's (RA) funeral prayer?",
+   "options": {
+    "A": "TTP and ISIS-Khorasan",
+    "B": "Hazrat Suhayb ar-Rumi",
+    "C": "Balendra (Balen) Shah",
+    "D": "One left alone and helpless"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Hazrat Suhayb ar-Rumi. Umar had appointed him to lead prayers during the shura. Source: PMS GK PDF p.330.",
+   "section": "PMS/PPSC Past Papers · J-44 · PMS-relevant GK from BS-17 Papers (Media",
+   "sources": [
+    "PMS GK PDF p.330"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 6152,
    "srcId": "pms-gk-6152",
    "text": "First translation of the Quran into a Western language?",
    "options": {
     "A": "EO-1",
     "B": "Latin",
-    "C": "Alternative A",
+    "C": "Karkh",
     "D": "Eye"
    },
    "answer": "B",
    "explanation": "Correct answer: Latin. It was commissioned by Peter the Venerable. Source: PMS GK PDF p.330.",
+   "section": "PMS/PPSC Past Papers · J-44 · PMS-relevant GK from BS-17 Papers (Media",
+   "sources": [
+    "PMS GK PDF p.330"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 6153,
+   "srcId": "pms-gk-6153",
+   "text": "Hazrat Abu Ubaidah bin al-Jarrah (RA) is buried in?",
+   "options": {
+    "A": "Cryptocurrencies",
+    "B": "Jordan",
+    "C": "Herpetology",
+    "D": "Ushr"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Jordan. He died in the plague of Amwas (18 AH). Source: PMS GK PDF p.330.",
+   "section": "PMS/PPSC Past Papers · J-44 · PMS-relevant GK from BS-17 Papers (Media",
+   "sources": [
+    "PMS GK PDF p.330"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 6154,
+   "srcId": "pms-gk-6154",
+   "text": "Approximate area of the Islamic state under Hazrat Umar (RA)?",
+   "options": {
+    "A": "About 22 lakh square miles",
+    "B": "About 30 lakh square miles",
+    "C": "About 12 lakh square miles",
+    "D": "About 18 lakh square miles"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: About 22 lakh square miles. It included Iraq, Persia, Syria, Palestine and Egypt. Source: PMS GK PDF p.330.",
    "section": "PMS/PPSC Past Papers · J-44 · PMS-relevant GK from BS-17 Papers (Media",
    "sources": [
     "PMS GK PDF p.330"
@@ -5144,6 +7014,72 @@
    "section": "PMS/PPSC Past Papers · J-44 · PMS-relevant GK from BS-17 Papers (Media",
    "sources": [
     "PMS GK PDF p.332"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 6288,
+   "srcId": "pms-gk-6288",
+   "text": "Hazrat Ali (RA) shifted the capital to?",
+   "options": {
+    "A": "Himalayas",
+    "B": "Mardan",
+    "C": "F11",
+    "D": "Kufa"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Kufa. He did this after the Battle of the Camel (656). Source: PMS GK PDF p.337.",
+   "section": "PMS/PPSC Past Papers · J-46 · PMS-relevant GK from BS-17 Papers (Lecturer",
+   "sources": [
+    "PMS GK PDF p.337"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 6290,
+   "srcId": "pms-gk-6290",
+   "text": "Abbasid Caliphate (Baghdad) lasted about?",
+   "options": {
+    "A": "508 years",
+    "B": "360 years",
+    "C": "640 years",
+    "D": "660 years"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 508 years. It ended when the Mongols sacked Baghdad. Source: PMS GK PDF p.337.",
+   "section": "PMS/PPSC Past Papers · J-46 · PMS-relevant GK from BS-17 Papers (Lecturer",
+   "sources": [
+    "PMS GK PDF p.337"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 6303,
+   "srcId": "pms-gk-6303",
+   "text": "Hazrat Ali (RA) was martyred in?",
+   "options": {
+    "A": "860 AD",
+    "B": "500 AD",
+    "C": "661 AD",
+    "D": "730 AD"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 661 AD. He was killed by Ibn Muljam, a Kharijite. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.338.",
+   "section": "PMS/PPSC Past Papers · J-46 · PMS-relevant GK from BS-17 Papers (Lecturer",
+   "sources": [
+    "PMS GK PDF p.338"
    ],
    "caveat": "",
    "alreadyCorrect": false,
