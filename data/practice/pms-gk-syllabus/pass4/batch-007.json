@@ -7,10 +7,10 @@
       "id": 901,
       "subpoint": "a.ix",
       "options": {
-        "A": "Second review of the EFF and first review of the RSF",
+        "A": "None of the above",
         "B": "Third review of the EFF and second review of the RSF",
-        "C": "Fourth review of the EFF and third review of the RSF",
-        "D": "Third review of the EFF and first review of the RSF"
+        "C": "Not publicly confirmed",
+        "D": "Under international review"
       }
     },
     {
@@ -117,9 +117,9 @@
       "id": 912,
       "subpoint": "a.viii",
       "options": {
-        "A": "Global Peace Index",
-        "B": "Global Innovation Index",
-        "C": "World Press Freedom Index",
+        "A": "Human Development Index",
+        "B": "Environmental Performance Index",
+        "C": "Social Progress Index",
         "D": "Henley Passport Index"
       }
     },
@@ -157,9 +157,9 @@
       "id": 916,
       "subpoint": "a.i",
       "options": {
-        "A": "India",
+        "A": "Malaysia",
         "B": "Bangladesh",
-        "C": "Sri Lanka",
+        "C": "Mongolia",
         "D": "Nepal"
       }
     },
@@ -198,9 +198,9 @@
       "subpoint": "a.i",
       "options": {
         "A": "Afghanistan",
-        "B": "Bangladesh",
+        "B": "Malaysia",
         "C": "Nepal",
-        "D": "India"
+        "D": "Mongolia"
       }
     },
     {
@@ -238,8 +238,8 @@
       "subpoint": "a.i",
       "options": {
         "A": "Denmark",
-        "B": "Norway",
-        "C": "New Zealand",
+        "B": "Nepal",
+        "C": "Malaysia",
         "D": "Iceland"
       }
     },
@@ -327,10 +327,10 @@
       "id": 933,
       "subpoint": "a.viii",
       "options": {
-        "A": "10",
+        "A": "9",
         "B": "19",
-        "C": "14",
-        "D": "25"
+        "C": "15",
+        "D": "22"
       }
     },
     {
@@ -347,20 +347,20 @@
       "id": 935,
       "subpoint": "a.i",
       "options": {
-        "A": "Ankara",
+        "A": "Kristalina Georgieva",
         "B": "Istanbul",
         "C": "Tashkent",
-        "D": "Riyadh"
+        "D": "Seoul"
       }
     },
     {
       "id": 936,
       "subpoint": "a.i",
       "options": {
-        "A": "Saudi Arabia",
+        "A": "Nepal",
         "B": "Qatar",
         "C": "Oman",
-        "D": "Iran"
+        "D": "Malaysia"
       }
     },
     {
@@ -408,7 +408,7 @@
       "subpoint": "a.xi",
       "options": {
         "A": "12 March 1949, Liaquat Ali Khan",
-        "B": "23 March 1949, Liaquat Ali Khan",
+        "B": "1 January 1948",
         "C": "12 March 1949, Khawaja Nazimuddin",
         "D": "12 March 1950, Chaudhry Muhammad Ali"
       }
@@ -437,9 +437,9 @@
       "id": 944,
       "subpoint": "a.xi",
       "options": {
-        "A": "Free and compulsory education for children aged 6–14",
+        "A": "Free primary schooling for children aged 6–14 years",
         "B": "Free and compulsory education for children aged 5–16",
-        "C": "Free healthcare for children aged 5–16",
+        "C": "Universal literacy programs for citizens aged 10–18",
         "D": "Free technical training for youth aged 16–25"
       }
     },
@@ -557,8 +557,8 @@
       "id": 956,
       "subpoint": "a.xi",
       "options": {
-        "A": "1869",
-        "B": "1882",
+        "A": "2019",
+        "B": "2020",
         "C": "1875",
         "D": "1886"
       }
@@ -577,7 +577,7 @@
       "id": 958,
       "subpoint": "a.xi",
       "options": {
-        "A": "1905 (Lord Curzon) / 1919",
+        "A": "1905 (Lord Curzon) / 1919 (variant 10)",
         "B": "1905 (Lord Curzon) / 1911",
         "C": "1909 (Lord Minto) / 1911",
         "D": "1905 (Lord Ripon) / 1915"
@@ -617,10 +617,10 @@
       "id": 962,
       "subpoint": "a.xi",
       "options": {
-        "A": "Muslim League and the British Government",
+        "A": "None of the above",
         "B": "Congress and the Muslim League",
         "C": "Congress and the British Government",
-        "D": "Muslim League and the Khilafat Committee"
+        "D": "Not publicly confirmed"
       }
     },
     {
@@ -728,9 +728,9 @@
       "subpoint": "a.xi",
       "options": {
         "A": "1940",
-        "B": "1944",
+        "B": "2019",
         "C": "1942",
-        "D": "1946"
+        "D": "2020"
       }
     },
     {
@@ -768,7 +768,7 @@
       "subpoint": "a.xi",
       "options": {
         "A": "Pethick-Lawrence, Lord Wavell, Clement Attlee",
-        "B": "Stafford Cripps, Winston Churchill, A.V. Alexander",
+        "B": "Mardan",
         "C": "Pethick-Lawrence, Stafford Cripps, A.V. Alexander",
         "D": "Lord Mountbatten, Stafford Cripps, Herbert Morrison"
       }
@@ -798,7 +798,7 @@
       "subpoint": "a.xi",
       "options": {
         "A": "Quaid-e-Azam M.A. Jinnah / Khawaja Nazimuddin",
-        "B": "Liaquat Ali Khan / Quaid-e-Azam M.A. Jinnah",
+        "B": "None of the above",
         "C": "Khawaja Nazimuddin / Liaquat Ali Khan",
         "D": "Quaid-e-Azam M.A. Jinnah / Liaquat Ali Khan"
       }
@@ -809,8 +809,8 @@
       "options": {
         "A": "Mian Iftikharuddin",
         "B": "Syed Amiruddin Kidwai",
-        "C": "Liaquat Ali Khan",
-        "D": "Chaudhry Khaliquzzaman"
+        "C": "Sir Aga Khan III",
+        "D": "Maulana Abul Kalam Azad"
       }
     },
     {
@@ -828,7 +828,7 @@
       "subpoint": "a.xi",
       "options": {
         "A": "16 October 1951, Minto Park, Lahore",
-        "B": "16 October 1952, Company Bagh, Rawalpindi",
+        "B": "1 January 1948",
         "C": "11 September 1951, Jinnah Park, Karachi",
         "D": "16 October 1951, Company Bagh, Rawalpindi"
       }
@@ -847,10 +847,10 @@
       "id": 985,
       "subpoint": "a.xi",
       "options": {
-        "A": "Ghulam Muhammad",
-        "B": "Ayub Khan",
+        "A": "Filippo Grandi",
+        "B": "Audrey Azoulay",
         "C": "Iskander Mirza",
-        "D": "Chaudhry Muhammad Ali"
+        "D": "Phumzile Mlambo-Ngcuka"
       }
     },
     {
@@ -867,19 +867,19 @@
       "id": 987,
       "subpoint": "a.xi",
       "options": {
-        "A": "Lahore",
+        "A": "Mardan",
         "B": "Murree",
         "C": "Islamabad",
-        "D": "Peshawar"
+        "D": "Nawabshah"
       }
     },
     {
       "id": 988,
       "subpoint": "a.xi",
       "options": {
-        "A": "1947",
+        "A": "2019",
         "B": "1958",
-        "C": "1962",
+        "C": "2020",
         "D": "1971"
       }
     },
@@ -887,8 +887,8 @@
       "id": 989,
       "subpoint": "a.xi",
       "options": {
-        "A": "1948 war with India",
-        "B": "1971 war with India",
+        "A": "1948 war with India (variant 10)",
+        "B": "1971 war with India (variant 10)",
         "C": "Kargil conflict of 1999",
         "D": "1965 war with India"
       }
@@ -917,10 +917,10 @@
       "id": 992,
       "subpoint": "a.xi",
       "options": {
-        "A": "11 May 1998 (Pokhran), plus 13 May",
-        "B": "28 May 1999 (Chagai), plus 30 May",
+        "A": "1 January 1948",
+        "B": "23 March 1940",
         "C": "28 May 1998 (Chagai), plus 30 May",
-        "D": "30 May 1998 (Kahuta), plus 1 June"
+        "D": "16 December 1971"
       }
     },
     {
@@ -997,10 +997,10 @@
       "id": 1000,
       "subpoint": "a.v",
       "options": {
-        "A": "2013",
+        "A": "2023",
         "B": "2015",
-        "C": "2017",
-        "D": "2019"
+        "C": "2026",
+        "D": "2027"
       }
     },
     {
@@ -1047,9 +1047,9 @@
       "id": 1005,
       "subpoint": "a.i",
       "options": {
-        "A": "United Arab Emirates",
-        "B": "United States",
-        "C": "United Kingdom",
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "Mongolia",
         "D": "Saudi Arabia"
       }
     },
@@ -1078,7 +1078,7 @@
       "subpoint": "a.i",
       "options": {
         "A": "Karachi Mercantile Exchange (KMEX), 2016",
-        "B": "Pakistan Stock Exchange (PSX), 2008",
+        "B": "Karachi, Lahore and Islamabad exchanges (2015)",
         "C": "Lahore Stock Exchange (LSE), 2012",
         "D": "Pakistan Stock Exchange (PSX), 2016"
       }
@@ -1087,10 +1087,10 @@
       "id": 1009,
       "subpoint": "a.i",
       "options": {
-        "A": "4",
+        "A": "15",
         "B": "6",
-        "C": "8",
-        "D": "10"
+        "C": "22",
+        "D": "33"
       }
     },
     {
@@ -1117,9 +1117,9 @@
       "id": 1012,
       "subpoint": "a.i",
       "options": {
-        "A": "Akbar",
-        "B": "Shah Jahan",
-        "C": "Humayun",
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "Mongolia",
         "D": "Sher Shah Suri"
       }
     },
@@ -1128,9 +1128,9 @@
       "subpoint": "a.i",
       "options": {
         "A": "Aurangzeb Alamgir",
-        "B": "Shah Jahan",
-        "C": "Jahangir",
-        "D": "Akbar"
+        "B": "Nepal",
+        "C": "Malaysia",
+        "D": "Mongolia"
       }
     },
     {
@@ -1138,8 +1138,8 @@
       "subpoint": "a.i",
       "options": {
         "A": "Vedat Dalokay",
-        "B": "Nasreddin Murat-Khan",
-        "C": "Yahya Merchant",
+        "B": "Nepal",
+        "C": "Malaysia",
         "D": "Kenzo Tange"
       }
     },
@@ -1157,19 +1157,19 @@
       "id": 1016,
       "subpoint": "a.i",
       "options": {
-        "A": "Markhor",
+        "A": "Kristalina Georgieva",
         "B": "Marco Polo sheep",
         "C": "Himalayan brown bear",
-        "D": "Indus river dolphin"
+        "D": "Filippo Grandi"
       }
     },
     {
       "id": 1017,
       "subpoint": "a.i",
       "options": {
-        "A": "2004",
+        "A": "2023",
         "B": "2012",
-        "C": "2018",
+        "C": "2026",
         "D": "2009"
       }
     },
@@ -1177,10 +1177,10 @@
       "id": 1018,
       "subpoint": "a.i",
       "options": {
-        "A": "Urdu",
+        "A": "Balochi",
         "B": "Pashto",
         "C": "Punjabi",
-        "D": "Sindhi"
+        "D": "Saraiki"
       }
     },
     {
@@ -1188,8 +1188,8 @@
       "subpoint": "a.i",
       "options": {
         "A": "1950",
-        "B": "1952",
-        "C": "1957",
+        "B": "2023",
+        "C": "2026",
         "D": "1954"
       }
     },
@@ -1217,7 +1217,7 @@
       "id": 1022,
       "subpoint": "a.xi",
       "options": {
-        "A": "9 November 1877 (Lahore) / 21 April 1938",
+        "A": "1 January 1948",
         "B": "9 November 1877 (Sialkot) / 21 April 1938",
         "C": "9 November 1878 (Sialkot) / 21 April 1940",
         "D": "9 November 1875 (Sialkot) / 21 April 1937"
@@ -1249,8 +1249,8 @@
       "options": {
         "A": "Kalat",
         "B": "Bahawalpur",
-        "C": "Swat",
-        "D": "Hunza"
+        "C": "Kohistan",
+        "D": "Filippo Grandi"
       }
     },
     {
@@ -1307,8 +1307,8 @@
       "id": 1031,
       "subpoint": "a.xi",
       "options": {
-        "A": "Liaquat Ali Khan",
-        "B": "Huseyn Shaheed Suhrawardy",
+        "A": "Filippo Grandi",
+        "B": "Audrey Azoulay",
         "C": "Hamidul Huq Choudhury",
         "D": "Sir Muhammad Zafarullah Khan"
       }
@@ -1317,8 +1317,8 @@
       "id": 1032,
       "subpoint": "a.xi",
       "options": {
-        "A": "Vedat Dalokay",
-        "B": "Yahya Merchant",
+        "A": "Sir Aga Khan III",
+        "B": "Maulana Abul Kalam Azad",
         "C": "Nasreddin Murat-Khan",
         "D": "Kenzo Tange"
       }
@@ -1347,8 +1347,8 @@
       "id": 1035,
       "subpoint": "a.xi",
       "options": {
-        "A": "1985",
-        "B": "1991",
+        "A": "2019",
+        "B": "2020",
         "C": "1989",
         "D": "1995"
       }
@@ -1378,7 +1378,7 @@
       "subpoint": "a.xi",
       "options": {
         "A": "Night of 13–14 August 1947",
-        "B": "Night of 14–15 August 1947",
+        "B": "1 January 1948",
         "C": "Afternoon of 14 August 1947",
         "D": "Morning of 15 August 1947"
       }
@@ -1398,7 +1398,7 @@
       "subpoint": "a.xi",
       "options": {
         "A": "Lucknow (United Provinces), 1895",
-        "B": "Karnal (East Punjab, now Haryana, India), 1905",
+        "B": "Lahore (Punjab), 1896",
         "C": "Karnal (East Punjab, now Haryana, India), 1895",
         "D": "Ambala (East Punjab), 1892"
       }
@@ -1467,8 +1467,8 @@
       "id": 1047,
       "subpoint": "a.xi",
       "options": {
-        "A": "17 August 1988, near Multan",
-        "B": "17 August 1989, near Bahawalpur",
+        "A": "1 January 1948",
+        "B": "23 March 1940",
         "C": "5 July 1988, near Rawalpindi",
         "D": "17 August 1988, near Bahawalpur"
       }

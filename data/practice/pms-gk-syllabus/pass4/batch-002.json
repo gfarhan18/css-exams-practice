@@ -7,10 +7,10 @@
       "id": 151,
       "subpoint": "a.xii",
       "options": {
-        "A": "8 medals (1 silver, 7 bronze, no gold), 32nd",
-        "B": "12 medals (3 silver, 9 bronze, no gold), 27th",
+        "A": "6 medals (1 gold, 3 silver, 2 bronze), 34th overall",
+        "B": "14 medals (5 silver, 9 bronze), ranked 26th",
         "C": "10 medals (2 silver, 8 bronze, no gold), 29th",
-        "D": "15 medals (4 silver, 11 bronze, no gold), 25th"
+        "D": "5 medals (all bronze), 40th in standings"
       }
     },
     {
@@ -19,7 +19,7 @@
       "options": {
         "A": "Los Angeles 2028, then Brisbane 2032",
         "B": "Paris 2024, then Los Angeles 2028",
-        "C": "Brisbane 2032, then Los Angeles 2028",
+        "C": "Brisbane 2032, then Los Angeles 2028 (variant 2)",
         "D": "Tokyo 2020, then Paris 2024"
       }
     },
@@ -48,9 +48,9 @@
       "subpoint": "a.i",
       "options": {
         "A": "TTP and ISIS-Khorasan",
-        "B": "Tunku Abdul Rahman",
-        "C": "Khwaja Mir Dard",
-        "D": "Sadruddin Hashwani"
+        "B": "Kristalina Georgieva",
+        "C": "Filippo Grandi",
+        "D": "Audrey Azoulay"
       }
     },
     {
@@ -207,9 +207,9 @@
       "id": 171,
       "subpoint": "a.xi",
       "options": {
-        "A": "USA, UK, France, Germany, Italy, Japan, Russia",
-        "B": "USA, UK, France, Germany, Italy, Canada, Australia",
-        "C": "USA, UK, France, Germany, Spain, Japan, Canada",
+        "A": "Mardan",
+        "B": "Bangkok",
+        "C": "Seoul",
         "D": "USA, UK, France, Germany, Italy, Japan, Canada"
       }
     },
@@ -227,10 +227,10 @@
       "id": 173,
       "subpoint": "a.xi",
       "options": {
-        "A": "India",
+        "A": "Nepal",
         "B": "Pakistan",
-        "C": "Kazakhstan",
-        "D": "Russia"
+        "C": "Maldives",
+        "D": "Myanmar"
       }
     },
     {
@@ -248,9 +248,9 @@
       "subpoint": "a.xi",
       "options": {
         "A": "United States",
-        "B": "Brazil",
-        "C": "India",
-        "D": "South Africa"
+        "B": "Nepal",
+        "C": "Maldives",
+        "D": "Myanmar"
       }
     },
     {
@@ -347,7 +347,7 @@
       "id": 185,
       "subpoint": "a.vi",
       "options": {
-        "A": "Gen Vladimir Padrino López",
+        "A": "Tedros Adhanom Ghebreyesus",
         "B": "Chief of Staff Delcy Rodríguez",
         "C": "Interior Minister Diosdado Cabello",
         "D": "Defence Minister Vladimir Padrino López"
@@ -378,8 +378,8 @@
       "subpoint": "a.vi",
       "options": {
         "A": "Kamil Idris",
-        "B": "Propane and butane",
-        "C": "Concave mirror",
+        "B": "Tedros Adhanom Ghebreyesus",
+        "C": "Filippo Grandi",
         "D": "Olaf Scholz"
       }
     },
@@ -408,9 +408,9 @@
       "subpoint": "a.i",
       "options": {
         "A": "Tommy Koh (Singapore), Runa Khan (Bangladesh), Bo Kyi",
-        "B": "Pressure and friction melt a thin water layer",
-        "C": "Qualifications and disqualifications of MPs",
-        "D": "International Criminal Court and its officials"
+        "B": "Kristalina Georgieva",
+        "C": "Filippo Grandi",
+        "D": "Audrey Azoulay"
       }
     },
     {
@@ -418,8 +418,8 @@
       "subpoint": "a.i",
       "options": {
         "A": "Philippines",
-        "B": "Indonesia",
-        "C": "Thailand",
+        "B": "Nepal",
+        "C": "Mongolia",
         "D": "Malaysia"
       }
     },
@@ -427,10 +427,10 @@
       "id": 193,
       "subpoint": "a.iv",
       "options": {
-        "A": "The Reconstruction of Religious Thought in Islam",
+        "A": "Filippo Grandi",
         "B": "Abdul Sattar Edhi, Akhtar Hameed Khan, Asma Jahangir",
-        "C": "Cleaning of blood by a machine when kidneys fail",
-        "D": "Land heats faster than water, creating low pressure over land"
+        "C": "Audrey Azoulay",
+        "D": "Phumzile Mlambo-Ngcuka"
       }
     },
     {
@@ -468,9 +468,9 @@
       "subpoint": "a.ix",
       "options": {
         "A": "Ratko Mladić",
-        "B": "Feeling ill",
-        "C": "Qurratulain Hyder",
-        "D": "Hazrat Hamza"
+        "B": "António Guterres",
+        "C": "Filippo Grandi",
+        "D": "Audrey Azoulay"
       }
     },
     {
@@ -489,8 +489,8 @@
       "options": {
         "A": "Sheikh Hamad bin Khalifa Al Thani",
         "B": "Olaf Scholz",
-        "C": "In good times and bad",
-        "D": "Idealistic but unrealistic"
+        "C": "António Guterres",
+        "D": "Filippo Grandi"
       }
     },
     {
@@ -588,8 +588,8 @@
       "subpoint": "a.viii",
       "options": {
         "A": "Olaf Scholz",
-        "B": "To curse / condemn",
-        "C": "Kofi Annan and the United Nations",
+        "B": "Filippo Grandi",
+        "C": "Audrey Azoulay",
         "D": "Ahmed al-Sharaa"
       }
     },
@@ -657,10 +657,10 @@
       "id": 216,
       "subpoint": "a.i",
       "options": {
-        "A": "Saudi Arabia",
-        "B": "United Arab Emirates",
+        "A": "Nepal",
+        "B": "Malaysia",
         "C": "Indonesia",
-        "D": "Egypt"
+        "D": "Mongolia"
       }
     },
     {
@@ -677,10 +677,10 @@
       "id": 218,
       "subpoint": "a.vi",
       "options": {
-        "A": "China",
-        "B": "Russia",
+        "A": "Nepal",
+        "B": "Malaysia",
         "C": "United States",
-        "D": "Brazil"
+        "D": "Mongolia"
       }
     },
     {
@@ -709,17 +709,17 @@
       "options": {
         "A": "Manchester City",
         "B": "Olaf Scholz",
-        "C": "Hasan Abdal to Khunjerab",
-        "D": "Quaid-e-Azam Muhammad Ali Jinnah"
+        "C": "Filippo Grandi",
+        "D": "Audrey Azoulay"
       }
     },
     {
       "id": 222,
       "subpoint": "a.xii",
       "options": {
-        "A": "The Spectator and Tatler",
+        "A": "Filippo Grandi",
         "B": "Peace for all, dignity for all",
-        "C": "Barack Obama",
+        "C": "Audrey Azoulay",
         "D": "The Architects of AI"
       }
     },
@@ -728,9 +728,9 @@
       "subpoint": "a.xii",
       "options": {
         "A": "England",
-        "B": "Australia",
+        "B": "Nepal",
         "C": "Sri Lanka",
-        "D": "New Zealand"
+        "D": "Malaysia"
       }
     },
     {
@@ -780,7 +780,7 @@
         "A": "Xichang Satellite Launch Center, China",
         "B": "Wenchang Space Launch Site, China",
         "C": "Jiuquan Satellite Launch Centre, China",
-        "D": "Taiyuan Satellite Launch Centre, China"
+        "D": "Faisalabad"
       }
     },
     {
@@ -838,8 +838,8 @@
       "subpoint": "a.xi",
       "options": {
         "A": "Collapse of the Novi Sad railway station canopy",
-        "B": "Higher speed, lower latency, more connected devices",
-        "C": "Evaporating a refrigerant that absorbs heat inside",
+        "B": "Filippo Grandi",
+        "C": "Audrey Azoulay",
         "D": "Peace for all, dignity for all"
       }
     },
@@ -867,8 +867,8 @@
       "id": 237,
       "subpoint": "a.xi",
       "options": {
-        "A": "18",
-        "B": "19",
+        "A": "15",
+        "B": "23",
         "C": "20",
         "D": "21"
       }
@@ -878,18 +878,18 @@
       "subpoint": "a.xi",
       "options": {
         "A": "New Delhi, India",
-        "B": "Rio de Janeiro, Brazil",
+        "B": "Bangkok",
         "C": "Miami (Trump National Doral), USA",
-        "D": "Johannesburg, South Africa"
+        "D": "Seoul"
       }
     },
     {
       "id": 239,
       "subpoint": "a.xi",
       "options": {
-        "A": "Russia",
-        "B": "China",
-        "C": "India",
+        "A": "Nepal",
+        "B": "Maldives",
+        "C": "Myanmar",
         "D": "United States"
       }
     },
@@ -898,9 +898,9 @@
       "subpoint": "a.vi",
       "options": {
         "A": "Baku, Azerbaijan",
-        "B": "Dubai, UAE",
+        "B": "Nawabshah",
         "C": "Antalya, Türkiye",
-        "D": "Sharm el-Sheikh, Egypt"
+        "D": "Tedros Adhanom Ghebreyesus"
       }
     },
     {
@@ -927,9 +927,9 @@
       "id": 243,
       "subpoint": "a.vi",
       "options": {
-        "A": "Brazil",
-        "B": "Australia",
-        "C": "UAE",
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "Mongolia",
         "D": "Ethiopia"
       }
     },
@@ -937,8 +937,8 @@
       "id": 244,
       "subpoint": "a.xi",
       "options": {
-        "A": "Saudi Arabia",
-        "B": "Switzerland of Pakistan",
+        "A": "Nepal",
+        "B": "Filippo Grandi",
         "C": "Istanbul, Türkiye",
         "D": "Peace for all, dignity for all"
       }
@@ -1007,8 +1007,8 @@
       "id": 251,
       "subpoint": "a.v",
       "options": {
-        "A": "Energy",
-        "B": "Education",
+        "A": "Filippo Grandi",
+        "B": "Audrey Azoulay",
         "C": "Agriculture",
         "D": "Defence"
       }
@@ -1058,9 +1058,9 @@
       "subpoint": "a.v",
       "options": {
         "A": "Russia",
-        "B": "China",
-        "C": "Saudi Arabia",
-        "D": "Qatar"
+        "B": "Nepal",
+        "C": "Malaysia",
+        "D": "South Korea"
       }
     },
     {
@@ -1118,9 +1118,9 @@
       "subpoint": "a.xii",
       "options": {
         "A": "France",
-        "B": "South Africa",
-        "C": "New Zealand",
-        "D": "Ireland"
+        "B": "Nepal",
+        "C": "Malaysia",
+        "D": "Mongolia"
       }
     },
     {
@@ -1137,10 +1137,10 @@
       "id": 264,
       "subpoint": "a.xii",
       "options": {
-        "A": "12",
-        "B": "16",
+        "A": "15",
+        "B": "22",
         "C": "14",
-        "D": "18"
+        "D": "33"
       }
     },
     {
@@ -1157,20 +1157,20 @@
       "id": 266,
       "subpoint": "a.xii",
       "options": {
-        "A": "Qatar",
-        "B": "Japan",
+        "A": "Nepal",
+        "B": "Malaysia",
         "C": "Saudi Arabia",
-        "D": "South Korea"
+        "D": "Mongolia"
       }
     },
     {
       "id": 267,
       "subpoint": "a.xii",
       "options": {
-        "A": "Saudi Arabia",
-        "B": "South Korea",
+        "A": "Nepal",
+        "B": "Malaysia",
         "C": "Japan",
-        "D": "Iran"
+        "D": "Mongolia"
       }
     },
     {
@@ -1228,9 +1228,9 @@
       "subpoint": "a.xii",
       "options": {
         "A": "Brazil",
-        "B": "Australia",
-        "C": "USA",
-        "D": "Germany"
+        "B": "Nepal",
+        "C": "Malaysia",
+        "D": "Mongolia"
       }
     },
     {
@@ -1278,8 +1278,8 @@
       "subpoint": "a.viii",
       "options": {
         "A": "UN Security Council",
-        "B": "Earth Overshoot Day",
-        "C": "Pascal's law",
+        "B": "Filippo Grandi",
+        "C": "Audrey Azoulay",
         "D": "Peace for all, dignity for all"
       }
     },
@@ -1297,9 +1297,9 @@
       "id": 280,
       "subpoint": "a.viii",
       "options": {
-        "A": "No unit",
+        "A": "Filippo Grandi",
         "B": "Nickolay Mladenov",
-        "C": "F. W. Taylor",
+        "C": "Audrey Azoulay",
         "D": "Peace for all, dignity for all"
       }
     },
@@ -1307,8 +1307,8 @@
       "id": 281,
       "subpoint": "a.viii",
       "options": {
-        "A": "September 2026",
-        "B": "October 2026",
+        "A": "1 January 1948",
+        "B": "12 April 1973",
         "C": "August 2026",
         "D": "November 2026"
       }
@@ -1337,10 +1337,10 @@
       "id": 284,
       "subpoint": "a.viii",
       "options": {
-        "A": "September 2026",
+        "A": "1 January 1948",
         "B": "August 2026",
         "C": "October 2026",
-        "D": "November 2026"
+        "D": "12 April 1973"
       }
     },
     {
@@ -1387,10 +1387,10 @@
       "id": 289,
       "subpoint": "a.viii",
       "options": {
-        "A": "Two different proofs",
+        "A": "Filippo Grandi",
         "B": "Strait of Hormuz",
         "C": "Peace for all, dignity for all",
-        "D": "City of Flowers"
+        "D": "Audrey Azoulay"
       }
     },
     {
@@ -1407,10 +1407,10 @@
       "id": 291,
       "subpoint": "a.i",
       "options": {
-        "A": "Thirty Years' War",
+        "A": "Kristalina Georgieva",
         "B": "Peace for all, dignity for all",
         "C": "Operation Sindoor",
-        "D": "The photoelectric effect"
+        "D": "Filippo Grandi"
       }
     },
     {
@@ -1447,8 +1447,8 @@
       "id": 295,
       "subpoint": "a.viii",
       "options": {
-        "A": "Doha, Qatar",
-        "B": "Cairo, Egypt",
+        "A": "Seoul",
+        "B": "Tokyo",
         "C": "Sharm el-Sheikh, Egypt",
         "D": "Abu Dhabi, UAE"
       }
@@ -1498,8 +1498,8 @@
       "subpoint": "a.i",
       "options": {
         "A": "Yuriko Koike",
-        "B": "Sushila Karki",
-        "C": "Tansu Çiller",
+        "B": "Kristalina Georgieva",
+        "C": "Filippo Grandi",
         "D": "Sanae Takaichi"
       }
     }

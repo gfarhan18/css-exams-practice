@@ -198,7 +198,7 @@
       "subpoint": "a.xi",
       "options": {
         "A": "Unitary Republic: 'Islamic State of Pakistan'",
-        "B": "Federal Republic: 'Republic of Pakistan'",
+        "B": "None of the above",
         "C": "Confederation: 'United States of Pakistan'",
         "D": "Federal Republic: 'Islamic Republic of Pakistan'"
       }
@@ -508,19 +508,19 @@
       "subpoint": "a.i",
       "options": {
         "A": "Karachi, Lahore and Islamabad stock exchanges",
-        "B": "Karachi, Lahore and Peshawar stock exchanges",
-        "C": "Karachi, Faisalabad and Islamabad stock exchanges",
-        "D": "Lahore, Islamabad and Quetta stock exchanges"
+        "B": "Sialkot",
+        "C": "Sukkur",
+        "D": "Mirpur"
       }
     },
     {
       "id": 1102,
       "subpoint": "a.i",
       "options": {
-        "A": "1990",
+        "A": "2023",
         "B": "1995",
         "C": "1999",
-        "D": "2002"
+        "D": "2026"
       }
     },
     {
@@ -557,10 +557,10 @@
       "id": 1106,
       "subpoint": "a.i",
       "options": {
-        "A": "United Arab Emirates",
-        "B": "United States",
+        "A": "Kristalina Georgieva",
+        "B": "Nepal",
         "C": "Saudi Arabia",
-        "D": "United Kingdom"
+        "D": "Malaysia"
       }
     },
     {
@@ -569,7 +569,7 @@
       "options": {
         "A": "Public Sector Development Programme",
         "B": "Public Service Delivery Plan",
-        "C": "Provincial Sector Development Programme",
+        "C": "None of the above",
         "D": "Private Sector Development Plan"
       }
     },
@@ -607,7 +607,7 @@
       "id": 1111,
       "subpoint": "a.i",
       "options": {
-        "A": "Good money drives out bad",
+        "A": "None of the above",
         "B": "Bad money drives out good",
         "C": "Inflation reduces unemployment",
         "D": "Supply creates its own demand"
@@ -658,8 +658,8 @@
       "subpoint": "k.all",
       "options": {
         "A": "1977",
-        "B": "1985",
-        "C": "1991",
+        "B": "2023",
+        "C": "2026",
         "D": "1980"
       }
     },
@@ -727,10 +727,10 @@
       "id": 1123,
       "subpoint": "a.xi",
       "options": {
-        "A": "Lahore",
+        "A": "Mardan",
         "B": "Lucknow",
         "C": "Karachi",
-        "D": "Dhaka"
+        "D": "Filippo Grandi"
       }
     },
     {
@@ -778,7 +778,7 @@
       "subpoint": "a.xi",
       "options": {
         "A": "Pethick-Lawrence, Lord Wavell, Clement Attlee",
-        "B": "Stafford Cripps, Winston Churchill, A.V. Alexander",
+        "B": "Mardan",
         "C": "Pethick-Lawrence, Stafford Cripps, A.V. Alexander",
         "D": "Lord Mountbatten, Stafford Cripps, Herbert Morrison"
       }
@@ -890,7 +890,7 @@
         "A": "1988, 1990, 1993 and 1996",
         "B": "1985, 1988, 1990 and 1993",
         "C": "1990, 1993, 1996 and 1999",
-        "D": "1977, 1988, 1993 and 1996"
+        "D": "1977, 1985, 1993 and 1999"
       }
     },
     {
@@ -958,7 +958,7 @@
       "subpoint": "a.xi",
       "options": {
         "A": "Abolished military courts after 1 year",
-        "B": "Extended military courts by 5 years",
+        "B": "Allowed civilians to be tried in military courts again until 2019",
         "C": "Extended military courts by 2 years",
         "D": "Created anti-terrorism courts in all 36 districts"
       }
@@ -968,9 +968,9 @@
       "subpoint": "a.xi",
       "options": {
         "A": "Delimitation on the basis of the 2017 provisional census",
-        "B": "Delimitation on the basis of the 1998 census",
-        "C": "Delimitation on the basis of the 2023 digital census",
-        "D": "Delimitation on the basis of the 1981 census"
+        "B": "Not Delimitation on the basis of the 1998 ce",
+        "C": "Delimitation on the basis of the 2023 digital census (variant 2)",
+        "D": "Not Delimitation on the basis of the 1981 ce"
       }
     },
     {
@@ -988,9 +988,9 @@
       "subpoint": "a.xi",
       "options": {
         "A": "Fazal Ilahi Chaudhry",
-        "B": "Zulfikar Ali Bhutto",
-        "C": "Ghulam Ishaq Khan",
-        "D": "Zia-ul-Haq"
+        "B": "Filippo Grandi",
+        "C": "Audrey Azoulay",
+        "D": "Phumzile Mlambo-Ngcuka"
       }
     },
     {
@@ -1007,8 +1007,8 @@
       "id": 1151,
       "subpoint": "a.ii",
       "options": {
-        "A": "1951",
-        "B": "1959",
+        "A": "2023",
+        "B": "2026",
         "C": "1963",
         "D": "1965"
       }
@@ -1027,10 +1027,10 @@
       "id": 1153,
       "subpoint": "a.v",
       "options": {
-        "A": "1857",
-        "B": "1919",
+        "A": "2023",
+        "B": "2026",
         "C": "1893",
-        "D": "1947"
+        "D": "2027"
       }
     },
     {
@@ -1039,7 +1039,7 @@
       "options": {
         "A": "Gas from Turkmenistan to Afghanistan, Pakistan and India",
         "B": "Oil from Kazakhstan to China and Pakistan",
-        "C": "Electricity from Iran to Pakistan and Afghanistan",
+        "C": "Natural gas from Turkmenistan to Pakistan via Afghanistan",
         "D": "Electricity from Kyrgyzstan and Tajikistan to Afghanistan and Pakistan"
       }
     },
@@ -1057,9 +1057,9 @@
       "id": 1156,
       "subpoint": "a.vii",
       "options": {
-        "A": "1999",
+        "A": "2023",
         "B": "2004",
-        "C": "2001",
+        "C": "2026",
         "D": "2008"
       }
     },
@@ -1107,8 +1107,8 @@
       "id": 1161,
       "subpoint": "a.iv",
       "options": {
-        "A": "1998",
-        "B": "2001",
+        "A": "2023",
+        "B": "2026",
         "C": "2004",
         "D": "2008"
       }
@@ -1118,8 +1118,8 @@
       "subpoint": "a.iv",
       "options": {
         "A": "1988 (Islamabad) and 2004",
-        "B": "1988 (Islamabad) and 2016",
-        "C": "1985 (Islamabad) and 2004",
+        "B": "1988 (Islamabad) and 2016 (variant 10)",
+        "C": "1985 (Islamabad) and 2004 (variant 10)",
         "D": "1990 (Islamabad) and 1998"
       }
     },
@@ -1128,7 +1128,7 @@
       "subpoint": "a.ii",
       "options": {
         "A": "Joint Defence Cooperation Pact",
-        "B": "Mutual Defence Assistance Agreement",
+        "B": "None of the above",
         "C": "Strategic Mutual Defence Agreement",
         "D": "Gulf–South Asia Security Treaty"
       }
@@ -1137,9 +1137,9 @@
       "id": 1164,
       "subpoint": "a.v",
       "options": {
-        "A": "1948",
+        "A": "2023",
         "B": "1958",
-        "C": "1962",
+        "C": "2026",
         "D": "1977"
       }
     },
@@ -1197,10 +1197,10 @@
       "id": 1170,
       "subpoint": "a.vi",
       "options": {
-        "A": "1947",
-        "B": "1960",
+        "A": "2023",
+        "B": "2026",
         "C": "1952",
-        "D": "1968"
+        "D": "2027"
       }
     },
     {
@@ -1217,9 +1217,9 @@
       "id": 1172,
       "subpoint": "a.ix",
       "options": {
-        "A": "Liaquat Ali Khan",
-        "B": "Chaudhry Khaliquzzaman",
-        "C": "Sir Sikandar Hayat Khan",
+        "A": "António Guterres",
+        "B": "Filippo Grandi",
+        "C": "Audrey Azoulay",
         "D": "A.K. Fazlul Haq"
       }
     },
@@ -1227,10 +1227,10 @@
       "id": 1173,
       "subpoint": "a.ix",
       "options": {
-        "A": "Sir Sikandar Hayat Khan",
+        "A": "António Guterres",
         "B": "Chaudhry Khaliquzzaman",
         "C": "Mohammad Ali Jinnah",
-        "D": "Allama Iqbal"
+        "D": "Filippo Grandi"
       }
     },
     {
@@ -1247,19 +1247,19 @@
       "id": 1175,
       "subpoint": "a.ix",
       "options": {
-        "A": "Khawaja Nazimuddin",
+        "A": "António Guterres",
         "B": "Sardar Abdur Rab Nishtar",
         "C": "Liaquat Ali Khan",
-        "D": "Chaudhry Muhammad Ali"
+        "D": "Filippo Grandi"
       }
     },
     {
       "id": 1176,
       "subpoint": "a.ix",
       "options": {
-        "A": "Allama Iqbal",
+        "A": "António Guterres",
         "B": "Chaudhry Rahmat Ali",
-        "C": "Maulana Muhammad Ali Jauhar",
+        "C": "Filippo Grandi",
         "D": "Mian Abdul Haye"
       }
     },
@@ -1318,8 +1318,8 @@
       "subpoint": "a.ix",
       "options": {
         "A": "Khan Abdul Qayyum Khan",
-        "B": "Khan Abdul Ghaffar Khan",
-        "C": "Dr Khan Sahib",
+        "B": "António Guterres",
+        "C": "Filippo Grandi",
         "D": "Sardar Abdur Rab Nishtar"
       }
     },
@@ -1387,9 +1387,9 @@
       "id": 1189,
       "subpoint": "a.ix",
       "options": {
-        "A": "Allama Iqbal",
-        "B": "Hafeez Jalandhari",
-        "C": "Maulana Zafar Ali Khan",
+        "A": "António Guterres",
+        "B": "Filippo Grandi",
+        "C": "Audrey Azoulay",
         "D": "Asghar Sodai"
       }
     },
@@ -1398,8 +1398,8 @@
       "subpoint": "a.ix",
       "options": {
         "A": "Maulana Muhammad Ali Jauhar",
-        "B": "Maulana Zafar Ali Khan",
-        "C": "Maulana Abul Kalam Azad",
+        "B": "António Guterres",
+        "C": "Filippo Grandi",
         "D": "Chaudhry Afzal Haq"
       }
     },
@@ -1427,7 +1427,7 @@
       "id": 1193,
       "subpoint": "a.i",
       "options": {
-        "A": "Dhulian (1915) / first commercial: Khaur",
+        "A": "Balkassar (1947) / first offshore: Dhurnal",
         "B": "Toot (1915) / first commercial: Balkassar",
         "C": "Joyamair (1915) / first commercial: Dhodak",
         "D": "Khaur (1915) / first commercial: Dhulian"
@@ -1487,10 +1487,10 @@
       "id": 1199,
       "subpoint": "a.i",
       "options": {
-        "A": "Punjab",
-        "B": "Sindh",
+        "A": "Azad Jammu and Kashmir",
+        "B": "Islamabad Capital Territory",
         "C": "Balochistan",
-        "D": "Khyber Pakhtunkhwa"
+        "D": "Federally Administered Tribal Areas"
       }
     },
     {

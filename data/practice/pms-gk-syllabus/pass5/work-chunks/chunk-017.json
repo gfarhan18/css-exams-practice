@@ -1,0 +1,3363 @@
+{
+  "chunk": 17,
+  "ids": [
+    3407,
+    3408,
+    3409,
+    3410,
+    3411,
+    3412,
+    3413,
+    3414,
+    3415,
+    3416,
+    3417,
+    3418,
+    3419,
+    3420,
+    3421,
+    3422,
+    3423,
+    3426,
+    3427,
+    3432,
+    3435,
+    3436,
+    3437,
+    3439,
+    3440,
+    3441,
+    3442,
+    3443,
+    3444,
+    3445,
+    3446,
+    3447,
+    3448,
+    3449,
+    3450,
+    3451,
+    3453,
+    3454,
+    3457,
+    3459,
+    3460,
+    3461,
+    3464,
+    3467,
+    3468,
+    3469,
+    3470,
+    3471,
+    3472,
+    3473,
+    3474,
+    3475,
+    3476,
+    3477,
+    3479,
+    3480,
+    3481,
+    3484,
+    3486,
+    3488,
+    3489,
+    3490,
+    3491,
+    3492,
+    3494,
+    3495,
+    3496,
+    3497,
+    3498,
+    3499,
+    3501,
+    3502,
+    3503,
+    3504,
+    3505,
+    3507,
+    3508,
+    3509,
+    3510,
+    3511,
+    3512,
+    3514,
+    3515,
+    3517,
+    3519,
+    3520,
+    3521,
+    3522,
+    3523,
+    3524,
+    3525,
+    3526,
+    3527,
+    3528,
+    3529,
+    3530,
+    3531,
+    3532,
+    3533,
+    3534
+  ],
+  "items": [
+    {
+      "id": 3407,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Rhine flows into the?",
+      "answer": "D",
+      "correct": "North Sea",
+      "options": {
+        "A": "Jiuquan Satellite Launch Center",
+        "B": "Vinson Massif",
+        "C": "Huang He",
+        "D": "North Sea"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Jiuquan Satellite Launch Center",
+          "fromId": 28,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Vinson Massif",
+          "fromId": 2104,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3408,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Mekong flows through how many countries?",
+      "answer": "B",
+      "correct": "6",
+      "options": {
+        "A": "14",
+        "B": "6",
+        "C": "3",
+        "D": "8"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "14",
+          "fromId": 264,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "3",
+          "fromId": 5053,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "8",
+          "fromId": 711,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3409,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Victoria Falls lie on the?",
+      "answer": "B",
+      "correct": "Zambezi",
+      "options": {
+        "A": "Ultrasound",
+        "B": "Zambezi",
+        "C": "Barometer",
+        "D": "Four"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ultrasound",
+          "fromId": 2563,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Barometer",
+          "fromId": 2506,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Four",
+          "fromId": 2439,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 3410,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Khyber Pass connects?",
+      "answer": "C",
+      "correct": "Pakistan (Peshawar) and Afghanistan",
+      "options": {
+        "A": "CMSA – China Manned Space Agency",
+        "B": "Name and territories: Islamic Republic of Pakistan",
+        "C": "Pakistan (Peshawar) and Afghanistan",
+        "D": "Sukkur Barrage"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "CMSA – China Manned Space Agency",
+          "fromId": 30,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Name and territories: Islamic Republic of Pakistan",
+          "fromId": 1211,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Sukkur Barrage",
+          "fromId": 3017,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 3411,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Khunjerab Pass connects?",
+      "answer": "B",
+      "correct": "Pakistan (GB) and China",
+      "options": {
+        "A": "Washington, D.C.",
+        "B": "Pakistan (GB) and China",
+        "C": "India's Balakot strike",
+        "D": "Miami (Trump National Doral), USA"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "India's Balakot strike",
+          "fromId": 5824,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "D",
+          "text": "Miami (Trump National Doral), USA",
+          "fromId": 238,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3412,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Bolan Pass connects?",
+      "answer": "A",
+      "correct": "Quetta and Sibi",
+      "options": {
+        "A": "Quetta and Sibi",
+        "B": "Bangkok",
+        "C": "Ibn Kathir",
+        "D": "Habeas corpus"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Bangkok",
+          "fromId": 1789,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Ibn Kathir",
+          "fromId": 4940,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Habeas corpus",
+          "fromId": 4852,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3413,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Lowari Pass connects?",
+      "answer": "D",
+      "correct": "Dir and Chitral",
+      "options": {
+        "A": "Warsaw",
+        "B": "Tartaric acid",
+        "C": "Poet and critic",
+        "D": "Dir and Chitral"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Tartaric acid",
+          "fromId": 2709,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "C",
+          "text": "Poet and critic",
+          "fromId": 6120,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3414,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Shandur Pass is famous for?",
+      "answer": "C",
+      "correct": "The world's highest polo ground",
+      "options": {
+        "A": "Muhammad Bashir",
+        "B": "The 'Antalya Pact'",
+        "C": "The world's highest polo ground",
+        "D": "Men's team squash and men's cricket"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Muhammad Bashir",
+          "fromId": 510,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "The 'Antalya Pact'",
+          "fromId": 429,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "D",
+          "text": "Men's team squash and men's cricket",
+          "fromId": 358,
+          "fromSp": "a.v"
+        }
+      ]
+    },
+    {
+      "id": 3415,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Brenner Pass connects?",
+      "answer": "D",
+      "correct": "Austria and Italy",
+      "options": {
+        "A": "Prime Meridian",
+        "B": "Sri Lanka",
+        "C": "Hingol National Park",
+        "D": "Austria and Italy"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Sri Lanka",
+          "fromId": 223,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Hingol National Park",
+          "fromId": 1492,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3416,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Khardung La is in?",
+      "answer": "D",
+      "correct": "Ladakh",
+      "options": {
+        "A": "Bureaucracy",
+        "B": "Microprocessors",
+        "C": "Jerusalem",
+        "D": "Ladakh"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bureaucracy",
+          "fromId": 4740,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Microprocessors",
+          "fromId": 4656,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Jerusalem",
+          "fromId": 4566,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3417,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Strait between India and Sri Lanka?",
+      "answer": "A",
+      "correct": "Palk Strait",
+      "options": {
+        "A": "Palk Strait",
+        "B": "Seoul",
+        "C": "Sodium carbonate",
+        "D": "The British monarch"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Sodium carbonate",
+          "fromId": 2697,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "The British monarch",
+          "fromId": 4480,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3418,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Strait connecting the Atlantic and the Mediterranean?",
+      "answer": "C",
+      "correct": "Strait of Gibraltar",
+      "options": {
+        "A": "Won",
+        "B": "Sheikh Tamim bin Hamad Al Thani",
+        "C": "Strait of Gibraltar",
+        "D": "Tedros Adhanom Ghebreyesus"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Sheikh Tamim bin Hamad Al Thani",
+          "fromId": 657,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Tedros Adhanom Ghebreyesus",
+          "fromId": 619,
+          "fromSp": "a.vi"
+        }
+      ]
+    },
+    {
+      "id": 3419,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Strait linking the Pacific and Indian Oceans (Southeast Asia)?",
+      "answer": "B",
+      "correct": "Strait of Malacca",
+      "options": {
+        "A": "The Houthis",
+        "B": "Strait of Malacca",
+        "C": "Jasprit Bumrah",
+        "D": "António José Seguro"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "The Houthis",
+          "fromId": 463,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Jasprit Bumrah",
+          "fromId": 388,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "António José Seguro",
+          "fromId": 321,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3420,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Suez Canal links?",
+      "answer": "C",
+      "correct": "Mediterranean and Red Sea",
+      "options": {
+        "A": "Peso",
+        "B": "Willis Carrier",
+        "C": "Mediterranean and Red Sea",
+        "D": "Nairobi, Kenya"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Willis Carrier",
+          "fromId": 3962,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Nairobi, Kenya",
+          "fromId": 2192,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3421,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Ring of Fire surrounds the?",
+      "answer": "D",
+      "correct": "Pacific Ocean",
+      "options": {
+        "A": "Hooghly",
+        "B": "Idealistic but unrealistic",
+        "C": "Seine",
+        "D": "Pacific Ocean"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Idealistic but unrealistic",
+          "fromId": 3815,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Seine",
+          "fromId": 2089,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3422,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Largest volcano by area (Earth)?",
+      "answer": "B",
+      "correct": "Mauna Loa",
+      "options": {
+        "A": "Food and Agriculture Organization",
+        "B": "Mauna Loa",
+        "C": "Sonar / Fathometer",
+        "D": "The Sun; after it, Proxima Centauri"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Food and Agriculture Organization",
+          "fromId": 3039,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Sonar / Fathometer",
+          "fromId": 2934,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "D",
+          "text": "The Sun; after it, Proxima Centauri",
+          "fromId": 2823,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 3423,
+      "batchFile": "batch-023.json",
+      "subpoint": "d.i",
+      "text": "Line of 0° longitude?",
+      "answer": "B",
+      "correct": "Prime Meridian",
+      "options": {
+        "A": "Tarique Rahman",
+        "B": "Prime Meridian",
+        "C": "Peripheral immune tolerance",
+        "D": "Dollar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Tarique Rahman",
+          "fromId": 162,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Peripheral immune tolerance",
+          "fromId": 95,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3426,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.i",
+      "text": "Father of the computer?",
+      "answer": "C",
+      "correct": "Charles Babbage",
+      "options": {
+        "A": "Tim Berners-Lee",
+        "B": "Bill Gates",
+        "C": "Charles Babbage",
+        "D": "Vint Cerf"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Tim Berners-Lee",
+          "fromId": 1580,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Vint Cerf",
+          "fromId": 4657,
+          "fromSp": "h.i"
+        }
+      ]
+    },
+    {
+      "id": 3427,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.i",
+      "text": "First general-purpose electronic digital computer?",
+      "answer": "D",
+      "correct": "ENIAC",
+      "options": {
+        "A": "Acrophobia",
+        "B": "Al-Musnad",
+        "C": "Zanzibar",
+        "D": "ENIAC"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Acrophobia",
+          "fromId": 3807,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Al-Musnad",
+          "fromId": 3700,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Zanzibar",
+          "fromId": 3363,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3432,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.i",
+      "text": "Shortcut to undo / redo?",
+      "answer": "D",
+      "correct": "Ctrl+Z / Ctrl+Y",
+      "options": {
+        "A": "New Zealand",
+        "B": "Brussels, Belgium",
+        "C": "Clostridium tetani",
+        "D": "Ctrl+Z / Ctrl+Y"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "New Zealand",
+          "fromId": 1585,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Brussels, Belgium",
+          "fromId": 1528,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Clostridium tetani",
+          "fromId": 2389,
+          "fromSp": "c.v"
+        }
+      ]
+    },
+    {
+      "id": 3435,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.i",
+      "text": "Shortcut to open Task Manager directly in Windows?",
+      "answer": "D",
+      "correct": "Ctrl+Shift+Esc",
+      "options": {
+        "A": "Mehr-un-Nissa",
+        "B": "Abbottabad",
+        "C": "Plotter",
+        "D": "Ctrl+Shift+Esc"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Mehr-un-Nissa",
+          "fromId": 4287,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Abbottabad",
+          "fromId": 4174,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Plotter",
+          "fromId": 4106,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3436,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.i",
+      "text": "DNS is used to?",
+      "answer": "B",
+      "correct": "Translate domain names into IP addresses",
+      "options": {
+        "A": "Board of Peace",
+        "B": "Translate domain names into IP addresses",
+        "C": "Mohammed bin Salman",
+        "D": "Mark Rutte"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Board of Peace",
+          "fromId": 718,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Mohammed bin Salman",
+          "fromId": 656,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Mark Rutte",
+          "fromId": 621,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3437,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.i",
+      "text": "HTML is a?",
+      "answer": "C",
+      "correct": "Markup language",
+      "options": {
+        "A": "Second Anglo-Afghan War",
+        "B": "MAN",
+        "C": "Markup language",
+        "D": "Aisam-ul-Haq Qureshi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Second Anglo-Afghan War",
+          "fromId": 5915,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Aisam-ul-Haq Qureshi",
+          "fromId": 516,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3439,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.vi",
+      "text": "Malware that encrypts files and demands payment?",
+      "answer": "B",
+      "correct": "Ransomware",
+      "options": {
+        "A": "Falls",
+        "B": "Ransomware",
+        "C": "Bombay",
+        "D": "Germanwatch"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Falls",
+          "fromId": 1115,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Bombay",
+          "fromId": 974,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Germanwatch",
+          "fromId": 761,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3440,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.i",
+      "text": "A firewall is used to?",
+      "answer": "B",
+      "correct": "Monitor and filter network traffic",
+      "options": {
+        "A": "Refraction of light",
+        "B": "Monitor and filter network traffic",
+        "C": "Inert gas",
+        "D": "Nervous system"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Refraction of light",
+          "fromId": 2648,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Inert gas",
+          "fromId": 2572,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Nervous system",
+          "fromId": 2479,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 3441,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.i",
+      "text": "Linux was created by?",
+      "answer": "D",
+      "correct": "Linus Torvalds",
+      "options": {
+        "A": "Tim Berners-Lee",
+        "B": "Ada Lovelace",
+        "C": "Charles Babbage",
+        "D": "Linus Torvalds"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Tim Berners-Lee",
+          "fromId": 1580,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Ada Lovelace",
+          "fromId": 2960,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Charles Babbage",
+          "fromId": 2959,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 3442,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.i",
+      "text": "Python was created by?",
+      "answer": "C",
+      "correct": "Guido van Rossum",
+      "options": {
+        "A": "Hingol National Park",
+        "B": "Naypyidaw",
+        "C": "Guido van Rossum",
+        "D": "Ankara"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hingol National Park",
+          "fromId": 1492,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Naypyidaw",
+          "fromId": 1601,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Ankara",
+          "fromId": 1603,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3443,
+      "batchFile": "batch-023.json",
+      "subpoint": "a.ix",
+      "text": "Google was founded by?",
+      "answer": "D",
+      "correct": "Larry Page and Sergey Brin",
+      "options": {
+        "A": "Riyal",
+        "B": "Leaving without permission",
+        "C": "Press for a separate Muslim homeland",
+        "D": "Larry Page and Sergey Brin"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Riyal",
+          "fromId": 2050,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "B",
+          "text": "Leaving without permission",
+          "fromId": 5213,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Press for a separate Muslim homeland",
+          "fromId": 5119,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3444,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.i",
+      "text": "Bitcoin was introduced (2008–09) by?",
+      "answer": "A",
+      "correct": "Satoshi Nakamoto",
+      "options": {
+        "A": "Satoshi Nakamoto",
+        "B": "Seoul",
+        "C": "Blaise Pascal",
+        "D": "Rabat, Morocco"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Blaise Pascal",
+          "fromId": 6329,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Rabat, Morocco",
+          "fromId": 6259,
+          "fromSp": "a.iii"
+        }
+      ]
+    },
+    {
+      "id": 3445,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.i",
+      "text": "Moore's Law states that?",
+      "answer": "C",
+      "correct": "Transistors on a chip double about every two years",
+      "options": {
+        "A": "Forests and sustainable production and consumption",
+        "B": "Cleaning of blood by a machine when kidneys fail",
+        "C": "Transistors on a chip double about every two years",
+        "D": "Total internal reflection / refraction in hot air"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Forests and sustainable production and consumption",
+          "fromId": 4048,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "B",
+          "text": "Cleaning of blood by a machine when kidneys fail",
+          "fromId": 3123,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Total internal reflection / refraction in hot air",
+          "fromId": 2556,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 3446,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.i",
+      "text": "Basic unit of a quantum computer?",
+      "answer": "C",
+      "correct": "Qubit",
+      "options": {
+        "A": "Forint",
+        "B": "Aristotle",
+        "C": "Qubit",
+        "D": "Al-Biruni"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Forint",
+          "fromId": 2035,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Aristotle",
+          "fromId": 1882,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Al-Biruni",
+          "fromId": 1751,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3447,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.i",
+      "text": "IoT stands for?",
+      "answer": "D",
+      "correct": "Internet of Things",
+      "options": {
+        "A": "Tedros Adhanom Ghebreyesus",
+        "B": "Paetongtarn Shinawatra",
+        "C": "Union victory in the US Civil War",
+        "D": "Internet of Things"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Tedros Adhanom Ghebreyesus",
+          "fromId": 619,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "B",
+          "text": "Paetongtarn Shinawatra",
+          "fromId": 552,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Union victory in the US Civil War",
+          "fromId": 1938,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3448,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.i",
+      "text": "Full form of URL?",
+      "answer": "A",
+      "correct": "Uniform Resource Locator",
+      "options": {
+        "A": "Uniform Resource Locator",
+        "B": "Colombo",
+        "C": "Deliberate / systematic",
+        "D": "Comedian / actor"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Deliberate / systematic",
+          "fromId": 4512,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Comedian / actor",
+          "fromId": 4428,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3449,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.i",
+      "text": "Which device converts digital signals to analogue for telephone lines?",
+      "answer": "B",
+      "correct": "Modem",
+      "options": {
+        "A": "Basra",
+        "B": "Modem",
+        "C": "Kathmandu",
+        "D": "CPEC"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Basra",
+          "fromId": 5841,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Kathmandu",
+          "fromId": 1676,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "CPEC",
+          "fromId": 5692,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3450,
+      "batchFile": "batch-023.json",
+      "subpoint": "f.v",
+      "text": "The term 'Artificial Intelligence' was coined by?",
+      "answer": "C",
+      "correct": "John McCarthy",
+      "options": {
+        "A": "Schleiden and Schwann",
+        "B": "Ottawa",
+        "C": "John McCarthy",
+        "D": "Johannes Kepler"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Schleiden and Schwann",
+          "fromId": 2540,
+          "fromSp": "c.ii"
+        },
+        {
+          "letter": "B",
+          "text": "Ottawa",
+          "fromId": 1599,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Johannes Kepler",
+          "fromId": 2952,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 3451,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "The 'Turing Test' (1950) was proposed by?",
+      "answer": "D",
+      "correct": "Alan Turing",
+      "options": {
+        "A": "Linus Torvalds",
+        "B": "Syed Ameer Ali",
+        "C": "Vint Cerf",
+        "D": "Alan Turing"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Linus Torvalds",
+          "fromId": 5140,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Syed Ameer Ali",
+          "fromId": 4450,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Vint Cerf",
+          "fromId": 4657,
+          "fromSp": "h.i"
+        }
+      ]
+    },
+    {
+      "id": 3453,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "The 'Transformer' architecture behind modern LLMs was introduced in 2017 by?",
+      "answer": "C",
+      "correct": "Google researchers",
+      "options": {
+        "A": "Berlin",
+        "B": "Army camp",
+        "C": "Google researchers",
+        "D": "Chao Phraya"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Berlin",
+          "fromId": 5490,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Army camp",
+          "fromId": 5216,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Chao Phraya",
+          "fromId": 3309,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3454,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "IBM's Deep Blue defeated world chess champion Garry Kasparov in?",
+      "answer": "C",
+      "correct": "1997",
+      "options": {
+        "A": "1991",
+        "B": "1977",
+        "C": "1997",
+        "D": "1992"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1991",
+          "fromId": 4044,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "1992",
+          "fromId": 513,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3457,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Machine learning in which a model learns from labelled data?",
+      "answer": "C",
+      "correct": "Supervised learning",
+      "options": {
+        "A": "Dadu, Sindh",
+        "B": "NIC",
+        "C": "Supervised learning",
+        "D": "Novelist / short-story writer"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Dadu, Sindh",
+          "fromId": 4234,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Novelist / short-story writer",
+          "fromId": 4110,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3459,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "World's first comprehensive AI law?",
+      "answer": "C",
+      "correct": "EU AI Act",
+      "options": {
+        "A": "African elephant",
+        "B": "UK Online Safety Act",
+        "C": "EU AI Act",
+        "D": "Living Indus Initiative"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "African elephant",
+          "fromId": 2765,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Living Indus Initiative",
+          "fromId": 2603,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 3460,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Difference between compiler and interpreter?",
+      "answer": "A",
+      "correct": "A compiler translates the whole program at once; an interpreter translates line by line",
+      "options": {
+        "A": "A compiler translates the whole program at once; an interpreter translates line by line",
+        "B": "A region of space with gravity so strong that not even light escapes",
+        "C": "Security cooperation and an action plan against drug trafficking",
+        "D": "Gadi Eisenkot (Yashar party), a former IDF chief: Israel Defense Forces"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "A region of space with gravity so strong that not even light escapes",
+          "fromId": 3195,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Security cooperation and an action plan against drug trafficking",
+          "fromId": 574,
+          "fromSp": "a.v"
+        },
+        {
+          "letter": "D",
+          "text": "Gadi Eisenkot (Yashar party), a former IDF chief: Israel Defense Forces",
+          "fromId": 324,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 3461,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "A MAC address identifies?",
+      "answer": "D",
+      "correct": "Network hardware (NIC), permanently",
+      "options": {
+        "A": "To tempt with false promises",
+        "B": "Primary data",
+        "C": "Ankara",
+        "D": "Network hardware (NIC), permanently"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "To tempt with false promises",
+          "fromId": 4520,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Primary data",
+          "fromId": 4434,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Ankara",
+          "fromId": 1603,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3464,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Small text files that websites store on your browser?",
+      "answer": "A",
+      "correct": "Cookies",
+      "options": {
+        "A": "Cookies",
+        "B": "O₃",
+        "C": "Blood",
+        "D": "Semiconductor"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "O₃",
+          "fromId": 2531,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "C",
+          "text": "Blood",
+          "fromId": 2481,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Semiconductor",
+          "fromId": 2414,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 3467,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.ii",
+      "text": "Excel function to calculate the arithmetic mean?",
+      "answer": "D",
+      "correct": "AVERAGE()",
+      "options": {
+        "A": "Coal",
+        "B": "Encrypted",
+        "C": "Baseball",
+        "D": "AVERAGE()"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Coal",
+          "fromId": 5336,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Encrypted",
+          "fromId": 5232,
+          "fromSp": "f.vi"
+        },
+        {
+          "letter": "C",
+          "text": "Baseball",
+          "fromId": 5165,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3468,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "An SSD differs from an HDD because it?",
+      "answer": "A",
+      "correct": "Has no moving parts and is much faster",
+      "options": {
+        "A": "Has no moving parts and is much faster",
+        "B": "Right to a fair trial",
+        "C": "Military courts for terrorism cases",
+        "D": "Bolivar"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Right to a fair trial",
+          "fromId": 1217,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Military courts for terrorism cases",
+          "fromId": 1145,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3469,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "A step-by-step procedure to solve a problem?",
+      "answer": "C",
+      "correct": "Algorithm",
+      "options": {
+        "A": "RAM",
+        "B": "Xerophytes",
+        "C": "Algorithm",
+        "D": "Rectifier"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Xerophytes",
+          "fromId": 2755,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Rectifier",
+          "fromId": 2670,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 3470,
+      "batchFile": "batch-024.json",
+      "subpoint": "g.ii",
+      "text": "Bandwidth/data speed is measured in?",
+      "answer": "C",
+      "correct": "Bits per second",
+      "options": {
+        "A": "Asif Ali Zardari",
+        "B": "Lira",
+        "C": "Bits per second",
+        "D": "Ringgit"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Asif Ali Zardari",
+          "fromId": 1340,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Lira",
+          "fromId": 1590,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Ringgit",
+          "fromId": 1592,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3471,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Core part of an operating system managing hardware?",
+      "answer": "C",
+      "correct": "Kernel",
+      "options": {
+        "A": "Percolation",
+        "B": "Herodotus",
+        "C": "Kernel",
+        "D": "Antiseptic"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Percolation",
+          "fromId": 4140,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Herodotus",
+          "fromId": 4059,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "D",
+          "text": "Antiseptic",
+          "fromId": 3849,
+          "fromSp": "c.v"
+        }
+      ]
+    },
+    {
+      "id": 3472,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Unsolicited bulk email is called?",
+      "answer": "D",
+      "correct": "Spam",
+      "options": {
+        "A": "Lyon",
+        "B": "Myanmar",
+        "C": "Kathmandu",
+        "D": "Spam"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lyon",
+          "fromId": 1910,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Myanmar",
+          "fromId": 1775,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Kathmandu",
+          "fromId": 1676,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3473,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Difference between a web browser and a search engine?",
+      "answer": "D",
+      "correct": "A browser (Chrome) opens websites; a search engine (Google) finds them",
+      "options": {
+        "A": "An unspecialised cell that can develop into other cell types",
+        "B": "Supreme Court's original jurisdiction in matters of public importance",
+        "C": "A video player for streaming online media",
+        "D": "A browser (Chrome) opens websites; a search engine (Google) finds them"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "An unspecialised cell that can develop into other cell types",
+          "fromId": 3096,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "B",
+          "text": "Supreme Court's original jurisdiction in matters of public importance",
+          "fromId": 1239,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3474,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "First commercially successful computer with a mouse-driven GUI (1984)?",
+      "answer": "C",
+      "correct": "Apple Macintosh",
+      "options": {
+        "A": "Dead Sea shore",
+        "B": "Liquefied natural gas",
+        "C": "Apple Macintosh",
+        "D": "Genetically Modified Organism"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Dead Sea shore",
+          "fromId": 3233,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Liquefied natural gas",
+          "fromId": 3136,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Genetically Modified Organism",
+          "fromId": 3019,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 3475,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.ii",
+      "text": "First spreadsheet program (1979)?",
+      "answer": "C",
+      "correct": "VisiCalc",
+      "options": {
+        "A": "Khewra",
+        "B": "Aurangzeb",
+        "C": "VisiCalc",
+        "D": "Burushaski"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Khewra",
+          "fromId": 1365,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Aurangzeb",
+          "fromId": 1283,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Burushaski",
+          "fromId": 1065,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3476,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Apple's first iPhone was launched in?",
+      "answer": "A",
+      "correct": "2007",
+      "options": {
+        "A": "2007",
+        "B": "2009",
+        "C": "1999",
+        "D": "2005"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "2009",
+          "fromId": 133,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "1999",
+          "fromId": 1102,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3477,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "PDF format was created by?",
+      "answer": "B",
+      "correct": "Adobe",
+      "options": {
+        "A": "Community",
+        "B": "Adobe",
+        "C": "Asad",
+        "D": "Rivers"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Community",
+          "fromId": 4399,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Asad",
+          "fromId": 4299,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Rivers",
+          "fromId": 4218,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3479,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Firmware that starts the computer and checks hardware at boot?",
+      "answer": "D",
+      "correct": "BIOS",
+      "options": {
+        "A": "Muhmal",
+        "B": "GLOF",
+        "C": "Gaggle",
+        "D": "BIOS"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Muhmal",
+          "fromId": 5254,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "B",
+          "text": "GLOF",
+          "fromId": 5194,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Gaggle",
+          "fromId": 5090,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3480,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Fastest memory, close to the CPU?",
+      "answer": "D",
+      "correct": "Cache memory",
+      "options": {
+        "A": "Kamila Shamsie",
+        "B": "Face something unpleasant bravely",
+        "C": "Short-lived / transient",
+        "D": "Cache memory"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Kamila Shamsie",
+          "fromId": 3912,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Face something unpleasant bravely",
+          "fromId": 3857,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Short-lived / transient",
+          "fromId": 3797,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 3481,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Pakistan's national IT body that runs the Digital Pakistan / IT parks programme?",
+      "answer": "A",
+      "correct": "Ministry of IT & Telecom",
+      "options": {
+        "A": "Ministry of IT & Telecom",
+        "B": "Convict / blame",
+        "C": "Kind and generous",
+        "D": "Mir Amman Dehlvi"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Convict / blame",
+          "fromId": 3889,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Kind and generous",
+          "fromId": 3825,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Mir Amman Dehlvi",
+          "fromId": 3782,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 3484,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "DNS translates?",
+      "answer": "B",
+      "correct": "Domain names into IP addresses",
+      "options": {
+        "A": "Geneva, Switzerland",
+        "B": "Domain names into IP addresses",
+        "C": "Constitutional benches",
+        "D": "Cairo"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Geneva, Switzerland",
+          "fromId": 1517,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Constitutional benches",
+          "fromId": 1440,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Cairo",
+          "fromId": 1884,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3486,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Device that connects different networks and routes packets?",
+      "answer": "D",
+      "correct": "Router",
+      "options": {
+        "A": "Ashoka",
+        "B": "Metternich",
+        "C": "Kuwait",
+        "D": "Router"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ashoka",
+          "fromId": 1879,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Metternich",
+          "fromId": 1707,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Kuwait",
+          "fromId": 1640,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3488,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "OSI model has how many layers?",
+      "answer": "A",
+      "correct": "7",
+      "options": {
+        "A": "7",
+        "B": "3",
+        "C": "8",
+        "D": "6"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "3",
+          "fromId": 5053,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "8",
+          "fromId": 711,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "6",
+          "fromId": 478,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 3489,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Firewall's function?",
+      "answer": "B",
+      "correct": "Filtering network traffic by security rules",
+      "options": {
+        "A": "Water delivered drop by drop near plant roots",
+        "B": "Filtering network traffic by security rules",
+        "C": "Farthest humans have travelled from Earth",
+        "D": "Caretaker governments & Election Commission"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Water delivered drop by drop near plant roots",
+          "fromId": 3015,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Farthest humans have travelled from Earth",
+          "fromId": 415,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Caretaker governments & Election Commission",
+          "fromId": 1144,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3490,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.vi",
+      "text": "Phishing is?",
+      "answer": "D",
+      "correct": "Fraudulent messages tricking users into revealing credentials",
+      "options": {
+        "A": "The report that replaced Ease of Doing Business to assess business environments",
+        "B": "A program that converses with users in natural language",
+        "C": "W.A.J. Archbold, Principal of MAO College",
+        "D": "Fraudulent messages tricking users into revealing credentials"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "The report that replaced Ease of Doing Business to assess business environments",
+          "fromId": 803,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "A program that converses with users in natural language",
+          "fromId": 3560,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "C",
+          "text": "W.A.J. Archbold, Principal of MAO College",
+          "fromId": 4288,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3491,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Attack overwhelming a server with traffic from many machines?",
+      "answer": "D",
+      "correct": "DDoS",
+      "options": {
+        "A": "Garrulous",
+        "B": "Coring",
+        "C": "Kushans",
+        "D": "DDoS"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Garrulous",
+          "fromId": 4250,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Coring",
+          "fromId": 4149,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Kushans",
+          "fromId": 4068,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3492,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Two-factor authentication combines?",
+      "answer": "B",
+      "correct": "Two different proofs",
+      "options": {
+        "A": "Lando Norris",
+        "B": "Two different proofs",
+        "C": "Sir Garfield (Garry) Sobers",
+        "D": "Fatima Zahra"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lando Norris",
+          "fromId": 259,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Sir Garfield (Garry) Sobers",
+          "fromId": 198,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Fatima Zahra",
+          "fromId": 149,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3494,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "VPN stands for?",
+      "answer": "B",
+      "correct": "Virtual Private Network",
+      "options": {
+        "A": "Kyrylo Budanov",
+        "B": "Virtual Private Network",
+        "C": "Gerd Faltings",
+        "D": "South Africa, Zimbabwe and Namibia"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Kyrylo Budanov",
+          "fromId": 245,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Gerd Faltings",
+          "fromId": 189,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "South Africa, Zimbabwe and Namibia",
+          "fromId": 134,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3495,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Topology where all devices connect to a central hub?",
+      "answer": "D",
+      "correct": "Star topology",
+      "options": {
+        "A": "Sir Cyril Radcliffe",
+        "B": "A.J. Wensinck",
+        "C": "Indus, Jhelum and Chenab",
+        "D": "Star topology"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sir Cyril Radcliffe",
+          "fromId": 5024,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "A.J. Wensinck",
+          "fromId": 4943,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Indus, Jhelum and Chenab",
+          "fromId": 4868,
+          "fromSp": "a.vii"
+        }
+      ]
+    },
+    {
+      "id": 3496,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Term 'Artificial Intelligence' was coined by?",
+      "answer": "D",
+      "correct": "John McCarthy",
+      "options": {
+        "A": "Johannes Kepler",
+        "B": "Carl Linnaeus",
+        "C": "Taka",
+        "D": "John McCarthy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Johannes Kepler",
+          "fromId": 2952,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Carl Linnaeus",
+          "fromId": 2337,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Taka",
+          "fromId": 1591,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3497,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "The Turing Test evaluates?",
+      "answer": "C",
+      "correct": "Whether a machine's conversation can pass as human",
+      "options": {
+        "A": "Delivers instructions to cells to make a viral protein",
+        "B": "Socrates → Plato → Aristotle → Alexander the Great",
+        "C": "Whether a machine's conversation can pass as human",
+        "D": "Bolivar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Delivers instructions to cells to make a viral protein",
+          "fromId": 3091,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "B",
+          "text": "Socrates → Plato → Aristotle → Alexander the Great",
+          "fromId": 1651,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3498,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "LLM stands for?",
+      "answer": "A",
+      "correct": "Large Language Model",
+      "options": {
+        "A": "Large Language Model",
+        "B": "High pressure to low pressure",
+        "C": "Arooj Aftab",
+        "D": "Willis Carrier"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "High pressure to low pressure",
+          "fromId": 4143,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Arooj Aftab",
+          "fromId": 4072,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Willis Carrier",
+          "fromId": 3962,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 3499,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Subset of AI where systems learn patterns from data?",
+      "answer": "C",
+      "correct": "Machine learning",
+      "options": {
+        "A": "Bubonic plague",
+        "B": "Rome",
+        "C": "Machine learning",
+        "D": "Sir Abdul Rashid"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bubonic plague",
+          "fromId": 6145,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Rome",
+          "fromId": 1639,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Sir Abdul Rashid",
+          "fromId": 1345,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3501,
+      "batchFile": "batch-024.json",
+      "subpoint": "c.ii",
+      "text": "2024 Nobel Prize in Chemistry for protein structure prediction (AlphaFold)?",
+      "answer": "A",
+      "correct": "Demis Hassabis & John Jumper",
+      "options": {
+        "A": "Demis Hassabis & John Jumper",
+        "B": "Frances Arnold & George Smith",
+        "C": "Robert Hall and Michael Woodford",
+        "D": "Emmanuelle Charpentier and Jennifer Doudna"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Robert Hall and Michael Woodford",
+          "fromId": 423,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Emmanuelle Charpentier and Jennifer Doudna",
+          "fromId": 3082,
+          "fromSp": "c.viii"
+        }
+      ]
+    },
+    {
+      "id": 3502,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "IBM computer that beat Garry Kasparov at chess (1997)?",
+      "answer": "A",
+      "correct": "Deep Blue",
+      "options": {
+        "A": "Deep Blue",
+        "B": "Persistent, holding firmly",
+        "C": "Mir Amman Dehlvi",
+        "D": "Euro"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Persistent, holding firmly",
+          "fromId": 3822,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Mir Amman Dehlvi",
+          "fromId": 3782,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Euro",
+          "fromId": 2041,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3503,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Early chatbot (1966) that simulated a psychotherapist?",
+      "answer": "A",
+      "correct": "ELIZA",
+      "options": {
+        "A": "ELIZA",
+        "B": "Yashar",
+        "C": "Trimmu",
+        "D": "Cadillac"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Yashar",
+          "fromId": 931,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Trimmu",
+          "fromId": 731,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Cadillac",
+          "fromId": 524,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3504,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Word 'robot' first appeared in?",
+      "answer": "D",
+      "correct": "Karel Čapek's play R.U.R",
+      "options": {
+        "A": "The Gambia",
+        "B": "Battle of Badr",
+        "C": "White light",
+        "D": "Karel Čapek's play R.U.R"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "The Gambia",
+          "fromId": 4378,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Battle of Badr",
+          "fromId": 4309,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "White light",
+          "fromId": 4239,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3505,
+      "batchFile": "batch-024.json",
+      "subpoint": "a.viii",
+      "text": "First robot granted citizenship (Saudi Arabia, 2017)?",
+      "answer": "B",
+      "correct": "Sophia",
+      "options": {
+        "A": "ICUBE-Q",
+        "B": "Sophia",
+        "C": "Xylem",
+        "D": "Ampere"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "ICUBE-Q",
+          "fromId": 2839,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Xylem",
+          "fromId": 2750,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Ampere",
+          "fromId": 2665,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 3507,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Bitcoin was launched (2009) by the pseudonymous?",
+      "answer": "C",
+      "correct": "Satoshi Nakamoto",
+      "options": {
+        "A": "Roald Amundsen",
+        "B": "F.W. de Klerk",
+        "C": "Satoshi Nakamoto",
+        "D": "Australia and Papua New Guinea"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Roald Amundsen",
+          "fromId": 1959,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "F.W. de Klerk",
+          "fromId": 1869,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Australia and Papua New Guinea",
+          "fromId": 1799,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3508,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Basic unit of quantum information?",
+      "answer": "A",
+      "correct": "Qubit",
+      "options": {
+        "A": "Qubit",
+        "B": "Solids",
+        "C": "Gobi",
+        "D": "Real"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Solids",
+          "fromId": 2228,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "C",
+          "text": "Gobi",
+          "fromId": 2107,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Real",
+          "fromId": 2062,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3509,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Network of everyday physical objects connected to the Internet?",
+      "answer": "B",
+      "correct": "Internet of Things",
+      "options": {
+        "A": "Manila",
+        "B": "Internet of Things",
+        "C": "Blue whale",
+        "D": "Baghdad Pact"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Manila",
+          "fromId": 1680,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Blue whale",
+          "fromId": 2282,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Baghdad Pact",
+          "fromId": 2201,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3510,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "AI-generated fake video or audio impersonating a real person?",
+      "answer": "C",
+      "correct": "Deepfake",
+      "options": {
+        "A": "Coal",
+        "B": "Encrypted",
+        "C": "Deepfake",
+        "D": "Baseball"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Coal",
+          "fromId": 5336,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Encrypted",
+          "fromId": 5232,
+          "fromSp": "f.vi"
+        },
+        {
+          "letter": "D",
+          "text": "Baseball",
+          "fromId": 5165,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3511,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Moore's Law (1965) predicted?",
+      "answer": "D",
+      "correct": "Transistors on a chip roughly double every two years",
+      "options": {
+        "A": "Quaid-e-Azam M.A. Jinnah / Liaquat Ali Khan",
+        "B": "It is the anniversary of Alfred Nobel's death",
+        "C": "Adopting the title 'Quaid-e-Azam' for Jinnah",
+        "D": "Transistors on a chip roughly double every two years"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Quaid-e-Azam M.A. Jinnah / Liaquat Ali Khan",
+          "fromId": 980,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "It is the anniversary of Alfred Nobel's death",
+          "fromId": 97,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Adopting the title 'Quaid-e-Azam' for Jinnah",
+          "fromId": 4906,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3512,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "World's largest contract chipmaker?",
+      "answer": "B",
+      "correct": "TSMC",
+      "options": {
+        "A": "USSR",
+        "B": "TSMC",
+        "C": "Museum",
+        "D": "Brahui"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "USSR",
+          "fromId": 1370,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Museum",
+          "fromId": 1294,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Brahui",
+          "fromId": 1066,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3514,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Delivering computing services over the Internet on demand?",
+      "answer": "D",
+      "correct": "Cloud computing",
+      "options": {
+        "A": "Dinar",
+        "B": "Lahore Qalandars",
+        "C": "Lai Ching-te",
+        "D": "Cloud computing"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Dinar",
+          "fromId": 2049,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Lahore Qalandars",
+          "fromId": 691,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Lai Ching-te",
+          "fromId": 633,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3515,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Processing data near its source rather than in a central cloud?",
+      "answer": "A",
+      "correct": "Edge computing",
+      "options": {
+        "A": "Edge computing",
+        "B": "Fazal Mahmood",
+        "C": "El Fasher",
+        "D": "South Africa"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Fazal Mahmood",
+          "fromId": 5094,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "El Fasher",
+          "fromId": 187,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "South Africa",
+          "fromId": 128,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3517,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Generative AI produces?",
+      "answer": "A",
+      "correct": "New content",
+      "options": {
+        "A": "New content",
+        "B": "Daniyal Mueenuddin",
+        "C": "Very expensive",
+        "D": "Using very few words; concise"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Daniyal Mueenuddin",
+          "fromId": 3916,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "Very expensive",
+          "fromId": 3859,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Using very few words; concise",
+          "fromId": 3799,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 3519,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "NFT stands for?",
+      "answer": "A",
+      "correct": "Non-Fungible Token",
+      "options": {
+        "A": "Non-Fungible Token",
+        "B": "Mustansar Hussain Tarar",
+        "C": "Modest / unpretentious",
+        "D": "Clear and easy to understand"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Mustansar Hussain Tarar",
+          "fromId": 3941,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "Modest / unpretentious",
+          "fromId": 3886,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Clear and easy to understand",
+          "fromId": 3823,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 3520,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "ALU stands for?",
+      "answer": "A",
+      "correct": "Arithmetic Logic Unit",
+      "options": {
+        "A": "Arithmetic Logic Unit",
+        "B": "Nadir / abyss",
+        "C": "Shah Abdul Aziz Dehlvi",
+        "D": "Franc"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Nadir / abyss",
+          "fromId": 5711,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Shah Abdul Aziz Dehlvi",
+          "fromId": 5645,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3521,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "BIOS stands for?",
+      "answer": "A",
+      "correct": "Basic Input/Output System",
+      "options": {
+        "A": "Basic Input/Output System",
+        "B": "Kabul",
+        "C": "Ural Mountains",
+        "D": "Copper and gold"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Ural Mountains",
+          "fromId": 3395,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Copper and gold",
+          "fromId": 3289,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3522,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "URL stands for?",
+      "answer": "C",
+      "correct": "Uniform Resource Locator",
+      "options": {
+        "A": "Formic (methanoic) acid",
+        "B": "Lightning rod",
+        "C": "Uniform Resource Locator",
+        "D": "Tehran"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Formic (methanoic) acid",
+          "fromId": 2707,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "B",
+          "text": "Lightning rod",
+          "fromId": 4972,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Tehran",
+          "fromId": 1673,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3523,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "FTP stands for?",
+      "answer": "D",
+      "correct": "File Transfer Protocol",
+      "options": {
+        "A": "Alfred Nobel",
+        "B": "Tidal locking",
+        "C": "Tin and lead",
+        "D": "File Transfer Protocol"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Alfred Nobel",
+          "fromId": 2944,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Tidal locking",
+          "fromId": 2831,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Tin and lead",
+          "fromId": 2729,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 3524,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "ISP stands for?",
+      "answer": "D",
+      "correct": "Internet Service Provider",
+      "options": {
+        "A": "Baghdad",
+        "B": "Auto Outline",
+        "C": "French Alps",
+        "D": "Internet Service Provider"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Baghdad",
+          "fromId": 5370,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Auto Outline",
+          "fromId": 4662,
+          "fromSp": "f.ii"
+        },
+        {
+          "letter": "C",
+          "text": "French Alps",
+          "fromId": 270,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3525,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "PDF stands for?",
+      "answer": "B",
+      "correct": "Portable Document Format",
+      "options": {
+        "A": "Justice Ayesha Malik",
+        "B": "Portable Document Format",
+        "C": "Leonardo da Vinci",
+        "D": "Michelle Bachelet"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Justice Ayesha Malik",
+          "fromId": 996,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Leonardo da Vinci",
+          "fromId": 4060,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Michelle Bachelet",
+          "fromId": 868,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3526,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "GIF stands for?",
+      "answer": "C",
+      "correct": "Graphics Interchange Format",
+      "options": {
+        "A": "Atacama Desert",
+        "B": "National Electric Vehicle Policy",
+        "C": "Graphics Interchange Format",
+        "D": "Calling (Caller) Line Identification"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Atacama Desert",
+          "fromId": 3246,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "National Electric Vehicle Policy",
+          "fromId": 3153,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Calling (Caller) Line Identification",
+          "fromId": 4618,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3527,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "JPEG stands for?",
+      "answer": "D",
+      "correct": "Joint Photographic Experts Group",
+      "options": {
+        "A": "Careful / precise",
+        "B": "Place side by side for comparison",
+        "C": "Banu Qaynuqa",
+        "D": "Joint Photographic Experts Group"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Careful / precise",
+          "fromId": 3878,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Place side by side for comparison",
+          "fromId": 3821,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Banu Qaynuqa",
+          "fromId": 3777,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 3528,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "OCR stands for?",
+      "answer": "B",
+      "correct": "Optical Character Recognition",
+      "options": {
+        "A": "mare",
+        "B": "Optical Character Recognition",
+        "C": "Shamsur Rahman Faruqi",
+        "D": "George Bernard Shaw"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "mare",
+          "fromId": 5092,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Shamsur Rahman Faruqi",
+          "fromId": 4988,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "George Bernard Shaw",
+          "fromId": 4927,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3529,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Technology used to read cheques?",
+      "answer": "D",
+      "correct": "MICR",
+      "options": {
+        "A": "Mohenjo-daro",
+        "B": "Israel",
+        "C": "Fortnightly",
+        "D": "MICR"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Mohenjo-daro",
+          "fromId": 5743,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Israel",
+          "fromId": 5755,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Fortnightly",
+          "fromId": 5766,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3530,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "UPS stands for?",
+      "answer": "A",
+      "correct": "Uninterruptible Power Supply",
+      "options": {
+        "A": "Uninterruptible Power Supply",
+        "B": "Canberra",
+        "C": "Ottawa",
+        "D": "Manila, Philippines"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Canberra",
+          "fromId": 1598,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Ottawa",
+          "fromId": 1599,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Manila, Philippines",
+          "fromId": 1523,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3531,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "GUI stands for?",
+      "answer": "A",
+      "correct": "Graphical User Interface",
+      "options": {
+        "A": "Graphical User Interface",
+        "B": "Cave of Thawr",
+        "C": "New York Stock Exchange",
+        "D": "Second class"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Cave of Thawr",
+          "fromId": 5962,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "New York Stock Exchange",
+          "fromId": 5874,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Second class",
+          "fromId": 5798,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3532,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "ASCII stands for?",
+      "answer": "D",
+      "correct": "American Standard Code for Information Interchange",
+      "options": {
+        "A": "Charles Martel stopped the Umayyad advance",
+        "B": "Nucleic acid (DNA or RNA) in a protein coat",
+        "C": "Transistors on a chip double about every two years",
+        "D": "American Standard Code for Information Interchange"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Charles Martel stopped the Umayyad advance",
+          "fromId": 1919,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Nucleic acid (DNA or RNA) in a protein coat",
+          "fromId": 2777,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 3533,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "SIM stands for?",
+      "answer": "D",
+      "correct": "Subscriber Identity Module",
+      "options": {
+        "A": "National language: Urdu",
+        "B": "Asghar Sodai",
+        "C": "Sustainable use of ocean resources",
+        "D": "Subscriber Identity Module"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "National language: Urdu",
+          "fromId": 1249,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Asghar Sodai",
+          "fromId": 1189,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Sustainable use of ocean resources",
+          "fromId": 1117,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3534,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "QR in 'QR code' stands for?",
+      "answer": "A",
+      "correct": "Quick Response",
+      "options": {
+        "A": "Quick Response",
+        "B": "Governor-General Ghulam Muhammad",
+        "C": "Dhaka",
+        "D": "Shehbaz Sharif"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Governor-General Ghulam Muhammad",
+          "fromId": 1472,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Dhaka",
+          "fromId": 1648,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Shehbaz Sharif",
+          "fromId": 1341,
+          "fromSp": "a.ix"
+        }
+      ]
+    }
+  ]
+}

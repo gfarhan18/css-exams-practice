@@ -1,0 +1,659 @@
+{
+  "chunk": 37,
+  "ids": [
+    6319,
+    6320,
+    6321,
+    6323,
+    6324,
+    6326,
+    6327,
+    6328,
+    6329,
+    6330,
+    6331,
+    6333,
+    6334,
+    6335,
+    6337,
+    6339,
+    6340,
+    6342,
+    6343,
+    6346
+  ],
+  "items": [
+    {
+      "id": 6319,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.xii",
+      "text": "Author of 'Tarikh al-Rusul wa al-Muluk'?",
+      "answer": "A",
+      "correct": "Al-Tabari",
+      "options": {
+        "A": "Al-Tabari",
+        "B": "ITER",
+        "C": "Pacemaker",
+        "D": "Uracil"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "ITER",
+          "fromId": 3150,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Pacemaker",
+          "fromId": 3105,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Uracil",
+          "fromId": 3086,
+          "fromSp": "c.viii"
+        }
+      ]
+    },
+    {
+      "id": 6320,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.xi",
+      "text": "Author of 'While Memory Serves' (on partition)?",
+      "answer": "D",
+      "correct": "Lt Gen Sir Francis Tuker",
+      "options": {
+        "A": "Marlborough House, London",
+        "B": "India and Sri Lanka",
+        "C": "Cholistan desert",
+        "D": "Lt Gen Sir Francis Tuker"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "India and Sri Lanka",
+          "fromId": 120,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Cholistan desert",
+          "fromId": 1288,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 6321,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.xii",
+      "text": "Author of 'Democracy and Authoritarianism in South Asia'?",
+      "answer": "B",
+      "correct": "Ayesha Jalal",
+      "options": {
+        "A": "Mahmoud Ali Youssouf",
+        "B": "Ayesha Jalal",
+        "C": "Hakim Ahmad Shuja",
+        "D": "Ali Shaath"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Mahmoud Ali Youssouf",
+          "fromId": 1854,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Hakim Ahmad Shuja",
+          "fromId": 4747,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Ali Shaath",
+          "fromId": 283,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 6323,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.xi",
+      "text": "Real name of Lal Shahbaz Qalandar?",
+      "answer": "A",
+      "correct": "Syed Usman Marwandi",
+      "options": {
+        "A": "Syed Usman Marwandi",
+        "B": "Ferdinand Tönnies",
+        "C": "Maulana Jalaluddin Rumi",
+        "D": "Auto Outline"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Maulana Jalaluddin Rumi",
+          "fromId": 1753,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Auto Outline",
+          "fromId": 4662,
+          "fromSp": "f.ii"
+        }
+      ]
+    },
+    {
+      "id": 6324,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.i",
+      "text": "Founder of APWA (All Pakistan Women's Association, 1949)?",
+      "answer": "A",
+      "correct": "Begum Ra'ana Liaquat Ali Khan",
+      "options": {
+        "A": "Begum Ra'ana Liaquat Ali Khan",
+        "B": "Arabian Peninsula",
+        "C": "Mount Logan",
+        "D": "Catherine Connolly"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Arabian Peninsula",
+          "fromId": 3383,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Mount Logan",
+          "fromId": 5264,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 6326,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.xi",
+      "text": "US Ambassador killed with Zia (1988)?",
+      "answer": "A",
+      "correct": "Arnold Raphel",
+      "options": {
+        "A": "Arnold Raphel",
+        "B": "Sheikh Mujib-ur-Rahman",
+        "C": "United Arab Emirates",
+        "D": "Shah Ismail I"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "United Arab Emirates",
+          "fromId": 584,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Shah Ismail I",
+          "fromId": 3691,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 6327,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.xi",
+      "text": "Round Table Conference boycotted by Congress?",
+      "answer": "D",
+      "correct": "First",
+      "options": {
+        "A": "Hawaii",
+        "B": "REDD+",
+        "C": "Kashmir",
+        "D": "First"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "REDD+",
+          "fromId": 4366,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Kashmir",
+          "fromId": 4915,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 6328,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.xi",
+      "text": "'Frontier Gandhi'?",
+      "answer": "B",
+      "correct": "Khan Abdul Ghaffar Khan",
+      "options": {
+        "A": "Shahzaib Rind",
+        "B": "Khan Abdul Ghaffar Khan",
+        "C": "Nigar Johar",
+        "D": "Mian Mahmud Ali Kasuri"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Shahzaib Rind",
+          "fromId": 4133,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Nigar Johar",
+          "fromId": 6038,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 6329,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.xi",
+      "text": "Inventor of the first mechanical calculator (Pascaline)?",
+      "answer": "D",
+      "correct": "Blaise Pascal",
+      "options": {
+        "A": "Navi Pillay",
+        "B": "Damodar River",
+        "C": "Arif Habib",
+        "D": "Blaise Pascal"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Navi Pillay",
+          "fromId": 419,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Damodar River",
+          "fromId": 3402,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Arif Habib",
+          "fromId": 5333,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 6330,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.xi",
+      "text": "Credited with the first patented 'unsinkable' lifeboat (1785)?",
+      "answer": "B",
+      "correct": "Lionel Lukin",
+      "options": {
+        "A": "Sarvajan Hitaya, Sarvajan Sukhaya",
+        "B": "Lionel Lukin",
+        "C": "Afghanistan, Nepal, Bhutan",
+        "D": "Third review"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sarvajan Hitaya, Sarvajan Sukhaya",
+          "fromId": 610,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "D",
+          "text": "Third review",
+          "fromId": 10,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 6331,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.xi",
+      "text": "River with the largest discharge?",
+      "answer": "C",
+      "correct": "Amazon",
+      "options": {
+        "A": "Brain",
+        "B": "Cones",
+        "C": "Amazon",
+        "D": "Leukaemia"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Brain",
+          "fromId": 2899,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Cones",
+          "fromId": 2891,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Leukaemia",
+          "fromId": 2880,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 6333,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.xi",
+      "text": "Azakhel Dry Port is in?",
+      "answer": "C",
+      "correct": "Nowshera",
+      "options": {
+        "A": "Vltava",
+        "B": "Hooghly",
+        "C": "Nowshera",
+        "D": "Chomolungma"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Vltava",
+          "fromId": 3308,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Hooghly",
+          "fromId": 3302,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Chomolungma",
+          "fromId": 3241,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 6334,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.xi",
+      "text": "Mont Blanc lies on the border of?",
+      "answer": "C",
+      "correct": "France and Italy",
+      "options": {
+        "A": "Sarvajan Hitaya, Sarvajan Sukhaya",
+        "B": "Huron, Ontario, Michigan, Erie, Superior",
+        "C": "France and Italy",
+        "D": "Shenzhen, China"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sarvajan Hitaya, Sarvajan Sukhaya",
+          "fromId": 610,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "B",
+          "text": "Huron, Ontario, Michigan, Erie, Superior",
+          "fromId": 3323,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 6335,
+      "batchFile": "batch-043.json",
+      "subpoint": "b.iv",
+      "text": "Most abundant element in the universe?",
+      "answer": "A",
+      "correct": "Hydrogen",
+      "options": {
+        "A": "Hydrogen",
+        "B": "Hutch",
+        "C": "Assume",
+        "D": "Mawdu'"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Hutch",
+          "fromId": 5733,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Assume",
+          "fromId": 5727,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Mawdu'",
+          "fromId": 5720,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 6337,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.xi",
+      "text": "Mughal decline began after the death of?",
+      "answer": "A",
+      "correct": "Aurangzeb",
+      "options": {
+        "A": "Aurangzeb",
+        "B": "Evaporation",
+        "C": "Bat",
+        "D": "Saponification"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Evaporation",
+          "fromId": 2468,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Bat",
+          "fromId": 2440,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Saponification",
+          "fromId": 2421,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 6339,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.xi",
+      "text": "Abdur Rahman Chughtai was a?",
+      "answer": "C",
+      "correct": "Painter",
+      "options": {
+        "A": "Earth",
+        "B": "Proteins",
+        "C": "Painter",
+        "D": "Azerbaijan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Earth",
+          "fromId": 4410,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "B",
+          "text": "Proteins",
+          "fromId": 4403,
+          "fromSp": "c.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Azerbaijan",
+          "fromId": 4393,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 6340,
+      "batchFile": "batch-043.json",
+      "subpoint": "b.iv",
+      "text": "Element fixed by cyanobacteria?",
+      "answer": "A",
+      "correct": "Nitrogen",
+      "options": {
+        "A": "Nitrogen",
+        "B": "Photographer",
+        "C": "Haemoglobin",
+        "D": "Ism-e-Zarf"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Photographer",
+          "fromId": 5876,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Haemoglobin",
+          "fromId": 2332,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Ism-e-Zarf",
+          "fromId": 5850,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 6342,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.xi",
+      "text": "Country that ordered 80 Rafale jets in December 2021?",
+      "answer": "D",
+      "correct": "UAE",
+      "options": {
+        "A": "Outdated",
+        "B": "Antiseptic",
+        "C": "Dermatologist",
+        "D": "UAE"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Outdated",
+          "fromId": 3879,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Antiseptic",
+          "fromId": 3849,
+          "fromSp": "c.v"
+        },
+        {
+          "letter": "C",
+          "text": "Dermatologist",
+          "fromId": 3843,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 6343,
+      "batchFile": "batch-043.json",
+      "subpoint": "a.vii",
+      "text": "Pakistan's claim line on Sir Creek is the?",
+      "answer": "D",
+      "correct": "Green Line",
+      "options": {
+        "A": "Hurricane Melissa",
+        "B": "Uzma Aslam Khan",
+        "C": "Novak Djokovic",
+        "D": "Green Line"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hurricane Melissa",
+          "fromId": 667,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Uzma Aslam Khan",
+          "fromId": 3914,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "Novak Djokovic",
+          "fromId": 5855,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 6346,
+      "batchFile": "batch-043.json",
+      "subpoint": "g.i",
+      "text": "Element with the highest percentage in the human body (by mass)?",
+      "answer": "A",
+      "correct": "Oxygen",
+      "options": {
+        "A": "Oxygen",
+        "B": "Coring",
+        "C": "Antineutrino",
+        "D": "Interpol"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Coring",
+          "fromId": 4149,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Antineutrino",
+          "fromId": 4137,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Interpol",
+          "fromId": 4118,
+          "fromSp": "a.xi"
+        }
+      ]
+    }
+  ]
+}

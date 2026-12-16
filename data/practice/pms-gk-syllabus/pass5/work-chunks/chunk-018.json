@@ -1,0 +1,3387 @@
+{
+  "chunk": 18,
+  "ids": [
+    3535,
+    3536,
+    3537,
+    3538,
+    3539,
+    3540,
+    3541,
+    3542,
+    3543,
+    3544,
+    3545,
+    3547,
+    3548,
+    3549,
+    3550,
+    3551,
+    3552,
+    3553,
+    3556,
+    3557,
+    3558,
+    3560,
+    3561,
+    3563,
+    3565,
+    3566,
+    3567,
+    3568,
+    3570,
+    3571,
+    3572,
+    3573,
+    3574,
+    3575,
+    3578,
+    3579,
+    3580,
+    3581,
+    3582,
+    3589,
+    3590,
+    3591,
+    3592,
+    3595,
+    3600,
+    3603,
+    3606,
+    3609,
+    3610,
+    3612,
+    3618,
+    3620,
+    3624,
+    3626,
+    3627,
+    3630,
+    3631,
+    3637,
+    3639,
+    3640,
+    3642,
+    3645,
+    3646,
+    3647,
+    3648,
+    3651,
+    3652,
+    3653,
+    3654,
+    3655,
+    3656,
+    3658,
+    3659,
+    3665,
+    3676,
+    3677,
+    3679,
+    3680,
+    3683,
+    3684,
+    3685,
+    3689,
+    3690,
+    3691,
+    3694,
+    3695,
+    3696,
+    3697,
+    3698,
+    3699,
+    3700,
+    3702,
+    3703,
+    3704,
+    3706,
+    3707,
+    3709,
+    3713,
+    3714,
+    3720
+  ],
+  "items": [
+    {
+      "id": 3535,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "USB stands for?",
+      "answer": "A",
+      "correct": "Universal Serial Bus",
+      "options": {
+        "A": "Universal Serial Bus",
+        "B": "Nicolás Maduro",
+        "C": "The 'Student List'",
+        "D": "Delcy Rodríguez"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Nicolás Maduro",
+          "fromId": 318,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "The 'Student List'",
+          "fromId": 233,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "D",
+          "text": "Delcy Rodríguez",
+          "fromId": 184,
+          "fromSp": "a.vi"
+        }
+      ]
+    },
+    {
+      "id": 3536,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "CD-ROM stands for?",
+      "answer": "B",
+      "correct": "Compact Disc Read-Only Memory",
+      "options": {
+        "A": "Émile Durkheim",
+        "B": "Compact Disc Read-Only Memory",
+        "C": "Oxygen and acetylene",
+        "D": "Waqar Younis"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Émile Durkheim",
+          "fromId": 6274,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Oxygen and acetylene",
+          "fromId": 6185,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Waqar Younis",
+          "fromId": 6084,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3537,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "HTTP stands for?",
+      "answer": "B",
+      "correct": "HyperText Transfer Protocol",
+      "options": {
+        "A": "Ringgit",
+        "B": "HyperText Transfer Protocol",
+        "C": "Strait of Gibraltar",
+        "D": "Laika the dog"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ringgit",
+          "fromId": 1592,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Strait of Gibraltar",
+          "fromId": 2119,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Laika the dog",
+          "fromId": 1964,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3538,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What does 'LLM' stand for in AI?",
+      "answer": "B",
+      "correct": "Large Language Model",
+      "options": {
+        "A": "Dollar",
+        "B": "Large Language Model",
+        "C": "Euro",
+        "D": "Dead Sea shore"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Euro",
+          "fromId": 2041,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Dead Sea shore",
+          "fromId": 3233,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3539,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What does 'GPT' stand for?",
+      "answer": "B",
+      "correct": "Generative Pre-trained Transformer",
+      "options": {
+        "A": "No atmosphere to scatter sunlight",
+        "B": "Generative Pre-trained Transformer",
+        "C": "Conduction, convection and radiation",
+        "D": "Robert Clive defeated Siraj-ud-Daula"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "No atmosphere to scatter sunlight",
+          "fromId": 2466,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Conduction, convection and radiation",
+          "fromId": 2406,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Robert Clive defeated Siraj-ud-Daula",
+          "fromId": 1931,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3540,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "The 2017 paper that introduced the Transformer architecture is titled?",
+      "answer": "B",
+      "correct": "Attention Is All You Need",
+      "options": {
+        "A": "Gabriel García Márquez",
+        "B": "Attention Is All You Need",
+        "C": "Rouble / Lira",
+        "D": "Boron or cadmium"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Gabriel García Márquez",
+          "fromId": 1758,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Rouble / Lira",
+          "fromId": 1690,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Boron or cadmium",
+          "fromId": 2412,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 3541,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Which company created ChatGPT?",
+      "answer": "B",
+      "correct": "OpenAI",
+      "options": {
+        "A": "Tiangong",
+        "B": "OpenAI",
+        "C": "Adobe",
+        "D": "Painter"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Tiangong",
+          "fromId": 2844,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Adobe",
+          "fromId": 3477,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "Painter",
+          "fromId": 6339,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3542,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Which company created the Claude AI models?",
+      "answer": "D",
+      "correct": "Anthropic",
+      "options": {
+        "A": "Latin",
+        "B": "Jasmine",
+        "C": "Sifat-e-Tafzeeli",
+        "D": "Anthropic"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Latin",
+          "fromId": 6152,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "Jasmine",
+          "fromId": 5983,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Sifat-e-Tafzeeli",
+          "fromId": 5849,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3543,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Which company developed the Gemini AI models?",
+      "answer": "A",
+      "correct": "Google",
+      "options": {
+        "A": "Google",
+        "B": "Genetics",
+        "C": "Hydropower",
+        "D": "Isoprene"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Genetics",
+          "fromId": 2882,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Hydropower",
+          "fromId": 2787,
+          "fromSp": "d.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Isoprene",
+          "fromId": 2736,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 3544,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Which company created the Llama models?",
+      "answer": "D",
+      "correct": "Meta",
+      "options": {
+        "A": "Lira",
+        "B": "PET",
+        "C": "Cumulonimbus",
+        "D": "Meta"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lira",
+          "fromId": 1590,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "PET",
+          "fromId": 3160,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Cumulonimbus",
+          "fromId": 3063,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3545,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Which Chinese AI startup shook markets in January 2025 with its low-cost model?",
+      "answer": "C",
+      "correct": "DeepSeek",
+      "options": {
+        "A": "Kazakhstan",
+        "B": "Potomac",
+        "C": "DeepSeek",
+        "D": "Pluto"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Kazakhstan",
+          "fromId": 3317,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Potomac",
+          "fromId": 3299,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Pluto",
+          "fromId": 3194,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 3547,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What is 'deep learning'?",
+      "answer": "B",
+      "correct": "Machine learning using multi-layer neural networks",
+      "options": {
+        "A": "Yen",
+        "B": "Machine learning using multi-layer neural networks",
+        "C": "Dinar",
+        "D": "Seasonal reversal of winds bringing heavy rain"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Dinar",
+          "fromId": 2049,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Seasonal reversal of winds bringing heavy rain",
+          "fromId": 3062,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3548,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What is 'generative AI'?",
+      "answer": "A",
+      "correct": "AI that produces new text, images, audio or code",
+      "options": {
+        "A": "AI that produces new text, images, audio or code",
+        "B": "Vibrating water molecules with microwaves",
+        "C": "Rapid Support Forces (RSF), led by Mohamed Hamdan Dagalo",
+        "D": "Orangi Pilot Project (Karachi) and the Comilla model"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Vibrating water molecules with microwaves",
+          "fromId": 2675,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Rapid Support Forces (RSF), led by Mohamed Hamdan Dagalo",
+          "fromId": 186,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Orangi Pilot Project (Karachi) and the Comilla model",
+          "fromId": 5911,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3549,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What is an AI 'hallucination'?",
+      "answer": "C",
+      "correct": "A confident but false or made-up AI output",
+      "options": {
+        "A": "Diversion of the Amu Darya and Syr Darya for irrigation",
+        "B": "Binding greenhouse-gas cuts for developed countries",
+        "C": "A confident but false or made-up AI output",
+        "D": "International Non-Governmental Organisation"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Diversion of the Amu Darya and Syr Darya for irrigation",
+          "fromId": 3371,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Binding greenhouse-gas cuts for developed countries",
+          "fromId": 2284,
+          "fromSp": "d.iii"
+        },
+        {
+          "letter": "D",
+          "text": "International Non-Governmental Organisation",
+          "fromId": 4318,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3550,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What is 'prompt engineering'?",
+      "answer": "D",
+      "correct": "Crafting inputs to guide an AI model's output",
+      "options": {
+        "A": "Complaints about interference with water supplies",
+        "B": "Karl Marx (and Engels), The Communist Manifesto",
+        "C": "Peso",
+        "D": "Crafting inputs to guide an AI model's output"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Complaints about interference with water supplies",
+          "fromId": 1235,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Karl Marx (and Engels), The Communist Manifesto",
+          "fromId": 4533,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3551,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What is 'NLP'?",
+      "answer": "C",
+      "correct": "Natural Language Processing",
+      "options": {
+        "A": "Naypyidaw",
+        "B": "Ibn al-Nafis",
+        "C": "Natural Language Processing",
+        "D": "Ankara"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Naypyidaw",
+          "fromId": 1601,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Ibn al-Nafis",
+          "fromId": 3732,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Ankara",
+          "fromId": 1603,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3552,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "What is 'computer vision'?",
+      "answer": "D",
+      "correct": "AI that interprets images and video",
+      "options": {
+        "A": "Lose an opportunity",
+        "B": "Criteria / Phenomena",
+        "C": "Abdullah bin Jubair",
+        "D": "AI that interprets images and video"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lose an opportunity",
+          "fromId": 3863,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Criteria / Phenomena",
+          "fromId": 3809,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Abdullah bin Jubair",
+          "fromId": 3756,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 3553,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What does 'AGI' stand for?",
+      "answer": "D",
+      "correct": "Artificial General Intelligence",
+      "options": {
+        "A": "Jansher Khan",
+        "B": "Qudratullah Shahab",
+        "C": "Former President Alberto Fujimori",
+        "D": "Artificial General Intelligence"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Jansher Khan",
+          "fromId": 503,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Qudratullah Shahab",
+          "fromId": 3787,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "Former President Alberto Fujimori",
+          "fromId": 481,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3556,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.i",
+      "text": "Which computer defeated world chess champion Garry Kasparov in 1997?",
+      "answer": "A",
+      "correct": "IBM Deep Blue",
+      "options": {
+        "A": "IBM Deep Blue",
+        "B": "Ankara",
+        "C": "John McCarthy",
+        "D": "Cyrus the Great"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Ankara",
+          "fromId": 1603,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "John McCarthy",
+          "fromId": 3450,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "D",
+          "text": "Cyrus the Great",
+          "fromId": 6306,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3557,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Which AI system defeated Go champion Lee Sedol in 2016?",
+      "answer": "D",
+      "correct": "AlphaGo",
+      "options": {
+        "A": "Chinese",
+        "B": "Faisalabad",
+        "C": "Eritrea",
+        "D": "AlphaGo"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Chinese",
+          "fromId": 4949,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Faisalabad",
+          "fromId": 4854,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Eritrea",
+          "fromId": 4786,
+          "fromSp": "a.vi"
+        }
+      ]
+    },
+    {
+      "id": 3558,
+      "batchFile": "batch-024.json",
+      "subpoint": "c.ii",
+      "text": "Which AI system predicted protein structures and won a 2024 Nobel Prize (Chemistry) share?",
+      "answer": "D",
+      "correct": "AlphaFold",
+      "options": {
+        "A": "Journalist",
+        "B": "Babur",
+        "C": "Kakul",
+        "D": "AlphaFold"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Journalist",
+          "fromId": 6260,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Babur",
+          "fromId": 6095,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Kakul",
+          "fromId": 5945,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3560,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What is a 'chatbot'?",
+      "answer": "B",
+      "correct": "A program that converses with users in natural language",
+      "options": {
+        "A": "AlphaFold, AI that predicts protein structures",
+        "B": "A program that converses with users in natural language",
+        "C": "Emmanuelle Charpentier and Jennifer Doudna",
+        "D": "Complaints about interference with water supplies"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "AlphaFold, AI that predicts protein structures",
+          "fromId": 3456,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "C",
+          "text": "Emmanuelle Charpentier and Jennifer Doudna",
+          "fromId": 3082,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Complaints about interference with water supplies",
+          "fromId": 1235,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3561,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What does 'IoT' stand for?",
+      "answer": "B",
+      "correct": "Internet of Things",
+      "options": {
+        "A": "Pothohar Plateau",
+        "B": "Internet of Things",
+        "C": "Jammu & Kashmir",
+        "D": "Peso"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Pothohar Plateau",
+          "fromId": 5031,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Jammu & Kashmir",
+          "fromId": 4954,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3563,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.vii",
+      "text": "Who created Bitcoin (pseudonym)?",
+      "answer": "A",
+      "correct": "Satoshi Nakamoto",
+      "options": {
+        "A": "Satoshi Nakamoto",
+        "B": "New Zealand",
+        "C": "Brussels, Belgium",
+        "D": "The Hague, Netherlands"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "New Zealand",
+          "fromId": 1585,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Brussels, Belgium",
+          "fromId": 1528,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "The Hague, Netherlands",
+          "fromId": 1512,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3565,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.iv",
+      "text": "What does '5G' offer over 4G?",
+      "answer": "A",
+      "correct": "Higher speed, lower latency, more connected devices",
+      "options": {
+        "A": "Higher speed, lower latency, more connected devices",
+        "B": "An informal, secret, non-binding Security Council vote",
+        "C": "A single layer of carbon atoms in a hexagonal lattice",
+        "D": "Temperature at which air becomes saturated and dew forms"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "An informal, secret, non-binding Security Council vote",
+          "fromId": 863,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "A single layer of carbon atoms in a hexagonal lattice",
+          "fromId": 3157,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Temperature at which air becomes saturated and dew forms",
+          "fromId": 3066,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3566,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What is 'quantum computing'?",
+      "answer": "B",
+      "correct": "Computing using qubits that can be in superposition",
+      "options": {
+        "A": "A device converting sunlight directly to electricity",
+        "B": "Computing using qubits that can be in superposition",
+        "C": "International Year of Quantum Science and Technology",
+        "D": "Security Council recommends; General Assembly appoints"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "A device converting sunlight directly to electricity",
+          "fromId": 3139,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "C",
+          "text": "International Year of Quantum Science and Technology",
+          "fromId": 2015,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Security Council recommends; General Assembly appoints",
+          "fromId": 328,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3567,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What is a 'deepfake'?",
+      "answer": "A",
+      "correct": "AI-generated fake audio or video imitating real people",
+      "options": {
+        "A": "AI-generated fake audio or video imitating real people",
+        "B": "Malware that encrypts files and demands payment",
+        "C": "National Technology Fund under the Ministry of IT",
+        "D": "Allah's words conveyed in the Prophet's ﷺ wording"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Malware that encrypts files and demands payment",
+          "fromId": 3570,
+          "fromSp": "f.vi"
+        },
+        {
+          "letter": "C",
+          "text": "National Technology Fund under the Ministry of IT",
+          "fromId": 3203,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Allah's words conveyed in the Prophet's ﷺ wording",
+          "fromId": 5398,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 3568,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.vi",
+      "text": "What is 'cybersecurity'?",
+      "answer": "C",
+      "correct": "Protection of systems and data from digital attacks",
+      "options": {
+        "A": "Bilateral cooperative approaches and carbon trading",
+        "B": "Emily said that she might leave the next day",
+        "C": "Protection of systems and data from digital attacks",
+        "D": "Vibrating water molecules with microwaves"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bilateral cooperative approaches and carbon trading",
+          "fromId": 572,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Emily said that she might leave the next day",
+          "fromId": 4603,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Vibrating water molecules with microwaves",
+          "fromId": 2675,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 3570,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.vi",
+      "text": "What is 'ransomware'?",
+      "answer": "C",
+      "correct": "Malware that encrypts files and demands payment",
+      "options": {
+        "A": "MetLife Stadium, East Rutherford, New Jersey",
+        "B": "Persians (Sassanids), under Sa'd bin Abi Waqqas",
+        "C": "Malware that encrypts files and demands payment",
+        "D": "Central and eastern tropical Pacific Ocean"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "MetLife Stadium, East Rutherford, New Jersey",
+          "fromId": 110,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Persians (Sassanids), under Sa'd bin Abi Waqqas",
+          "fromId": 3683,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Central and eastern tropical Pacific Ocean",
+          "fromId": 2350,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 3571,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What is 'a firewall'?",
+      "answer": "A",
+      "correct": "A security system that filters network traffic",
+      "options": {
+        "A": "A security system that filters network traffic",
+        "B": "Persians (Sassanids), under Sa'd bin Abi Waqqas",
+        "C": "Central and eastern tropical Pacific Ocean",
+        "D": "Peso"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Persians (Sassanids), under Sa'd bin Abi Waqqas",
+          "fromId": 3683,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Central and eastern tropical Pacific Ocean",
+          "fromId": 2350,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3572,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What is 'two-factor authentication'?",
+      "answer": "D",
+      "correct": "Verifying identity with two separate proofs",
+      "options": {
+        "A": "AlphaFold, AI that predicts protein structures",
+        "B": "Emmanuelle Charpentier and Jennifer Doudna",
+        "C": "Complaints about interference with water supplies",
+        "D": "Verifying identity with two separate proofs"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "AlphaFold, AI that predicts protein structures",
+          "fromId": 3456,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "B",
+          "text": "Emmanuelle Charpentier and Jennifer Doudna",
+          "fromId": 3082,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Complaints about interference with water supplies",
+          "fromId": 1235,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3573,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What does 'VPN' stand for?",
+      "answer": "D",
+      "correct": "Virtual Private Network",
+      "options": {
+        "A": "Siachen Glacier",
+        "B": "Stockholm",
+        "C": "Thar, Lakhra, Sonda, Jhimpir",
+        "D": "Virtual Private Network"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Siachen Glacier",
+          "fromId": 1488,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Thar, Lakhra, Sonda, Jhimpir",
+          "fromId": 1368,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3574,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Pakistan's national AI policy was approved in?",
+      "answer": "D",
+      "correct": "2025",
+      "options": {
+        "A": "2017",
+        "B": "2005",
+        "C": "2015",
+        "D": "2025"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "2017",
+          "fromId": 515,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "2015",
+          "fromId": 1000,
+          "fromSp": "a.v"
+        }
+      ]
+    },
+    {
+      "id": 3575,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Which body regulates telecommunications in Pakistan?",
+      "answer": "A",
+      "correct": "Pakistan Telecommunication Authority",
+      "options": {
+        "A": "Pakistan Telecommunication Authority",
+        "B": "New Jersey, USA",
+        "C": "Sharm el-Sheikh, Egypt",
+        "D": "Salahuddin Ayyubi defeated the Crusaders"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "New Jersey, USA",
+          "fromId": 5361,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Sharm el-Sheikh, Egypt",
+          "fromId": 295,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Salahuddin Ayyubi defeated the Crusaders",
+          "fromId": 1922,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3578,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Pakistan agreed in 2025 to send its first astronaut to which Chinese space station?",
+      "answer": "B",
+      "correct": "Tiangong",
+      "options": {
+        "A": "Decreases",
+        "B": "Tiangong",
+        "C": "SCO",
+        "D": "Mianwali"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Decreases",
+          "fromId": 5239,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "SCO",
+          "fromId": 5173,
+          "fromSp": "f.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Mianwali",
+          "fromId": 5076,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3579,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Which Pakistani organisation oversees space activities?",
+      "answer": "A",
+      "correct": "SUPARCO",
+      "options": {
+        "A": "SUPARCO",
+        "B": "Peso",
+        "C": "WikiLeaks",
+        "D": "Community"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "WikiLeaks",
+          "fromId": 4437,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Community",
+          "fromId": 4399,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 3580,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What is 'e-Rozgar'?",
+      "answer": "C",
+      "correct": "A Punjab government programme for freelancing training",
+      "options": {
+        "A": "President's power to promulgate ordinances",
+        "B": "Higher speed, lower latency, more connected devices",
+        "C": "A Punjab government programme for freelancing training",
+        "D": "A single layer of carbon atoms in a hexagonal lattice"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "President's power to promulgate ordinances",
+          "fromId": 1228,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Higher speed, lower latency, more connected devices",
+          "fromId": 3565,
+          "fromSp": "f.iv"
+        },
+        {
+          "letter": "D",
+          "text": "A single layer of carbon atoms in a hexagonal lattice",
+          "fromId": 3157,
+          "fromSp": "b.iii"
+        }
+      ]
+    },
+    {
+      "id": 3581,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "What is 'Raast' in Pakistan?",
+      "answer": "B",
+      "correct": "State Bank's instant payment system",
+      "options": {
+        "A": "Weight (kg) ÷ height (m)²",
+        "B": "State Bank's instant payment system",
+        "C": "Calcium and magnesium",
+        "D": "Beta cells of the islets of Langerhans"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Weight (kg) ÷ height (m)²",
+          "fromId": 2385,
+          "fromSp": "c.v"
+        },
+        {
+          "letter": "C",
+          "text": "Calcium and magnesium",
+          "fromId": 2324,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Beta cells of the islets of Langerhans",
+          "fromId": 2258,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 3582,
+      "batchFile": "batch-024.json",
+      "subpoint": "f.v",
+      "text": "Pakistan's digital identity system (NADRA) issues which ID?",
+      "answer": "D",
+      "correct": "Computerised National Identity Card",
+      "options": {
+        "A": "K. B. Hedgewar",
+        "B": "Nairobi",
+        "C": "Aziz Ahmad",
+        "D": "Computerised National Identity Card"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "K. B. Hedgewar",
+          "fromId": 6077,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Nairobi",
+          "fromId": 1898,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Aziz Ahmad",
+          "fromId": 5928,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3589,
+      "batchFile": "batch-024.json",
+      "subpoint": "k.all",
+      "text": "The Quran was compiled into a single book during the caliphate of?",
+      "answer": "B",
+      "correct": "Hazrat Abu Bakr (RA), by Zaid bin Thabit",
+      "options": {
+        "A": "Imam Abu Hanifa",
+        "B": "Hazrat Abu Bakr (RA), by Zaid bin Thabit",
+        "C": "Altaf Hussain Hali",
+        "D": "Hazrat Mus'ab bin Umair"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Imam Abu Hanifa",
+          "fromId": 4571,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Altaf Hussain Hali",
+          "fromId": 3784,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 3590,
+      "batchFile": "batch-024.json",
+      "subpoint": "k.all",
+      "text": "Number of Prophets mentioned by name in the Quran?",
+      "answer": "A",
+      "correct": "25",
+      "options": {
+        "A": "25",
+        "B": "21",
+        "C": "35",
+        "D": "33"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "21",
+          "fromId": 237,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "35",
+          "fromId": 5087,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3591,
+      "batchFile": "batch-024.json",
+      "subpoint": "k.all",
+      "text": "Revealed books and their Prophets?",
+      "answer": "B",
+      "correct": "Tawrat–Musa, Zabur–Dawud, Injil–Isa, Quran–Muhammad ﷺ",
+      "options": {
+        "A": "Injil–Isa, Tawrat–Musa, Zabur–Dawud, Quran–Muhammad ﷺ",
+        "B": "Tawrat–Musa, Zabur–Dawud, Injil–Isa, Quran–Muhammad ﷺ",
+        "C": "Drug Regulatory Authority of Pakistan",
+        "D": "Seljuks of Rum"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Drug Regulatory Authority of Pakistan",
+          "fromId": 3200,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "D",
+          "text": "Seljuks of Rum",
+          "fromId": 5916,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3592,
+      "batchFile": "batch-024.json",
+      "subpoint": "k.all",
+      "text": "Surah Al-Fath calls which event 'Fath-um-Mubeen' (clear victory)?",
+      "answer": "D",
+      "correct": "Treaty of Hudaybiyyah",
+      "options": {
+        "A": "Atomic theory",
+        "B": "Edit DNA sequences",
+        "C": "Khalida Hussain",
+        "D": "Treaty of Hudaybiyyah"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Atomic theory",
+          "fromId": 5770,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Edit DNA sequences",
+          "fromId": 5700,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Khalida Hussain",
+          "fromId": 5638,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3595,
+      "batchFile": "batch-024.json",
+      "subpoint": "k.all",
+      "text": "First written constitution of the world, made by the Prophet ﷺ?",
+      "answer": "A",
+      "correct": "Misaq-e-Madinah",
+      "options": {
+        "A": "Misaq-e-Madinah",
+        "B": "Dirham",
+        "C": "Forint",
+        "D": "Frankfurt"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Dirham",
+          "fromId": 2051,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Forint",
+          "fromId": 2035,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Frankfurt",
+          "fromId": 1914,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3600,
+      "batchFile": "batch-024.json",
+      "subpoint": "k.all",
+      "text": "First muezzin of Islam?",
+      "answer": "B",
+      "correct": "Hazrat Bilal",
+      "options": {
+        "A": "Wahshi",
+        "B": "Hazrat Bilal",
+        "C": "Imam Malik",
+        "D": "Imam Abu Hanifa"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Imam Malik",
+          "fromId": 5560,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Imam Abu Hanifa",
+          "fromId": 4571,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3603,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Prayer (Salah) became obligatory at?",
+      "answer": "B",
+      "correct": "Mi'raj",
+      "options": {
+        "A": "Berlin",
+        "B": "Mi'raj",
+        "C": "Pacemaker",
+        "D": "Mango"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Berlin",
+          "fromId": 5490,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Pacemaker",
+          "fromId": 3105,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Mango",
+          "fromId": 3025,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 3606,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Most authentic book of Hadith?",
+      "answer": "D",
+      "correct": "Sahih al-Bukhari",
+      "options": {
+        "A": "England and France",
+        "B": "Muhammad ibn Musa al-Khwarizmi",
+        "C": "Dollar",
+        "D": "Sahih al-Bukhari"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "England and France",
+          "fromId": 1796,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Muhammad ibn Musa al-Khwarizmi",
+          "fromId": 4006,
+          "fromSp": "g.i"
+        }
+      ]
+    },
+    {
+      "id": 3609,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Sources of Islamic law in order?",
+      "answer": "A",
+      "correct": "Quran, Sunnah, Ijma, Qiyas",
+      "options": {
+        "A": "Quran, Sunnah, Ijma, Qiyas",
+        "B": "Mayor of Kathmandu",
+        "C": "National Jury of Elections",
+        "D": "Architects of AI"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Mayor of Kathmandu",
+          "fromId": 546,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "National Jury of Elections",
+          "fromId": 482,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Architects of AI",
+          "fromId": 401,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3610,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "'Ashra Mubashra' refers to?",
+      "answer": "C",
+      "correct": "Ten Companions given glad tidings of Paradise",
+      "options": {
+        "A": "Principles of democracy, freedom, equality, tolerance and social justice as enunciated by Islam",
+        "B": "VR immerses in a virtual world; AR overlays digital content on the real world",
+        "C": "Ten Companions given glad tidings of Paradise",
+        "D": "A swarming grasshopper that damages crops"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Principles of democracy, freedom, equality, tolerance and social justice as enunciated by Islam",
+          "fromId": 5568,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "VR immerses in a virtual world; AR overlays digital content on the real world",
+          "fromId": 3513,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "D",
+          "text": "A swarming grasshopper that damages crops",
+          "fromId": 3027,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 3612,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "'Saifullah' (Sword of Allah) is the title of?",
+      "answer": "B",
+      "correct": "Hazrat Khalid bin Walid",
+      "options": {
+        "A": "Imam Malik",
+        "B": "Hazrat Khalid bin Walid",
+        "C": "Imam Abu Hanifa",
+        "D": "Hazrat Bilal"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Imam Malik",
+          "fromId": 5560,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Imam Abu Hanifa",
+          "fromId": 4571,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3618,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "'Bait-ul-Hikmah' (House of Wisdom) flourished under Abbasid Caliph?",
+      "answer": "A",
+      "correct": "Al-Mamun",
+      "options": {
+        "A": "Al-Mamun",
+        "B": "Somnambulist",
+        "C": "OpenAI",
+        "D": "Dhaka"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Somnambulist",
+          "fromId": 3831,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "OpenAI",
+          "fromId": 3541,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "D",
+          "text": "Dhaka",
+          "fromId": 1648,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3620,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Foster mother of the Prophet ﷺ?",
+      "answer": "D",
+      "correct": "Hazrat Halima Sa'diyah",
+      "options": {
+        "A": "Hazrat Umar",
+        "B": "Hazrat Ali",
+        "C": "Abu Jahl",
+        "D": "Hazrat Halima Sa'diyah"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hazrat Umar",
+          "fromId": 5562,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Hazrat Ali",
+          "fromId": 4261,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3624,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Number of recipients of Zakat mentioned in the Quran?",
+      "answer": "A",
+      "correct": "8",
+      "options": {
+        "A": "8",
+        "B": "13",
+        "C": "16",
+        "D": "4"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "13",
+          "fromId": 5021,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "16",
+          "fromId": 889,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "4",
+          "fromId": 523,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3626,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Main pillar (rukn) of Hajj without which Hajj is invalid?",
+      "answer": "B",
+      "correct": "Wuquf at Arafat",
+      "options": {
+        "A": "Roger Federer and Novak Djokovic",
+        "B": "Wuquf at Arafat",
+        "C": "Copper, zinc and nickel",
+        "D": "Stapes (stirrup), in the middle ear"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Roger Federer and Novak Djokovic",
+          "fromId": 542,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Copper, zinc and nickel",
+          "fromId": 2428,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Stapes (stirrup), in the middle ear",
+          "fromId": 2616,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 3627,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Laylat-ul-Qadr is described as better than?",
+      "answer": "B",
+      "correct": "A thousand months",
+      "options": {
+        "A": "Nusantara (East Kalimantan) is replacing Jakarta",
+        "B": "A thousand months",
+        "C": "New Delhi",
+        "D": "India and Sri Lanka"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Nusantara (East Kalimantan) is replacing Jakarta",
+          "fromId": 2069,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "New Delhi",
+          "fromId": 176,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "India and Sri Lanka",
+          "fromId": 120,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3630,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "The 'Ulul Azm' (Prophets of firm resolve) are?",
+      "answer": "C",
+      "correct": "Nuh, Ibrahim, Musa, Isa and Muhammad ﷺ",
+      "options": {
+        "A": "Canada, France, Germany, Italy, Japan, UK and USA",
+        "B": "Giza, Egypt",
+        "C": "Nuh, Ibrahim, Musa, Isa and Muhammad ﷺ",
+        "D": "London"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Canada, France, Germany, Italy, Japan, UK and USA",
+          "fromId": 2182,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Giza, Egypt",
+          "fromId": 5073,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "London",
+          "fromId": 856,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 3631,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Hazrat Nuh's (AS) Ark came to rest on?",
+      "answer": "D",
+      "correct": "Mount Judi",
+      "options": {
+        "A": "Directions to provinces in certain cases",
+        "B": "Mutual Defence Assistance Agreement",
+        "C": "Peso",
+        "D": "Mount Judi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Directions to provinces in certain cases",
+          "fromId": 1231,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Mutual Defence Assistance Agreement",
+          "fromId": 1167,
+          "fromSp": "a.v"
+        },
+        {
+          "letter": "C",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3637,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Prophet sent to the people of 'Aad'?",
+      "answer": "D",
+      "correct": "Hazrat Hud",
+      "options": {
+        "A": "Hazrat Hassan bin Thabit",
+        "B": "Shahbaz Ahmad",
+        "C": "Hazrat Umar",
+        "D": "Hazrat Hud"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Shahbaz Ahmad",
+          "fromId": 4326,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Hazrat Umar",
+          "fromId": 5562,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3639,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Prophet sent to Madyan, known for honest weights and measures?",
+      "answer": "C",
+      "correct": "Hazrat Shuaib",
+      "options": {
+        "A": "Abdul Qadir",
+        "B": "Amir Khusro",
+        "C": "Hazrat Shuaib",
+        "D": "Hazrat Khalid bin Walid"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Abdul Qadir",
+          "fromId": 6191,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Amir Khusro",
+          "fromId": 4228,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3640,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Prophet whose people (Sodom) were destroyed for immorality?",
+      "answer": "D",
+      "correct": "Hazrat Lut",
+      "options": {
+        "A": "Aswad Ansi",
+        "B": "Hazrat Umar",
+        "C": "Hazrat Ali",
+        "D": "Hazrat Lut"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Hazrat Umar",
+          "fromId": 5562,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Hazrat Ali",
+          "fromId": 4261,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3642,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Number of Surahs named after Prophets?",
+      "answer": "C",
+      "correct": "Six",
+      "options": {
+        "A": "MS-DOS",
+        "B": "Percolation",
+        "C": "Six",
+        "D": "Herodotus"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "MS-DOS",
+          "fromId": 4243,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "B",
+          "text": "Percolation",
+          "fromId": 4140,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Herodotus",
+          "fromId": 4059,
+          "fromSp": "h.i"
+        }
+      ]
+    },
+    {
+      "id": 3645,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Longest Surah?",
+      "answer": "A",
+      "correct": "Al-Baqarah",
+      "options": {
+        "A": "Al-Baqarah",
+        "B": "Skin",
+        "C": "Tungsten",
+        "D": "Peso"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Skin",
+          "fromId": 2254,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Tungsten",
+          "fromId": 2211,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3646,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Shortest Surah?",
+      "answer": "A",
+      "correct": "Al-Kawthar",
+      "options": {
+        "A": "Al-Kawthar",
+        "B": "Humayun",
+        "C": "Galvanometer",
+        "D": "Epicureanism"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Humayun",
+          "fromId": 6239,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Galvanometer",
+          "fromId": 6107,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Epicureanism",
+          "fromId": 6008,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3647,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Surah without 'Bismillah' at the start?",
+      "answer": "D",
+      "correct": "At-Tawbah",
+      "options": {
+        "A": "Hypothalamus",
+        "B": "Pyruvate",
+        "C": "Knots",
+        "D": "At-Tawbah"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hypothalamus",
+          "fromId": 4240,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Pyruvate",
+          "fromId": 4138,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Knots",
+          "fromId": 3965,
+          "fromSp": "g.ii"
+        }
+      ]
+    },
+    {
+      "id": 3648,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Surah called 'Umm-ul-Kitab'?",
+      "answer": "A",
+      "correct": "Al-Fatiha",
+      "options": {
+        "A": "Al-Fatiha",
+        "B": "Zarb-e-Azb",
+        "C": "Wazirabad",
+        "D": "Tarbela"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Zarb-e-Azb",
+          "fromId": 1480,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Wazirabad",
+          "fromId": 1353,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Tarbela",
+          "fromId": 1197,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3651,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Number of prophets named in the Quran?",
+      "answer": "B",
+      "correct": "25",
+      "options": {
+        "A": "28",
+        "B": "25",
+        "C": "17",
+        "D": "19"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "28",
+          "fromId": 4419,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "C",
+          "text": "17",
+          "fromId": 1632,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "19",
+          "fromId": 933,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 3652,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Surah that mentions the 'Night of Power'?",
+      "answer": "C",
+      "correct": "Al-Qadr",
+      "options": {
+        "A": "Becquerel",
+        "B": "Sahara",
+        "C": "Al-Qadr",
+        "D": "Sol"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Becquerel",
+          "fromId": 2226,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "B",
+          "text": "Sahara",
+          "fromId": 2106,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Sol",
+          "fromId": 2061,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3653,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "First compilation of the Quran into one volume was under?",
+      "answer": "A",
+      "correct": "Hazrat Abu Bakr (RA), led by Zaid bin Thabit",
+      "options": {
+        "A": "Hazrat Abu Bakr (RA), led by Zaid bin Thabit",
+        "B": "Hazrat Israfil",
+        "C": "A distributed, tamper-resistant ledger of linked blocks",
+        "D": "Hazrat Dawood"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "A distributed, tamper-resistant ledger of linked blocks",
+          "fromId": 3562,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "D",
+          "text": "Hazrat Dawood",
+          "fromId": 4758,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3654,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Diacritical marks (i'rab) were added to the Quran under?",
+      "answer": "B",
+      "correct": "Hajjaj bin Yusuf",
+      "options": {
+        "A": "Deoxyribonucleic acid",
+        "B": "Hajjaj bin Yusuf",
+        "C": "Joseph Priestley",
+        "D": "AB positive"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Deoxyribonucleic acid",
+          "fromId": 3083,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Joseph Priestley",
+          "fromId": 2956,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "D",
+          "text": "AB positive",
+          "fromId": 2853,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 3655,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Surah named after an insect that builds hives?",
+      "answer": "C",
+      "correct": "An-Nahl",
+      "options": {
+        "A": "Denar",
+        "B": "Riyadh",
+        "C": "An-Nahl",
+        "D": "Cuba"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Denar",
+          "fromId": 2039,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Riyadh",
+          "fromId": 1889,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Cuba",
+          "fromId": 1770,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3656,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Number of sajdas of recitation (sajda-e-tilawat) in the Quran?",
+      "answer": "D",
+      "correct": "14",
+      "options": {
+        "A": "13",
+        "B": "24",
+        "C": "16",
+        "D": "14"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "13",
+          "fromId": 5021,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "24",
+          "fromId": 5503,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "16",
+          "fromId": 889,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3658,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Age at marriage to Hazrat Khadija (RA)?",
+      "answer": "C",
+      "correct": "25",
+      "options": {
+        "A": "29",
+        "B": "24",
+        "C": "25",
+        "D": "19"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "24",
+          "fromId": 5503,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "19",
+          "fromId": 933,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 3659,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "First revelation came at age?",
+      "answer": "D",
+      "correct": "40",
+      "options": {
+        "A": "35",
+        "B": "46",
+        "C": "41",
+        "D": "40"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "35",
+          "fromId": 5087,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "46",
+          "fromId": 2263,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "41",
+          "fromId": 5186,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3665,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "First mosque built by the Prophet ﷺ?",
+      "answer": "B",
+      "correct": "Masjid Quba",
+      "options": {
+        "A": "Peso",
+        "B": "Masjid Quba",
+        "C": "To die",
+        "D": "insult"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "To die",
+          "fromId": 4983,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "insult",
+          "fromId": 4985,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3676,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Umayyad caliph called the 'fifth rightly guided caliph'?",
+      "answer": "D",
+      "correct": "Umar bin Abdul Aziz",
+      "options": {
+        "A": "Ringgit",
+        "B": "Won",
+        "C": "Taka",
+        "D": "Umar bin Abdul Aziz"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ringgit",
+          "fromId": 1592,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Taka",
+          "fromId": 1591,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3677,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Umayyad Mosque of Damascus was built by?",
+      "answer": "A",
+      "correct": "Al-Walid I",
+      "options": {
+        "A": "Al-Walid I",
+        "B": "Google researchers",
+        "C": "Mont Blanc",
+        "D": "SUPARCO's rocket range"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Google researchers",
+          "fromId": 3453,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Mont Blanc",
+          "fromId": 3396,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "SUPARCO's rocket range",
+          "fromId": 3292,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 3679,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "'Bait-ul-Hikmah' (House of Wisdom) flourished under?",
+      "answer": "C",
+      "correct": "Harun al-Rashid and especially al-Ma'mun",
+      "options": {
+        "A": "Ahsan Iqbal",
+        "B": "Anne Carson",
+        "C": "Harun al-Rashid and especially al-Ma'mun",
+        "D": "Yeast (fermentation) / Lactobacillus"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ahsan Iqbal",
+          "fromId": 490,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Anne Carson",
+          "fromId": 418,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Yeast (fermentation) / Lactobacillus",
+          "fromId": 2776,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 3680,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Founder of Umayyad rule in Spain (756)?",
+      "answer": "C",
+      "correct": "Abd al-Rahman I",
+      "options": {
+        "A": "Khyber Pakhtunkhwa",
+        "B": "Ibn Arabi",
+        "C": "Abd al-Rahman I",
+        "D": "Peso"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Khyber Pakhtunkhwa",
+          "fromId": 943,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Ibn Arabi",
+          "fromId": 5913,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3683,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Battle of Qadisiyyah (636) was fought against the?",
+      "answer": "B",
+      "correct": "Persians (Sassanids), under Sa'd bin Abi Waqqas",
+      "options": {
+        "A": "Under the skin (subcutaneous) and around organs",
+        "B": "Persians (Sassanids), under Sa'd bin Abi Waqqas",
+        "C": "The dead are soon forgotten; life is transient",
+        "D": "Third review of the EFF and second review of the RSF"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Under the skin (subcutaneous) and around organs",
+          "fromId": 4097,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "The dead are soon forgotten; life is transient",
+          "fromId": 5555,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Third review of the EFF and second review of the RSF",
+          "fromId": 901,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3684,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Battle of Yarmouk (636) was fought against the?",
+      "answer": "D",
+      "correct": "Byzantines, under Khalid bin Walid",
+      "options": {
+        "A": "Chilam Joshi",
+        "B": "Provincial autonomy",
+        "C": "World Economic Forum",
+        "D": "Byzantines, under Khalid bin Walid"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Chilam Joshi",
+          "fromId": 1058,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Provincial autonomy",
+          "fromId": 970,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "World Economic Forum",
+          "fromId": 914,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 3685,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Battle of Nahavand (642) is called?",
+      "answer": "A",
+      "correct": "Fath-ul-Futuh",
+      "options": {
+        "A": "Fath-ul-Futuh",
+        "B": "Industrious",
+        "C": "Flawless",
+        "D": "TSMC"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Industrious",
+          "fromId": 3874,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Flawless",
+          "fromId": 3826,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "TSMC",
+          "fromId": 3512,
+          "fromSp": "f.v"
+        }
+      ]
+    },
+    {
+      "id": 3689,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Founder of the Seljuk empire?",
+      "answer": "D",
+      "correct": "Tughril Beg",
+      "options": {
+        "A": "Sir Francis Mudie",
+        "B": "Martin Cooper",
+        "C": "Ashfaq Ahmed",
+        "D": "Tughril Beg"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sir Francis Mudie",
+          "fromId": 4086,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Martin Cooper",
+          "fromId": 3960,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Ashfaq Ahmed",
+          "fromId": 3898,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 3690,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Founder of the Ottoman state?",
+      "answer": "C",
+      "correct": "Osman I",
+      "options": {
+        "A": "Punjab Civil Secretariat, Lahore",
+        "B": "B.R. Ambedkar and Tej Bahadur Sapru",
+        "C": "Osman I",
+        "D": "He remarked that two and two makes four"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Punjab Civil Secretariat, Lahore",
+          "fromId": 4349,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "B.R. Ambedkar and Tej Bahadur Sapru",
+          "fromId": 4282,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "He remarked that two and two makes four",
+          "fromId": 4199,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3691,
+      "batchFile": "batch-025.json",
+      "subpoint": "a.viii",
+      "text": "Founder of the Safavid dynasty (Iran, 1501)?",
+      "answer": "A",
+      "correct": "Shah Ismail I",
+      "options": {
+        "A": "Shah Ismail I",
+        "B": "Peso",
+        "C": "Stop! stop!",
+        "D": "off"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Stop! stop!",
+          "fromId": 4762,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "off",
+          "fromId": 4672,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3694,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Earliest surviving compiled hadith & fiqh book?",
+      "answer": "D",
+      "correct": "Muwatta",
+      "options": {
+        "A": "Mohsin-e-Pakistan",
+        "B": "SiO₂",
+        "C": "Entropy",
+        "D": "Muwatta"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Mohsin-e-Pakistan",
+          "fromId": 5520,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "SiO₂",
+          "fromId": 5457,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Entropy",
+          "fromId": 5387,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3695,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Chain of narrators / text of a hadith?",
+      "answer": "B",
+      "correct": "Isnad (Sanad) / Matn",
+      "options": {
+        "A": "Innovation-driven economic growth",
+        "B": "Isnad (Sanad) / Matn",
+        "C": "Chief of Defence Forces",
+        "D": "Hawazin and Thaqif"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Innovation-driven economic growth",
+          "fromId": 96,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Chief of Defence Forces",
+          "fromId": 43,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3696,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Hadith attributed to the Prophet ﷺ / a Companion / a Tabi'i?",
+      "answer": "B",
+      "correct": "Marfu' / Mawquf / Maqtu'",
+      "options": {
+        "A": "Joseph Aspdin",
+        "B": "Marfu' / Mawquf / Maqtu'",
+        "C": "Pituitary gland",
+        "D": "Zurich, Switzerland"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Joseph Aspdin",
+          "fromId": 2326,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Pituitary gland",
+          "fromId": 2259,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Zurich, Switzerland",
+          "fromId": 2177,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3697,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "A 'Tabi'i' is?",
+      "answer": "B",
+      "correct": "A Muslim who met a Companion",
+      "options": {
+        "A": "Stop the spread of nuclear weapons",
+        "B": "A Muslim who met a Companion",
+        "C": "To tempt with false promises",
+        "D": "Mulla Wajhi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Stop the spread of nuclear weapons",
+          "fromId": 5110,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "To tempt with false promises",
+          "fromId": 4520,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Mulla Wajhi",
+          "fromId": 4936,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 3698,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Imam Abu Hanifa was born in?",
+      "answer": "D",
+      "correct": "Kufa",
+      "options": {
+        "A": "Ionosphere",
+        "B": "Chlorofluorocarbons",
+        "C": "Mole",
+        "D": "Kufa"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ionosphere",
+          "fromId": 3078,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Chlorofluorocarbons",
+          "fromId": 2987,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Mole",
+          "fromId": 2926,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 3699,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Imam Shafi'i was born in?",
+      "answer": "D",
+      "correct": "Gaza",
+      "options": {
+        "A": "Basketball",
+        "B": "Iraq",
+        "C": "UNFPA",
+        "D": "Gaza"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Basketball",
+          "fromId": 4948,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Iraq",
+          "fromId": 4844,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "UNFPA",
+          "fromId": 4778,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3700,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Imam Ahmad bin Hanbal compiled?",
+      "answer": "D",
+      "correct": "Al-Musnad",
+      "options": {
+        "A": "Chukar",
+        "B": "Ethylene",
+        "C": "Convex",
+        "D": "Al-Musnad"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Chukar",
+          "fromId": 2768,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Ethylene",
+          "fromId": 2714,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "C",
+          "text": "Convex",
+          "fromId": 2559,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 3702,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Ja'fari (Shia) fiqh is named after?",
+      "answer": "D",
+      "correct": "Imam Ja'far al-Sadiq",
+      "options": {
+        "A": "Hazrat Hassan bin Thabit",
+        "B": "Hazrat Zaid bin Harithah",
+        "C": "Imam Abu Hanifa",
+        "D": "Imam Ja'far al-Sadiq"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Hazrat Zaid bin Harithah",
+          "fromId": 5105,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Imam Abu Hanifa",
+          "fromId": 4571,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3703,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Independent reasoning in Islamic law?",
+      "answer": "B",
+      "correct": "Ijtihad",
+      "options": {
+        "A": "USSR",
+        "B": "Ijtihad",
+        "C": "Museum",
+        "D": "Brahui"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "USSR",
+          "fromId": 1370,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Museum",
+          "fromId": 1294,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Brahui",
+          "fromId": 1066,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 3704,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Analogical reasoning in fiqh?",
+      "answer": "A",
+      "correct": "Qiyas",
+      "options": {
+        "A": "Qiyas",
+        "B": "Three",
+        "C": "Array",
+        "D": "Laff-o-Nashr"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Three",
+          "fromId": 5575,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Array",
+          "fromId": 5451,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Laff-o-Nashr",
+          "fromId": 5360,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3706,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "'Jami' of Tirmidhi is known for introducing the grade?",
+      "answer": "D",
+      "correct": "Hasan",
+      "options": {
+        "A": "Real",
+        "B": "Euro",
+        "C": "Nairobi",
+        "D": "Hasan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Real",
+          "fromId": 2062,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Euro",
+          "fromId": 2041,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Nairobi",
+          "fromId": 1898,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 3707,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Fiqh followed mostly in North Africa?",
+      "answer": "C",
+      "correct": "Maliki",
+      "options": {
+        "A": "Emphysema",
+        "B": "Handouts",
+        "C": "Maliki",
+        "D": "Weight"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Emphysema",
+          "fromId": 4550,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Handouts",
+          "fromId": 4503,
+          "fromSp": "f.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Weight",
+          "fromId": 4465,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3709,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Why is Hazrat Usman (RA) called 'Dhun-Nurayn'?",
+      "answer": "A",
+      "correct": "He married two daughters of the Prophet ﷺ",
+      "options": {
+        "A": "He married two daughters of the Prophet ﷺ",
+        "B": "Dissolves more substances than any other liquid",
+        "C": "Institute for Economics and Peace (IEP), Sydney",
+        "D": "Two-thirds of the total membership of each House"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Dissolves more substances than any other liquid",
+          "fromId": 2424,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Institute for Economics and Peace (IEP), Sydney",
+          "fromId": 751,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Two-thirds of the total membership of each House",
+          "fromId": 4128,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 3713,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "'Ashara Mubashara' are?",
+      "answer": "D",
+      "correct": "Ten Companions promised Paradise",
+      "options": {
+        "A": "Abul Fazl",
+        "B": "Robert Watson-Watt",
+        "C": "Mohammed Hanif",
+        "D": "Ten Companions promised Paradise"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Abul Fazl",
+          "fromId": 4075,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Robert Watson-Watt",
+          "fromId": 3963,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Mohammed Hanif",
+          "fromId": 3917,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 3714,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "First free adult man to accept Islam?",
+      "answer": "C",
+      "correct": "Hazrat Abu Bakr",
+      "options": {
+        "A": "Belinda Clark",
+        "B": "Battle of Badr",
+        "C": "Hazrat Abu Bakr",
+        "D": "Womesh Chunder Bonnerjee"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Belinda Clark",
+          "fromId": 4387,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Battle of Badr",
+          "fromId": 5161,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Womesh Chunder Bonnerjee",
+          "fromId": 4227,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 3720,
+      "batchFile": "batch-025.json",
+      "subpoint": "k.all",
+      "text": "Companion called 'Saifullah'?",
+      "answer": "D",
+      "correct": "Hazrat Khalid bin Walid",
+      "options": {
+        "A": "Hazrat Usman",
+        "B": "Hazrat Umar",
+        "C": "Hazrat Abu Bakr",
+        "D": "Hazrat Khalid bin Walid"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hazrat Usman",
+          "fromId": 5051,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Hazrat Umar",
+          "fromId": 5562,
+          "fromSp": "a.xi"
+        }
+      ]
+    }
+  ]
+}

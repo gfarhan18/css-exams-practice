@@ -1,24 +1,24 @@
 {
-  "moved_from_prev_classification": 4,
+  "moved_from_prev_classification": 3,
   "explanations_rewritten": 0,
   "distractor_sets_fixed": 0,
-  "a_xi_count": 2061,
+  "a_xi_count": 2060,
   "counts": {
     "a.i": 665,
     "a.vi": 82,
-    "a.xi": 2061,
+    "a.xi": 2060,
     "a.vii": 26,
     "a.ii": 10,
     "a.iv": 181,
     "a.viii": 169,
-    "a.ix": 308,
+    "a.ix": 307,
     "g.i": 62,
     "b.iv": 235,
     "a.xii": 344,
     "a.v": 52,
     "k.all": 315,
     "h.i": 36,
-    "h.ii": 92,
+    "h.ii": 93,
     "d.iii": 7,
     "d.i": 290,
     "b.v": 124,
@@ -32,7 +32,7 @@
     "c.vi": 3,
     "e.ii": 2,
     "g.ii": 20,
-    "h.iii": 94,
+    "h.iii": 95,
     "b.vi": 5,
     "e.i": 2,
     "d.iv": 1,
@@ -53,29 +53,23 @@
   },
   "sample_reclassifications": [
     {
-      "id": 93,
-      "text": "Nobel Chemistry Prize 2025 was for?",
+      "id": 1520,
+      "text": "Headquarters of the International Atomic Energy Agency (IAEA)?",
       "from": "a.ix",
-      "to": "b.iv"
+      "to": "a.xi"
     },
     {
-      "id": 4309,
-      "text": "Abu Jahl was killed in?",
+      "id": 6109,
+      "text": "Atomic theory (1808) was proposed by?",
       "from": "a.xi",
-      "to": "k.all"
+      "to": "h.ii"
     },
     {
-      "id": 5093,
-      "text": "One who works only for money?",
-      "from": "a.iv",
-      "to": "i.all"
-    },
-    {
-      "id": 5441,
-      "text": "If 5 men take 6 days, 6 men take?",
+      "id": 6332,
+      "text": "Unit of sound intensity level?",
       "from": "a.xi",
-      "to": "g.ii"
+      "to": "h.iii"
     }
   ],
-  "moved_vs_production_main": 4
+  "moved_vs_production_main": 3
 }

@@ -1,0 +1,3321 @@
+{
+  "chunk": 7,
+  "ids": [
+    1891,
+    1892,
+    1893,
+    1894,
+    1895,
+    1896,
+    1897,
+    1898,
+    1899,
+    1900,
+    1901,
+    1902,
+    1903,
+    1904,
+    1905,
+    1906,
+    1907,
+    1908,
+    1909,
+    1910,
+    1911,
+    1912,
+    1913,
+    1914,
+    1915,
+    1916,
+    1917,
+    1920,
+    1921,
+    1923,
+    1928,
+    1929,
+    1932,
+    1934,
+    1935,
+    1936,
+    1938,
+    1939,
+    1942,
+    1944,
+    1948,
+    1953,
+    1954,
+    1958,
+    1959,
+    1964,
+    1967,
+    1969,
+    1970,
+    1972,
+    1977,
+    1980,
+    2048,
+    2050,
+    2068,
+    2069,
+    2070,
+    2074,
+    2075,
+    2076,
+    2081,
+    2082,
+    2084,
+    2085,
+    2086,
+    2087,
+    2088,
+    2089,
+    2090,
+    2091,
+    2092,
+    2098,
+    2099,
+    2101,
+    2102,
+    2103,
+    2105,
+    2106,
+    2107,
+    2108,
+    2109,
+    2110,
+    2111,
+    2112,
+    2113,
+    2115,
+    2116,
+    2118,
+    2119,
+    2120,
+    2122,
+    2123,
+    2124,
+    2125,
+    2127,
+    2128,
+    2129,
+    2130,
+    2131,
+    2133
+  ],
+  "items": [
+    {
+      "id": 1891,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the IAEA?",
+      "answer": "D",
+      "correct": "Vienna",
+      "options": {
+        "A": "Hattin",
+        "B": "Dhaka",
+        "C": "SpaceX",
+        "D": "Vienna"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hattin",
+          "fromId": 1714,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Dhaka",
+          "fromId": 6041,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "SpaceX",
+          "fromId": 1584,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 1892,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the ICJ?",
+      "answer": "A",
+      "correct": "The Hague",
+      "options": {
+        "A": "The Hague",
+        "B": "Geneva",
+        "C": "New York",
+        "D": "Brussels"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Geneva",
+          "fromId": 70,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "New York",
+          "fromId": 716,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 1893,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the ICC (International Criminal Court)?",
+      "answer": "D",
+      "correct": "The Hague",
+      "options": {
+        "A": "A New World",
+        "B": "Expert judge of art or taste",
+        "C": "Baht / Kyat",
+        "D": "The Hague"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "A New World",
+          "fromId": 5610,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Expert judge of art or taste",
+          "fromId": 5551,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Baht / Kyat",
+          "fromId": 5482,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1894,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the WTO?",
+      "answer": "A",
+      "correct": "Geneva",
+      "options": {
+        "A": "Geneva",
+        "B": "China",
+        "C": "Danube",
+        "D": "Bolívar"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "China",
+          "fromId": 375,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Danube",
+          "fromId": 2092,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Bolívar",
+          "fromId": 2056,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1895,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the WHO?",
+      "answer": "C",
+      "correct": "Geneva",
+      "options": {
+        "A": "Epicentre",
+        "B": "Swat",
+        "C": "Geneva",
+        "D": "Hyderabad"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Epicentre",
+          "fromId": 2234,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "B",
+          "text": "Swat",
+          "fromId": 1395,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Hyderabad",
+          "fromId": 1350,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1896,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of UNESCO?",
+      "answer": "D",
+      "correct": "Paris",
+      "options": {
+        "A": "Aluminium",
+        "B": "Sirius",
+        "C": "Energy",
+        "D": "Paris"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Aluminium",
+          "fromId": 2724,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "B",
+          "text": "Sirius",
+          "fromId": 2578,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Energy",
+          "fromId": 2507,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 1897,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the FAO?",
+      "answer": "B",
+      "correct": "Rome",
+      "options": {
+        "A": "Syria",
+        "B": "Rome",
+        "C": "Cirque",
+        "D": "Rashid-ul-Khairi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Syria",
+          "fromId": 4615,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Cirque",
+          "fromId": 4594,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Rashid-ul-Khairi",
+          "fromId": 4568,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1898,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of UNEP?",
+      "answer": "C",
+      "correct": "Nairobi",
+      "options": {
+        "A": "Obscure",
+        "B": "Sofia",
+        "C": "Nairobi",
+        "D": "Huroof-e-Muhmala"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Obscure",
+          "fromId": 5728,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Sofia",
+          "fromId": 5625,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Huroof-e-Muhmala",
+          "fromId": 5509,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1899,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of UN-Habitat?",
+      "answer": "B",
+      "correct": "Nairobi",
+      "options": {
+        "A": "Ta'dil",
+        "B": "Nairobi",
+        "C": "Prague",
+        "D": "California"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ta'dil",
+          "fromId": 5049,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Prague",
+          "fromId": 4947,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "California",
+          "fromId": 4842,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1900,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the ILO?",
+      "answer": "A",
+      "correct": "Geneva",
+      "options": {
+        "A": "Geneva",
+        "B": "New York",
+        "C": "Vienna",
+        "D": "Paris"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "New York",
+          "fromId": 716,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Paris",
+          "fromId": 1780,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1901,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the IMO?",
+      "answer": "D",
+      "correct": "London",
+      "options": {
+        "A": "Left",
+        "B": "Chad",
+        "C": "Sociable",
+        "D": "London"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Left",
+          "fromId": 4153,
+          "fromSp": "f.ii"
+        },
+        {
+          "letter": "B",
+          "text": "Chad",
+          "fromId": 4089,
+          "fromSp": "a.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Sociable",
+          "fromId": 3876,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 1902,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of ICAO?",
+      "answer": "B",
+      "correct": "Montreal",
+      "options": {
+        "A": "Collusion",
+        "B": "Montreal",
+        "C": "Eritrea",
+        "D": "Bicameral"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Collusion",
+          "fromId": 4826,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Eritrea",
+          "fromId": 4786,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "D",
+          "text": "Bicameral",
+          "fromId": 4725,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1903,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the UPU?",
+      "answer": "D",
+      "correct": "Bern",
+      "options": {
+        "A": "Netherlands",
+        "B": "Paraná",
+        "C": "Antineutrino",
+        "D": "Bern"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Netherlands",
+          "fromId": 4319,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Paraná",
+          "fromId": 4236,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Antineutrino",
+          "fromId": 4137,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 1904,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the ITU?",
+      "answer": "B",
+      "correct": "Geneva",
+      "options": {
+        "A": "Parotid",
+        "B": "Geneva",
+        "C": "Mukatabat",
+        "D": "Fe'l-e-Naqis"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Parotid",
+          "fromId": 5439,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Mukatabat",
+          "fromId": 5356,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Fe'l-e-Naqis",
+          "fromId": 5255,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 1905,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of WIPO?",
+      "answer": "B",
+      "correct": "Geneva",
+      "options": {
+        "A": "Optics",
+        "B": "Geneva",
+        "C": "Surat",
+        "D": "Norm"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Optics",
+          "fromId": 1573,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Surat",
+          "fromId": 6211,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Norm",
+          "fromId": 6032,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1906,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the Asian Development Bank?",
+      "answer": "D",
+      "correct": "Manila",
+      "options": {
+        "A": "Silicon",
+        "B": "Focus",
+        "C": "Fe",
+        "D": "Manila"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Silicon",
+          "fromId": 3140,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Focus",
+          "fromId": 3049,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Fe",
+          "fromId": 2976,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 1907,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the AIIB?",
+      "answer": "D",
+      "correct": "Beijing",
+      "options": {
+        "A": "Khilji",
+        "B": "Nigeria",
+        "C": "Sariyya",
+        "D": "Beijing"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Khilji",
+          "fromId": 4792,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Nigeria",
+          "fromId": 4692,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Sariyya",
+          "fromId": 4611,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 1908,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the New Development Bank (BRICS)?",
+      "answer": "B",
+      "correct": "Shanghai",
+      "options": {
+        "A": "Uranus",
+        "B": "Shanghai",
+        "C": "Nitrogen",
+        "D": "Sargodha"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Uranus",
+          "fromId": 2245,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Nitrogen",
+          "fromId": 2206,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Sargodha",
+          "fromId": 1361,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1909,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the Islamic Development Bank?",
+      "answer": "A",
+      "correct": "Jeddah",
+      "options": {
+        "A": "Jeddah",
+        "B": "Larynx",
+        "C": "Helium",
+        "D": "Sphygmomanometer"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Larynx",
+          "fromId": 2634,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Helium",
+          "fromId": 2533,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Sphygmomanometer",
+          "fromId": 2482,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 1910,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of Interpol?",
+      "answer": "C",
+      "correct": "Lyon",
+      "options": {
+        "A": "Clear",
+        "B": "Somnambulist",
+        "C": "Lyon",
+        "D": "Al-Farabi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Clear",
+          "fromId": 3877,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Somnambulist",
+          "fromId": 3831,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Al-Farabi",
+          "fromId": 3735,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 1911,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of NATO?",
+      "answer": "D",
+      "correct": "Brussels",
+      "options": {
+        "A": "Kilogram",
+        "B": "Decibel",
+        "C": "Histology",
+        "D": "Brussels"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Kilogram",
+          "fromId": 2990,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Decibel",
+          "fromId": 2927,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Histology",
+          "fromId": 2881,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 1912,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the Commonwealth Secretariat?",
+      "answer": "B",
+      "correct": "London",
+      "options": {
+        "A": "Lysosomes",
+        "B": "London",
+        "C": "Iron",
+        "D": "Sublimation"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lysosomes",
+          "fromId": 2745,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Iron",
+          "fromId": 2643,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Sublimation",
+          "fromId": 2534,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 1913,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the D-8?",
+      "answer": "A",
+      "correct": "Istanbul",
+      "options": {
+        "A": "Istanbul",
+        "B": "GLOF",
+        "C": "Gaggle",
+        "D": "Qausain"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "GLOF",
+          "fromId": 5194,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Gaggle",
+          "fromId": 5090,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Qausain",
+          "fromId": 4992,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1914,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the European Central Bank?",
+      "answer": "B",
+      "correct": "Frankfurt",
+      "options": {
+        "A": "Switzerland",
+        "B": "Frankfurt",
+        "C": "Thailand",
+        "D": "Shura"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Switzerland",
+          "fromId": 779,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Thailand",
+          "fromId": 1768,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Shura",
+          "fromId": 1692,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1915,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of Amnesty International?",
+      "answer": "D",
+      "correct": "London",
+      "options": {
+        "A": "Lysosomes",
+        "B": "Iron",
+        "C": "Sublimation",
+        "D": "London"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lysosomes",
+          "fromId": 2745,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Iron",
+          "fromId": 2643,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Sublimation",
+          "fromId": 2534,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 1916,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the ICRC?",
+      "answer": "D",
+      "correct": "Geneva",
+      "options": {
+        "A": "Rabat",
+        "B": "Ankara",
+        "C": "Painter",
+        "D": "Geneva"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Rabat",
+          "fromId": 1687,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Ankara",
+          "fromId": 1603,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Painter",
+          "fromId": 6339,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1917,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.iv",
+      "text": "HQ of the World Bank and IMF?",
+      "answer": "C",
+      "correct": "Washington, D.C",
+      "options": {
+        "A": "New York City",
+        "B": "Geneva",
+        "C": "Washington, D.C",
+        "D": "London"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "New York City",
+          "fromId": 1778,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Geneva",
+          "fromId": 70,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "London",
+          "fromId": 856,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 1920,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.xi",
+      "text": "Battle of Talas (751)?",
+      "answer": "D",
+      "correct": "Abbasids defeated Tang China",
+      "options": {
+        "A": "State Bank of Pakistan",
+        "B": "Riyadh, Saudi Arabia",
+        "C": "Deng Xiaoping",
+        "D": "Abbasids defeated Tang China"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "State Bank of Pakistan",
+          "fromId": 4281,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Riyadh, Saudi Arabia",
+          "fromId": 1538,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Deng Xiaoping",
+          "fromId": 1656,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 1921,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.xi",
+      "text": "Battle of Ain Jalut (1260)?",
+      "answer": "A",
+      "correct": "Mamluks (Qutuz & Baybars) defeated the Mongols",
+      "options": {
+        "A": "Mamluks (Qutuz & Baybars) defeated the Mongols",
+        "B": "Pakistan and Afghanistan's Taliban government",
+        "C": "Frank Whittle (UK) / Hans von Ohain",
+        "D": "Beijing, China"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Pakistan and Afghanistan's Taliban government",
+          "fromId": 934,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Frank Whittle (UK) / Hans von Ohain",
+          "fromId": 3997,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Beijing, China",
+          "fromId": 1531,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 1923,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.xi",
+      "text": "Battle of Manzikert (1071)?",
+      "answer": "D",
+      "correct": "Seljuk Alp Arslan defeated Byzantine Romanos IV",
+      "options": {
+        "A": "Pakistan Steel Mills, Karachi",
+        "B": "Mukhtar Masood",
+        "C": "The British East India Company",
+        "D": "Seljuk Alp Arslan defeated Byzantine Romanos IV"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Pakistan Steel Mills, Karachi",
+          "fromId": 1194,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Mukhtar Masood",
+          "fromId": 4392,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 1928,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.xi",
+      "text": "Battle of Mohács (1526)?",
+      "answer": "D",
+      "correct": "Suleiman the Magnificent defeated Hungary",
+      "options": {
+        "A": "Ankara",
+        "B": "Dhaka",
+        "C": "Tommy Koh (Singapore), Runa Khan (Bangladesh), Bo Kyi",
+        "D": "Suleiman the Magnificent defeated Hungary"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Dhaka",
+          "fromId": 1648,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Tommy Koh (Singapore), Runa Khan (Bangladesh), Bo Kyi",
+          "fromId": 191,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1929,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.xi",
+      "text": "Battle of Lepanto (1571)?",
+      "answer": "A",
+      "correct": "Holy League defeated the Ottoman navy",
+      "options": {
+        "A": "Holy League defeated the Ottoman navy",
+        "B": "Neutrino astronomy",
+        "C": "Nicolaus Copernicus",
+        "D": "UN Security Council"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Neutrino astronomy",
+          "fromId": 421,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Nicolaus Copernicus",
+          "fromId": 1623,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "D",
+          "text": "UN Security Council",
+          "fromId": 278,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 1932,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.xi",
+      "text": "Battle of Buxar (1764)?",
+      "answer": "C",
+      "correct": "The British defeated Mir Qasim, Shuja-ud-Daula and Shah Alam II",
+      "options": {
+        "A": "Use ecosystem-based measures to recharge groundwater and reduce floods",
+        "B": "Shandur Pass (Chitral–Gilgit), the world's highest polo ground",
+        "C": "The British defeated Mir Qasim, Shuja-ud-Daula and Shah Alam II",
+        "D": "MetLife Stadium, East Rutherford, New Jersey"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Use ecosystem-based measures to recharge groundwater and reduce floods",
+          "fromId": 2605,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Shandur Pass (Chitral–Gilgit), the world's highest polo ground",
+          "fromId": 1015,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "MetLife Stadium, East Rutherford, New Jersey",
+          "fromId": 110,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 1934,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.xi",
+      "text": "Battle of Trafalgar (1805)?",
+      "answer": "D",
+      "correct": "Nelson defeated the French–Spanish fleet",
+      "options": {
+        "A": "Islamabad United",
+        "B": "Donald Trump",
+        "C": "Regional Cooperation for Development",
+        "D": "Nelson defeated the French–Spanish fleet"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Islamabad United",
+          "fromId": 126,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Donald Trump",
+          "fromId": 54,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Regional Cooperation for Development",
+          "fromId": 2200,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 1935,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.xi",
+      "text": "Battle of Waterloo (1815)?",
+      "answer": "C",
+      "correct": "Napoleon defeated by Wellington and Blücher",
+      "options": {
+        "A": "Isaac Newton",
+        "B": "The five Punjab rivers meet before joining the Indus",
+        "C": "Napoleon defeated by Wellington and Blücher",
+        "D": "Albert Einstein"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Isaac Newton",
+          "fromId": 1578,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "The five Punjab rivers meet before joining the Indus",
+          "fromId": 3281,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Albert Einstein",
+          "fromId": 2949,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 1936,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.xi",
+      "text": "Battle of Miani (1843)?",
+      "answer": "D",
+      "correct": "Charles Napier defeated the Talpur Mirs",
+      "options": {
+        "A": "Rafflesia arnoldii",
+        "B": "Indus River dolphin",
+        "C": "Acetic acid",
+        "D": "Charles Napier defeated the Talpur Mirs"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Rafflesia arnoldii",
+          "fromId": 2340,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "B",
+          "text": "Indus River dolphin",
+          "fromId": 2294,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Acetic acid",
+          "fromId": 2217,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 1938,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.xi",
+      "text": "Battle of Gettysburg (1863)?",
+      "answer": "C",
+      "correct": "Union victory in the US Civil War",
+      "options": {
+        "A": "The 'Student List'",
+        "B": "'Taiwan Travelogue' by Yáng Shuāng-zǐ",
+        "C": "Union victory in the US Civil War",
+        "D": "Spain, Portugal and Morocco"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "The 'Student List'",
+          "fromId": 233,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "B",
+          "text": "'Taiwan Travelogue' by Yáng Shuāng-zǐ",
+          "fromId": 183,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Spain, Portugal and Morocco",
+          "fromId": 115,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 1939,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.xi",
+      "text": "Battle of Tsushima (1905)?",
+      "answer": "A",
+      "correct": "Japan destroyed the Russian fleet",
+      "options": {
+        "A": "Japan destroyed the Russian fleet",
+        "B": "Australia and New Zealand",
+        "C": "Antonie van Leeuwenhoek",
+        "D": "Faiz Ahmed Faiz"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Australia and New Zealand",
+          "fromId": 4050,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Antonie van Leeuwenhoek",
+          "fromId": 3955,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Faiz Ahmed Faiz",
+          "fromId": 3905,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 1942,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.xi",
+      "text": "Battle of Stalingrad (1942–43)?",
+      "answer": "B",
+      "correct": "Soviet victory over Germany",
+      "options": {
+        "A": "Mongolia and China",
+        "B": "Soviet victory over Germany",
+        "C": "Republic of China",
+        "D": "Frankfurt, Germany"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Mongolia and China",
+          "fromId": 3326,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Frankfurt, Germany",
+          "fromId": 2167,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 1944,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.xi",
+      "text": "Battle of Midway (1942)?",
+      "answer": "B",
+      "correct": "US naval victory over Japan",
+      "options": {
+        "A": "Aurangzeb Alamgir",
+        "B": "US naval victory over Japan",
+        "C": "Madrid",
+        "D": "Lana Zaki Nusseibeh"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Aurangzeb Alamgir",
+          "fromId": 1013,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Lana Zaki Nusseibeh",
+          "fromId": 870,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 1948,
+      "batchFile": "batch-013.json",
+      "subpoint": "a.xi",
+      "text": "First Battle of Panipat (1526)?",
+      "answer": "C",
+      "correct": "Babur defeated Ibrahim Lodi",
+      "options": {
+        "A": "Emile Berliner",
+        "B": "Dagh Dehlvi",
+        "C": "Babur defeated Ibrahim Lodi",
+        "D": "JD Vance"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Emile Berliner",
+          "fromId": 5746,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "B",
+          "text": "Dagh Dehlvi",
+          "fromId": 5677,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 1953,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "First woman PM of a Muslim country?",
+      "answer": "C",
+      "correct": "Benazir Bhutto",
+      "options": {
+        "A": "Atacama, Chile",
+        "B": "Akasaki, Amano and Nakamura",
+        "C": "Benazir Bhutto",
+        "D": "Great Barrier Reef"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Atacama, Chile",
+          "fromId": 3256,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Akasaki, Amano and Nakamura",
+          "fromId": 3172,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Great Barrier Reef",
+          "fromId": 3077,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1954,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "First woman Prime Minister of Turkey?",
+      "answer": "B",
+      "correct": "Tansu Çiller",
+      "options": {
+        "A": "Nigar Johar",
+        "B": "Tansu Çiller",
+        "C": "Sanae Takaichi",
+        "D": "Margaret Thatcher"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Nigar Johar",
+          "fromId": 6038,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Sanae Takaichi",
+          "fromId": 99,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1958,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "First man on the Moon?",
+      "answer": "A",
+      "correct": "Neil Armstrong",
+      "options": {
+        "A": "Neil Armstrong",
+        "B": "Mark Carney",
+        "C": "Gabriel García Márquez",
+        "D": "Rouble / Lira"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Mark Carney",
+          "fromId": 101,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Gabriel García Márquez",
+          "fromId": 1758,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 1959,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "First person to reach the South Pole?",
+      "answer": "A",
+      "correct": "Roald Amundsen",
+      "options": {
+        "A": "Roald Amundsen",
+        "B": "Ernest Shackleton",
+        "C": "Alfred Wegener",
+        "D": "Heike Kamerlingh Onnes"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Alfred Wegener",
+          "fromId": 2368,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Heike Kamerlingh Onnes",
+          "fromId": 4921,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 1964,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "First animal to orbit the Earth?",
+      "answer": "B",
+      "correct": "Laika the dog",
+      "options": {
+        "A": "Cheetah",
+        "B": "Laika the dog",
+        "C": "Octopus",
+        "D": "Ham the chimpanzee"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Cheetah",
+          "fromId": 2766,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Octopus",
+          "fromId": 2771,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 1967,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "First country to give women the vote (national)?",
+      "answer": "B",
+      "correct": "New Zealand",
+      "options": {
+        "A": "High-energy phosphate bond",
+        "B": "New Zealand",
+        "C": "High Pressure Processing",
+        "D": "Elias Howe"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "High-energy phosphate bond",
+          "fromId": 4151,
+          "fromSp": "c.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Elias Howe",
+          "fromId": 4011,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 1969,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "First Muslim to win a Nobel Prize?",
+      "answer": "D",
+      "correct": "Anwar Sadat",
+      "options": {
+        "A": "Neelum-Jhelum Hydropower Project",
+        "B": "Nitrogen, Phosphorus and Potassium",
+        "C": "Jonas Salk",
+        "D": "Anwar Sadat"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Neelum-Jhelum Hydropower Project",
+          "fromId": 3130,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Nitrogen, Phosphorus and Potassium",
+          "fromId": 3010,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Jonas Salk",
+          "fromId": 2913,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 1970,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "First Muslim woman to win a Nobel Prize?",
+      "answer": "B",
+      "correct": "Shirin Ebadi",
+      "options": {
+        "A": "Alexander Fleming",
+        "B": "Shirin Ebadi",
+        "C": "Port Qasim",
+        "D": "Three years"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Alexander Fleming",
+          "fromId": 2274,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Port Qasim",
+          "fromId": 1500,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1972,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "First printed book with movable metal type in Europe?",
+      "answer": "C",
+      "correct": "Gutenberg Bible",
+      "options": {
+        "A": "Huang He",
+        "B": "Russia / Vatican City",
+        "C": "Gutenberg Bible",
+        "D": "Gharo–Keti Bandar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Huang He",
+          "fromId": 3310,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Russia / Vatican City",
+          "fromId": 3234,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Gharo–Keti Bandar",
+          "fromId": 3142,
+          "fromSp": "b.iii"
+        }
+      ]
+    },
+    {
+      "id": 1977,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "First T20 World Cup (2007) winners?",
+      "answer": "C",
+      "correct": "India",
+      "options": {
+        "A": "Pakpattan",
+        "B": "Brahui",
+        "C": "India",
+        "D": "London"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Pakpattan",
+          "fromId": 1302,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Brahui",
+          "fromId": 1066,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "London",
+          "fromId": 856,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 1980,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "First Muslim-majority country to host the FIFA World Cup?",
+      "answer": "A",
+      "correct": "Qatar",
+      "options": {
+        "A": "Qatar",
+        "B": "Swat",
+        "C": "Hyderabad",
+        "D": "Karachi"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Swat",
+          "fromId": 1395,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Hyderabad",
+          "fromId": 1350,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Karachi",
+          "fromId": 1278,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2048,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.viii",
+      "text": "Currency of Israel?",
+      "answer": "C",
+      "correct": "New shekel",
+      "options": {
+        "A": "Peso",
+        "B": "Dollar",
+        "C": "New shekel",
+        "D": "Euro"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Euro",
+          "fromId": 2041,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2050,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.viii",
+      "text": "Currency of Qatar and Saudi Arabia?",
+      "answer": "A",
+      "correct": "Riyal",
+      "options": {
+        "A": "Riyal",
+        "B": "Peso",
+        "C": "Dollar",
+        "D": "Euro"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Euro",
+          "fromId": 2041,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2068,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "Capital of Myanmar since 2005–06?",
+      "answer": "B",
+      "correct": "Naypyidaw",
+      "options": {
+        "A": "Platelets",
+        "B": "Naypyidaw",
+        "C": "Cheetah",
+        "D": "Radiation"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Platelets",
+          "fromId": 2852,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Cheetah",
+          "fromId": 2766,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Radiation",
+          "fromId": 2683,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2069,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "Capital of Indonesia (planned relocation)?",
+      "answer": "D",
+      "correct": "Nusantara (East Kalimantan) is replacing Jakarta",
+      "options": {
+        "A": "Tehran, Iran",
+        "B": "Yayoi Kusama",
+        "C": "Drug Regulatory Authority of Pakistan",
+        "D": "Nusantara (East Kalimantan) is replacing Jakarta"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Tehran, Iran",
+          "fromId": 1527,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Yayoi Kusama",
+          "fromId": 205,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Drug Regulatory Authority of Pakistan",
+          "fromId": 3200,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 2070,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "Capital of Côte d'Ivoire (official)?",
+      "answer": "C",
+      "correct": "Yamoussoukro",
+      "options": {
+        "A": "Al-Kawthar",
+        "B": "LAN",
+        "C": "Yamoussoukro",
+        "D": "ENIAC"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Al-Kawthar",
+          "fromId": 3646,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "LAN",
+          "fromId": 3482,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "ENIAC",
+          "fromId": 3427,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 2074,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "Largest country by area?",
+      "answer": "A",
+      "correct": "Russia",
+      "options": {
+        "A": "Russia",
+        "B": "Lebanon",
+        "C": "Bhutan",
+        "D": "Tehran"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Lebanon",
+          "fromId": 4899,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Bhutan",
+          "fromId": 749,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Tehran",
+          "fromId": 1673,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 2075,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "Most populous country (since 2023)?",
+      "answer": "D",
+      "correct": "India",
+      "options": {
+        "A": "Britain",
+        "B": "Kuwait",
+        "C": "Traveller",
+        "D": "India"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Kuwait",
+          "fromId": 1640,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Traveller",
+          "fromId": 1575,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2076,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "Landlocked countries in South Asia?",
+      "answer": "D",
+      "correct": "Afghanistan, Nepal, Bhutan",
+      "options": {
+        "A": "British Indian Ocean Territory (UK)",
+        "B": "USA, Mexico and Canada",
+        "C": "Pakistan and Afghanistan",
+        "D": "Afghanistan, Nepal, Bhutan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "British Indian Ocean Territory (UK)",
+          "fromId": 6159,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "B",
+          "text": "USA, Mexico and Canada",
+          "fromId": 106,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Pakistan and Afghanistan",
+          "fromId": 2272,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2081,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "Country called the 'Sugar Bowl of the World'?",
+      "answer": "D",
+      "correct": "Cuba",
+      "options": {
+        "A": "Al-Zahrawi",
+        "B": "Misaq-e-Madinah",
+        "C": "Spam",
+        "D": "Cuba"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Al-Zahrawi",
+          "fromId": 3734,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "B",
+          "text": "Misaq-e-Madinah",
+          "fromId": 3595,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Spam",
+          "fromId": 3472,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 2082,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "Country called the 'Land of White Elephants'?",
+      "answer": "A",
+      "correct": "Thailand",
+      "options": {
+        "A": "Thailand",
+        "B": "Jamrud",
+        "C": "Horse",
+        "D": "Collagen"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Jamrud",
+          "fromId": 4341,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Collagen",
+          "fromId": 4146,
+          "fromSp": "c.ii"
+        }
+      ]
+    },
+    {
+      "id": 2084,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "River with the largest discharge in the world?",
+      "answer": "B",
+      "correct": "Amazon",
+      "options": {
+        "A": "Europe",
+        "B": "Amazon",
+        "C": "Beas",
+        "D": "Persia/Iran"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Europe",
+          "fromId": 6048,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Beas",
+          "fromId": 4365,
+          "fromSp": "a.vii"
+        }
+      ]
+    },
+    {
+      "id": 2085,
+      "batchFile": "batch-014.json",
+      "subpoint": "d.i",
+      "text": "Longest river in Europe?",
+      "answer": "B",
+      "correct": "Volga",
+      "options": {
+        "A": "Sialkot",
+        "B": "Volga",
+        "C": "Five",
+        "D": "Islamabad"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sialkot",
+          "fromId": 1352,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Five",
+          "fromId": 1150,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Islamabad",
+          "fromId": 987,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2086,
+      "batchFile": "batch-014.json",
+      "subpoint": "d.i",
+      "text": "Longest river in Asia?",
+      "answer": "B",
+      "correct": "Yangtze",
+      "options": {
+        "A": "Ostrich",
+        "B": "Yangtze",
+        "C": "CFCs",
+        "D": "Refraction"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ostrich",
+          "fromId": 2767,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "C",
+          "text": "CFCs",
+          "fromId": 2713,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Refraction",
+          "fromId": 2555,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2087,
+      "batchFile": "batch-014.json",
+      "subpoint": "d.i",
+      "text": "Longest river in North America?",
+      "answer": "C",
+      "correct": "Missouri",
+      "options": {
+        "A": "Poikilotherms",
+        "B": "Aluminium",
+        "C": "Missouri",
+        "D": "Sirius"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Poikilotherms",
+          "fromId": 2773,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Aluminium",
+          "fromId": 2724,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Sirius",
+          "fromId": 2578,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 2088,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "Which river flows through Baghdad?",
+      "answer": "B",
+      "correct": "Tigris",
+      "options": {
+        "A": "Auxin",
+        "B": "Tigris",
+        "C": "Kwashiorkor",
+        "D": "Epicentre"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Auxin",
+          "fromId": 2339,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Kwashiorkor",
+          "fromId": 2276,
+          "fromSp": "c.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Epicentre",
+          "fromId": 2234,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 2089,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "Which river flows through Paris?",
+      "answer": "B",
+      "correct": "Seine",
+      "options": {
+        "A": "Rivers",
+        "B": "Seine",
+        "C": "Chenab",
+        "D": "Friendly"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Chenab",
+          "fromId": 4121,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Friendly",
+          "fromId": 3891,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 2090,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "Which river flows through London?",
+      "answer": "C",
+      "correct": "Thames",
+      "options": {
+        "A": "Gurdaspur",
+        "B": "Thrifty",
+        "C": "Thames",
+        "D": "Misanthrope"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Gurdaspur",
+          "fromId": 4081,
+          "fromSp": "a.vii"
+        },
+        {
+          "letter": "B",
+          "text": "Thrifty",
+          "fromId": 3875,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Misanthrope",
+          "fromId": 3828,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 2091,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "Which river flows through Cairo?",
+      "answer": "A",
+      "correct": "Nile",
+      "options": {
+        "A": "Nile",
+        "B": "Egypt",
+        "C": "NISAR",
+        "D": "Chelsea"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Egypt",
+          "fromId": 894,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Chelsea",
+          "fromId": 308,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2092,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "Which river flows through Vienna, Budapest and Belgrade?",
+      "answer": "A",
+      "correct": "Danube",
+      "options": {
+        "A": "Danube",
+        "B": "Ijma",
+        "C": "Rubai",
+        "D": "Seven"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Ijma",
+          "fromId": 4941,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Rubai",
+          "fromId": 4836,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Seven",
+          "fromId": 4760,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 2098,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "Third-highest mountain in the world?",
+      "answer": "D",
+      "correct": "Kangchenjunga",
+      "options": {
+        "A": "PET",
+        "B": "Cumulonimbus",
+        "C": "Pb",
+        "D": "Kangchenjunga"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "PET",
+          "fromId": 3160,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Cumulonimbus",
+          "fromId": 3063,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Pb",
+          "fromId": 2979,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 2099,
+      "batchFile": "batch-014.json",
+      "subpoint": "a.xi",
+      "text": "Highest mountain in Africa?",
+      "answer": "B",
+      "correct": "Mount Kilimanjaro",
+      "options": {
+        "A": "Bitterly hostile",
+        "B": "Mount Kilimanjaro",
+        "C": "Near the end of life",
+        "D": "Hybrid computer"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bitterly hostile",
+          "fromId": 5089,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Near the end of life",
+          "fromId": 4986,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Hybrid computer",
+          "fromId": 4924,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 2101,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Highest mountain in North America?",
+      "answer": "C",
+      "correct": "Denali",
+      "options": {
+        "A": "MS-DOS",
+        "B": "Percolation",
+        "C": "Denali",
+        "D": "Herodotus"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "MS-DOS",
+          "fromId": 4243,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "Herodotus",
+          "fromId": 4059,
+          "fromSp": "h.i"
+        }
+      ]
+    },
+    {
+      "id": 2102,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Highest mountain in South America?",
+      "answer": "C",
+      "correct": "Aconcagua",
+      "options": {
+        "A": "Ethiopia",
+        "B": "Bosphorus",
+        "C": "Aconcagua",
+        "D": "Amazon"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ethiopia",
+          "fromId": 85,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "D",
+          "text": "Amazon",
+          "fromId": 3263,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2103,
+      "batchFile": "batch-015.json",
+      "subpoint": "d.i",
+      "text": "Highest peak in Oceania (Australia continent)?",
+      "answer": "B",
+      "correct": "Puncak Jaya",
+      "options": {
+        "A": "Supreme Leader Ayatollah Ali Khamenei",
+        "B": "Puncak Jaya",
+        "C": "FIH Pro League",
+        "D": "Underground uranium enrichment site"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Supreme Leader Ayatollah Ali Khamenei",
+          "fromId": 195,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "FIH Pro League",
+          "fromId": 142,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Underground uranium enrichment site",
+          "fromId": 60,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 2105,
+      "batchFile": "batch-015.json",
+      "subpoint": "d.i",
+      "text": "Largest desert in the world (including polar)?",
+      "answer": "A",
+      "correct": "Antarctic Desert",
+      "options": {
+        "A": "Antarctic Desert",
+        "B": "Attaining Escape Velocity",
+        "C": "Won",
+        "D": "Taka"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Attaining Escape Velocity",
+          "fromId": 593,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Taka",
+          "fromId": 1591,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2106,
+      "batchFile": "batch-015.json",
+      "subpoint": "d.i",
+      "text": "Largest hot desert in the world?",
+      "answer": "A",
+      "correct": "Sahara",
+      "options": {
+        "A": "Sahara",
+        "B": "Thames",
+        "C": "Kwacha",
+        "D": "Dram"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Thames",
+          "fromId": 2090,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Kwacha",
+          "fromId": 2055,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Dram",
+          "fromId": 2032,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2107,
+      "batchFile": "batch-015.json",
+      "subpoint": "d.i",
+      "text": "Which desert is in Mongolia and northern China?",
+      "answer": "D",
+      "correct": "Gobi",
+      "options": {
+        "A": "Stagflation",
+        "B": "Yashar",
+        "C": "Nvidia",
+        "D": "Gobi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Stagflation",
+          "fromId": 1112,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Yashar",
+          "fromId": 931,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Nvidia",
+          "fromId": 682,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2108,
+      "batchFile": "batch-015.json",
+      "subpoint": "d.i",
+      "text": "Which desert is in Chile and is the driest non-polar desert?",
+      "answer": "D",
+      "correct": "Atacama",
+      "options": {
+        "A": "Manila",
+        "B": "Abuja",
+        "C": "Nowshera",
+        "D": "Atacama"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Manila",
+          "fromId": 1680,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Abuja",
+          "fromId": 1602,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Nowshera",
+          "fromId": 6333,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2109,
+      "batchFile": "batch-015.json",
+      "subpoint": "d.i",
+      "text": "Which desert covers much of Saudi Arabia's south?",
+      "answer": "B",
+      "correct": "Rub' al Khali",
+      "options": {
+        "A": "Sehwan Sharif",
+        "B": "Rub' al Khali",
+        "C": "Brasília",
+        "D": "Fazal Ilahi Chaudhry"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sehwan Sharif",
+          "fromId": 1300,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Brasília",
+          "fromId": 1604,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Fazal Ilahi Chaudhry",
+          "fromId": 1149,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2110,
+      "batchFile": "batch-015.json",
+      "subpoint": "d.i",
+      "text": "Which desert is in southwestern Africa along Namibia's coast?",
+      "answer": "C",
+      "correct": "Namib",
+      "options": {
+        "A": "Three",
+        "B": "Ilm-e-Bayan",
+        "C": "Namib",
+        "D": "CENTCOM"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Three",
+          "fromId": 5575,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Ilm-e-Bayan",
+          "fromId": 5508,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "CENTCOM",
+          "fromId": 5410,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2111,
+      "batchFile": "batch-015.json",
+      "subpoint": "d.i",
+      "text": "Which desert is in Punjab and Sindh, Pakistan, near India's border?",
+      "answer": "A",
+      "correct": "Thar",
+      "options": {
+        "A": "Thar",
+        "B": "Dentist",
+        "C": "Mehrgarh",
+        "D": "Asbab-e-Baghawat-e-Hind"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Dentist",
+          "fromId": 1039,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Mehrgarh",
+          "fromId": 1011,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Asbab-e-Baghawat-e-Hind",
+          "fromId": 957,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2112,
+      "batchFile": "batch-015.json",
+      "subpoint": "d.i",
+      "text": "Which is the largest lake in the world by area?",
+      "answer": "D",
+      "correct": "Caspian Sea",
+      "options": {
+        "A": "Lake Superior",
+        "B": "Lake Victoria",
+        "C": "Lake Baikal",
+        "D": "Caspian Sea"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lake Superior",
+          "fromId": 2113,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Lake Baikal",
+          "fromId": 2114,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2113,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Largest freshwater lake by area?",
+      "answer": "D",
+      "correct": "Lake Superior",
+      "options": {
+        "A": "Lake Victoria",
+        "B": "Lake Baikal",
+        "C": "Lake Michigan",
+        "D": "Lake Superior"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lake Victoria",
+          "fromId": 2116,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Lake Baikal",
+          "fromId": 3357,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2115,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.viii",
+      "text": "Which lake is the lowest-lying and saltiest natural lake, bordered by Jordan and Israel?",
+      "answer": "B",
+      "correct": "Dead Sea",
+      "options": {
+        "A": "Obstacle / hindrance",
+        "B": "Dead Sea",
+        "C": "eXtensible Markup Language",
+        "D": "Sulphur dioxide"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Obstacle / hindrance",
+          "fromId": 4200,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "eXtensible Markup Language",
+          "fromId": 4154,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "Sulphur dioxide",
+          "fromId": 4098,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2116,
+      "batchFile": "batch-015.json",
+      "subpoint": "d.i",
+      "text": "Which is the largest lake in Africa?",
+      "answer": "B",
+      "correct": "Lake Victoria",
+      "options": {
+        "A": "بی بی",
+        "B": "Lake Victoria",
+        "C": "in",
+        "D": "Bell Laboratories"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "بی بی",
+          "fromId": 5848,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "in",
+          "fromId": 5778,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Bell Laboratories",
+          "fromId": 5705,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 2118,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which is the world's largest island?",
+      "answer": "B",
+      "correct": "Greenland",
+      "options": {
+        "A": "Al-Mamun",
+        "B": "Greenland",
+        "C": "Adobe",
+        "D": "Zambezi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Al-Mamun",
+          "fromId": 3618,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Adobe",
+          "fromId": 3477,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "Zambezi",
+          "fromId": 3409,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2119,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which strait separates Europe and Africa?",
+      "answer": "D",
+      "correct": "Strait of Gibraltar",
+      "options": {
+        "A": "Strait of Bosphorus",
+        "B": "Strait of Malacca",
+        "C": "Strait of Hormuz",
+        "D": "Strait of Gibraltar"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Strait of Malacca",
+          "fromId": 3419,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Strait of Hormuz",
+          "fromId": 289,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 2120,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which strait connects the Persian Gulf and the Gulf of Oman?",
+      "answer": "B",
+      "correct": "Strait of Hormuz",
+      "options": {
+        "A": "Gamal Abdel Nasser",
+        "B": "Strait of Hormuz",
+        "C": "Tim Berners-Lee",
+        "D": "Brussels / Euro"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Gamal Abdel Nasser",
+          "fromId": 1653,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Tim Berners-Lee",
+          "fromId": 1580,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Brussels / Euro",
+          "fromId": 1535,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2122,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which canal connects the Mediterranean and Red Sea?",
+      "answer": "B",
+      "correct": "Suez Canal",
+      "options": {
+        "A": "Operation Epic Fury",
+        "B": "Suez Canal",
+        "C": "Pete Hegseth",
+        "D": "Fitna al-Hindustan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Operation Epic Fury",
+          "fromId": 156,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Pete Hegseth",
+          "fromId": 76,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Fitna al-Hindustan",
+          "fromId": 20,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2123,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which canal connects the Atlantic and Pacific Oceans?",
+      "answer": "D",
+      "correct": "Panama Canal",
+      "options": {
+        "A": "Vienna, Bratislava, Budapest, Belgrade",
+        "B": "Asia / Australia",
+        "C": "Hualong One",
+        "D": "Panama Canal"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Vienna, Bratislava, Budapest, Belgrade",
+          "fromId": 3298,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Asia / Australia",
+          "fromId": 3228,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Hualong One",
+          "fromId": 3133,
+          "fromSp": "b.iii"
+        }
+      ]
+    },
+    {
+      "id": 2124,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which strait separates Asia and North America?",
+      "answer": "A",
+      "correct": "Bering Strait",
+      "options": {
+        "A": "Bering Strait",
+        "B": "Harry S. Truman",
+        "C": "Vienna",
+        "D": "North Macedonia"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Harry S. Truman",
+          "fromId": 5297,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Vienna",
+          "fromId": 1670,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 2125,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which waterway separates the Asian and European parts of Turkey?",
+      "answer": "D",
+      "correct": "Bosphorus",
+      "options": {
+        "A": "Becquerel",
+        "B": "Rawalpindi",
+        "C": "Sahiwal",
+        "D": "Bosphorus"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Becquerel",
+          "fromId": 2226,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "B",
+          "text": "Rawalpindi",
+          "fromId": 1392,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Sahiwal",
+          "fromId": 1308,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2127,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which is the largest ocean?",
+      "answer": "B",
+      "correct": "Pacific Ocean",
+      "options": {
+        "A": "Atlantic Ocean",
+        "B": "Pacific Ocean",
+        "C": "Indian Ocean",
+        "D": "Arctic Ocean"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Atlantic Ocean",
+          "fromId": 3352,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Indian Ocean",
+          "fromId": 3353,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Arctic Ocean",
+          "fromId": 3354,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2128,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which is the smallest ocean?",
+      "answer": "A",
+      "correct": "Arctic Ocean",
+      "options": {
+        "A": "Arctic Ocean",
+        "B": "Calcium and magnesium",
+        "C": "Beta cells of the islets of Langerhans",
+        "D": "Stockholm"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Calcium and magnesium",
+          "fromId": 2324,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Beta cells of the islets of Langerhans",
+          "fromId": 2258,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 2129,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "The Tropic of Cancer passes through which South Asian country (main one)?",
+      "answer": "B",
+      "correct": "India",
+      "options": {
+        "A": "Rufiyaa",
+        "B": "India",
+        "C": "Frankfurt",
+        "D": "Switzerland"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Frankfurt",
+          "fromId": 1914,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Switzerland",
+          "fromId": 779,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2130,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "The Equator passes through which of these: Kenya, Egypt, Nigeria, Tanzania?",
+      "answer": "C",
+      "correct": "Kenya",
+      "options": {
+        "A": "Himalayas",
+        "B": "Electrocardiograph",
+        "C": "Kenya",
+        "D": "Basmati"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Himalayas",
+          "fromId": 3267,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Electrocardiograph",
+          "fromId": 3103,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Basmati",
+          "fromId": 3020,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 2131,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "The Prime Meridian passes through which city?",
+      "answer": "C",
+      "correct": "Greenwich, London",
+      "options": {
+        "A": "Paris",
+        "B": "Cairo",
+        "C": "Greenwich, London",
+        "D": "Berlin"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Paris",
+          "fromId": 1667,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Cairo",
+          "fromId": 1884,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 2133,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which country has the most time zones (including territories)?",
+      "answer": "A",
+      "correct": "France",
+      "options": {
+        "A": "France",
+        "B": "Luminosity",
+        "C": "Euclid",
+        "D": "Autobiography"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Euclid",
+          "fromId": 3976,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "D",
+          "text": "Autobiography",
+          "fromId": 3848,
+          "fromSp": "i.all"
+        }
+      ]
+    }
+  ]
+}
