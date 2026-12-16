@@ -22,8 +22,35 @@ def _clean_body(text):
     return t
 
 
+def _strip_answer_suffix_loops(ans_text, body):
+    """Drop fragments left when a previous rewrite split the answer on a decimal point.
+
+    'Rs18.771 trillion' was repeatedly reduced to a leading '771 trillion.'."""
+    ans_cf = ans_text.casefold()
+    body = body.lstrip()
+    for _ in range(40):
+        body = body.lstrip(" .")
+        m = re.match(r"(.{1,160}?)\.\s*", body)
+        if not m:
+            break
+        frag = m.group(1).strip()
+        frag_cf = frag.casefold()
+        if not frag_cf or frag_cf == ans_cf:
+            break
+        if ans_cf.endswith(frag_cf) and (len(frag_cf) >= 2 or frag_cf.isdigit()):
+            body = body[m.end():]
+            continue
+        break
+    body = re.sub(r"(.{12,180}?)(?:\s+\1)+", r"\1", body, flags=re.I)
+    return body.strip()
+
+
 def rewrite_explanation(q):
-    """Return (new_explanation, changed: bool)."""
+    """Return (new_explanation, changed: bool).
+
+    Keeps the existing factual sentence. Only repairs the 'Correct answer:' prefix
+    and the decimal-split duplication loop. Does not invent new wording.
+    """
     old_raw = (q.get("explanation") or "").strip()
     ans = q.get("answer")
     opts = q.get("options") or {}
@@ -31,26 +58,26 @@ def rewrite_explanation(q):
         return old_raw, False
     ans_text = str(opts[ans]).strip()
     body = _clean_body(old_raw)
-    body = re.sub(r"(?:Correct answer:\s*[^.]+\.\s*)+", "", body, flags=re.I)
-
-    # Drop redundant leading copy of the answer
-    if body.lower().startswith(ans_text.lower()):
-        body = body[len(ans_text) :].lstrip(" .—–-")
-    body = re.sub(r"^\(\s*≈[^)]+\)\s*", "", body)
-    if body.lower().startswith("(") and ")" in body[:40]:
-        body = body.split(")", 1)[-1].strip()
-
+    lead = re.compile(r"^correct answer:\s*" + re.escape(ans_text) + r"\.\s*", re.I)
+    while True:
+        m = lead.match(body)
+        if not m:
+            break
+        body = body[m.end():]
+    if body.lower().startswith("correct answer:"):
+        body = re.sub(r"(?i)^correct answer:\s*", "", body)
+        if body.lower().startswith(ans_text.lower()):
+            body = body[len(ans_text):].lstrip(" .")
+    body = _strip_answer_suffix_loops(ans_text, body)
+    body = body.lstrip(" .—–-")
     prefix = f"Correct answer: {ans_text}."
     parts = [prefix]
-    body = body.lstrip(" .—–-")
     if body and len(body) > 8:
-        if not body.endswith("."):
+        if body[-1] not in ".?!":
             body += "."
         parts.append(body)
     note = KNOWN_PDF_CONFLICTS.get(q["id"])
     if note and note not in " ".join(parts):
         parts.append(note)
-    new = " ".join(parts)
-    new = re.sub(r"\s+", " ", new).strip()
-    changed = new != old_raw
-    return new, changed
+    new = re.sub(r"\s+", " ", " ".join(parts)).strip()
+    return new, new != old_raw

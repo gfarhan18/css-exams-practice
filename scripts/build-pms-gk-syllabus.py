@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """
-Classify all PMS GK MCQs to PPSC syllabus, build per-section data + index, update main bank.
+Build PMS GK syllabus sections from the main bank plus hand-written pass4 batches.
+
+Pass4 batches supply the syllabus sub-point and the four options. This script
+only reads, checks, and merges. It does not invent distractors.
+
 Run from repo root: python3 scripts/build-pms-gk-syllabus.py
 """
+import glob
 import json
 import os
-import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -13,17 +17,41 @@ sys.path.insert(0, os.path.join(HERE, "scripts"))
 
 from pms_gk_syllabus_def import SYLLABUS  # noqa: E402
 from pms_gk_explanations import rewrite_explanation  # noqa: E402
-from pms_gk_distractor_fix import fix_distractors, needs_fix, ensure_unique_options  # noqa: E402
 
 BANK_PATH = os.path.join(HERE, "data/practice/pms-gk-mcqs/pms-gk-mcqs-practice.json")
 OUT_DIR = os.path.join(HERE, "data/practice/pms-gk-syllabus")
+PASS4_DIR = os.path.join(OUT_DIR, "pass4")
 MANUAL_MAP_PATH = os.path.join(OUT_DIR, "manual-map.json")
 SET_SIZE = 25
 STATS_PATH = os.path.join(HERE, "scripts/pms-gk-syllabus-build-stats.json")
+LETTERS = "ABCD"
 
 
 def chunks(ids, size):
     return [ids[i : i + size] for i in range(0, len(ids), size)]
+
+
+def valid_codes():
+    codes = set()
+    for sec, meta in SYLLABUS.items():
+        for sp in meta["subs"]:
+            codes.add(f"{sec}.{sp}")
+    return codes
+
+
+def load_pass4():
+    paths = sorted(glob.glob(os.path.join(PASS4_DIR, "batch-*.json")))
+    if not paths:
+        sys.exit(f"no pass4 batches in {PASS4_DIR}")
+    items = {}
+    for path in paths:
+        doc = json.load(open(path, encoding="utf-8"))
+        for it in doc.get("items") or []:
+            qid = int(it["id"])
+            if qid in items:
+                sys.exit(f"duplicate id {qid} in {path}")
+            items[qid] = it
+    return items
 
 
 def main():
@@ -32,68 +60,63 @@ def main():
     if len(qs) != 6346:
         sys.exit(f"expected 6346 questions, got {len(qs)}")
 
-    old_map = {(q["id"]): (q.get("syllabusSection"), q.get("syllabusSubPoint")) for q in qs}
-    try:
-        raw = subprocess.run(
-            ["git", "show", "origin/main:data/practice/pms-gk-mcqs/pms-gk-mcqs-practice.json"],
-            capture_output=True,
-            text=True,
-            cwd=HERE,
-            timeout=60,
-        )
-        if raw.returncode == 0:
-            main_qs = json.loads(raw.stdout)["questions"]
-            old_map = {q["id"]: (q.get("syllabusSection"), q.get("syllabusSubPoint")) for q in main_qs}
-    except Exception:
-        pass
+    hand = load_pass4()
+    if len(hand) != 6346:
+        sys.exit(f"pass4 has {len(hand)} items, need 6346")
+    codes = valid_codes()
+
     moved = 0
     expl_rewrites = 0
-    distractor_fixes = 0
+    option_rewrites = 0
     before_after_examples = []
-
     by_sec_sub = {}
     id_to_q = {}
     counts = {}
-
-    if not os.path.isfile(MANUAL_MAP_PATH):
-        sys.exit(f"missing {MANUAL_MAP_PATH} — run merge-manual-maps.py first")
-    mdoc = json.load(open(MANUAL_MAP_PATH, encoding="utf-8"))
-    mmap = {int(k): v for k, v in mdoc["map"].items()}
-    opt_overrides = {int(k): v for k, v in mdoc.get("optionOverrides", {}).items()}
-    if len(mmap) != 6346:
-        sys.exit(f"manual-map has {len(mmap)} entries, need 6346")
+    new_map = {}
 
     for q in qs:
-        code = mmap.get(q["id"])
-        if not code:
-            sys.exit(f"manual-map missing id {q['id']}")
+        it = hand.get(q["id"])
+        if not it:
+            sys.exit(f"pass4 missing id {q['id']}")
+        code = str(it.get("subPoint") or "").strip()
+        if code not in codes:
+            sys.exit(f"id {q['id']}: invalid subPoint {code!r}")
         sec, sub = code.split(".", 1)
-        prev = old_map.get(q["id"])
-        if prev and (prev[0], prev[1]) != (sec, sub):
+        prev = (q.get("syllabusSection"), q.get("syllabusSubPoint"))
+        if prev != (sec, sub):
             moved += 1
-            if len(before_after_examples) < 40 and prev != (sec, sub):
+            if len(before_after_examples) < 40:
                 before_after_examples.append(
                     {
                         "id": q["id"],
                         "text": q["text"][:80],
                         "from": f"{prev[0]}.{prev[1]}" if prev[0] else "?",
-                        "to": f"{sec}.{sub}",
+                        "to": code,
                     }
                 )
         q["syllabusSection"] = sec
         q["syllabusSubPoint"] = sub
+        new_map[str(q["id"])] = code
 
-        if fix_distractors(q) or needs_fix(q):
-            if needs_fix(q):
-                fix_distractors(q)
-            distractor_fixes += 1
-        if q["id"] in opt_overrides:
-            for L, val in opt_overrides[q["id"]].items():
-                if L in "ABCD":
-                    q["options"][L] = val
-        ensure_unique_options(q)
+        opts = it.get("options") or {}
+        if sorted(opts.keys()) != list(LETTERS):
+            sys.exit(f"id {q['id']}: options must be A B C D")
+        letter = q["answer"]
+        if letter not in LETTERS:
+            sys.exit(f"id {q['id']}: bad answer letter")
+        old_ans = str(q["options"][letter]).strip()
+        new_ans = str(opts[letter]).strip()
+        if new_ans != old_ans:
+            sys.exit(
+                f"id {q['id']}: answer text changed from {old_ans!r} to {new_ans!r}"
+            )
+        new_opts = {L: str(opts[L]).strip() for L in LETTERS}
+        if len({v.casefold() for v in new_opts.values()}) != 4:
+            sys.exit(f"id {q['id']}: options not unique")
+        if new_opts != {L: str(q["options"][L]).strip() for L in LETTERS}:
+            option_rewrites += 1
+        q["options"] = new_opts
 
-        old_exp = q.get("explanation", "")
         new_exp, ch = rewrite_explanation(q)
         q["explanation"] = new_exp
         if ch:
@@ -149,7 +172,7 @@ def main():
             sec_entry["subPoints"].append(
                 {"id": sp_id, "label": sp_label, "count": len(ids), "packs": packs}
             )
-        sec_all_ids = sorted(sec_all_ids)
+        sec_all_ids = sorted(set(sec_all_ids))
         for n, part in enumerate(chunks(sec_all_ids, SET_SIZE), 1):
             sec_entry["sectionSets"].append(
                 {
@@ -174,6 +197,13 @@ def main():
         json.dump(index, f, ensure_ascii=False, indent=1)
     with open(BANK_PATH, "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
+    with open(MANUAL_MAP_PATH, "w", encoding="utf-8") as f:
+        json.dump(
+            {"version": 4, "total": 6346, "map": new_map, "optionOverrides": {}},
+            f,
+            ensure_ascii=False,
+            indent=1,
+        )
     js_path = os.path.join(HERE, "js/pms-gk-syllabus-data.js")
     with open(js_path, "w", encoding="utf-8") as f:
         f.write("// AUTO-GENERATED by scripts/build-pms-gk-syllabus.py\n")
@@ -184,20 +214,17 @@ def main():
     axi = counts.get("a.xi", 0)
     stats = {
         "moved_from_prev_classification": moved,
-        "explanations_rewritten": expl_rewrites,
-        "distractor_sets_fixed": distractor_fixes,
+        "explanations_cleaned": expl_rewrites,
+        "option_sets_replaced_from_pass4": option_rewrites,
         "a_xi_count": axi,
         "counts": counts,
         "sample_reclassifications": before_after_examples[:10],
-        "moved_vs_production_main": moved,
     }
     with open(STATS_PATH, "w", encoding="utf-8") as f:
         json.dump(stats, f, indent=2)
 
-    print(f"Classified 6346 MCQs · moved vs prior tags: {moved} · a.xi: {axi}")
-    print(f"Explanations rewritten: {expl_rewrites} · Distractor fixes: {distractor_fixes}")
-    if axi > 1500:
-        print(f"WARNING: a.xi still {axi} (>1500 target)")
+    print(f"Merged 6346 pass4 items · reclassified vs previous tags: {moved} · a.xi: {axi}")
+    print(f"Explanations cleaned: {expl_rewrites} · Option sets written from pass4: {option_rewrites}")
     print("\nCounts per section.sub:")
     for k in sorted(counts.keys()):
         print(f"  {k}: {counts[k]}")
