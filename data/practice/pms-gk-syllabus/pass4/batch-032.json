@@ -1,0 +1,1005 @@
+{
+  "batch": 32,
+  "items": [
+    {
+      "id": 3101,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "MRI",
+        "B": "PET scan",
+        "C": "Fluoroscopy",
+        "D": "CT scan"
+      }
+    },
+    {
+      "id": 3102,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "Ultrasound",
+        "B": "MRI",
+        "C": "Mammography",
+        "D": "Thermography"
+      }
+    },
+    {
+      "id": 3103,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "Electrocardiograph",
+        "B": "Electroencephalograph",
+        "C": "Electromyograph",
+        "D": "Echocardiograph"
+      }
+    },
+    {
+      "id": 3104,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "Electrical activity of the heart",
+        "B": "Electrical activity of skeletal muscle",
+        "C": "Blood flow through the coronary arteries",
+        "D": "Electrical activity of the brain"
+      }
+    },
+    {
+      "id": 3105,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "Pacemaker",
+        "B": "Defibrillator",
+        "C": "Coronary stent",
+        "D": "Prosthetic heart valve"
+      }
+    },
+    {
+      "id": 3106,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Cobalt-60",
+        "B": "Americium-241",
+        "C": "Uranium-238",
+        "D": "Carbon-14"
+      }
+    },
+    {
+      "id": 3107,
+      "subPoint": "c.v",
+      "options": {
+        "A": "National Institute of Health",
+        "B": "PAEC",
+        "C": "PCSIR",
+        "D": "Khan Research Laboratories"
+      }
+    },
+    {
+      "id": 3108,
+      "subPoint": "c.viii",
+      "options": {
+        "A": "International Center for Chemical and Biological Sciences (ICCBS), University of Karachi",
+        "B": "National Institute for Biotechnology and Genetic Engineering, Faisalabad",
+        "C": "Centre of Excellence in Molecular Biology, Lahore",
+        "D": "Centre for Applied Molecular Biology, Lahore"
+      }
+    },
+    {
+      "id": 3109,
+      "subPoint": "h.i",
+      "options": {
+        "A": "Salimuzzaman Siddiqui",
+        "B": "Muhammad Qudrat-i-Khuda",
+        "C": "Raziuddin Siddiqui",
+        "D": "Atta-ur-Rahman"
+      }
+    },
+    {
+      "id": 3110,
+      "subPoint": "h.i",
+      "options": {
+        "A": "Riazuddin",
+        "B": "Fayyazuddin",
+        "C": "Pervez Hoodbhoy",
+        "D": "Abdus Salam"
+      }
+    },
+    {
+      "id": 3111,
+      "subPoint": "h.i",
+      "options": {
+        "A": "Toba Tek Singh",
+        "B": "Faisalabad",
+        "C": "Jhang",
+        "D": "Bhakkar"
+      }
+    },
+    {
+      "id": 3112,
+      "subPoint": "f.iv",
+      "options": {
+        "A": "Examination of a patient sitting in the same clinic room",
+        "B": "Delivery of healthcare remotely using communication technology",
+        "C": "Surgery by a robot with the surgeon standing beside the table",
+        "D": "A home visit by a nurse with no electronic link"
+      }
+    },
+    {
+      "id": 3113,
+      "subPoint": "a.i",
+      "options": {
+        "A": "A cash transfer paid to poor households",
+        "B": "A health insurance programme providing hospital cover",
+        "C": "A subsidy that cuts household electricity bills",
+        "D": "A monthly pension for retired civil servants"
+      }
+    },
+    {
+      "id": 3114,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Viruses changing so a vaccine no longer matches them",
+        "B": "The immune system attacking the body's own tissues",
+        "C": "A transplanted organ being rejected by the host",
+        "D": "Bacteria evolving to survive antibiotic drugs"
+      }
+    },
+    {
+      "id": 3115,
+      "subPoint": "h.i",
+      "options": {
+        "A": "Howard Florey",
+        "B": "Ernst Chain",
+        "C": "Alexander Fleming",
+        "D": "Selman Waksman"
+      }
+    },
+    {
+      "id": 3116,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Rabies vaccine",
+        "B": "Anthrax vaccine",
+        "C": "Cholera vaccine",
+        "D": "Smallpox vaccine"
+      }
+    },
+    {
+      "id": 3117,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Smallpox",
+        "B": "Polio",
+        "C": "Measles",
+        "D": "Tuberculosis"
+      }
+    },
+    {
+      "id": 3118,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Pakistan and Afghanistan",
+        "B": "Nigeria and India",
+        "C": "Pakistan and Nigeria",
+        "D": "Afghanistan and Somalia"
+      }
+    },
+    {
+      "id": 3119,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Wild poliovirus type 2",
+        "B": "Wild poliovirus type 3",
+        "C": "Wild poliovirus type 1",
+        "D": "Vaccine-derived poliovirus type 2"
+      }
+    },
+    {
+      "id": 3120,
+      "subPoint": "h.i",
+      "options": {
+        "A": "Albert Sabin",
+        "B": "Edward Jenner",
+        "C": "Max Theiler",
+        "D": "Jonas Salk"
+      }
+    },
+    {
+      "id": 3121,
+      "subPoint": "c.viii",
+      "options": {
+        "A": "Selecting crop traits by looking at plants in a field",
+        "B": "Use of computing to analyse biological data such as DNA sequences",
+        "C": "Inserting a gene into a bacterium so it makes a protein",
+        "D": "Staining a tissue slice to see cells under a microscope"
+      }
+    },
+    {
+      "id": 3122,
+      "subPoint": "c.viii",
+      "options": {
+        "A": "A lens system that magnifies a tiny specimen",
+        "B": "A machine that spins blood to separate its parts",
+        "C": "A scanner that maps the body with magnetic fields",
+        "D": "A device that detects a biological substance and converts it into a signal"
+      }
+    },
+    {
+      "id": 3123,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "Surgical removal of a failed kidney",
+        "B": "Filtering of urine by a healthy nephron",
+        "C": "Cleaning of blood by a machine when kidneys fail",
+        "D": "Transfusion of donated red cells into a vein"
+      }
+    },
+    {
+      "id": 3124,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "Fixing a fractured bone with a metal plate",
+        "B": "Supporting a slow heart with timed electrical pulses",
+        "C": "Washing wastes out of blood with a dialysis machine",
+        "D": "Replacing a failed organ with a donor organ"
+      }
+    },
+    {
+      "id": 3125,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "O positive",
+        "B": "AB negative",
+        "C": "AB positive",
+        "D": "O negative"
+      }
+    },
+    {
+      "id": 3126,
+      "subPoint": "h.i",
+      "options": {
+        "A": "Charles Drew",
+        "B": "William Harvey",
+        "C": "Jan Janský",
+        "D": "Karl Landsteiner"
+      }
+    },
+    {
+      "id": 3127,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "A protein that starts blood clotting",
+        "B": "An antigen on red blood cells",
+        "C": "A carbohydrate marker of the ABO group",
+        "D": "A pigment that colours red blood cells"
+      }
+    },
+    {
+      "id": 3128,
+      "subPoint": "b.iii",
+      "options": {
+        "A": "Tarbela",
+        "B": "Mangla",
+        "C": "Warsak",
+        "D": "Ghazi-Barotha"
+      }
+    },
+    {
+      "id": 3129,
+      "subPoint": "b.iii",
+      "options": {
+        "A": "Dasu Dam",
+        "B": "Mohmand Dam",
+        "C": "Diamer-Bhasha Dam",
+        "D": "Kalabagh Dam"
+      }
+    },
+    {
+      "id": 3130,
+      "subPoint": "b.iii",
+      "options": {
+        "A": "Allai Khwar Hydropower Project",
+        "B": "Neelum-Jhelum Hydropower Project",
+        "C": "Ghazi-Barotha Hydropower Project",
+        "D": "Patrind Hydropower Project"
+      }
+    },
+    {
+      "id": 3131,
+      "subPoint": "b.iii",
+      "options": {
+        "A": "K-1",
+        "B": "K-2",
+        "C": "K-3",
+        "D": "C-1 to C-5"
+      }
+    },
+    {
+      "id": 3132,
+      "subPoint": "b.iii",
+      "options": {
+        "A": "Karachi (Paradise Point), 1970",
+        "B": "Karachi (Paradise Point), 1975",
+        "C": "Karachi (Paradise Point), 1967",
+        "D": "Karachi (Paradise Point), 1972"
+      }
+    },
+    {
+      "id": 3133,
+      "subPoint": "b.iii",
+      "options": {
+        "A": "CANDU",
+        "B": "VVER",
+        "C": "Hualong One",
+        "D": "EPR"
+      }
+    },
+    {
+      "id": 3134,
+      "subPoint": "b.iii",
+      "options": {
+        "A": "Coal-based power generation in Sindh",
+        "B": "Uranium mining for reactor fuel",
+        "C": "Offshore extraction of crude oil",
+        "D": "Reservoir storage for canal irrigation"
+      }
+    },
+    {
+      "id": 3135,
+      "subPoint": "b.iii",
+      "options": {
+        "A": "Mari",
+        "B": "Qadirpur",
+        "C": "Kandhkot",
+        "D": "Sui"
+      }
+    },
+    {
+      "id": 3136,
+      "subPoint": "b.iii",
+      "options": {
+        "A": "Liquefied petroleum gas",
+        "B": "Compressed natural gas",
+        "C": "Liquefied hydrogen",
+        "D": "Liquefied natural gas"
+      }
+    },
+    {
+      "id": 3137,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "Ethane",
+        "B": "Methane",
+        "C": "Propane",
+        "D": "Butane"
+      }
+    },
+    {
+      "id": 3138,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "Methane and ethane",
+        "B": "Hydrogen and carbon monoxide",
+        "C": "Propane and butane",
+        "D": "Nitrogen and carbon dioxide"
+      }
+    },
+    {
+      "id": 3139,
+      "subPoint": "d.viii",
+      "options": {
+        "A": "A collector that heats water with sunlight",
+        "B": "A turbine turned by moving air",
+        "C": "A tank that stores heat from hot rocks",
+        "D": "A device converting sunlight directly to electricity"
+      }
+    },
+    {
+      "id": 3140,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Germanium",
+        "B": "Selenium",
+        "C": "Cadmium",
+        "D": "Silicon"
+      }
+    },
+    {
+      "id": 3141,
+      "subPoint": "d.viii",
+      "options": {
+        "A": "Jhimpir Wind Power Project",
+        "B": "Quaid-e-Azam Solar Park",
+        "C": "Sahiwal Coal Power Project",
+        "D": "Hub Power Station"
+      }
+    },
+    {
+      "id": 3142,
+      "subPoint": "d.viii",
+      "options": {
+        "A": "Thar–Islamkot",
+        "B": "Makran–Pasni",
+        "C": "Gharo–Keti Bandar",
+        "D": "Potohar–Chakwal"
+      }
+    },
+    {
+      "id": 3143,
+      "subPoint": "d.viii",
+      "options": {
+        "A": "Heat from inside the Earth",
+        "B": "Heat captured from sunlight",
+        "C": "Heat from burning plant waste",
+        "D": "Heat from the friction of ocean tides"
+      }
+    },
+    {
+      "id": 3144,
+      "subPoint": "d.viii",
+      "options": {
+        "A": "Propane separated at an oil refinery",
+        "B": "Hydrogen released by splitting water",
+        "C": "Methane from decomposed organic waste",
+        "D": "Steam rising from a geothermal vent"
+      }
+    },
+    {
+      "id": 3145,
+      "subPoint": "d.viii",
+      "options": {
+        "A": "Hydrogen produced by reforming natural gas",
+        "B": "Hydrogen produced by gasifying coal",
+        "C": "Hydrogen recovered from refinery off-gas",
+        "D": "Hydrogen produced by electrolysis using renewable electricity"
+      }
+    },
+    {
+      "id": 3146,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "Joining of light nuclei into a heavier nucleus",
+        "B": "Removal of an electron from a neutral atom",
+        "C": "Splitting of heavy atomic nuclei releasing energy",
+        "D": "Breaking of a chemical bond by absorbed light"
+      }
+    },
+    {
+      "id": 3147,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "Splitting of a heavy nucleus into smaller nuclei",
+        "B": "Sharing of electrons between two atoms",
+        "C": "Emission of an alpha particle from a nucleus",
+        "D": "Joining of light nuclei releasing energy"
+      }
+    },
+    {
+      "id": 3148,
+      "subPoint": "b.iii",
+      "options": {
+        "A": "Uranium-235",
+        "B": "Uranium-238",
+        "C": "Plutonium-239",
+        "D": "Thorium-232"
+      }
+    },
+    {
+      "id": 3149,
+      "subPoint": "b.iii",
+      "options": {
+        "A": "The fissile fuel loaded into the core",
+        "B": "The steam that spins the turbine",
+        "C": "A moderator in CANDU reactors",
+        "D": "The concrete shield around the reactor"
+      }
+    },
+    {
+      "id": 3150,
+      "subPoint": "b.iii",
+      "options": {
+        "A": "ITER",
+        "B": "CERN",
+        "C": "JET",
+        "D": "NIF"
+      }
+    },
+    {
+      "id": 3151,
+      "subPoint": "b.v",
+      "options": {
+        "A": "A single-use cell thrown away when flat",
+        "B": "A cell that stores charge on lead plates in acid",
+        "C": "Rechargeable battery moving lithium ions between electrodes",
+        "D": "A cell that makes current by combining hydrogen and oxygen"
+      }
+    },
+    {
+      "id": 3152,
+      "subPoint": "h.i",
+      "options": {
+        "A": "Goodenough, Whittingham and Yoshino",
+        "B": "Bardeen, Brattain and Shockley",
+        "C": "Watson, Crick and Wilkins",
+        "D": "Marie Curie, Pierre Curie and Becquerel"
+      }
+    },
+    {
+      "id": 3153,
+      "subPoint": "d.viii",
+      "options": {
+        "A": "Automotive Industry Development and Export Policy",
+        "B": "Alternative and Renewable Energy Policy",
+        "C": "National Electric Vehicle Policy",
+        "D": "National Climate Change Policy"
+      }
+    },
+    {
+      "id": 3154,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Materials with conductivity between conductors and insulators",
+        "B": "Materials that block current at every temperature",
+        "C": "Materials that conduct only in the liquid state",
+        "D": "Materials with zero resistance at room temperature"
+      }
+    },
+    {
+      "id": 3155,
+      "subPoint": "f.i",
+      "options": {
+        "A": "A device that stores charge between two plates",
+        "B": "A semiconductor device used to amplify or switch signals",
+        "C": "A device that passes current in only one direction",
+        "D": "A coil that opposes a change in current"
+      }
+    },
+    {
+      "id": 3156,
+      "subPoint": "b.v",
+      "options": {
+        "A": "A material that insulates at every temperature",
+        "B": "A material whose resistance only rises when cooled",
+        "C": "A material that conducts heat but not electricity",
+        "D": "Material with zero electrical resistance below a critical temperature"
+      }
+    },
+    {
+      "id": 3157,
+      "subPoint": "b.v",
+      "options": {
+        "A": "A tube rolled from a sheet of carbon atoms",
+        "B": "A hollow cage of carbon atoms like a football",
+        "C": "A single layer of carbon atoms in a hexagonal lattice",
+        "D": "A rigid network of carbon atoms as in diamond"
+      }
+    },
+    {
+      "id": 3158,
+      "subPoint": "b.v",
+      "options": {
+        "A": "The first synthetic dye",
+        "B": "The first synthetic rubber",
+        "C": "The first synthetic fibre",
+        "D": "The first synthetic plastic"
+      }
+    },
+    {
+      "id": 3159,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Propylene",
+        "B": "Styrene",
+        "C": "Ethylene",
+        "D": "Vinyl chloride"
+      }
+    },
+    {
+      "id": 3160,
+      "subPoint": "b.v",
+      "options": {
+        "A": "PVC",
+        "B": "PET",
+        "C": "PTFE",
+        "D": "ABS"
+      }
+    },
+    {
+      "id": 3161,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Disposable drink bottles",
+        "B": "Non-stick cookware",
+        "C": "Pipes and cables",
+        "D": "Spectacle lenses"
+      }
+    },
+    {
+      "id": 3162,
+      "subPoint": "b.v",
+      "options": {
+        "A": "A natural protein fibre spun by silkworms",
+        "B": "A regenerated cellulose fibre called artificial silk",
+        "C": "A synthetic polymer (polyamide) used in fabrics",
+        "D": "A plant fibre picked from the cotton boll"
+      }
+    },
+    {
+      "id": 3163,
+      "subPoint": "b.v",
+      "options": {
+        "A": "A fully synthetic polyamide used in stockings",
+        "B": "Semi-synthetic fibre made from cellulose",
+        "C": "A polyester fibre woven into shirts",
+        "D": "A mineral fibre spun from molten glass"
+      }
+    },
+    {
+      "id": 3164,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Bronze",
+        "B": "Pewter",
+        "C": "Brass",
+        "D": "Solder"
+      }
+    },
+    {
+      "id": 3165,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Nickel",
+        "B": "Molybdenum",
+        "C": "Chromium",
+        "D": "Vanadium"
+      }
+    },
+    {
+      "id": 3166,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Limestone and clay",
+        "B": "Sand and soda ash",
+        "C": "Bauxite and cryolite",
+        "D": "Iron ore and coke"
+      }
+    },
+    {
+      "id": 3167,
+      "subPoint": "b.vi",
+      "options": {
+        "A": "Bauxite",
+        "B": "Hematite",
+        "C": "Cryolite",
+        "D": "Galena"
+      }
+    },
+    {
+      "id": 3168,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Copper",
+        "B": "Gold",
+        "C": "Platinum",
+        "D": "Silver"
+      }
+    },
+    {
+      "id": 3169,
+      "subPoint": "f.iv",
+      "options": {
+        "A": "Total internal reflection of light",
+        "B": "Scattering of light by dust in the air",
+        "C": "Splitting of white light into colours",
+        "D": "Emission of light from a hot filament"
+      }
+    },
+    {
+      "id": 3170,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "Light Emission by Directed Oscillation of Radiation",
+        "B": "Linear Amplification of Stimulated Electromagnetic Rays",
+        "C": "Light Amplification by Stimulated Emission of Radiation",
+        "D": "Luminous Alignment through Stimulated Emission of Rays"
+      }
+    },
+    {
+      "id": 3171,
+      "subPoint": "f.i",
+      "options": {
+        "A": "Low Energy Display",
+        "B": "Light Emitting Diode",
+        "C": "Light Emission Device",
+        "D": "Liquid Emitting Diode"
+      }
+    },
+    {
+      "id": 3172,
+      "subPoint": "h.i",
+      "options": {
+        "A": "Akasaki, Amano and Nakamura",
+        "B": "Bardeen, Cooper and Schrieffer",
+        "C": "Perlmutter, Schmidt and Riess",
+        "D": "Thouless, Haldane and Kosterlitz"
+      }
+    },
+    {
+      "id": 3173,
+      "subPoint": "b.i",
+      "options": {
+        "A": "PCSIR",
+        "B": "SUPARCO",
+        "C": "NESCOM",
+        "D": "PAEC"
+      }
+    },
+    {
+      "id": 3174,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Badr-2",
+        "B": "PakSAT-1",
+        "C": "Badr-1",
+        "D": "iCube-1"
+      }
+    },
+    {
+      "id": 3175,
+      "subPoint": "b.i",
+      "options": {
+        "A": "PakSAT-1R",
+        "B": "Badr-1",
+        "C": "PakTES-1A",
+        "D": "PRSS-1"
+      }
+    },
+    {
+      "id": 3176,
+      "subPoint": "b.i",
+      "options": {
+        "A": "ICUBE-Qamar",
+        "B": "PakTES",
+        "C": "Badr",
+        "D": "Rehbar"
+      }
+    },
+    {
+      "id": 3177,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Far side of the Moon",
+        "B": "Near side of the Moon",
+        "C": "Lunar south pole",
+        "D": "Sea of Tranquillity"
+      }
+    },
+    {
+      "id": 3178,
+      "subPoint": "b.i",
+      "options": {
+        "A": "India",
+        "B": "China",
+        "C": "Russia (Moscow)",
+        "D": "Japan (Tokyo)"
+      }
+    },
+    {
+      "id": 3179,
+      "subPoint": "b.i",
+      "options": {
+        "A": "James Webb Space Telescope",
+        "B": "Hubble Space Telescope",
+        "C": "Chandra X-ray Observatory",
+        "D": "Spitzer Space Telescope"
+      }
+    },
+    {
+      "id": 3180,
+      "subPoint": "b.i",
+      "options": {
+        "A": "James Webb Space Telescope",
+        "B": "Hubble Space Telescope",
+        "C": "Kepler Space Telescope",
+        "D": "Compton Gamma Ray Observatory"
+      }
+    },
+    {
+      "id": 3181,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Voyager 2",
+        "B": "Pioneer 10",
+        "C": "Voyager 1",
+        "D": "Pioneer 11"
+      }
+    },
+    {
+      "id": 3182,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Gherman Titov",
+        "B": "Yuri Gagarin",
+        "C": "Alan Shepard",
+        "D": "Alexei Leonov"
+      }
+    },
+    {
+      "id": 3183,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Svetlana Savitskaya",
+        "B": "Valentina Tereshkova",
+        "C": "Sally Ride",
+        "D": "Kalpana Chawla"
+      }
+    },
+    {
+      "id": 3184,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Apollo 11",
+        "B": "Apollo 10",
+        "C": "Apollo 12",
+        "D": "Apollo 13"
+      }
+    },
+    {
+      "id": 3185,
+      "subPoint": "b.i",
+      "options": {
+        "A": "About 200 km above Earth",
+        "B": "About 400 km above Earth",
+        "C": "About 800 km above Earth",
+        "D": "About 36,000 km above Earth"
+      }
+    },
+    {
+      "id": 3186,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Curiosity",
+        "B": "Opportunity",
+        "C": "Spirit",
+        "D": "Perseverance"
+      }
+    },
+    {
+      "id": 3187,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Chandrayaan-2",
+        "B": "Aditya-L1",
+        "C": "Chang'e-5",
+        "D": "Luna-25"
+      }
+    },
+    {
+      "id": 3188,
+      "subPoint": "h.iii",
+      "options": {
+        "A": "Time taken for light to go from the Sun to Earth",
+        "B": "Distance light travels in one year",
+        "C": "Distance Earth travels along its orbit in one year",
+        "D": "Speed of light measured across one second"
+      }
+    },
+    {
+      "id": 3189,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Alpha Centauri A",
+        "B": "Proxima Centauri",
+        "C": "Sirius",
+        "D": "Barnard's Star"
+      }
+    },
+    {
+      "id": 3190,
+      "subPoint": "b.i",
+      "options": {
+        "A": "About 3 minutes 15 seconds",
+        "B": "About 9 minutes 21 seconds",
+        "C": "About 14 minutes 26 seconds",
+        "D": "About 8 minutes 20 seconds"
+      }
+    },
+    {
+      "id": 3191,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Jupiter",
+        "B": "Uranus",
+        "C": "Saturn",
+        "D": "Neptune"
+      }
+    },
+    {
+      "id": 3192,
+      "subPoint": "b.i",
+      "options": {
+        "A": "A giant storm on Neptune",
+        "B": "A giant volcano on Mars",
+        "C": "A dark lava plain on the Moon",
+        "D": "A giant storm on Jupiter"
+      }
+    },
+    {
+      "id": 3193,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Venus",
+        "B": "Mercury",
+        "C": "Jupiter",
+        "D": "Mars"
+      }
+    },
+    {
+      "id": 3194,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Eris",
+        "B": "Haumea",
+        "C": "Makemake",
+        "D": "Pluto"
+      }
+    },
+    {
+      "id": 3195,
+      "subPoint": "b.i",
+      "options": {
+        "A": "A region of space with gravity so strong that not even light escapes",
+        "B": "A dense remnant that emits regular pulses of radio waves",
+        "C": "An expanding shell of gas from an exploded star",
+        "D": "The hot core left when a Sun-like star sheds its atmosphere"
+      }
+    },
+    {
+      "id": 3196,
+      "subPoint": "h.i",
+      "options": {
+        "A": "Edwin Hubble",
+        "B": "Georges Lemaître",
+        "C": "George Gamow",
+        "D": "Fred Hoyle"
+      }
+    },
+    {
+      "id": 3197,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "Pakistan Institute of Nuclear Science and Technology, Nilore",
+        "B": "National Centre of Excellence in Physical Chemistry, Peshawar",
+        "C": "Abdus Salam School of Mathematical Sciences, Lahore",
+        "D": "National Centre for Physics, Islamabad"
+      }
+    },
+    {
+      "id": 3198,
+      "subPoint": "h.i",
+      "options": {
+        "A": "Munir Ahmad Khan",
+        "B": "Ishfaq Ahmad",
+        "C": "Samar Mubarakmand",
+        "D": "Abdul Qadeer Khan"
+      }
+    },
+    {
+      "id": 3199,
+      "subPoint": "b.iii",
+      "options": {
+        "A": "1950",
+        "B": "1956",
+        "C": "1965",
+        "D": "1958"
+      }
+    },
+    {
+      "id": 3200,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Pakistan Medical Commission",
+        "B": "Drug Regulatory Authority of Pakistan",
+        "C": "Pakistan Standards and Quality Control Authority",
+        "D": "Pakistan Nursing Council"
+      }
+    }
+  ]
+}

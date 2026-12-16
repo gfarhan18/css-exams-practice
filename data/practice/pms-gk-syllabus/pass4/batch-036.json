@@ -1,0 +1,1005 @@
+{
+  "batch": 36,
+  "items": [
+    {
+      "id": 3501,
+      "subPoint": "h.i",
+      "options": {
+        "A": "Demis Hassabis & John Jumper",
+        "B": "Frances Arnold & George Smith",
+        "C": "Benjamin List & David MacMillan",
+        "D": "Emmanuelle Charpentier & Jennifer Doudna"
+      }
+    },
+    {
+      "id": 3502,
+      "subPoint": "f.v",
+      "options": {
+        "A": "Deep Blue",
+        "B": "Watson",
+        "C": "Deep Thought",
+        "D": "Fritz"
+      }
+    },
+    {
+      "id": 3503,
+      "subPoint": "f.v",
+      "options": {
+        "A": "ELIZA",
+        "B": "PARRY",
+        "C": "SHRDLU",
+        "D": "A.L.I.C.E."
+      }
+    },
+    {
+      "id": 3504,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "Isaac Asimov's book I, Robot",
+        "B": "Mary Shelley's novel Frankenstein",
+        "C": "Fritz Lang's film Metropolis",
+        "D": "Karel Čapek's play R.U.R"
+      }
+    },
+    {
+      "id": 3505,
+      "subPoint": "f.v",
+      "options": {
+        "A": "Ameca",
+        "B": "Sophia",
+        "C": "Pepper",
+        "D": "ASIMO"
+      }
+    },
+    {
+      "id": 3506,
+      "subPoint": "f.v",
+      "options": {
+        "A": "2022",
+        "B": "2023",
+        "C": "2026",
+        "D": "2025"
+      }
+    },
+    {
+      "id": 3507,
+      "subPoint": "f.vii",
+      "options": {
+        "A": "Hal Finney",
+        "B": "Nick Szabo",
+        "C": "Satoshi Nakamoto",
+        "D": "Craig Wright"
+      }
+    },
+    {
+      "id": 3508,
+      "subPoint": "h.iii",
+      "options": {
+        "A": "Qubit",
+        "B": "Bit",
+        "C": "Qutrit",
+        "D": "Byte"
+      }
+    },
+    {
+      "id": 3509,
+      "subPoint": "f.iii",
+      "options": {
+        "A": "World Wide Web",
+        "B": "Internet of Things",
+        "C": "Intranet",
+        "D": "Web of Things"
+      }
+    },
+    {
+      "id": 3510,
+      "subPoint": "f.v",
+      "options": {
+        "A": "Cheapfake",
+        "B": "Morphing",
+        "C": "Deepfake",
+        "D": "Spoofing"
+      }
+    },
+    {
+      "id": 3511,
+      "subPoint": "h.ii",
+      "options": {
+        "A": "Processor clock speeds double every two years",
+        "B": "Disk storage density doubles every two years",
+        "C": "Network bandwidth doubles every two years",
+        "D": "Transistors on a chip roughly double every two years"
+      }
+    },
+    {
+      "id": 3512,
+      "subPoint": "f.i",
+      "options": {
+        "A": "Samsung",
+        "B": "TSMC",
+        "C": "Intel",
+        "D": "GlobalFoundries"
+      }
+    },
+    {
+      "id": 3513,
+      "subPoint": "f.vii",
+      "options": {
+        "A": "VR overlays digital labels on the real world; AR replaces the surroundings with a fully virtual scene",
+        "B": "VR immerses in a virtual world; AR overlays digital content on the real world",
+        "C": "VR needs a live camera view of the street; AR works only in a sealed headset with no camera",
+        "D": "VR adds sound effects to a real room; AR is simply faster ordinary flat video"
+      }
+    },
+    {
+      "id": 3514,
+      "subPoint": "f.vii",
+      "options": {
+        "A": "Grid computing",
+        "B": "Fog computing",
+        "C": "Cluster computing",
+        "D": "Cloud computing"
+      }
+    },
+    {
+      "id": 3515,
+      "subPoint": "f.vii",
+      "options": {
+        "A": "Edge computing",
+        "B": "Quantum computing",
+        "C": "In-memory computing",
+        "D": "Batch processing"
+      }
+    },
+    {
+      "id": 3516,
+      "subPoint": "f.iv",
+      "options": {
+        "A": "4G",
+        "B": "5G",
+        "C": "3G",
+        "D": "6G"
+      }
+    },
+    {
+      "id": 3517,
+      "subPoint": "f.v",
+      "options": {
+        "A": "New content",
+        "B": "Exact copies",
+        "C": "Search rankings",
+        "D": "Training labels"
+      }
+    },
+    {
+      "id": 3518,
+      "subPoint": "f.i",
+      "options": {
+        "A": "CPU",
+        "B": "TPU",
+        "C": "GPU",
+        "D": "FPGA"
+      }
+    },
+    {
+      "id": 3519,
+      "subPoint": "f.vii",
+      "options": {
+        "A": "Non-Fungible Token",
+        "B": "Network File Transfer",
+        "C": "Near-Field Transmission",
+        "D": "Non-Financial Transaction"
+      }
+    },
+    {
+      "id": 3520,
+      "subPoint": "f.i",
+      "options": {
+        "A": "Arithmetic Logic Unit",
+        "B": "Address Lookup Unit",
+        "C": "Array Logic Utility",
+        "D": "Advanced Link Unit"
+      }
+    },
+    {
+      "id": 3521,
+      "subPoint": "f.i",
+      "options": {
+        "A": "Basic Input/Output System",
+        "B": "Binary Input/Output System",
+        "C": "Basic Integrated Operating System",
+        "D": "Built-in Operating Software"
+      }
+    },
+    {
+      "id": 3522,
+      "subPoint": "f.iii",
+      "options": {
+        "A": "Universal Resource Link",
+        "B": "Uniform Reference Locator",
+        "C": "Uniform Resource Locator",
+        "D": "Unified Routing Locator"
+      }
+    },
+    {
+      "id": 3523,
+      "subPoint": "f.iii",
+      "options": {
+        "A": "File Transmission Protocol",
+        "B": "Fast Transfer Protocol",
+        "C": "Folder Transport Protocol",
+        "D": "File Transfer Protocol"
+      }
+    },
+    {
+      "id": 3524,
+      "subPoint": "f.iii",
+      "options": {
+        "A": "Internal System Protocol",
+        "B": "Internet Security Protocol",
+        "C": "Information Service Provider",
+        "D": "Internet Service Provider"
+      }
+    },
+    {
+      "id": 3525,
+      "subPoint": "f.ii",
+      "options": {
+        "A": "Personal Data File",
+        "B": "Portable Document Format",
+        "C": "Printed Document Format",
+        "D": "Portable Data File"
+      }
+    },
+    {
+      "id": 3526,
+      "subPoint": "f.ii",
+      "options": {
+        "A": "Graphical Image File",
+        "B": "General Interchange Format",
+        "C": "Graphics Interchange Format",
+        "D": "Global Image Format"
+      }
+    },
+    {
+      "id": 3527,
+      "subPoint": "f.ii",
+      "options": {
+        "A": "Joint Picture Encoding Group",
+        "B": "Joint Photographic Exchange Group",
+        "C": "Java Photographic Experts Group",
+        "D": "Joint Photographic Experts Group"
+      }
+    },
+    {
+      "id": 3528,
+      "subPoint": "f.ii",
+      "options": {
+        "A": "Optical Code Reader",
+        "B": "Optical Character Recognition",
+        "C": "Online Character Recognition",
+        "D": "Optical Content Retrieval"
+      }
+    },
+    {
+      "id": 3529,
+      "subPoint": "f.ii",
+      "options": {
+        "A": "OMR",
+        "B": "OCR",
+        "C": "RFID",
+        "D": "MICR"
+      }
+    },
+    {
+      "id": 3530,
+      "subPoint": "f.i",
+      "options": {
+        "A": "Uninterruptible Power Supply",
+        "B": "Universal Power System",
+        "C": "Uninterrupted Power Source",
+        "D": "Utility Power Supply"
+      }
+    },
+    {
+      "id": 3531,
+      "subPoint": "f.i",
+      "options": {
+        "A": "Graphical User Interface",
+        "B": "General User Interface",
+        "C": "Graphical Utility Interface",
+        "D": "Guided User Integration"
+      }
+    },
+    {
+      "id": 3532,
+      "subPoint": "f.i",
+      "options": {
+        "A": "Advanced Standard Code for Information Interchange",
+        "B": "American System Code for Information Interchange",
+        "C": "Automated Standard Code for Internet Interchange",
+        "D": "American Standard Code for Information Interchange"
+      }
+    },
+    {
+      "id": 3533,
+      "subPoint": "f.iv",
+      "options": {
+        "A": "Subscriber Information Module",
+        "B": "System Identity Module",
+        "C": "Secure Identity Module",
+        "D": "Subscriber Identity Module"
+      }
+    },
+    {
+      "id": 3534,
+      "subPoint": "f.ii",
+      "options": {
+        "A": "Quick Response",
+        "B": "Query Reference",
+        "C": "Quality Recognition",
+        "D": "Quick Retrieval"
+      }
+    },
+    {
+      "id": 3535,
+      "subPoint": "f.i",
+      "options": {
+        "A": "Universal Serial Bus",
+        "B": "Universal System Bus",
+        "C": "Unified Serial Bus",
+        "D": "Universal Storage Bus"
+      }
+    },
+    {
+      "id": 3536,
+      "subPoint": "f.i",
+      "options": {
+        "A": "Compact Disc Random-Access Memory",
+        "B": "Compact Disc Read-Only Memory",
+        "C": "Computer Disc Read-Only Memory",
+        "D": "Compact Digital Read-Only Media"
+      }
+    },
+    {
+      "id": 3537,
+      "subPoint": "f.iii",
+      "options": {
+        "A": "HyperText Transmission Protocol",
+        "B": "HyperText Transfer Protocol",
+        "C": "Hyperlink Transfer Protocol",
+        "D": "HyperText Transport Protocol"
+      }
+    },
+    {
+      "id": 3538,
+      "subPoint": "f.v",
+      "options": {
+        "A": "Long Learning Machine",
+        "B": "Large Language Model",
+        "C": "Logical Language Module",
+        "D": "Latent Language Model"
+      }
+    },
+    {
+      "id": 3539,
+      "subPoint": "f.v",
+      "options": {
+        "A": "General Purpose Transformer",
+        "B": "Generative Pre-trained Transformer",
+        "C": "Guided Pre-trained Translator",
+        "D": "Generative Predictive Transformer"
+      }
+    },
+    {
+      "id": 3540,
+      "subPoint": "f.v",
+      "options": {
+        "A": "Deep Residual Learning for Image Recognition",
+        "B": "Attention Is All You Need",
+        "C": "Sequence to Sequence Learning with Neural Networks",
+        "D": "Playing Atari with Deep Reinforcement Learning"
+      }
+    },
+    {
+      "id": 3541,
+      "subPoint": "f.v",
+      "options": {
+        "A": "Google",
+        "B": "OpenAI",
+        "C": "Anthropic",
+        "D": "Microsoft"
+      }
+    },
+    {
+      "id": 3542,
+      "subPoint": "f.v",
+      "options": {
+        "A": "OpenAI",
+        "B": "Cohere",
+        "C": "Amazon",
+        "D": "Anthropic"
+      }
+    },
+    {
+      "id": 3543,
+      "subPoint": "f.v",
+      "options": {
+        "A": "Google",
+        "B": "xAI",
+        "C": "Meta",
+        "D": "Mistral"
+      }
+    },
+    {
+      "id": 3544,
+      "subPoint": "f.v",
+      "options": {
+        "A": "Hugging Face",
+        "B": "Apple",
+        "C": "Baidu",
+        "D": "Meta"
+      }
+    },
+    {
+      "id": 3545,
+      "subPoint": "f.v",
+      "options": {
+        "A": "Moonshot",
+        "B": "Zhipu",
+        "C": "DeepSeek",
+        "D": "SenseTime"
+      }
+    },
+    {
+      "id": 3546,
+      "subPoint": "f.v",
+      "options": {
+        "A": "Systems that obey only rules a programmer wrote by hand",
+        "B": "Systems learning patterns from data without explicit rules",
+        "C": "Systems that store one example and never generalise",
+        "D": "Systems that need a new chip design for every task"
+      }
+    },
+    {
+      "id": 3547,
+      "subPoint": "f.v",
+      "options": {
+        "A": "Machine learning that stops at one layer with no hidden units",
+        "B": "Machine learning using multi-layer neural networks",
+        "C": "A search that looks many moves ahead in a board game",
+        "D": "A filing system that buries photos in nested folders"
+      }
+    },
+    {
+      "id": 3548,
+      "subPoint": "f.v",
+      "options": {
+        "A": "AI that produces new text, images, audio or code",
+        "B": "AI that only sorts existing items into known classes",
+        "C": "AI that shrinks files without creating anything new",
+        "D": "AI that fetches a stored page and shows it unchanged"
+      }
+    },
+    {
+      "id": 3549,
+      "subPoint": "f.v",
+      "options": {
+        "A": "A refusal when a model declines to answer a request",
+        "B": "A delay when a busy server is slow to reply",
+        "C": "A confident but false or made-up AI output",
+        "D": "A model that memorises its examples and then fails on new ones"
+      }
+    },
+    {
+      "id": 3550,
+      "subPoint": "f.v",
+      "options": {
+        "A": "Writing the program that trains a network from scratch",
+        "B": "Labelling thousands of pictures by hand before training",
+        "C": "Drawing the silicon layout of a chip used for training",
+        "D": "Crafting inputs to guide an AI model's output"
+      }
+    },
+    {
+      "id": 3551,
+      "subPoint": "f.v",
+      "options": {
+        "A": "Natural Learning Process",
+        "B": "Neural Language Program",
+        "C": "Natural Language Processing",
+        "D": "Networked Logic Processing"
+      }
+    },
+    {
+      "id": 3552,
+      "subPoint": "f.v",
+      "options": {
+        "A": "AI that turns spoken words into written text",
+        "B": "AI that plans a driving route on a map",
+        "C": "AI that checks the spelling of a typed document",
+        "D": "AI that interprets images and video"
+      }
+    },
+    {
+      "id": 3553,
+      "subPoint": "f.v",
+      "options": {
+        "A": "Automated Guided Interface",
+        "B": "Advanced Generative Intelligence",
+        "C": "Applied Graphic Intelligence",
+        "D": "Artificial General Intelligence"
+      }
+    },
+    {
+      "id": 3554,
+      "subPoint": "h.i",
+      "options": {
+        "A": "Marvin Minsky",
+        "B": "Alan Turing",
+        "C": "Herbert Simon",
+        "D": "John McCarthy"
+      }
+    },
+    {
+      "id": 3555,
+      "subPoint": "h.i",
+      "options": {
+        "A": "John McCarthy",
+        "B": "Joseph Weizenbaum",
+        "C": "Marvin Minsky",
+        "D": "Alan Turing"
+      }
+    },
+    {
+      "id": 3556,
+      "subPoint": "f.v",
+      "options": {
+        "A": "IBM Deep Blue",
+        "B": "IBM Watson",
+        "C": "Belle",
+        "D": "AlphaZero"
+      }
+    },
+    {
+      "id": 3557,
+      "subPoint": "f.v",
+      "options": {
+        "A": "AlphaZero",
+        "B": "AlphaFold",
+        "C": "Deep Blue",
+        "D": "AlphaGo"
+      }
+    },
+    {
+      "id": 3558,
+      "subPoint": "f.v",
+      "options": {
+        "A": "AlphaGo",
+        "B": "RoseTTAFold",
+        "C": "ESMFold",
+        "D": "AlphaFold"
+      }
+    },
+    {
+      "id": 3559,
+      "subPoint": "h.i",
+      "options": {
+        "A": "Yoshua Bengio and Yann LeCun",
+        "B": "Demis Hassabis and John Jumper",
+        "C": "Geoffrey Hinton and John Hopfield",
+        "D": "John McCarthy and Marvin Minsky"
+      }
+    },
+    {
+      "id": 3560,
+      "subPoint": "f.v",
+      "options": {
+        "A": "A program that only sorts rows inside a spreadsheet",
+        "B": "A program that converses with users in natural language",
+        "C": "A robot arm that lifts boxes inside a warehouse",
+        "D": "A filter that blocks unwanted packets on a network"
+      }
+    },
+    {
+      "id": 3561,
+      "subPoint": "f.iii",
+      "options": {
+        "A": "Integration of Technology",
+        "B": "Internet of Things",
+        "C": "Internet of Terminals",
+        "D": "Interface of Tools"
+      }
+    },
+    {
+      "id": 3562,
+      "subPoint": "f.vii",
+      "options": {
+        "A": "A central ledger stored on one bank's own server",
+        "B": "A shared sheet that a clerk can change with no history",
+        "C": "A distributed, tamper-resistant ledger of linked blocks",
+        "D": "A private folder that opens on only one laptop"
+      }
+    },
+    {
+      "id": 3563,
+      "subPoint": "f.vii",
+      "options": {
+        "A": "Satoshi Nakamoto",
+        "B": "Wei Dai",
+        "C": "Adam Back",
+        "D": "Vitalik Buterin"
+      }
+    },
+    {
+      "id": 3564,
+      "subPoint": "f.vii",
+      "options": {
+        "A": "Processing each reading on the device that collected it",
+        "B": "Running every job on a single machine in the office",
+        "C": "Delivering computing services over the internet",
+        "D": "Joining idle home computers to solve one large task"
+      }
+    },
+    {
+      "id": 3565,
+      "subPoint": "f.iv",
+      "options": {
+        "A": "Higher speed, lower latency, more connected devices",
+        "B": "Longer battery life in handsets and calls at no charge",
+        "C": "A shift from radio waves to sound waves for speech",
+        "D": "Lower speed, higher latency and fewer joined devices"
+      }
+    },
+    {
+      "id": 3566,
+      "subPoint": "f.vii",
+      "options": {
+        "A": "Computing with ordinary bits that stay on or off",
+        "B": "Computing using qubits that can be in superposition",
+        "C": "Computing that stores data as holes in paper cards",
+        "D": "Computing that measures a chemical change in a tube"
+      }
+    },
+    {
+      "id": 3567,
+      "subPoint": "f.v",
+      "options": {
+        "A": "AI-generated fake audio or video imitating real people",
+        "B": "A genuine interview cut shorter only to fit a news slot",
+        "C": "A cartoon drawn by hand without copying a photograph",
+        "D": "A voice note a real person recorded and sent unchanged"
+      }
+    },
+    {
+      "id": 3568,
+      "subPoint": "f.vi",
+      "options": {
+        "A": "Making pages so they display properly on a small screen",
+        "B": "Selling internet connections to houses and to offices",
+        "C": "Protection of systems and data from digital attacks",
+        "D": "Copying files each night so a firm can restore them"
+      }
+    },
+    {
+      "id": 3569,
+      "subPoint": "f.vi",
+      "options": {
+        "A": "Sending large volumes of unsolicited commercial email to random addresses (spamming)",
+        "B": "Running automated password-guessing tools against a login page (brute-force attack)",
+        "C": "Tricking people into giving sensitive information via fake messages",
+        "D": "Installing a keylogger that records everything typed and sends it to an attacker"
+      }
+    },
+    {
+      "id": 3570,
+      "subPoint": "f.vi",
+      "options": {
+        "A": "Software that plants unwanted adverts inside a browser",
+        "B": "A hidden program that records every key that is pressed",
+        "C": "Malware that encrypts files and demands payment",
+        "D": "A worm that copies itself to other machines and demands nothing"
+      }
+    },
+    {
+      "id": 3571,
+      "subPoint": "f.vi",
+      "options": {
+        "A": "A security system that filters network traffic",
+        "B": "A tool that remembers passwords for many websites",
+        "C": "A scanner that hunts for known malicious programs",
+        "D": "A tunnel that encrypts a path and hides an address"
+      }
+    },
+    {
+      "id": 3572,
+      "subPoint": "f.vi",
+      "options": {
+        "A": "Signing in with a password and no further proof",
+        "B": "Typing that same password again on a later day",
+        "C": "Letting a gateway allow or block each packet",
+        "D": "Verifying identity with two separate proofs"
+      }
+    },
+    {
+      "id": 3573,
+      "subPoint": "f.iii",
+      "options": {
+        "A": "Virtual Public Network",
+        "B": "Verified Private Node",
+        "C": "Visible Proxy Network",
+        "D": "Virtual Private Network"
+      }
+    },
+    {
+      "id": 3574,
+      "subPoint": "f.v",
+      "options": {
+        "A": "2018",
+        "B": "2023",
+        "C": "2026",
+        "D": "2025"
+      }
+    },
+    {
+      "id": 3575,
+      "subPoint": "f.iv",
+      "options": {
+        "A": "Pakistan Telecommunication Authority",
+        "B": "Pakistan Electronic Media Regulatory Authority",
+        "C": "Oil and Gas Regulatory Authority",
+        "D": "National Electric Power Regulatory Authority"
+      }
+    },
+    {
+      "id": 3576,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Badr-2",
+        "B": "PakSAT-1",
+        "C": "PRSS-1",
+        "D": "Badr-1"
+      }
+    },
+    {
+      "id": 3577,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Badr-1",
+        "B": "PakSAT-1R",
+        "C": "PakTES-1",
+        "D": "PRSS-1"
+      }
+    },
+    {
+      "id": 3578,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Mir",
+        "B": "Tiangong",
+        "C": "Salyut",
+        "D": "International Space Station"
+      }
+    },
+    {
+      "id": 3579,
+      "subPoint": "b.i",
+      "options": {
+        "A": "SUPARCO",
+        "B": "PAEC",
+        "C": "NESCOM",
+        "D": "IST"
+      }
+    },
+    {
+      "id": 3580,
+      "subPoint": "a.i",
+      "options": {
+        "A": "A federal Ignite scheme that trains freelancers across Pakistan",
+        "B": "A Sindh government scheme that gives laptops to students",
+        "C": "A Punjab government programme for freelancing training",
+        "D": "A federal cash grant programme for the poorest households"
+      }
+    },
+    {
+      "id": 3581,
+      "subPoint": "a.i",
+      "options": {
+        "A": "A telecom firm's mobile wallet for shop payments",
+        "B": "State Bank's instant payment system",
+        "C": "National Savings' prize-bond scheme for small savers",
+        "D": "The stock exchange's system for trading shares"
+      }
+    },
+    {
+      "id": 3582,
+      "subPoint": "a.i",
+      "options": {
+        "A": "Digital Driving Licence",
+        "B": "Machine-Readable Passport",
+        "C": "National Tax Number Card",
+        "D": "Computerised National Identity Card"
+      }
+    },
+    {
+      "id": 3583,
+      "subPoint": "k.all",
+      "options": {
+        "A": "114",
+        "B": "113",
+        "C": "30",
+        "D": "86"
+      }
+    },
+    {
+      "id": 3584,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Cave Thawr, opening verses of Surah Al-Muddaththir",
+        "B": "Cave Hira, the whole of Surah Al-Fatiha",
+        "C": "Cave Hira, first five verses of Surah Al-Alaq",
+        "D": "Masjid al-Nabawi, the start of Surah Al-Baqarah"
+      }
+    },
+    {
+      "id": 3585,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Al-Imran (200 verses) / Al-Ikhlas",
+        "B": "Al-Baqarah (255 verses) / Al-Asr",
+        "C": "An-Nisa (176 verses) / Al-Nasr",
+        "D": "Al-Baqarah (286 verses) / Al-Kawthar"
+      }
+    },
+    {
+      "id": 3586,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Surah At-Tawbah",
+        "B": "Surah Al-Anfal",
+        "C": "Surah An-Naml",
+        "D": "Surah Al-Fatiha"
+      }
+    },
+    {
+      "id": 3587,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Surah Ar-Rahman",
+        "B": "Surah Al-Mulk",
+        "C": "Surah Al-Ikhlas",
+        "D": "Surah Yaseen"
+      }
+    },
+    {
+      "id": 3588,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Hazrat Khadija",
+        "B": "Hazrat Maryam",
+        "C": "Hazrat Aisha",
+        "D": "Hazrat Fatima"
+      }
+    },
+    {
+      "id": 3589,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Hazrat Umar (RA), by Zaid bin Thabit",
+        "B": "Hazrat Abu Bakr (RA), by Zaid bin Thabit",
+        "C": "Hazrat Usman (RA), by Zaid bin Thabit",
+        "D": "Hazrat Ali (RA), by Abdullah bin Masud"
+      }
+    },
+    {
+      "id": 3590,
+      "subPoint": "k.all",
+      "options": {
+        "A": "25",
+        "B": "24",
+        "C": "26 prophets",
+        "D": "33"
+      }
+    },
+    {
+      "id": 3591,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Tawrat–Isa, Zabur–Musa, Injil–Dawud, Quran–Muhammad ﷺ",
+        "B": "Tawrat–Musa, Zabur–Dawud, Injil–Isa, Quran–Muhammad ﷺ",
+        "C": "Tawrat–Dawud, Zabur–Isa, Injil–Musa, Quran–Muhammad ﷺ",
+        "D": "Tawrat–Musa, Zabur–Isa, Injil–Dawud, Quran–Ibrahim"
+      }
+    },
+    {
+      "id": 3592,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Conquest of Makkah",
+        "B": "Battle of Badr",
+        "C": "Conquest of Khaybar",
+        "D": "Treaty of Hudaybiyyah"
+      }
+    },
+    {
+      "id": 3593,
+      "subPoint": "k.all",
+      "options": {
+        "A": "571 CE (Aam-ul-Feel, Year of the Elephant), Makkah",
+        "B": "570 CE (Aam-ul-Feel, Year of the Elephant), Makkah",
+        "C": "632 CE (Aam-ul-Feel, Year of the Elephant), Makkah",
+        "D": "622 CE (Aam-ul-Feel, Year of the Elephant), Makkah"
+      }
+    },
+    {
+      "id": 3594,
+      "subPoint": "k.all",
+      "options": {
+        "A": "610 CE",
+        "B": "615 CE",
+        "C": "622 CE",
+        "D": "632 CE"
+      }
+    },
+    {
+      "id": 3595,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Misaq-e-Madinah",
+        "B": "Treaty of Hudaybiyyah",
+        "C": "Pledge of Aqabah",
+        "D": "Khutbah Hajjat-ul-Wida"
+      }
+    },
+    {
+      "id": 3596,
+      "subPoint": "k.all",
+      "options": {
+        "A": "17 Ramadan, 2 AH",
+        "B": "15 Ramadan, 2 AH",
+        "C": "17 Shawwal, 3 AH",
+        "D": "7 Shawwal, 3 AH"
+      }
+    },
+    {
+      "id": 3597,
+      "subPoint": "k.all",
+      "options": {
+        "A": "6 AH",
+        "B": "9 AH",
+        "C": "10 AH",
+        "D": "8 AH"
+      }
+    },
+    {
+      "id": 3598,
+      "subPoint": "k.all",
+      "options": {
+        "A": "9 AH (631 CE), at Arafat",
+        "B": "10 AH (630 CE), at Mina",
+        "C": "11 AH (632 CE), at Muzdalifah",
+        "D": "10 AH (632 CE), at Arafat"
+      }
+    },
+    {
+      "id": 3599,
+      "subPoint": "k.all",
+      "options": {
+        "A": "2 AH",
+        "B": "1 AH",
+        "C": "3 AH",
+        "D": "8 AH"
+      }
+    },
+    {
+      "id": 3600,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Hazrat Abu Mahdhurah",
+        "B": "Hazrat Bilal",
+        "C": "Hazrat Abdullah bin Umm Maktoom",
+        "D": "Hazrat Zaid bin Harithah"
+      }
+    }
+  ]
+}

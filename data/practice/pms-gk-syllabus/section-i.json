@@ -1,17 +1,17 @@
 {
  "section": "i",
  "title": "English",
- "count": 213,
+ "count": 246,
  "questions": [
   {
    "id": 3797,
    "srcId": "pms-gk-3797",
    "text": "Synonym of 'Ephemeral'?",
    "options": {
-    "A": "32-bit / 128-bit",
+    "A": "Lasting a very long time / permanent",
     "B": "Short-lived / transient",
-    "C": "Mediterranean and Red Sea",
-    "D": "Zarghun Ghar"
+    "C": "Hidden from ordinary view / obscure",
+    "D": "Harsh and unforgiving in tone / severe"
    },
    "answer": "B",
    "explanation": "Correct answer: Short-lived / transient. From Greek 'lasting a day'. Its antonym is 'permanent' or 'enduring'. Source: PMS GK PDF p.212.",
@@ -30,10 +30,10 @@
    "srcId": "pms-gk-3798",
    "text": "Synonym of 'Ubiquitous'?",
    "options": {
-    "A": "Recep Tayyip Erdoğan",
-    "B": "Muhammad Bashir",
+    "A": "Found in no place at all / absent",
+    "B": "Extremely scarce and hard to find / rare",
     "C": "Present everywhere / omnipresent",
-    "D": "Fiji(country island near australia)"
+    "D": "Known only to a small circle / esoteric"
    },
    "answer": "C",
    "explanation": "Correct answer: Present everywhere / omnipresent. Example: 'Smartphones are ubiquitous.' Source: PMS GK PDF p.212.",
@@ -52,10 +52,10 @@
    "srcId": "pms-gk-3799",
    "text": "Meaning of 'Laconic'?",
    "options": {
-    "A": "The world's highest polo ground",
+    "A": "Using far too many words; verbose",
     "B": "Using very few words; concise",
-    "C": "Vatican City and San Marino",
-    "D": "Warm Atlantic ocean current"
+    "C": "Speaking in a loud forceful manner; strident",
+    "D": "Writing in a flowery ornate style; florid"
    },
    "answer": "B",
    "explanation": "Correct answer: Using very few words; concise. Its opposite is 'verbose' or 'loquacious'. Source: PMS GK PDF p.212.",
@@ -75,9 +75,9 @@
    "text": "Meaning of 'Obsequious'?",
    "options": {
     "A": "Excessively eager to please; servile",
-    "B": "Muhammad Hussain Azad",
-    "C": "Modest / unpretentious",
-    "D": "Clear and easy to understand"
+    "B": "Openly rude and contemptuous; insolent",
+    "C": "Quietly modest and unassuming; humble",
+    "D": "Painfully shy and withdrawn; timid"
    },
    "answer": "A",
    "explanation": "Correct answer: Excessively eager to please; servile. A related word is 'sycophantic'. Source: PMS GK PDF p.212.",
@@ -96,10 +96,10 @@
    "srcId": "pms-gk-3801",
    "text": "Antonym of 'Frugal'?",
    "options": {
-    "A": "Jannik Sinner / Linda Nosková",
+    "A": "Thrifty / economical",
     "B": "Extravagant / wasteful",
-    "C": "Rebeca Grynspan",
-    "D": "Kylian Mbappé"
+    "C": "Parsimonious / stingy",
+    "D": "Provident / sparing"
    },
    "answer": "B",
    "explanation": "Correct answer: Extravagant / wasteful. 'Frugal' means economical or thrifty. Source: PMS GK PDF p.212.",
@@ -119,9 +119,9 @@
    "text": "Meaning of idiom 'Once in a blue moon'?",
    "options": {
     "A": "Very rarely",
-    "B": "6 years",
-    "C": "Jhelum River",
-    "D": "Arif Masoud"
+    "B": "Extremely often",
+    "C": "Only after dark",
+    "D": "Once and never again"
    },
    "answer": "A",
    "explanation": "Correct answer: Very rarely. Other idioms: 'burn the midnight oil' means work late, and 'at the eleventh hour' means at the last moment. Source: PMS GK PDF p.212.",
@@ -140,10 +140,10 @@
    "srcId": "pms-gk-3803",
    "text": "Meaning of idiom 'A red herring'?",
    "options": {
-    "A": "The line Israeli forces withdrew to under the ceasefire",
-    "B": "Armed forces acting in aid of civil power",
+    "A": "A clue that leads straight to the truth",
+    "B": "A warning sign of coming danger",
     "C": "Something that distracts from the real issue",
-    "D": "An informal, secret, non-binding Security Council vote"
+    "D": "A harmless joke told in passing"
    },
    "answer": "C",
    "explanation": "Correct answer: Something that distracts from the real issue. Also: 'bite the bullet' means face a painful situation bravely, and 'spill the beans' means reveal a secret. Source: PMS GK PDF p.212.",
@@ -162,10 +162,10 @@
    "srcId": "pms-gk-3804",
    "text": "One-word: A person who cannot be corrected?",
    "options": {
-    "A": "CENTCOM",
+    "A": "Incurable",
     "B": "Incorrigible",
-    "C": "Apathy",
-    "D": "Sunan"
+    "C": "Invincible",
+    "D": "Irreparable"
    },
    "answer": "B",
    "explanation": "Correct answer: Incorrigible. Similar words: incurable (cannot be cured) and invincible (cannot be defeated). Source: PMS GK PDF p.212.",
@@ -184,10 +184,10 @@
    "srcId": "pms-gk-3805",
    "text": "One-word: Government by the wealthy?",
    "options": {
-    "A": "Estuaries",
-    "B": "Sindhi",
+    "A": "Aristocracy",
+    "B": "Autocracy",
     "C": "Plutocracy",
-    "D": "Knots"
+    "D": "Kleptocracy"
    },
    "answer": "C",
    "explanation": "Correct answer: Plutocracy. Others: aristocracy (rule by nobles), autocracy (one ruler), theocracy (religious rule) and kleptocracy (rule by thieves). Source: PMS GK PDF p.212.",
@@ -207,9 +207,9 @@
    "text": "One-word: Killing of a king?",
    "options": {
     "A": "Regicide",
-    "B": "Tarbela",
-    "C": "Multan",
-    "D": "Likud"
+    "B": "Patricide",
+    "C": "Fratricide",
+    "D": "Genocide"
    },
    "answer": "A",
    "explanation": "Correct answer: Regicide. Others: patricide (father), matricide (mother), fratricide (brother) and genocide (a whole people). Source: PMS GK PDF p.212.",
@@ -228,10 +228,10 @@
    "srcId": "pms-gk-3807",
    "text": "One-word: Fear of heights?",
    "options": {
-    "A": "Router",
-    "B": "RAM",
+    "A": "Claustrophobia",
+    "B": "Agoraphobia",
     "C": "Acrophobia",
-    "D": "Chile"
+    "D": "Arachnophobia"
    },
    "answer": "C",
    "explanation": "Correct answer: Acrophobia. Others: claustrophobia (closed spaces), hydrophobia (water) and xenophobia (foreigners). Source: PMS GK PDF p.212.",
@@ -251,9 +251,9 @@
    "text": "One-word: A place where bees are kept?",
    "options": {
     "A": "Apiary",
-    "B": "Education",
-    "C": "SiO₂",
-    "D": "Chishtiya"
+    "B": "Aviary",
+    "C": "Aquarium",
+    "D": "Arsenal"
    },
    "answer": "A",
    "explanation": "Correct answer: Apiary. Others: aviary (birds), aquarium (fish) and arsenal (weapons). Source: PMS GK PDF p.212.",
@@ -273,9 +273,9 @@
    "text": "Plural of 'Criterion' / 'Phenomenon'?",
    "options": {
     "A": "Criteria / Phenomena",
-    "B": "Careful / precise",
-    "C": "Place side by side for comparison",
-    "D": "155.9–163 g"
+    "B": "Criterions / Phenomenons",
+    "C": "Criterias / Phenomenas",
+    "D": "Criterion / Phenomenon"
    },
    "answer": "A",
    "explanation": "Correct answer: Criteria / Phenomena. Others: datum → data, medium → media and analysis → analyses. Source: PMS GK PDF p.212.",
@@ -294,9 +294,9 @@
    "srcId": "pms-gk-3810",
    "text": "Correct sentence: 'One of the boys ___ absent.'",
    "options": {
-    "A": "Shrew / virago",
-    "B": "straw",
-    "C": "26 Rafale-M",
+    "A": "are",
+    "B": "were",
+    "C": "be",
     "D": "is"
    },
    "answer": "D",
@@ -317,9 +317,9 @@
    "text": "Meaning of 'Pragmatic'?",
    "options": {
     "A": "Practical, focused on results",
-    "B": "Solid in gas",
-    "C": "Registers, then cache",
-    "D": "Soft copy"
+    "B": "Idealistic, guided by perfect theory",
+    "C": "Dreamy, lost in pure imagination",
+    "D": "Rigid, bound by old custom"
    },
    "answer": "A",
    "explanation": "Correct answer: Practical, focused on results. Its opposite is 'idealistic' or 'impractical'. Source: PMS GK PDF p.213.",
@@ -338,10 +338,10 @@
    "srcId": "pms-gk-3812",
    "text": "One-word: One who knows everything?",
    "options": {
-    "A": "Cookies",
+    "A": "Omnipotent",
     "B": "Omniscient",
-    "C": "Tharparkar",
-    "D": "Ravi"
+    "C": "Omnipresent",
+    "D": "Clairvoyant"
    },
    "answer": "B",
    "explanation": "Correct answer: Omniscient. Others: omnipotent (all-powerful) and omnipresent (everywhere). Source: PMS GK PDF p.213.",
@@ -360,10 +360,10 @@
    "srcId": "pms-gk-3813",
    "text": "Meaning of 'Panacea'?",
    "options": {
-    "A": "24 days",
+    "A": "A disease that has no known cure",
     "B": "A cure for all problems",
-    "C": "Be exactly right",
-    "D": "Good luck"
+    "C": "A remedy meant for one illness only",
+    "D": "A charm said to ward off misfortune"
    },
    "answer": "B",
    "explanation": "Correct answer: A cure for all problems. Example: 'Money is no panacea.' Source: PMS GK PDF p.213.",
@@ -382,9 +382,9 @@
    "srcId": "pms-gk-3814",
    "text": "Meaning of 'Sanguine'?",
    "options": {
-    "A": "Alexander Cunningham",
-    "B": "head",
-    "C": "7 h 10 min",
+    "A": "Gloomy, expecting the worst",
+    "B": "Hot-tempered, quick to anger",
+    "C": "Pale, drained of colour",
     "D": "Optimistic, hopeful"
    },
    "answer": "D",
@@ -405,9 +405,9 @@
    "text": "Meaning of 'Quixotic'?",
    "options": {
     "A": "Idealistic but unrealistic",
-    "B": "Paris, France",
-    "C": "US naval victory over Japan",
-    "D": "Kao Kim Hourn"
+    "B": "Practical and hard-headed",
+    "C": "Bitter and deeply cynical",
+    "D": "Cautious and overly suspicious"
    },
    "answer": "A",
    "explanation": "Correct answer: Idealistic but unrealistic. It comes from Don Quixote, Cervantes' novel. Source: PMS GK PDF p.213.",
@@ -426,9 +426,9 @@
    "srcId": "pms-gk-3816",
    "text": "Meaning of 'Reticent'?",
    "options": {
-    "A": "Wakhan Corridor",
-    "B": "To flatter a person rising to power",
-    "C": "Dr Jamil Jalibi",
+    "A": "Talkative, fond of long chatter",
+    "B": "Bold, eager to start an argument",
+    "C": "Frank, quick to confess a secret",
     "D": "Reserved, unwilling to speak"
    },
    "answer": "D",
@@ -448,10 +448,10 @@
    "srcId": "pms-gk-3817",
    "text": "Antonym of 'Zenith'?",
    "options": {
-    "A": "Rasul",
+    "A": "Apex",
     "B": "Nadir",
-    "C": "Ghazal",
-    "D": "Asma-ur-Rijal"
+    "C": "Summit",
+    "D": "Pinnacle"
    },
    "answer": "B",
    "explanation": "Correct answer: Nadir. Zenith means the highest point and nadir the lowest. Source: PMS GK PDF p.213.",
@@ -470,9 +470,9 @@
    "srcId": "pms-gk-3818",
    "text": "Antonym of 'Cacophony'?",
    "options": {
-    "A": "Architects of AI",
-    "B": "Flamingo Revolution",
-    "C": "World Bank",
+    "A": "Discord / harsh noise",
+    "B": "Dissonance / clamour",
+    "C": "Racket / din",
     "D": "Euphony / harmony"
    },
    "answer": "D",
@@ -492,9 +492,9 @@
    "srcId": "pms-gk-3819",
    "text": "Meaning of 'Gullible'?",
    "options": {
-    "A": "Article 97",
-    "B": "Alexander Zverev / Mirra Andreeva",
-    "C": "Yair Lapid",
+    "A": "Hard to fool",
+    "B": "Quick to doubt a claim",
+    "C": "Slow to trust a stranger",
     "D": "Easily deceived"
    },
    "answer": "D",
@@ -514,10 +514,10 @@
    "srcId": "pms-gk-3820",
    "text": "Meaning of 'Meticulous'?",
    "options": {
-    "A": "La Paz, Bolivia",
+    "A": "Careless about small details",
     "B": "Extremely careful and precise",
-    "C": "Apollo 11",
-    "D": "Katalin Karikó and Drew Weissman"
+    "C": "Rough and only approximate",
+    "D": "Hasty and slapdash in work"
    },
    "answer": "B",
    "explanation": "Correct answer: Extremely careful and precise. Synonyms are 'scrupulous' and 'painstaking'. Source: PMS GK PDF p.213.",
@@ -536,10 +536,10 @@
    "srcId": "pms-gk-3821",
    "text": "Meaning of 'Juxtapose'?",
    "options": {
-    "A": "Mushtaq Ahmad Yousufi",
+    "A": "Keep apart so comparison is impossible",
     "B": "Place side by side for comparison",
-    "C": "508 years",
-    "D": "José Ayala Lasso"
+    "C": "Blend them until contrast disappears",
+    "D": "Rank one strictly above the other"
    },
    "answer": "B",
    "explanation": "Correct answer: Place side by side for comparison. It is a literary device for creating contrast. Source: PMS GK PDF p.213.",
@@ -558,9 +558,9 @@
    "srcId": "pms-gk-3822",
    "text": "Meaning of 'Tenacious'?",
    "options": {
-    "A": "Robert Hooke",
-    "B": "Vitamin D",
-    "C": "Basel, Switzerland",
+    "A": "Quick to abandon a purpose",
+    "B": "Loose and easily shaken off",
+    "C": "Mild and ready to yield",
     "D": "Persistent, holding firmly"
    },
    "answer": "D",
@@ -580,9 +580,9 @@
    "srcId": "pms-gk-3823",
    "text": "Meaning of 'Lucid'?",
    "options": {
-    "A": "All 30",
-    "B": "Supreme Leader Ayatollah Ali Khamenei",
-    "C": "Milan and Cortina d'Ampezzo",
+    "A": "Dark and hard to follow",
+    "B": "Confused and badly muddled",
+    "C": "Dense and deliberately obscure",
     "D": "Clear and easy to understand"
    },
    "answer": "D",
@@ -603,9 +603,9 @@
    "text": "Meaning of 'Fastidious'?",
    "options": {
     "A": "Very fussy about detail or cleanliness",
-    "B": "Glaciers' Preservation",
-    "C": "Shah Abdul Aziz Dehlvi",
-    "D": "Liberals under Mark Carney"
+    "B": "Careless about dirt and small faults",
+    "C": "Easy-going about standards of neatness",
+    "D": "Indifferent to mess and precision"
    },
    "answer": "A",
    "explanation": "Correct answer: Very fussy about detail or cleanliness. A synonym is 'finicky'. Source: PMS GK PDF p.213.",
@@ -624,10 +624,10 @@
    "srcId": "pms-gk-3825",
    "text": "Meaning of 'Benevolent'?",
    "options": {
-    "A": "Carbon dioxide",
+    "A": "Cruel and spiteful",
     "B": "Kind and generous",
-    "C": "Antarctic Desert",
-    "D": "Marie Curie"
+    "C": "Cold and uncaring",
+    "D": "Selfish and mean-spirited"
    },
    "answer": "B",
    "explanation": "Correct answer: Kind and generous. Its antonym is 'malevolent'. Source: PMS GK PDF p.213.",
@@ -647,9 +647,9 @@
    "text": "Meaning of 'Impeccable'?",
    "options": {
     "A": "Flawless",
-    "B": "Moderator",
-    "C": "Aconcagua",
-    "D": "Lempira"
+    "B": "Faulty",
+    "C": "Blemished",
+    "D": "Mediocre"
    },
    "answer": "A",
    "explanation": "Correct answer: Flawless. Example: 'impeccable manners'. Source: PMS GK PDF p.213.",
@@ -668,10 +668,10 @@
    "srcId": "pms-gk-3827",
    "text": "Meaning of 'Nostalgia'?",
    "options": {
-    "A": "Damodar River",
-    "B": "Blue Nile and White Nile",
+    "A": "Fear of what the future may bring",
+    "B": "Relief at having left home behind",
     "C": "Sentimental longing for the past",
-    "D": "Angel Falls"
+    "D": "Anger over a freshly given insult"
    },
    "answer": "C",
    "explanation": "Correct answer: Sentimental longing for the past. It comes from Greek 'nostos' (homecoming) and 'algos' (pain). Source: PMS GK PDF p.213.",
@@ -690,10 +690,10 @@
    "srcId": "pms-gk-3828",
    "text": "One who hates mankind?",
    "options": {
-    "A": "Mohsin-e-Pakistan",
+    "A": "Philanthropist",
     "B": "Misanthrope",
-    "C": "Novelist",
-    "D": "TCP"
+    "C": "Misogynist",
+    "D": "Humanitarian"
    },
    "answer": "B",
    "explanation": "Correct answer: Misanthrope. A philanthropist loves mankind. Source: PMS GK PDF p.213.",
@@ -713,9 +713,9 @@
    "text": "One who hates women / marriage?",
    "options": {
     "A": "Misogynist / misogamist",
-    "B": "SMTP / POP3",
-    "C": "Namibia, Angola and South Africa",
-    "D": "Justice Sir Abdul Rashid"
+    "B": "Philogynist / philogamist",
+    "C": "Misandrist / bigamist",
+    "D": "Misanthrope / monogamist"
    },
    "answer": "A",
    "explanation": "Correct answer: Misogynist / misogamist. They are distinct words. Source: PMS GK PDF p.213.",
@@ -734,10 +734,10 @@
    "srcId": "pms-gk-3830",
    "text": "One who speaks many languages?",
    "options": {
-    "A": "Meesaq-e-Madina",
-    "B": "Ally",
+    "A": "Linguist",
+    "B": "Polymath",
     "C": "Polyglot",
-    "D": "Assume"
+    "D": "Monoglot"
    },
    "answer": "C",
    "explanation": "Correct answer: Polyglot. A bilingual person speaks two. Source: PMS GK PDF p.214.",
@@ -756,10 +756,10 @@
    "srcId": "pms-gk-3831",
    "text": "One who walks in sleep?",
    "options": {
-    "A": "Chinese",
-    "B": "Faisalabad",
+    "A": "Somniloquist",
+    "B": "Insomniac",
     "C": "Somnambulist",
-    "D": "Eritrea"
+    "D": "Hypnotist"
    },
    "answer": "C",
    "explanation": "Correct answer: Somnambulist. A somniloquist talks in sleep. Source: PMS GK PDF p.214.",
@@ -778,10 +778,10 @@
    "srcId": "pms-gk-3832",
    "text": "Cannot be corrected?",
    "options": {
-    "A": "Gujarati",
+    "A": "Infallible",
     "B": "Incorrigible",
-    "C": "Galaxy",
-    "D": "Warm-blooded"
+    "C": "Indelible",
+    "D": "Ineligible"
    },
    "answer": "B",
    "explanation": "Correct answer: Incorrigible. For example, an incorrigible liar. Source: PMS GK PDF p.214.",
@@ -800,10 +800,10 @@
    "srcId": "pms-gk-3833",
    "text": "Cannot be read?",
    "options": {
-    "A": "Aligarh",
+    "A": "Eligible",
     "B": "Illegible",
-    "C": "Apocryphal",
-    "D": "Pyridoxine"
+    "C": "Legible",
+    "D": "Audible"
    },
    "answer": "B",
    "explanation": "Correct answer: Illegible. Legible is the opposite. Source: PMS GK PDF p.214.",
@@ -822,9 +822,9 @@
    "srcId": "pms-gk-3834",
    "text": "Cannot be avoided?",
    "options": {
-    "A": "Evaporation",
-    "B": "Inertia",
-    "C": "Auxin",
+    "A": "Avoidable",
+    "B": "Preventable",
+    "C": "Escapable",
     "D": "Inevitable"
    },
    "answer": "D",
@@ -844,10 +844,10 @@
    "srcId": "pms-gk-3835",
    "text": "Government by a few?",
    "options": {
-    "A": "Ilm-e-Bayan",
+    "A": "Democracy",
     "B": "Oligarchy",
-    "C": "Covalent",
-    "D": "Solemn"
+    "C": "Monarchy",
+    "D": "Plutocracy"
    },
    "answer": "B",
    "explanation": "Correct answer: Oligarchy. Plutocracy is rule by the wealthy. Source: PMS GK PDF p.214.",
@@ -867,9 +867,9 @@
    "text": "Government by religious leaders?",
    "options": {
     "A": "Theocracy",
-    "B": "Afghanistan",
-    "C": "Trimmu",
-    "D": "Cadillac"
+    "B": "Dictatorship",
+    "C": "Republic",
+    "D": "Sultanate"
    },
    "answer": "A",
    "explanation": "Correct answer: Theocracy. Iran is an example. Source: PMS GK PDF p.214.",
@@ -889,9 +889,9 @@
    "text": "Absence of government?",
    "options": {
     "A": "Anarchy",
-    "B": "Khattab",
-    "C": "Gujarati",
-    "D": "Galaxy"
+    "B": "Autocracy",
+    "C": "Despotism",
+    "D": "Totalitarianism"
    },
    "answer": "A",
    "explanation": "Correct answer: Anarchy. Autocracy is rule by one person. Source: PMS GK PDF p.214.",
@@ -910,10 +910,10 @@
    "srcId": "pms-gk-3838",
    "text": "Murder of a king?",
    "options": {
-    "A": "Zero",
+    "A": "Homicide",
     "B": "Regicide",
-    "C": "Speak",
-    "D": "Cryptocurrencies"
+    "C": "Suicide",
+    "D": "Infanticide"
    },
    "answer": "B",
    "explanation": "Correct answer: Regicide. Fratricide is killing a brother and patricide a father. Source: PMS GK PDF p.214.",
@@ -932,10 +932,10 @@
    "srcId": "pms-gk-3839",
    "text": "Murder of a mother / of an infant?",
    "options": {
-    "A": "Two different sciences",
+    "A": "Patricide / fratricide",
     "B": "Matricide / infanticide",
-    "C": "Vienna, Austria",
-    "D": "Ronald Reagan"
+    "C": "Uxoricide / sororicide",
+    "D": "Genocide / regicide"
    },
    "answer": "B",
    "explanation": "Correct answer: Matricide / infanticide. Genocide is killing a people. Source: PMS GK PDF p.214.",
@@ -954,10 +954,10 @@
    "srcId": "pms-gk-3840",
    "text": "One who does not believe in God?",
    "options": {
-    "A": "Lyon",
+    "A": "Agnostic",
     "B": "Atheist",
-    "C": "Myanmar",
-    "D": "Kathmandu"
+    "C": "Theist",
+    "D": "Deist"
    },
    "answer": "B",
    "explanation": "Correct answer: Atheist. An agnostic is unsure. Source: PMS GK PDF p.214.",
@@ -976,10 +976,10 @@
    "srcId": "pms-gk-3841",
    "text": "Published after the author's death?",
    "options": {
-    "A": "Haematite",
-    "B": "Titan",
+    "A": "Anonymous",
+    "B": "Pseudonymous",
     "C": "Posthumous",
-    "D": "Isotopes"
+    "D": "Apocryphal"
    },
    "answer": "C",
    "explanation": "Correct answer: Posthumous. Iqbal's Armaghan-e-Hijaz is an example. Source: PMS GK PDF p.214.",
@@ -998,9 +998,9 @@
    "srcId": "pms-gk-3842",
    "text": "Doctor for children?",
    "options": {
-    "A": "Travelling",
-    "B": "Fitnah",
-    "C": "Endemic",
+    "A": "Gynaecologist",
+    "B": "Geriatrician",
+    "C": "Obstetrician",
     "D": "Paediatrician"
    },
    "answer": "D",
@@ -1021,12 +1021,34 @@
    "text": "Skin specialist?",
    "options": {
     "A": "Dermatologist",
-    "B": "Skin",
-    "C": "Tungsten",
-    "D": "Danube"
+    "B": "Ophthalmologist",
+    "C": "Cardiologist",
+    "D": "Neurologist"
    },
    "answer": "A",
    "explanation": "Correct answer: Dermatologist. An ophthalmologist treats eyes. Source: PMS GK PDF p.214.",
+   "section": "Urdu & English · H-6 · One-Word Substitutions",
+   "sources": [
+    "PMS GK PDF p.214"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Urdu & English",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3844,
+   "srcId": "pms-gk-3844",
+   "text": "Kidney specialist?",
+   "options": {
+    "A": "Urologist",
+    "B": "Hepatologist",
+    "C": "Nephrologist",
+    "D": "Pulmonologist"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Nephrologist. A urologist treats the urinary tract. Source: PMS GK PDF p.214.",
    "section": "Urdu & English · H-6 · One-Word Substitutions",
    "sources": [
     "PMS GK PDF p.214"
@@ -1042,10 +1064,10 @@
    "srcId": "pms-gk-3845",
    "text": "Study of old age?",
    "options": {
-    "A": "Stagflation",
-    "B": "Qatar",
+    "A": "Geriatrics",
+    "B": "Paediatrics",
     "C": "Gerontology",
-    "D": "Iceland"
+    "D": "Anthropology"
    },
    "answer": "C",
    "explanation": "Correct answer: Gerontology. It is an exam favourite. Source: PMS GK PDF p.214.",
@@ -1064,9 +1086,9 @@
    "srcId": "pms-gk-3846",
    "text": "Collecting stamps / coins?",
    "options": {
-    "A": "5G",
-    "B": "Satoshi Nakamoto",
-    "C": "Arabian Peninsula",
+    "A": "Cartophily / deltiology",
+    "B": "Philumeny / notaphily",
+    "C": "Calligraphy / cartography",
     "D": "Philately / numismatics"
    },
    "answer": "D",
@@ -1086,9 +1108,9 @@
    "srcId": "pms-gk-3847",
    "text": "One who eats human flesh?",
    "options": {
-    "A": "Pepsin",
-    "B": "Rickets",
-    "C": "Ostrich",
+    "A": "Carnivore",
+    "B": "Omnivore",
+    "C": "Scavenger",
     "D": "Cannibal"
    },
    "answer": "D",
@@ -1108,13 +1130,35 @@
    "srcId": "pms-gk-3848",
    "text": "Life story written by oneself?",
    "options": {
-    "A": "Sedimentary",
-    "B": "Qiyas",
+    "A": "Biography",
+    "B": "Hagiography",
     "C": "Autobiography",
-    "D": "Meta"
+    "D": "Bibliography"
    },
    "answer": "C",
    "explanation": "Correct answer: Autobiography. A memoir is narrower. Source: PMS GK PDF p.214.",
+   "section": "Urdu & English · H-6 · One-Word Substitutions",
+   "sources": [
+    "PMS GK PDF p.214"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Urdu & English",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 3849,
+   "srcId": "pms-gk-3849",
+   "text": "A medicine that kills germs on living tissue?",
+   "options": {
+    "A": "Disinfectant",
+    "B": "Antibiotic",
+    "C": "Analgesic",
+    "D": "Antiseptic"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Antiseptic. A disinfectant is for surfaces. Source: PMS GK PDF p.214.",
    "section": "Urdu & English · H-6 · One-Word Substitutions",
    "sources": [
     "PMS GK PDF p.214"
@@ -1130,10 +1174,10 @@
    "srcId": "pms-gk-3850",
    "text": "'Burn the midnight oil'?",
    "options": {
-    "A": "Labour (Keir Starmer), a landslide",
-    "B": "New Delhi Declaration on AI Impact",
+    "A": "Waste fuel without any purpose",
+    "B": "Begin the day's work at dawn",
     "C": "Work late into the night",
-    "D": "Gabriel Boric"
+    "D": "Stop working as soon as it is dark"
    },
    "answer": "C",
    "explanation": "Correct answer: Work late into the night. It means studying hard. Source: PMS GK PDF p.214.",
@@ -1152,10 +1196,10 @@
    "srcId": "pms-gk-3851",
    "text": "'A blessing in disguise'?",
    "options": {
-    "A": "Intizar Hussain",
-    "B": "Misogynist / misogamist",
+    "A": "A curse dressed up as a gift",
+    "B": "Good fortune that was fully expected",
     "C": "Something good that seemed bad at first",
-    "D": "Altaf Hussain Hali"
+    "D": "A favour requested in front of others"
    },
    "answer": "C",
    "explanation": "Correct answer: Something good that seemed bad at first. It is an idiom. Source: PMS GK PDF p.214.",
@@ -1174,10 +1218,10 @@
    "srcId": "pms-gk-3852",
    "text": "'Beat around the bush'?",
    "options": {
-    "A": "Maulana Shabbir Ahmad Usmani",
+    "A": "Strike at the main point at once",
     "B": "Avoid the main point",
-    "C": "World War I",
-    "D": "4/5"
+    "C": "Search carefully through the undergrowth",
+    "D": "Win the argument by sheer force"
    },
    "answer": "B",
    "explanation": "Correct answer: Avoid the main point. Speak directly instead. Source: PMS GK PDF p.215.",
@@ -1196,10 +1240,10 @@
    "srcId": "pms-gk-3853",
    "text": "'Once in a blue moon'?",
    "options": {
-    "A": "The wicked only respond to force",
+    "A": "Fairly frequently",
     "B": "Very rarely",
-    "C": "SMTP / POP3",
-    "D": "Namibia, Angola and South Africa"
+    "C": "On every full moon",
+    "D": "During the hours of daylight"
    },
    "answer": "B",
    "explanation": "Correct answer: Very rarely. A blue moon is a second full moon in a month. Source: PMS GK PDF p.215.",
@@ -1218,9 +1262,9 @@
    "srcId": "pms-gk-3854",
    "text": "'Cry wolf'?",
    "options": {
-    "A": "Kishwar Naheed",
-    "B": "Eli Whitney",
-    "C": "Keenjhar (Kalri) Lake",
+    "A": "Call for help in a real emergency",
+    "B": "Give warning of a genuine danger",
+    "C": "Keep silent out of sudden fear",
     "D": "Raise false alarms"
    },
    "answer": "D",
@@ -1240,10 +1284,10 @@
    "srcId": "pms-gk-3855",
    "text": "'Spill the beans'?",
    "options": {
-    "A": "Jack Kilby",
-    "B": "Flying Horse",
+    "A": "Keep a secret carefully hidden",
+    "B": "Spoil a meal while cooking",
     "C": "Reveal a secret",
-    "D": "About 5,800–6,000 K"
+    "D": "Start a quarrel over nothing"
    },
    "answer": "C",
    "explanation": "Correct answer: Reveal a secret. It is similar to 'let the cat out of the bag'. Source: PMS GK PDF p.215.",
@@ -1263,9 +1307,9 @@
    "text": "'Under the weather'?",
    "options": {
     "A": "Feeling ill",
-    "B": "9/11 attacks",
-    "C": "Niccolò Machiavelli",
-    "D": "Port Qasim"
+    "B": "Caught outdoors in the rain",
+    "C": "In unusually high spirits",
+    "D": "Short of money for the week"
    },
    "answer": "A",
    "explanation": "Correct answer: Feeling ill. It is a mild phrase. Source: PMS GK PDF p.215.",
@@ -1284,10 +1328,10 @@
    "srcId": "pms-gk-3857",
    "text": "'Bite the bullet'?",
    "options": {
-    "A": "Ice is less dense than water",
-    "B": "Peter Mutharika",
+    "A": "Dodge every painful duty",
+    "B": "Speak without stopping to think",
     "C": "Face something unpleasant bravely",
-    "D": "Great Barrier Reef, Australia"
+    "D": "Accept a small offer of food"
    },
    "answer": "C",
    "explanation": "Correct answer: Face something unpleasant bravely. It is an idiom. Source: PMS GK PDF p.215.",
@@ -1306,10 +1350,10 @@
    "srcId": "pms-gk-3858",
    "text": "'The ball is in your court'?",
    "options": {
-    "A": "Péter Magyar / António José Seguro",
+    "A": "You have already lost the contest",
     "B": "It's your decision now",
-    "C": "New York City",
-    "D": "Federal Parliament / Tshogdu"
+    "C": "The match is finished for everyone",
+    "D": "Wait until another person decides"
    },
    "answer": "B",
    "explanation": "Correct answer: It's your decision now. It comes from tennis. Source: PMS GK PDF p.215.",
@@ -1329,9 +1373,9 @@
    "text": "'Cost an arm and a leg'?",
    "options": {
     "A": "Very expensive",
-    "B": "Payload specialist",
-    "C": "Samina Baig",
-    "D": "Khalilur Rahman"
+    "B": "Quite cheap to buy",
+    "C": "Physically painful to endure",
+    "D": "Easy for anyone to afford"
    },
    "answer": "A",
    "explanation": "Correct answer: Very expensive. It is an idiom. Source: PMS GK PDF p.215.",
@@ -1350,9 +1394,9 @@
    "srcId": "pms-gk-3860",
    "text": "'Hit the sack'?",
    "options": {
-    "A": "9/11 attacks",
-    "B": "Niccolò Machiavelli",
-    "C": "Port Qasim",
+    "A": "Start a fist fight",
+    "B": "Pack a travelling bag",
+    "C": "Get up at first light",
     "D": "Go to bed"
    },
    "answer": "D",
@@ -1372,10 +1416,10 @@
    "srcId": "pms-gk-3861",
    "text": "'Piece of cake'?",
    "options": {
-    "A": "Black Sea and Sea of Marmara",
-    "B": "Belgium and Netherlands",
+    "A": "Extremely difficult",
+    "B": "Mildly sweet to taste",
     "C": "Very easy",
-    "D": "9/11 attacks"
+    "D": "Unfairly divided among people"
    },
    "answer": "C",
    "explanation": "Correct answer: Very easy. It is an idiom. Source: PMS GK PDF p.215.",
@@ -1394,9 +1438,9 @@
    "srcId": "pms-gk-3862",
    "text": "'Hold your horses'?",
    "options": {
-    "A": "Justice Yahya Afridi",
-    "B": "Hassan Ali Effendi",
-    "C": "Chaudhry Muhammad Ali",
+    "A": "Urge the horses to go faster",
+    "B": "Lose your temper at once",
+    "C": "Abandon the chase entirely",
     "D": "Be patient"
    },
    "answer": "D",
@@ -1417,9 +1461,9 @@
    "text": "'Miss the boat'?",
    "options": {
     "A": "Lose an opportunity",
-    "B": "26 places",
-    "C": "Firefly's Blue Ghost",
-    "D": "Paul Biya"
+    "B": "Seize the chance just in time",
+    "C": "Choose to travel by land",
+    "D": "Arrive well before it is needed"
    },
    "answer": "A",
    "explanation": "Correct answer: Lose an opportunity. It is an idiom. Source: PMS GK PDF p.215.",
@@ -1439,9 +1483,9 @@
    "text": "'Pull someone's leg'?",
    "options": {
     "A": "Tease / joke",
-    "B": "Atlantic Ocean",
-    "C": "Angel Falls, Venezuela",
-    "D": "Light Emitting Diode"
+    "B": "Help a person who cannot walk",
+    "C": "Insult a person with real cruelty",
+    "D": "State the plain truth without humour"
    },
    "answer": "A",
    "explanation": "Correct answer: Tease / joke. It is an idiom. Source: PMS GK PDF p.215.",
@@ -1460,10 +1504,10 @@
    "srcId": "pms-gk-3865",
    "text": "'Through thick and thin'?",
    "options": {
-    "A": "Hazrat Abdullah bin Abbas",
+    "A": "Only while life stays easy",
     "B": "In good times and bad",
-    "C": "Very small",
-    "D": "Climax community"
+    "C": "Never when hardship arrives",
+    "D": "For a brief spell and no longer"
    },
    "answer": "B",
    "explanation": "Correct answer: In good times and bad. Used of loyalty. Source: PMS GK PDF p.215.",
@@ -1483,9 +1527,9 @@
    "text": "'Apple of one's eye'?",
    "options": {
     "A": "Someone very dear",
-    "B": "A giant storm",
-    "C": "Akasaki, Amano and Nakamura",
-    "D": "About 5 litres"
+    "B": "A person who brings constant trouble",
+    "C": "Something almost impossible to see",
+    "D": "A companion one cannot trust"
    },
    "answer": "A",
    "explanation": "Correct answer: Someone very dear. It is an idiom. Source: PMS GK PDF p.215.",
@@ -1504,10 +1548,10 @@
    "srcId": "pms-gk-3867",
    "text": "'At the eleventh hour'?",
    "options": {
-    "A": "Yellow River",
-    "B": "First and Third",
+    "A": "Far earlier than anyone expected",
+    "B": "Right at the very beginning",
     "C": "At the last moment",
-    "D": "Liberals under Mark Carney"
+    "D": "Long after the chance has passed"
    },
    "answer": "C",
    "explanation": "Correct answer: At the last moment. It is an idiom. Source: PMS GK PDF p.215.",
@@ -1526,10 +1570,10 @@
    "srcId": "pms-gk-3868",
    "text": "'A white elephant'?",
    "options": {
-    "A": "Jawaharlal Nehru",
-    "B": "Hingol National Park",
+    "A": "A rare gift of great practical value",
+    "B": "A cheap tool that works well",
     "C": "Costly but useless possession",
-    "D": "30 years"
+    "D": "A hidden store of real wealth"
    },
    "answer": "C",
    "explanation": "Correct answer: Costly but useless possession. It comes from Siam. Source: PMS GK PDF p.215.",
@@ -1549,9 +1593,9 @@
    "text": "'Achilles' heel'?",
    "options": {
     "A": "A weak point",
-    "B": "18th Amendment",
-    "C": "Central equatorial Pacific",
-    "D": "Andaman Islands"
+    "B": "A source of unmatched strength",
+    "C": "An injury suffered long ago",
+    "D": "A spot guarded against every blow"
    },
    "answer": "A",
    "explanation": "Correct answer: A weak point. It comes from Greek myth. Source: PMS GK PDF p.215.",
@@ -1570,10 +1614,10 @@
    "srcId": "pms-gk-3870",
    "text": "'Herculean task'?",
    "options": {
-    "A": "Natural Language Processing",
+    "A": "A small chore done in a moment",
     "B": "Extremely difficult task",
-    "C": "Two different proofs",
-    "D": "Rear Admiral James Wilfred Jefford"
+    "C": "A duty that is already finished",
+    "D": "Work shared so lightly it feels easy"
    },
    "answer": "B",
    "explanation": "Correct answer: Extremely difficult task. It comes from the Labours of Hercules. Source: PMS GK PDF p.215.",
@@ -1592,10 +1636,10 @@
    "srcId": "pms-gk-3871",
    "text": "'Crocodile tears'?",
    "options": {
-    "A": "Article 199",
-    "B": "General Zia-ul-Haq",
+    "A": "Grief that is truly felt",
+    "B": "Anger kept entirely silent",
     "C": "Fake sorrow",
-    "D": "No law repugnant to the Quran and Sunnah"
+    "D": "Joy that arrives without warning"
    },
    "answer": "C",
    "explanation": "Correct answer: Fake sorrow. It is an idiom. Source: PMS GK PDF p.215.",
@@ -1614,10 +1658,10 @@
    "srcId": "pms-gk-3872",
    "text": "Synonym of 'Abate'?",
    "options": {
-    "A": "17 Ramadan, 2 AH",
-    "B": "Basic Input/Output System",
+    "A": "Increase / intensify",
+    "B": "Spread / widen",
     "C": "Diminish / lessen",
-    "D": "Alan Turing"
+    "D": "Revive / strengthen"
    },
    "answer": "C",
    "explanation": "Correct answer: Diminish / lessen. For example, a storm abates. Source: PMS GK PDF p.215.",
@@ -1636,10 +1680,10 @@
    "srcId": "pms-gk-3873",
    "text": "Synonym of 'Candid'?",
    "options": {
-    "A": "Solids",
+    "A": "Secretive",
     "B": "Frank",
-    "C": "Algeria",
-    "D": "K2"
+    "C": "Evasive",
+    "D": "Guarded"
    },
    "answer": "B",
    "explanation": "Correct answer: Frank. Similar words are open and outspoken. Source: PMS GK PDF p.215.",
@@ -1658,9 +1702,9 @@
    "srcId": "pms-gk-3874",
    "text": "Synonym of 'Diligent'?",
    "options": {
-    "A": "Hawaii",
-    "B": "Zimbabwe",
-    "C": "Cyprus",
+    "A": "Lazy",
+    "B": "Idle",
+    "C": "Slack",
     "D": "Industrious"
    },
    "answer": "D",
@@ -1680,9 +1724,9 @@
    "srcId": "pms-gk-3875",
    "text": "Synonym of 'Frugal'?",
    "options": {
-    "A": "Seismograph",
-    "B": "Kidney",
-    "C": "Antarctica",
+    "A": "Wasteful",
+    "B": "Lavish",
+    "C": "Spendthrift",
     "D": "Thrifty"
    },
    "answer": "D",
@@ -1702,10 +1746,10 @@
    "srcId": "pms-gk-3876",
    "text": "Synonym of 'Gregarious'?",
    "options": {
-    "A": "Paris, France",
-    "B": "Karimabad",
+    "A": "Solitary",
+    "B": "Reclusive",
     "C": "Sociable",
-    "D": "Rome, Italy"
+    "D": "Withdrawn"
    },
    "answer": "C",
    "explanation": "Correct answer: Sociable. The opposite is reclusive. Source: PMS GK PDF p.216.",
@@ -1724,10 +1768,10 @@
    "srcId": "pms-gk-3877",
    "text": "Synonym of 'Lucid'?",
    "options": {
-    "A": "Father",
+    "A": "Murky",
     "B": "Clear",
-    "C": "Zinc",
-    "D": "Kangchenjunga"
+    "C": "Obscure",
+    "D": "Confused"
    },
    "answer": "B",
    "explanation": "Correct answer: Clear. The opposite is obscure. Source: PMS GK PDF p.216.",
@@ -1746,10 +1790,10 @@
    "srcId": "pms-gk-3878",
    "text": "Synonym of 'Meticulous'?",
    "options": {
-    "A": "Arctic Ocean",
-    "B": "Gutenberg Bible",
+    "A": "Careless / sloppy",
+    "B": "Rough / approximate",
     "C": "Careful / precise",
-    "D": "Holy League defeated the Ottoman navy"
+    "D": "Vague / inexact"
    },
    "answer": "C",
    "explanation": "Correct answer: Careful / precise. The opposite is careless. Source: PMS GK PDF p.216.",
@@ -1768,10 +1812,10 @@
    "srcId": "pms-gk-3879",
    "text": "Synonym of 'Obsolete'?",
    "options": {
-    "A": "Mi'raj",
+    "A": "Current",
     "B": "Outdated",
-    "C": "VisiCalc",
-    "D": "Kilimanjaro"
+    "C": "Modern",
+    "D": "Fresh"
    },
    "answer": "B",
    "explanation": "Correct answer: Outdated. The opposite is current. Source: PMS GK PDF p.216.",
@@ -1790,10 +1834,10 @@
    "srcId": "pms-gk-3880",
    "text": "Synonym of 'Pragmatic'?",
    "options": {
-    "A": "Joule",
+    "A": "Idealistic",
     "B": "Practical",
-    "C": "Rabies",
-    "D": "Poikilotherms"
+    "C": "Fanciful",
+    "D": "Visionary"
    },
    "answer": "B",
    "explanation": "Correct answer: Practical. The opposite is idealistic. Source: PMS GK PDF p.216.",
@@ -1812,10 +1856,10 @@
    "srcId": "pms-gk-3881",
    "text": "Synonym of 'Tenacious'?",
    "options": {
-    "A": "Paris, France",
+    "A": "Yielding",
     "B": "Persistent",
-    "C": "Silicon",
-    "D": "Focus"
+    "C": "Fickle",
+    "D": "Wavering"
    },
    "answer": "B",
    "explanation": "Correct answer: Persistent. The opposite is irresolute. Source: PMS GK PDF p.216.",
@@ -1834,9 +1878,9 @@
    "srcId": "pms-gk-3882",
    "text": "Synonym of 'Zealous'?",
    "options": {
-    "A": "Ijma",
-    "B": "Rubai",
-    "C": "Seven",
+    "A": "Apathetic",
+    "B": "Indifferent",
+    "C": "Half-hearted",
     "D": "Enthusiastic"
    },
    "answer": "D",
@@ -1856,10 +1900,10 @@
    "srcId": "pms-gk-3883",
    "text": "Antonym of 'Benevolent'?",
    "options": {
-    "A": "Music",
+    "A": "Kindly",
     "B": "Malevolent",
-    "C": "Damascus",
-    "D": "Sagarmatha"
+    "C": "Charitable",
+    "D": "Generous"
    },
    "answer": "B",
    "explanation": "Correct answer: Malevolent. Benevolent means kind. Source: PMS GK PDF p.216.",
@@ -1878,10 +1922,10 @@
    "srcId": "pms-gk-3884",
    "text": "Antonym of 'Opaque'?",
    "options": {
-    "A": "Hawaii",
-    "B": "Ovum",
+    "A": "Translucent",
+    "B": "Cloudy",
     "C": "Transparent",
-    "D": "Qasida"
+    "D": "Dense"
    },
    "answer": "C",
    "explanation": "Correct answer: Transparent. Translucent is in between. Source: PMS GK PDF p.216.",
@@ -1901,9 +1945,9 @@
    "text": "Antonym of 'Verbose'?",
    "options": {
     "A": "Concise / terse",
-    "B": "Kaghan Valley (Naran) with Chilas",
-    "C": "A moderator in CANDU reactors",
-    "D": "Outer core"
+    "B": "Wordy / long-winded",
+    "C": "Rambling / diffuse",
+    "D": "Prolix / talkative"
    },
    "answer": "A",
    "explanation": "Correct answer: Concise / terse. Verbose means wordy. Source: PMS GK PDF p.216.",
@@ -1923,9 +1967,9 @@
    "text": "Antonym of 'Ostentatious'?",
    "options": {
     "A": "Modest / unpretentious",
-    "B": "Huang He",
-    "C": "x² + x − 6",
-    "D": "Karachi, Port Qasim and Gwadar"
+    "B": "Showy / flashy",
+    "C": "Gaudy / flamboyant",
+    "D": "Pompous / grandiose"
    },
    "answer": "A",
    "explanation": "Correct answer: Modest / unpretentious. Ostentatious means showy. Source: PMS GK PDF p.216.",
@@ -1944,10 +1988,10 @@
    "srcId": "pms-gk-3887",
    "text": "Antonym of 'Docile'?",
    "options": {
-    "A": "Article 203C",
+    "A": "Obedient / tame",
     "B": "Rebellious / unruly",
-    "C": "Ghulam Muhammad",
-    "D": "21st Amendment"
+    "C": "Meek / submissive",
+    "D": "Gentle / compliant"
    },
    "answer": "B",
    "explanation": "Correct answer: Rebellious / unruly. Docile means obedient. Source: PMS GK PDF p.216.",
@@ -1966,9 +2010,9 @@
    "srcId": "pms-gk-3888",
    "text": "Antonym of 'Prodigal'?",
    "options": {
-    "A": "Zarb-e-Azb",
-    "B": "Wazirabad",
-    "C": "Tarbela",
+    "A": "Extravagant",
+    "B": "Profligate",
+    "C": "Improvident",
     "D": "Thrifty"
    },
    "answer": "D",
@@ -1988,10 +2032,10 @@
    "srcId": "pms-gk-3889",
    "text": "Antonym of 'Exonerate'?",
    "options": {
-    "A": "9th",
+    "A": "Acquit / clear",
     "B": "Convict / blame",
-    "C": "Antalya, Türkiye",
-    "D": "Foreign Terrorist Organisation"
+    "C": "Absolve / pardon",
+    "D": "Vindicate / excuse"
    },
    "answer": "B",
    "explanation": "Correct answer: Convict / blame. Exonerate means clear of blame. Source: PMS GK PDF p.216.",
@@ -2010,9 +2054,9 @@
    "srcId": "pms-gk-3890",
    "text": "Antonym of 'Ascend'?",
    "options": {
-    "A": "Ctrl+;",
-    "B": "Clockwise",
-    "C": "Ijtihad",
+    "A": "Climb",
+    "B": "Rise",
+    "C": "Mount",
     "D": "Descend"
    },
    "answer": "D",
@@ -2033,9 +2077,9 @@
    "text": "Antonym of 'Hostile'?",
    "options": {
     "A": "Friendly",
-    "B": "Cobalt-60",
-    "C": "Whitefly",
-    "D": "H₂O"
+    "B": "Aggressive",
+    "C": "Unfriendly",
+    "D": "Belligerent"
    },
    "answer": "A",
    "explanation": "Correct answer: Friendly. Hostile means unfriendly. Source: PMS GK PDF p.216.",
@@ -2054,10 +2098,10 @@
    "srcId": "pms-gk-3892",
    "text": "Antonym of 'Augment'?",
    "options": {
-    "A": "Gluteus maximus",
+    "A": "Increase / enlarge",
     "B": "Diminish / reduce",
-    "C": "Mars and Jupiter",
-    "D": "6.022 × 10²³"
+    "C": "Expand / amplify",
+    "D": "Boost / swell"
    },
    "answer": "B",
    "explanation": "Correct answer: Diminish / reduce. Augment means increase. Source: PMS GK PDF p.216.",
@@ -2076,9 +2120,9 @@
    "srcId": "pms-gk-3893",
    "text": "Antonym of 'Lethargic'?",
    "options": {
-    "A": "Boxer",
-    "B": "SRAM",
-    "C": "Decreases",
+    "A": "Sluggish",
+    "B": "Listless",
+    "C": "Torpid",
     "D": "Energetic"
    },
    "answer": "D",
@@ -2094,13 +2138,35 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4197,
+   "srcId": "pms-gk-4197",
+   "text": "'A decent black shirt' is which kind of phrase?",
+   "options": {
+    "A": "Adjective phrase",
+    "B": "Verb phrase",
+    "C": "Prepositional phrase",
+    "D": "Noun phrase"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Noun phrase. Its head word is the noun 'shirt'. Source: PMS GK PDF p.233.",
+   "section": "PMS/PPSC Past Papers · J-3 · PPSC Various Posts (BS-17 & BS-18) 2022 Paper:",
+   "sources": [
+    "PMS GK PDF p.233"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4198,
    "srcId": "pms-gk-4198",
    "text": "Part of speech that can stand alone as a sentence?",
    "options": {
-    "A": "Pahalgam",
-    "B": "Mercedes",
-    "C": "Caracas",
+    "A": "Preposition",
+    "B": "Conjunction",
+    "C": "Article",
     "D": "Interjection"
    },
    "answer": "D",
@@ -2116,14 +2182,36 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4199,
+   "srcId": "pms-gk-4199",
+   "text": "Indirect speech: He remarked, \"Two and two makes four.\"",
+   "options": {
+    "A": "He remarked that two and two made four",
+    "B": "He remarked that two and two had made four",
+    "C": "He remarked that two and two makes four",
+    "D": "He remarked that two and two would make four"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: He remarked that two and two makes four. A universal truth keeps its present tense. Source: PMS GK PDF p.233.",
+   "section": "PMS/PPSC Past Papers · J-3 · PPSC Various Posts (BS-17 & BS-18) 2022 Paper:",
+   "sources": [
+    "PMS GK PDF p.233"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4200,
    "srcId": "pms-gk-4200",
    "text": "Synonym of 'Impediment'?",
    "options": {
-    "A": "F.W. de Klerk",
+    "A": "Assistance / support",
     "B": "Obstacle / hindrance",
-    "C": "South America",
-    "D": "Grand National Assembly"
+    "C": "Advantage / benefit",
+    "D": "Expedient / convenience"
    },
    "answer": "B",
    "explanation": "Correct answer: Obstacle / hindrance. Its antonym is 'aid'. Source: PMS GK PDF p.233.",
@@ -2138,13 +2226,57 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4201,
+   "srcId": "pms-gk-4201",
+   "text": "'Not only her parents but also her class teacher ___ proud.'",
+   "options": {
+    "A": "have been",
+    "B": "are",
+    "C": "were",
+    "D": "was"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: was. With 'not only… but also', the verb agrees with the nearer subject (teacher). Source: PMS GK PDF p.233.",
+   "section": "PMS/PPSC Past Papers · J-3 · PPSC Various Posts (BS-17 & BS-18) 2022 Paper:",
+   "sources": [
+    "PMS GK PDF p.233"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4250,
+   "srcId": "pms-gk-4250",
+   "text": "One word for a talkative person?",
+   "options": {
+    "A": "Taciturn",
+    "B": "Laconic",
+    "C": "Gregarious",
+    "D": "Garrulous"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Garrulous. Its opposite is 'taciturn' or 'reticent'. Source: PMS GK PDF p.235.",
+   "section": "PMS/PPSC Past Papers · J-4 · PPSC Assistant Director (BS-17) S&GAD 2020",
+   "sources": [
+    "PMS GK PDF p.235"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4251,
    "srcId": "pms-gk-4251",
    "text": "Antonym of 'Indolent'?",
    "options": {
-    "A": "Alveoli",
-    "B": "Cataract",
-    "C": "Protein",
+    "A": "Idle",
+    "B": "Slothful",
+    "C": "Lethargic",
     "D": "Industrious"
    },
    "answer": "D",
@@ -2160,17 +2292,17 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 4255,
-   "srcId": "pms-gk-4255",
-   "text": "Meaning of the Urdu idiom 'Pait kaatna'?",
+   "id": 4252,
+   "srcId": "pms-gk-4252",
+   "text": "The word 'Drama' comes from which language?",
    "options": {
-    "A": "To save money by cutting one's own needs",
-    "B": "Mianwali district",
-    "C": "18th Amendment",
-    "D": "A 'planetary pressure cooker'"
+    "A": "Latin",
+    "B": "French",
+    "C": "Greek",
+    "D": "Sanskrit"
    },
-   "answer": "A",
-   "explanation": "Correct answer: To save money by cutting one's own needs. An Urdu idiom is a muhavra. Source: PMS GK PDF p.235.",
+   "answer": "C",
+   "explanation": "Correct answer: Greek. It means 'action'. Source: PMS GK PDF p.235.",
    "section": "PMS/PPSC Past Papers · J-4 · PPSC Assistant Director (BS-17) S&GAD 2020",
    "sources": [
     "PMS GK PDF p.235"
@@ -2186,10 +2318,10 @@
    "srcId": "pms-gk-4296",
    "text": "Synonym of 'Conjecture'?",
    "options": {
-    "A": "Article 160",
-    "B": "Farooq Leghari",
+    "A": "Certainty / proof",
+    "B": "Command / order",
     "C": "Guess / speculation",
-    "D": "Ownership of ownerless property"
+    "D": "Memory / recollection"
    },
    "answer": "C",
    "explanation": "Correct answer: Guess / speculation. 'Conjecture' means forming an opinion on incomplete information. Source: PMS GK PDF p.238.",
@@ -2208,10 +2340,10 @@
    "srcId": "pms-gk-4297",
    "text": "Idiom 'To cross swords' means?",
    "options": {
-    "A": "About 49,651 MW",
+    "A": "To make peace after a quarrel",
     "B": "To fight or argue",
-    "C": "A Government of National Unity",
-    "D": "Tidal locking"
+    "C": "To flee from a conflict",
+    "D": "To praise a rival in public"
    },
    "answer": "B",
    "explanation": "Correct answer: To fight or argue. Similar idioms: 'bury the hatchet' means make peace, and 'at daggers drawn' means very hostile. Source: PMS GK PDF p.238.",
@@ -2226,17 +2358,61 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 4356,
-   "srcId": "pms-gk-4356",
-   "text": "Urdu proverb 'Awwal khwesh, baad darwesh' corresponds to?",
+   "id": 4353,
+   "srcId": "pms-gk-4353",
+   "text": "'He prefers coffee ___ tea.'",
    "options": {
-    "A": "Slide Master",
-    "B": "Charity begins at home",
-    "C": "Eli Whitney",
-    "D": "About 1750"
+    "A": "than",
+    "B": "to",
+    "C": "with",
+    "D": "from"
    },
    "answer": "B",
-   "explanation": "Correct answer: Charity begins at home. It means look after your own people first. Source: PMS GK PDF p.241.",
+   "explanation": "Correct answer: to. Use 'prefer A to B'. Don't use 'than' with 'prefer'. Source: PMS GK PDF p.241.",
+   "section": "PMS/PPSC Past Papers · J-6 · PPSC Protocol Officer (S&GAD) 2019 Paper:",
+   "sources": [
+    "PMS GK PDF p.241"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4354,
+   "srcId": "pms-gk-4354",
+   "text": "Complete: 'Let sleeping dogs ___.'",
+   "options": {
+    "A": "lay",
+    "B": "lie",
+    "C": "sleep",
+    "D": "rest"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: lie. It means don't stir up old trouble. Source: PMS GK PDF p.241.",
+   "section": "PMS/PPSC Past Papers · J-6 · PPSC Protocol Officer (S&GAD) 2019 Paper:",
+   "sources": [
+    "PMS GK PDF p.241"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4355,
+   "srcId": "pms-gk-4355",
+   "text": "Rehearsal: Performance::?",
+   "options": {
+    "A": "Marriage: Engagement",
+    "B": "Doctor: Patient",
+    "C": "Question: Answer",
+    "D": "Engagement: Marriage"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Engagement: Marriage. The first is preparation for the second. Source: PMS GK PDF p.241.",
    "section": "PMS/PPSC Past Papers · J-6 · PPSC Protocol Officer (S&GAD) 2019 Paper:",
    "sources": [
     "PMS GK PDF p.241"
@@ -2253,9 +2429,9 @@
    "text": "Complete the proverb: 'Still waters ___.'",
    "options": {
     "A": "run deep",
-    "B": "Third review",
-    "C": "Émile Durkheim",
-    "D": "José Ayala Lasso"
+    "B": "run cold",
+    "C": "stay still",
+    "D": "flow slow"
    },
    "answer": "A",
    "explanation": "Correct answer: run deep. It means quiet people may have deep thoughts. Source: PMS GK PDF p.249.",
@@ -2274,10 +2450,10 @@
    "srcId": "pms-gk-4511",
    "text": "Part of speech of 'thorough'?",
    "options": {
-    "A": "Urdu",
-    "B": "Pakpattan",
+    "A": "Noun",
+    "B": "Verb",
     "C": "Adjective",
-    "D": "Majlis-e-Shoora"
+    "D": "Adverb"
    },
    "answer": "C",
    "explanation": "Correct answer: Adjective. 'Thoroughly' is the adverb. Source: PMS GK PDF p.249.",
@@ -2296,10 +2472,10 @@
    "srcId": "pms-gk-4512",
    "text": "Antonym of 'Haphazard'?",
    "options": {
-    "A": "Mathematician and astronomer",
+    "A": "Random / careless",
     "B": "Deliberate / systematic",
-    "C": "Canada and Mexico",
-    "D": "Military affairs"
+    "C": "Sudden / abrupt",
+    "D": "Chaotic / messy"
    },
    "answer": "B",
    "explanation": "Correct answer: Deliberate / systematic. Haphazard means random or careless. Source: PMS GK PDF p.249.",
@@ -2319,9 +2495,9 @@
    "text": "Synonym of 'Ablution'?",
    "options": {
     "A": "Washing",
-    "B": "ICUBE-Qamar",
-    "C": "Cumulonimbus",
-    "D": "Ag"
+    "B": "Fasting",
+    "C": "Pilgrimage",
+    "D": "Worship"
    },
    "answer": "A",
    "explanation": "Correct answer: Washing. In Islam, ablution is wudu. Source: PMS GK PDF p.249.",
@@ -2340,10 +2516,10 @@
    "srcId": "pms-gk-4515",
    "text": "Analogy: PERFORATE: HOLES::?",
    "options": {
-    "A": "Rand / Naira",
-    "B": "Brussels, Belgium",
+    "A": "Filter: Liquids",
+    "B": "Polish: Surfaces",
     "C": "Speckle: Spots",
-    "D": "Article 142"
+    "D": "Measure: Lengths"
    },
    "answer": "C",
    "explanation": "Correct answer: Speckle: Spots. To perforate is to make holes, and to speckle is to make spots. Source: PMS GK PDF p.249.",
@@ -2358,20 +2534,42 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 4520,
-   "srcId": "pms-gk-4520",
-   "text": "Urdu idiom 'Badam dikhana' means?",
+   "id": 4530,
+   "srcId": "pms-gk-4530",
+   "text": "A person with unusual habits?",
    "options": {
-    "A": "Somalia, Ethiopia, Eritrea, Djibouti",
-    "B": "The first synthetic plastic",
-    "C": "To tempt with false promises",
-    "D": "Ojos del Salado"
+    "A": "Eclectic",
+    "B": "Gregarious",
+    "C": "Eccentric",
+    "D": "Frugal"
    },
    "answer": "C",
-   "explanation": "Correct answer: To tempt with false promises. Other Urdu idioms are on food themes, such as 'daal na galna' (to get nowhere). Source: PMS GK PDF p.249.",
-   "section": "PMS/PPSC Past Papers · J-10 · PPSC Assistant (BS-16) S&GAD 2024 Paper:",
+   "explanation": "Correct answer: Eccentric. Synonyms are 'quirky' and 'idiosyncratic'. Source: PMS GK PDF p.250.",
+   "section": "PMS/PPSC Past Papers · J-11 · PPSC Assistant (BS-16) S&GAD 2022 (Paper 2):",
    "sources": [
-    "PMS GK PDF p.249"
+    "PMS GK PDF p.250"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4558,
+   "srcId": "pms-gk-4558",
+   "text": "Meaning of 'Feral'?",
+   "options": {
+    "A": "Fierce",
+    "B": "Fertile",
+    "C": "Timid",
+    "D": "Wild"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Wild. Example: feral cats. Source: PMS GK PDF p.251.",
+   "section": "PMS/PPSC Past Papers · J-11 · PPSC Assistant (BS-16) S&GAD 2022 (Paper 2):",
+   "sources": [
+    "PMS GK PDF p.251"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -2384,9 +2582,9 @@
    "srcId": "pms-gk-4559",
    "text": "Antonym of 'Sacrilegious'?",
    "options": {
-    "A": "About 17 m",
-    "B": "Dark colours absorb more radiation",
-    "C": "Series; parallel",
+    "A": "Profane / impious",
+    "B": "Crude / vulgar",
+    "C": "Bold / defiant",
     "D": "Pious / reverent"
    },
    "answer": "D",
@@ -2406,9 +2604,9 @@
    "srcId": "pms-gk-4560",
    "text": "Antonym of 'Wrath'?",
    "options": {
-    "A": "Kristalina Georgieva",
-    "B": "6 years",
-    "C": "9th Amendment",
+    "A": "Anger / fury",
+    "B": "Rage / ire",
+    "C": "Grief / sorrow",
     "D": "Delight / calm"
    },
    "answer": "D",
@@ -2429,9 +2627,9 @@
    "text": "Idiom 'A pipe dream' means?",
    "options": {
     "A": "An unrealistic hope",
-    "B": "North Korea",
-    "C": "László Krasznahorkai",
-    "D": "Mail merge"
+    "B": "A secret plan",
+    "C": "A sudden windfall",
+    "D": "A broken promise"
    },
    "answer": "A",
    "explanation": "Correct answer: An unrealistic hope. It originally referred to opium-pipe fantasies. Source: PMS GK PDF p.252.",
@@ -2446,13 +2644,57 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4562,
+   "srcId": "pms-gk-4562",
+   "text": "'Odds and ends' means?",
+   "options": {
+    "A": "A risky gamble",
+    "B": "Miscellaneous leftover items",
+    "C": "The beginning and the end",
+    "D": "Uneven chances"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Miscellaneous leftover items. A synonym is 'bits and pieces'. Source: PMS GK PDF p.252.",
+   "section": "PMS/PPSC Past Papers · J-11 · PPSC Assistant (BS-16) S&GAD 2022 (Paper 2):",
+   "sources": [
+    "PMS GK PDF p.252"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4600,
+   "srcId": "pms-gk-4600",
+   "text": "Phrasal verb 'back out' means?",
+   "options": {
+    "A": "To cancel a planned event",
+    "B": "To raise a topic for discussion",
+    "C": "To withdraw from a commitment",
+    "D": "To postpone a decision"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: To withdraw from a commitment. Other phrasal verbs: 'bring up' means raise, and 'call off' means cancel. Source: PMS GK PDF p.254.",
+   "section": "PMS/PPSC Past Papers · J-12 · PPSC Assistant (BS-16) 2022 (Explained Paper):",
+   "sources": [
+    "PMS GK PDF p.254"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4601,
    "srcId": "pms-gk-4601",
    "text": "Idiom 'nip in the bud' means?",
    "options": {
-    "A": "Extremely careful and precise",
-    "B": "9 AH",
-    "C": "Tughril Beg",
+    "A": "Act at the last possible moment",
+    "B": "Complain about a trivial fault",
+    "C": "Begin a task with sudden energy",
     "D": "Stop something at an early stage"
    },
    "answer": "D",
@@ -2472,13 +2714,35 @@
    "srcId": "pms-gk-4602",
    "text": "Analogy: Talk: Stammer::?",
    "options": {
-    "A": "Sykes–Picot Agreement",
-    "B": "712 CE",
+    "A": "Run: Sprint",
+    "B": "Eat: Devour",
     "C": "Walk: Stagger",
-    "D": "William Shakespeare"
+    "D": "Sing: Hum"
    },
    "answer": "C",
    "explanation": "Correct answer: Walk: Stagger. In each pair, the second is an unsteady form of the first. Source: PMS GK PDF p.254.",
+   "section": "PMS/PPSC Past Papers · J-12 · PPSC Assistant (BS-16) 2022 (Explained Paper):",
+   "sources": [
+    "PMS GK PDF p.254"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4603,
+   "srcId": "pms-gk-4603",
+   "text": "Indirect speech: Emily said, 'I may leave tomorrow.'",
+   "options": {
+    "A": "Emily said that she may leave tomorrow",
+    "B": "Emily said that she might leave the next day",
+    "C": "Emily said that she might leave tomorrow",
+    "D": "Emily said that she would leave the next day"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Emily said that she might leave the next day. 'May' becomes 'might' and 'tomorrow' becomes 'the next day'. Source: PMS GK PDF p.254.",
    "section": "PMS/PPSC Past Papers · J-12 · PPSC Assistant (BS-16) 2022 (Explained Paper):",
    "sources": [
     "PMS GK PDF p.254"
@@ -2494,35 +2758,13 @@
    "srcId": "pms-gk-4604",
    "text": "Idiom 'crying for the moon' means?",
    "options": {
-    "A": "Sayed al-Shuhada School",
+    "A": "Grieving loudly for the dead",
     "B": "Wanting something impossible",
-    "C": "Article 6",
-    "D": "Philip Noel-Baker"
+    "C": "Demanding one's exact wages",
+    "D": "Longing to return home"
    },
    "answer": "B",
    "explanation": "Correct answer: Wanting something impossible. It is similar to a 'pipe dream'. Source: PMS GK PDF p.254.",
-   "section": "PMS/PPSC Past Papers · J-12 · PPSC Assistant (BS-16) 2022 (Explained Paper):",
-   "sources": [
-    "PMS GK PDF p.254"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "i",
-   "syllabusSubPoint": "all"
-  },
-  {
-   "id": 4605,
-   "srcId": "pms-gk-4605",
-   "text": "Urdu proverb: 'Aam ke aam, guthliyon ke ___'?",
-   "options": {
-    "A": "khaas",
-    "B": "kaam",
-    "C": "daam",
-    "D": "naam"
-   },
-   "answer": "C",
-   "explanation": "Correct answer: daam. It means a double benefit, like 'killing two birds with one stone'. Source: PMS GK PDF p.254.",
    "section": "PMS/PPSC Past Papers · J-12 · PPSC Assistant (BS-16) 2022 (Explained Paper):",
    "sources": [
     "PMS GK PDF p.254"
@@ -2538,13 +2780,35 @@
    "srcId": "pms-gk-4671",
    "text": "Synonym of 'Infringe'?",
    "options": {
-    "A": "Rivers",
+    "A": "Comply",
     "B": "Violate",
-    "C": "Pyruvate",
-    "D": "Cambodia"
+    "C": "Uphold",
+    "D": "Permit"
    },
    "answer": "B",
    "explanation": "Correct answer: Violate. It is used for laws and rights, for example 'copyright infringement'. Source: PMS GK PDF p.257.",
+   "section": "PMS/PPSC Past Papers · J-13 · PPSC Junior Clerk (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.257"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4672,
+   "srcId": "pms-gk-4672",
+   "text": "'The terrorists have been setting ___ bombs.'",
+   "options": {
+    "A": "up",
+    "B": "off",
+    "C": "on",
+    "D": "out"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: off. 'Set off' means detonate. 'Set up' means establish. Source: PMS GK PDF p.257.",
    "section": "PMS/PPSC Past Papers · J-13 · PPSC Junior Clerk (S&GAD) 2019",
    "sources": [
     "PMS GK PDF p.257"
@@ -2561,9 +2825,9 @@
    "text": "Synonym of 'Eradicate'?",
    "options": {
     "A": "Eliminate / root out",
-    "B": "Article 189",
-    "C": "Nankana Sahib",
-    "D": "Introduction and passing of bills"
+    "B": "Establish / set up",
+    "C": "Conceal / cover up",
+    "D": "Spread / let multiply"
    },
    "answer": "A",
    "explanation": "Correct answer: Eliminate / root out. Example: the polio eradication campaign. Source: PMS GK PDF p.257.",
@@ -2578,13 +2842,57 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4685,
+   "srcId": "pms-gk-4685",
+   "text": "An apiary is a place where ___ are kept?",
+   "options": {
+    "A": "Silkworms",
+    "B": "Fish",
+    "C": "Birds",
+    "D": "Bees"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Bees. Aviary is for birds, aquarium for fish and piggery for pigs. Source: PMS GK PDF p.258.",
+   "section": "PMS/PPSC Past Papers · J-14 · PPSC Assistant BS-16 (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.258"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4740,
+   "srcId": "pms-gk-4740",
+   "text": "Correct spelling?",
+   "options": {
+    "A": "Bureacracy",
+    "B": "Burocracy",
+    "C": "Bureaucracy",
+    "D": "Beaurocracy"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Bureaucracy. The word comes from French 'bureau', meaning desk. Source: PMS GK PDF p.261.",
+   "section": "PMS/PPSC Past Papers · J-14 · PPSC Assistant BS-16 (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.261"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4741,
    "srcId": "pms-gk-4741",
    "text": "Synonym of 'Coagulate'?",
    "options": {
-    "A": "Ultraviolet (UV) rays",
-    "B": "Karl Landsteiner",
-    "C": "Venus flytrap / pitcher plant",
+    "A": "Dissolve / melt",
+    "B": "Scatter / disperse",
+    "C": "Weaken / thin",
     "D": "Solidify / clot"
    },
    "answer": "D",
@@ -2600,14 +2908,36 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4742,
+   "srcId": "pms-gk-4742",
+   "text": "'A pipe dream' means?",
+   "options": {
+    "A": "A carefully laid plan",
+    "B": "A sudden inheritance",
+    "C": "A forgotten grievance",
+    "D": "An impracticable hope"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: An impracticable hope. The phrase is said to come from opium-pipe fantasies. Source: PMS GK PDF p.261.",
+   "section": "PMS/PPSC Past Papers · J-14 · PPSC Assistant BS-16 (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.261"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4743,
    "srcId": "pms-gk-4743",
    "text": "Antonym of 'Credulous'?",
    "options": {
-    "A": "Lake Baikal",
+    "A": "Gullible / trusting",
     "B": "Sceptical / suspicious",
-    "C": "Valentina Tereshkova",
-    "D": "Mohandas K. Gandhi"
+    "C": "Certain / dogmatic",
+    "D": "Generous / kind"
    },
    "answer": "B",
    "explanation": "Correct answer: Sceptical / suspicious. Credulous means too ready to believe things. Source: PMS GK PDF p.261.",
@@ -2627,9 +2957,9 @@
    "text": "Antonym of 'Subsequent'?",
    "options": {
     "A": "Prior / previous",
-    "B": "High pressure to low pressure",
-    "C": "Sir Francis Mudie",
-    "D": "Evangelista Torricelli"
+    "B": "Following / later",
+    "C": "Final / ultimate",
+    "D": "Recent / modern"
    },
    "answer": "A",
    "explanation": "Correct answer: Prior / previous. Subsequent means coming after. Source: PMS GK PDF p.261.",
@@ -2644,14 +2974,102 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4745,
+   "srcId": "pms-gk-4745",
+   "text": "'A Gordian knot' means?",
+   "options": {
+    "A": "An easy victory",
+    "B": "An intricate problem",
+    "C": "A binding oath",
+    "D": "A cure for all problems"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: An intricate problem. Alexander the Great is said to have cut the Gordian knot with his sword. Source: PMS GK PDF p.261.",
+   "section": "PMS/PPSC Past Papers · J-14 · PPSC Assistant BS-16 (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.261"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4782,
+   "srcId": "pms-gk-4782",
+   "text": "'Contraband' means?",
+   "options": {
+    "A": "Goods whose customs duty has been paid",
+    "B": "Goods whose sale is reserved for soldiers",
+    "C": "Goods whose origin is a friendly state",
+    "D": "Goods whose import or export is banned"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Goods whose import or export is banned. Smuggling is the act of moving contraband. Source: PMS GK PDF p.263.",
+   "section": "PMS/PPSC Past Papers · J-15 · PPSC Assistant (S&GAD) 2019 – Paper 2",
+   "sources": [
+    "PMS GK PDF p.263"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4818,
+   "srcId": "pms-gk-4818",
+   "text": "Study of handwriting?",
+   "options": {
+    "A": "Calligraphy",
+    "B": "Paleography",
+    "C": "Graphology",
+    "D": "Orthography"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Graphology. Calligraphy is decorative writing. Source: PMS GK PDF p.265.",
+   "section": "PMS/PPSC Past Papers · J-15 · PPSC Assistant (S&GAD) 2019 – Paper 2",
+   "sources": [
+    "PMS GK PDF p.265"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4826,
+   "srcId": "pms-gk-4826",
+   "text": "'Robbers often act in ___ with police.'",
+   "options": {
+    "A": "Collision",
+    "B": "Collusion",
+    "C": "Confusion",
+    "D": "Collection"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Collusion. is a secret agreement to cheat. Source: PMS GK PDF p.265.",
+   "section": "PMS/PPSC Past Papers · J-15 · PPSC Assistant (S&GAD) 2019 – Paper 2",
+   "sources": [
+    "PMS GK PDF p.265"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4827,
    "srcId": "pms-gk-4827",
    "text": "'Zenith' means?",
    "options": {
-    "A": "Z.A. Bhutto",
-    "B": "Pisa, Italy",
+    "A": "The lowest point",
+    "B": "A midpoint",
     "C": "The highest point",
-    "D": "Intention / resolve to visit"
+    "D": "The horizon"
    },
    "answer": "C",
    "explanation": "Correct answer: The highest point. Its opposite is nadir. Source: PMS GK PDF p.265.",
@@ -2670,10 +3088,10 @@
    "srcId": "pms-gk-4828",
    "text": "'To worship the rising sun' means?",
    "options": {
-    "A": "Haitham bin Tariq",
+    "A": "To praise a ruler already in decline",
     "B": "To flatter a person rising to power",
-    "C": "Yaoundé, Cameroon",
-    "D": "Gabriel Boric"
+    "C": "To greet the sun at dawn",
+    "D": "To abandon a failing leader"
    },
    "answer": "B",
    "explanation": "Correct answer: To flatter a person rising to power. It is close to 'currying favour'. Source: PMS GK PDF p.265.",
@@ -2693,9 +3111,9 @@
    "text": "'Pro bono publico' means?",
    "options": {
     "A": "For the public good",
-    "B": "Arif Habib",
-    "C": "Chagai, Balochistan",
-    "D": "Hazrat Safiyya"
+    "B": "For a private fee",
+    "C": "In one's own interest",
+    "D": "Before a public trial"
    },
    "answer": "A",
    "explanation": "Correct answer: For the public good. 'Pro bono' work is free legal service. Source: PMS GK PDF p.265.",
@@ -2710,14 +3128,36 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4872,
+   "srcId": "pms-gk-4872",
+   "text": "Orthography is the study of?",
+   "options": {
+    "A": "Handwriting",
+    "B": "Pronunciation",
+    "C": "Spelling",
+    "D": "Word origins"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Spelling. Calligraphy is handwriting as art. Source: PMS GK PDF p.267.",
+   "section": "PMS/PPSC Past Papers · J-16 · PPSC Junior Clerk (S&GAD) 2019 – Paper 2",
+   "sources": [
+    "PMS GK PDF p.267"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4880,
    "srcId": "pms-gk-4880",
    "text": "'Rob Peter to pay Paul' means?",
    "options": {
     "A": "Pay one debt by creating another",
-    "B": "About 8 minutes 20 seconds",
-    "C": "Malic acid",
-    "D": "Refraction of light"
+    "B": "Favour one friend over another",
+    "C": "Postpone paying a debt",
+    "D": "Take charity from the Church"
    },
    "answer": "A",
    "explanation": "Correct answer: Pay one debt by creating another. It is a common idiom question. Source: PMS GK PDF p.268.",
@@ -2736,10 +3176,10 @@
    "srcId": "pms-gk-4881",
    "text": "'All at sea' means?",
    "options": {
-    "A": "Deng Xiaoping",
+    "A": "Confident / certain",
     "B": "Confused / puzzled",
-    "C": "Two different sciences",
-    "D": "Port Qasim"
+    "C": "Angry / hostile",
+    "D": "Ready / prepared"
    },
    "answer": "B",
    "explanation": "Correct answer: Confused / puzzled. Example: 'I was all at sea in the exam hall.' Source: PMS GK PDF p.268.",
@@ -2758,9 +3198,9 @@
    "srcId": "pms-gk-4882",
    "text": "'Fender bender' means?",
    "options": {
-    "A": "Hazrat Ayyub",
-    "B": "Al-Baqarah (286 verses) / Al-Kawthar",
-    "C": "Demis Hassabis & John Jumper",
+    "A": "A serious road crash",
+    "B": "A scratched bumper only",
+    "C": "A parking ticket",
     "D": "A minor car accident"
    },
    "answer": "D",
@@ -2780,9 +3220,9 @@
    "srcId": "pms-gk-4883",
    "text": "'Sub judice' means?",
    "options": {
-    "A": "Hazrat Hafsa",
-    "B": "Islamic history",
-    "C": "8:45",
+    "A": "Already decided by the court",
+    "B": "Outside a court's power",
+    "C": "Pending a new statute",
     "D": "Under judicial consideration"
    },
    "answer": "D",
@@ -2798,14 +3238,36 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 4884,
+   "srcId": "pms-gk-4884",
+   "text": "'I prefer tea ___ coffee.'",
+   "options": {
+    "A": "from",
+    "B": "than",
+    "C": "to",
+    "D": "with"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: to. 'Prefer X to Y'. Using 'than' is a common mistake. Source: PMS GK PDF p.268.",
+   "section": "PMS/PPSC Past Papers · J-16 · PPSC Junior Clerk (S&GAD) 2019 – Paper 2",
+   "sources": [
+    "PMS GK PDF p.268"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 4928,
    "srcId": "pms-gk-4928",
    "text": "Synonym of 'Serene'?",
    "options": {
-    "A": "Green Line",
+    "A": "Stormy / violent",
     "B": "Calm / peaceful",
-    "C": "Khanpur Dam",
-    "D": "Abdul Qadir"
+    "C": "Harsh / severe",
+    "D": "Gloomy / mournful"
    },
    "answer": "B",
    "explanation": "Correct answer: Calm / peaceful. Its opposite is turbulent. Source: PMS GK PDF p.270.",
@@ -2824,10 +3286,10 @@
    "srcId": "pms-gk-4929",
    "text": "Antonym of 'Restive'?",
    "options": {
-    "A": "Japan",
-    "B": "Ghanche",
+    "A": "Restless",
+    "B": "Agitated",
     "C": "Calm",
-    "D": "Faster"
+    "D": "Uneasy"
    },
    "answer": "C",
    "explanation": "Correct answer: Calm. Restive means restless. Source: PMS GK PDF p.270.",
@@ -2846,9 +3308,9 @@
    "srcId": "pms-gk-4930",
    "text": "'Fallacious' means?",
    "options": {
-    "A": "Sibi Mela",
-    "B": "Article 153",
-    "C": "Central equatorial Pacific",
+    "A": "Accurate / true",
+    "B": "Falling / declining",
+    "C": "Complicated / obscure",
     "D": "Misleading / false"
    },
    "answer": "D",
@@ -2868,13 +3330,35 @@
    "srcId": "pms-gk-4931",
    "text": "'Alma mater' means?",
    "options": {
-    "A": "Zaid bin Thabit",
-    "B": "iCube-Qamar, on China's Chang'e-6",
+    "A": "One's mother country",
+    "B": "One's first employer",
     "C": "One's former school or university",
-    "D": "Stop at the very start"
+    "D": "One's family home"
    },
    "answer": "C",
    "explanation": "Correct answer: One's former school or university. It is Latin for 'nourishing mother'. Source: PMS GK PDF p.271.",
+   "section": "PMS/PPSC Past Papers · J-17 · PPSC Personal Assistant & Assistant (S&GAD)",
+   "sources": [
+    "PMS GK PDF p.271"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4932,
+   "srcId": "pms-gk-4932",
+   "text": "'Akbar will look ___ my work while I'm away.'",
+   "options": {
+    "A": "from",
+    "B": "after",
+    "C": "with",
+    "D": "to"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: after. 'Look after' means take care of. 'Look into' means investigate. Source: PMS GK PDF p.271.",
    "section": "PMS/PPSC Past Papers · J-17 · PPSC Personal Assistant & Assistant (S&GAD)",
    "sources": [
     "PMS GK PDF p.271"
@@ -2890,10 +3374,10 @@
    "srcId": "pms-gk-4980",
    "text": "Synonym of 'Vocation'?",
    "options": {
-    "A": "Monday",
+    "A": "Vacation",
     "B": "Occupation",
-    "C": "Sukkur",
-    "D": "Parasitology"
+    "C": "Avocation",
+    "D": "Location"
    },
    "answer": "B",
    "explanation": "Correct answer: Occupation. Vocational training means job skills. Source: PMS GK PDF p.273.",
@@ -2912,13 +3396,35 @@
    "srcId": "pms-gk-4981",
    "text": "'De facto' means?",
    "options": {
-    "A": "Zhu Rongji",
+    "A": "By law",
     "B": "In reality",
-    "C": "Muhammad Ali Sadpara",
-    "D": "Balochistan Muslim League"
+    "C": "After the fact",
+    "D": "In good faith"
    },
    "answer": "B",
    "explanation": "Correct answer: In reality. De jure means by law. Source: PMS GK PDF p.273.",
+   "section": "PMS/PPSC Past Papers · J-18 · PPSC Assistant BS-16 (S&GAD & Punjab Police)",
+   "sources": [
+    "PMS GK PDF p.273"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 4982,
+   "srcId": "pms-gk-4982",
+   "text": "A person devoted to others' welfare?",
+   "options": {
+    "A": "Egoist",
+    "B": "Misanthrope",
+    "C": "Altruist",
+    "D": "Ascetic"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Altruist. An egoist is the opposite. Source: PMS GK PDF p.273.",
    "section": "PMS/PPSC Past Papers · J-18 · PPSC Assistant BS-16 (S&GAD & Punjab Police)",
    "sources": [
     "PMS GK PDF p.273"
@@ -2934,10 +3440,10 @@
    "srcId": "pms-gk-4983",
    "text": "'Give up the ghost' means?",
    "options": {
-    "A": "Paul Biya",
-    "B": "Israeli strike on Doha, Qatar",
+    "A": "To abandon a plan",
+    "B": "To faint from fear",
     "C": "To die",
-    "D": "Muhammad Bashir"
+    "D": "To reveal a secret"
    },
    "answer": "C",
    "explanation": "Correct answer: To die. The phrase is also used for machines. Source: PMS GK PDF p.273.",
@@ -2957,9 +3463,9 @@
    "text": "Antonym of 'Dilettante'?",
    "options": {
     "A": "Professional / expert",
-    "B": "Vinson Massif",
-    "C": "Ahmad Shah Abdali defeated the Marathas",
-    "D": "Ahmed Aboul Gheit"
+    "B": "Amateur / dabbler",
+    "C": "Beginner / novice",
+    "D": "Idler / loafer"
    },
    "answer": "A",
    "explanation": "Correct answer: Professional / expert. A dilettante is an amateur. Source: PMS GK PDF p.273.",
@@ -2974,17 +3480,17 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 4986,
-   "srcId": "pms-gk-4986",
-   "text": "'آفتاب لب بام' means?",
+   "id": 4985,
+   "srcId": "pms-gk-4985",
+   "text": "'Add ___ to injury.'",
    "options": {
-    "A": "Hazrat Hanzala",
-    "B": "Near the end of life",
-    "C": "24 days",
-    "D": "Nixon Doctrine"
+    "A": "blame",
+    "B": "insult",
+    "C": "pain",
+    "D": "salt"
    },
    "answer": "B",
-   "explanation": "Correct answer: Near the end of life. It literally means the sun on the edge of the roof. Source: PMS GK PDF p.273.",
+   "explanation": "Correct answer: insult. Make a bad situation worse. Source: PMS GK PDF p.273.",
    "section": "PMS/PPSC Past Papers · J-18 · PPSC Assistant BS-16 (S&GAD & Punjab Police)",
    "sources": [
     "PMS GK PDF p.273"
@@ -3000,9 +3506,9 @@
    "srcId": "pms-gk-5039",
    "text": "'Out of the blue' means?",
    "options": {
-    "A": "CENTCOM",
-    "B": "Persian",
-    "C": "Lion",
+    "A": "Very rarely",
+    "B": "In deep sadness",
+    "C": "With prior notice",
     "D": "Unexpectedly"
    },
    "answer": "D",
@@ -3022,9 +3528,9 @@
    "srcId": "pms-gk-5040",
    "text": "Antonym of 'Profusion'?",
    "options": {
-    "A": "Chicago",
-    "B": "Tehran",
-    "C": "Algebra",
+    "A": "Abundance",
+    "B": "Plenty",
+    "C": "Surplus",
     "D": "Scarcity"
    },
    "answer": "D",
@@ -3045,9 +3551,9 @@
    "text": "'Cheek by jowl' means?",
    "options": {
     "A": "Very close together",
-    "B": "Abraham Lincoln",
-    "C": "Bill Gates and Paul Allen",
-    "D": "Ibrahim (AS) and Nimrod's fire"
+    "B": "Far apart",
+    "C": "Bitterly hostile",
+    "D": "Secretly envious"
    },
    "answer": "A",
    "explanation": "Correct answer: Very close together. Example: houses packed cheek by jowl. Source: PMS GK PDF p.276.",
@@ -3066,13 +3572,35 @@
    "srcId": "pms-gk-5089",
    "text": "'At daggers drawn' means?",
    "options": {
-    "A": "Quetta and Sibi",
+    "A": "On very close terms",
     "B": "Bitterly hostile",
-    "C": "Vienna, Bratislava, Budapest, Belgrade",
-    "D": "Europe (Spain) and Africa"
+    "C": "Officially reconciled",
+    "D": "Quietly amused"
    },
    "answer": "B",
    "explanation": "Correct answer: Bitterly hostile. Example: the two families were at daggers drawn. Source: PMS GK PDF p.278.",
+   "section": "PMS/PPSC Past Papers · J-20 · PPSC Assistant BS-16 (S&GAD & Police) 2024 –",
+   "sources": [
+    "PMS GK PDF p.278"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5090,
+   "srcId": "pms-gk-5090",
+   "text": "Pride: Lions::?: Geese",
+   "options": {
+    "A": "School",
+    "B": "Murder",
+    "C": "Gaggle",
+    "D": "Pod"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Gaggle. Other group nouns: a school of fish and a murder of crows. Source: PMS GK PDF p.278.",
    "section": "PMS/PPSC Past Papers · J-20 · PPSC Assistant BS-16 (S&GAD & Police) 2024 –",
    "sources": [
     "PMS GK PDF p.278"
@@ -3088,10 +3616,10 @@
    "srcId": "pms-gk-5091",
    "text": "Antonym of 'Diligent'?",
    "options": {
-    "A": "Estuaries",
+    "A": "Industrious",
     "B": "Indolent",
-    "C": "Sedimentary",
-    "D": "Transparent"
+    "C": "Assiduous",
+    "D": "Painstaking"
    },
    "answer": "B",
    "explanation": "Correct answer: Indolent. Diligent means hard-working. Source: PMS GK PDF p.278.",
@@ -3106,17 +3634,39 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5098,
-   "srcId": "pms-gk-5098",
-   "text": "A parenthetical clause in Urdu grammar is called?",
+   "id": 5092,
+   "srcId": "pms-gk-5092",
+   "text": "'Money makes the ___ go.'",
    "options": {
-    "A": "Jumla-e-Mo'tarza",
-    "B": "Chelsea",
-    "C": "Buner",
-    "D": "Hyderabad"
+    "A": "sheep",
+    "B": "mare",
+    "C": "goat",
+    "D": "bull"
    },
-   "answer": "A",
-   "explanation": "Correct answer: Jumla-e-Mo'tarza. It is a sentence interrupting another sentence. Source: PMS GK PDF p.279.",
+   "answer": "B",
+   "explanation": "Correct answer: mare. It is a proverb about the power of money. Source: PMS GK PDF p.278.",
+   "section": "PMS/PPSC Past Papers · J-20 · PPSC Assistant BS-16 (S&GAD & Police) 2024 –",
+   "sources": [
+    "PMS GK PDF p.278"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5093,
+   "srcId": "pms-gk-5093",
+   "text": "One who works only for money?",
+   "options": {
+    "A": "Volunteer",
+    "B": "Philanthropist",
+    "C": "Mercenary",
+    "D": "Ascetic"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Mercenary. The word is also used for hired soldiers. Source: PMS GK PDF p.279.",
    "section": "PMS/PPSC Past Papers · J-20 · PPSC Assistant BS-16 (S&GAD & Police) 2024 –",
    "sources": [
     "PMS GK PDF p.279"
@@ -3128,20 +3678,42 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5099,
-   "srcId": "pms-gk-5099",
-   "text": "'مٹھی گرم کرنا' means?",
+   "id": 5116,
+   "srcId": "pms-gk-5116",
+   "text": "Fear of heights?",
    "options": {
-    "A": "Heat, fuel and oxygen",
-    "B": "Doppler effect",
-    "C": "To bribe",
-    "D": "Vitamin A"
+    "A": "Claustrophobia",
+    "B": "Agoraphobia",
+    "C": "Hydrophobia",
+    "D": "Acrophobia"
    },
-   "answer": "C",
-   "explanation": "Correct answer: To bribe. It is a common idiom. Source: PMS GK PDF p.279.",
-   "section": "PMS/PPSC Past Papers · J-20 · PPSC Assistant BS-16 (S&GAD & Police) 2024 –",
+   "answer": "D",
+   "explanation": "Correct answer: Acrophobia. Claustrophobia is fear of enclosed spaces and hydrophobia fear of water. Source: PMS GK PDF p.280.",
+   "section": "PMS/PPSC Past Papers · J-21 · PPSC Assistant (S&GAD) 2024 – Paper 3",
    "sources": [
-    "PMS GK PDF p.279"
+    "PMS GK PDF p.280"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5147,
+   "srcId": "pms-gk-5147",
+   "text": "'Keep the wolf from the ___.'",
+   "options": {
+    "A": "gate",
+    "B": "door",
+    "C": "threshold",
+    "D": "window"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: door. It means avoiding poverty. Source: PMS GK PDF p.281.",
+   "section": "PMS/PPSC Past Papers · J-21 · PPSC Assistant (S&GAD) 2024 – Paper 3",
+   "sources": [
+    "PMS GK PDF p.281"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -3154,9 +3726,9 @@
    "srcId": "pms-gk-5148",
    "text": "Synonym of 'Vogue'?",
    "options": {
-    "A": "Abbottabad",
-    "B": "Boxing",
-    "C": "Euclid",
+    "A": "Custom",
+    "B": "Tradition",
+    "C": "Habit",
     "D": "Fashion"
    },
    "answer": "D",
@@ -3176,10 +3748,10 @@
    "srcId": "pms-gk-5149",
    "text": "'A bolt from the blue' means?",
    "options": {
-    "A": "GMT/UTC +5",
-    "B": "Zarghun Ghar",
+    "A": "A storm arriving under a clear sky",
+    "B": "A long-expected change",
     "C": "A sudden, unexpected event",
-    "D": "Atacama Desert"
+    "D": "A warning of coming danger"
    },
    "answer": "C",
    "explanation": "Correct answer: A sudden, unexpected event. A similar phrase is 'out of the blue'. Source: PMS GK PDF p.281.",
@@ -3194,17 +3766,39 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5155,
-   "srcId": "pms-gk-5155",
-   "text": "'Darya-e-Latafat' (Urdu grammar) was co-written by Insha with?",
+   "id": 5150,
+   "srcId": "pms-gk-5150",
+   "text": "'A cheque ___ fifty thousand rupees.'",
    "options": {
-    "A": "Beijing's imperial palace",
-    "B": "Rouble / Lira",
-    "C": "Treaty of Versailles",
-    "D": "Mirza Muhammad Hasan Qateel"
+    "A": "at",
+    "B": "to",
+    "C": "for",
+    "D": "with"
    },
-   "answer": "D",
-   "explanation": "Correct answer: Mirza Muhammad Hasan Qateel. It was written in 1807. Source: PMS GK PDF p.281.",
+   "answer": "C",
+   "explanation": "Correct answer: for. It also means 'a cheque of'. Source: PMS GK PDF p.281.",
+   "section": "PMS/PPSC Past Papers · J-21 · PPSC Assistant (S&GAD) 2024 – Paper 3",
+   "sources": [
+    "PMS GK PDF p.281"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5151,
+   "srcId": "pms-gk-5151",
+   "text": "Miser: Spend:: Taciturn:?",
+   "options": {
+    "A": "Listen",
+    "B": "Write",
+    "C": "Speak",
+    "D": "Shout"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Speak. A miser avoids spending; a taciturn person avoids speaking. Source: PMS GK PDF p.281.",
    "section": "PMS/PPSC Past Papers · J-21 · PPSC Assistant (S&GAD) 2024 – Paper 3",
    "sources": [
     "PMS GK PDF p.281"
@@ -3220,10 +3814,10 @@
    "srcId": "pms-gk-5210",
    "text": "Synonym of 'Taciturn'?",
    "options": {
-    "A": "Interferon",
+    "A": "Garrulous",
     "B": "Reserved",
-    "C": "Rubai",
-    "D": "UNFPA"
+    "C": "Gloomy",
+    "D": "Secretive"
    },
    "answer": "B",
    "explanation": "Correct answer: Reserved. A taciturn person speaks little. Source: PMS GK PDF p.284.",
@@ -3242,10 +3836,10 @@
    "srcId": "pms-gk-5211",
    "text": "Antonym of 'Skirmish'?",
    "options": {
-    "A": "Tagus",
+    "A": "Battle",
     "B": "Truce",
-    "C": "PAEC",
-    "D": "Mango"
+    "C": "Clash",
+    "D": "Raid"
    },
    "answer": "B",
    "explanation": "Correct answer: Truce. A skirmish is a small fight. Source: PMS GK PDF p.284.",
@@ -3265,9 +3859,9 @@
    "text": "'Lock, stock and barrel' means?",
    "options": {
     "A": "Completely",
-    "B": "Chishtiya",
-    "C": "Switch",
-    "D": "Zero"
+    "B": "Piece by piece",
+    "C": "At gunpoint",
+    "D": "Reluctantly"
    },
    "answer": "A",
    "explanation": "Correct answer: Completely. The phrase comes from the parts of a gun. Source: PMS GK PDF p.284.",
@@ -3287,9 +3881,9 @@
    "text": "'French leave' means?",
    "options": {
     "A": "Leaving without permission",
-    "B": "Gravitational pull of the Moon",
-    "C": "Alfred Nobel",
-    "D": "Average Earth–Sun distance"
+    "B": "A formal farewell",
+    "C": "A holiday in France",
+    "D": "Leave granted in advance"
    },
    "answer": "A",
    "explanation": "Correct answer: Leaving without permission. Similar to being 'AWOL'. Source: PMS GK PDF p.284.",
@@ -3304,20 +3898,20 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5217,
-   "srcId": "pms-gk-5217",
-   "text": "'Bal-e-Jibril' means?",
+   "id": 5244,
+   "srcId": "pms-gk-5244",
+   "text": "Synonym of 'Picayune'?",
    "options": {
-    "A": "Chief Election Commissioner",
-    "B": "A.K. Fazlul Haq",
-    "C": "Articles 62 and 63",
-    "D": "Gabriel's wing"
+    "A": "Grand / significant",
+    "B": "Paltry / trivial",
+    "C": "Vast / immense",
+    "D": "Costly / precious"
    },
-   "answer": "D",
-   "explanation": "Correct answer: Gabriel's wing. Bang-e-Dra means 'Call of the Marching Bell'. Source: PMS GK PDF p.285.",
-   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "answer": "B",
+   "explanation": "Correct answer: Paltry / trivial. It is an American usage. Source: PMS GK PDF p.286.",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
    "sources": [
-    "PMS GK PDF p.285"
+    "PMS GK PDF p.286"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -3326,17 +3920,17 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5244,
-   "srcId": "pms-gk-5244",
-   "text": "Synonym of 'Picayune'?",
+   "id": 5245,
+   "srcId": "pms-gk-5245",
+   "text": "Gerrymander: Divide:: Filibuster:?",
    "options": {
-    "A": "Liberation Day",
-    "B": "Paltry / trivial",
-    "C": "Apollo 17",
-    "D": "Murat Kurum"
+    "A": "Debate",
+    "B": "Veto",
+    "C": "Delay",
+    "D": "Adjourn"
    },
-   "answer": "B",
-   "explanation": "Correct answer: Paltry / trivial. It is an American usage. Source: PMS GK PDF p.286.",
+   "answer": "C",
+   "explanation": "Correct answer: Delay. A filibuster is a long speech to block a vote. Source: PMS GK PDF p.286.",
    "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
    "sources": [
     "PMS GK PDF p.286"
@@ -3352,13 +3946,35 @@
    "srcId": "pms-gk-5246",
    "text": "Synonym of 'Stentorian'?",
    "options": {
-    "A": "Nuclear fusion",
-    "B": "Lake Superior",
+    "A": "Very soft",
+    "B": "Very harsh",
     "C": "Very loud",
-    "D": "Yuri Gagarin"
+    "D": "Very brief"
    },
    "answer": "C",
    "explanation": "Correct answer: Very loud. It comes from Stentor, a herald in the Iliad. Source: PMS GK PDF p.286.",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "sources": [
+    "PMS GK PDF p.286"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5247,
+   "srcId": "pms-gk-5247",
+   "text": "'You are no match ___ him.'",
+   "options": {
+    "A": "with",
+    "B": "for",
+    "C": "by",
+    "D": "of"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: for. The idiom is 'no match for'. Source: PMS GK PDF p.286.",
    "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
    "sources": [
     "PMS GK PDF p.286"
@@ -3374,10 +3990,10 @@
    "srcId": "pms-gk-5248",
    "text": "Antonym of 'Demur'?",
    "options": {
-    "A": "Kyrylo Budanov",
-    "B": "Delcy Rodríguez",
+    "A": "Object / protest",
+    "B": "Hesitate / pause",
     "C": "Accept / agree",
-    "D": "Lee Jae-myung"
+    "D": "Refuse / decline"
    },
    "answer": "C",
    "explanation": "Correct answer: Accept / agree. Demur means to object. Source: PMS GK PDF p.286.",
@@ -3392,20 +4008,20 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5253,
-   "srcId": "pms-gk-5253",
-   "text": "'ہاتھ ملنا' means?",
+   "id": 5284,
+   "srcId": "pms-gk-5284",
+   "text": "'One hand ___ the other.'",
    "options": {
-    "A": "Paris Agreement",
-    "B": "To regret",
-    "C": "Night blindness",
-    "D": "Adenine, Thymine, Guanine, Cytosine"
+    "A": "pushes",
+    "B": "cleans",
+    "C": "washes",
+    "D": "wipes"
    },
-   "answer": "B",
-   "explanation": "Correct answer: To regret. Literally it means rubbing hands. Source: PMS GK PDF p.286.",
-   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "answer": "C",
+   "explanation": "Correct answer: washes. It means mutual help. Source: PMS GK PDF p.288.",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
    "sources": [
-    "PMS GK PDF p.286"
+    "PMS GK PDF p.288"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -3419,9 +4035,9 @@
    "text": "Antonym of 'Éclat'?",
    "options": {
     "A": "Dullness",
-    "B": "Indus",
-    "C": "Halite",
-    "D": "Multan"
+    "B": "Brilliance",
+    "C": "Splendor",
+    "D": "Renown"
    },
    "answer": "A",
    "explanation": "Correct answer: Dullness. Éclat means brilliant success. Source: PMS GK PDF p.288.",
@@ -3441,9 +4057,9 @@
    "text": "Synonym of 'Lissome'?",
    "options": {
     "A": "Supple / agile",
-    "B": "Edwin Hubble",
-    "C": "Faiz Ahmed Faiz",
-    "D": "Something good that seemed bad at first"
+    "B": "Stiff / rigid",
+    "C": "Heavy / clumsy",
+    "D": "Slow / awkward"
    },
    "answer": "A",
    "explanation": "Correct answer: Supple / agile. A dancer's body is often called lissome. Source: PMS GK PDF p.288.",
@@ -3458,17 +4074,39 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5293,
-   "srcId": "pms-gk-5293",
-   "text": "'پانی پانی ہونا / کرنا' means?",
+   "id": 5287,
+   "srcId": "pms-gk-5287",
+   "text": "'A drowning man catches at a ___.'",
    "options": {
-    "A": "Venus by closest approach",
-    "B": "To be deeply ashamed / to shame",
-    "C": "Alessandro Volta",
-    "D": "Deputy Nazir Ahmad"
+    "A": "branch",
+    "B": "stick",
+    "C": "rope",
+    "D": "straw"
    },
-   "answer": "B",
-   "explanation": "Correct answer: To be deeply ashamed / to shame. Sweating with shame. Source: PMS GK PDF p.288.",
+   "answer": "D",
+   "explanation": "Correct answer: straw. Compare the Urdu ''ڈوبتے کو تنکے کا سہارا. Source: PMS GK PDF p.288.",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "sources": [
+    "PMS GK PDF p.288"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5288,
+   "srcId": "pms-gk-5288",
+   "text": "'Annoyed ___ her remarks.'",
+   "options": {
+    "A": "at",
+    "B": "with",
+    "C": "by",
+    "D": "about"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: at. You are annoyed 'with' a person but 'at' a thing. Source: PMS GK PDF p.288.",
    "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
    "sources": [
     "PMS GK PDF p.288"
@@ -3484,13 +4122,35 @@
    "srcId": "pms-gk-5313",
    "text": "Antonym of 'Droll'?",
    "options": {
-    "A": "Troposphere",
-    "B": "Joule",
+    "A": "Jovial",
+    "B": "Comical",
     "C": "Solemn",
-    "D": "Malaria"
+    "D": "Whimsical"
    },
    "answer": "C",
    "explanation": "Correct answer: Solemn. Droll means amusing. Source: PMS GK PDF p.289.",
+   "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
+   "sources": [
+    "PMS GK PDF p.289"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5314,
+   "srcId": "pms-gk-5314",
+   "text": "'A burnt child ___ the fire.'",
+   "options": {
+    "A": "loves",
+    "B": "seeks",
+    "C": "ignores",
+    "D": "dreads"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: dreads. Experience teaches caution. Source: PMS GK PDF p.289.",
    "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
    "sources": [
     "PMS GK PDF p.289"
@@ -3507,12 +4167,34 @@
    "text": "Antonym of 'Malodorous'?",
    "options": {
     "A": "Fragrant",
-    "B": "Ohm",
-    "C": "Denali",
-    "D": "Kwacha"
+    "B": "Fetid",
+    "C": "Rancid",
+    "D": "Noisome"
    },
    "answer": "A",
    "explanation": "Correct answer: Fragrant. Malodorous means foul-smelling. Source: PMS GK PDF p.289.",
+   "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
+   "sources": [
+    "PMS GK PDF p.289"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5316,
+   "srcId": "pms-gk-5316",
+   "text": "'Is he a party ___ the crime?'",
+   "options": {
+    "A": "in",
+    "B": "of",
+    "C": "to",
+    "D": "for"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: to. It means being involved. Source: PMS GK PDF p.289.",
    "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
    "sources": [
     "PMS GK PDF p.289"
@@ -3529,9 +4211,9 @@
    "text": "Antonym of 'Truculent'?",
    "options": {
     "A": "Gentle",
-    "B": "Badr",
-    "C": "SiO₂",
-    "D": "Jamuna"
+    "B": "Fierce",
+    "C": "Belligerent",
+    "D": "Hostile"
    },
    "answer": "A",
    "explanation": "Correct answer: Gentle. Truculent means aggressive. Source: PMS GK PDF p.289.",
@@ -3546,57 +4228,13 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5324,
-   "srcId": "pms-gk-5324",
-   "text": "'بلی کے بھاگوں چھینکا ٹوٹا' means?",
-   "options": {
-    "A": "South Africa beat Australia",
-    "B": "Department of Defense",
-    "C": "An unexpected windfall",
-    "D": "Dr Muhammad Yunus"
-   },
-   "answer": "C",
-   "explanation": "Correct answer: An unexpected windfall. Luck by chance. Source: PMS GK PDF p.290.",
-   "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
-   "sources": [
-    "PMS GK PDF p.290"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "i",
-   "syllabusSubPoint": "all"
-  },
-  {
-   "id": 5325,
-   "srcId": "pms-gk-5325",
-   "text": "'لاتوں کے بھوت باتوں سے نہیں مانتے' means?",
-   "options": {
-    "A": "6th census",
-    "B": "The wicked only respond to force",
-    "C": "Sun Yat-sen",
-    "D": "US linguist and public intellectual"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: The wicked only respond to force. It is a common idiom. Source: PMS GK PDF p.290.",
-   "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
-   "sources": [
-    "PMS GK PDF p.290"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "i",
-   "syllabusSubPoint": "all"
-  },
-  {
    "id": 5350,
    "srcId": "pms-gk-5350",
    "text": "Antonym of 'Gumption'?",
    "options": {
-    "A": "Electromagnetism",
-    "B": "Three",
-    "C": "Libya",
+    "A": "Initiative",
+    "B": "Enterprise",
+    "C": "Shrewdness",
     "D": "Apathy"
    },
    "answer": "D",
@@ -3616,13 +4254,35 @@
    "srcId": "pms-gk-5351",
    "text": "Synonym of 'Termagant'?",
    "options": {
-    "A": "Mojtaba Khamenei",
+    "A": "Coward / poltroon",
     "B": "Shrew / virago",
-    "C": "Marjane Satrapi",
-    "D": "Fatima Zahra"
+    "C": "Saint / angel",
+    "D": "Scholar / savant"
    },
    "answer": "B",
    "explanation": "Correct answer: Shrew / virago. It means a quarrelsome woman. Source: PMS GK PDF p.291.",
+   "section": "PMS/PPSC Past Papers · J-26 · PPSC Assistant 2026 (Paper 5)",
+   "sources": [
+    "PMS GK PDF p.291"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5352,
+   "srcId": "pms-gk-5352",
+   "text": "Coif: Hair:: Score:?",
+   "options": {
+    "A": "Game",
+    "B": "Drama",
+    "C": "Theatre",
+    "D": "Music"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Music. An arrangement of each. Source: PMS GK PDF p.291.",
    "section": "PMS/PPSC Past Papers · J-26 · PPSC Assistant 2026 (Paper 5)",
    "sources": [
     "PMS GK PDF p.291"
@@ -3638,10 +4298,10 @@
    "srcId": "pms-gk-5395",
    "text": "Antonym of 'Destitute'?",
    "options": {
-    "A": "Redo",
-    "B": "Eratosthenes",
+    "A": "Indigent",
+    "B": "Impoverished",
     "C": "Affluent",
-    "D": "Ghubar-e-Ayyam"
+    "D": "Penurious"
    },
    "answer": "C",
    "explanation": "Correct answer: Affluent. Destitute means extremely poor. Source: PMS GK PDF p.293.",
@@ -3661,9 +4321,9 @@
    "text": "'Break a leg' means?",
    "options": {
     "A": "Good luck",
-    "B": "The US and the Afghan Taliban",
-    "C": "Indus Basin Irrigation System",
-    "D": "Bad money drives out good"
+    "B": "Suffer an injury",
+    "C": "Take a bold risk",
+    "D": "Leave at once"
    },
    "answer": "A",
    "explanation": "Correct answer: Good luck. Actors say it before a performance. Source: PMS GK PDF p.293.",
@@ -3678,42 +4338,20 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5506,
-   "srcId": "pms-gk-5506",
-   "text": "'ناک کا بال ہونا' means?",
+   "id": 5397,
+   "srcId": "pms-gk-5397",
+   "text": "'No sooner had he arrived ___ it rained.'",
    "options": {
-    "A": "Philately / numismatics",
-    "B": "Qurratulain Hyder",
-    "C": "Zainab, Ruqayyah, Umm Kulthum, Fatima",
-    "D": "To be very dear / influential"
+    "A": "then",
+    "B": "than",
+    "C": "when",
+    "D": "that"
    },
-   "answer": "D",
-   "explanation": "Correct answer: To be very dear / influential. It is said of a favourite. Source: PMS GK PDF p.299.",
-   "section": "PMS/PPSC Past Papers · J-30 · PPSC Sergeant / Senior Inspector /",
+   "answer": "B",
+   "explanation": "Correct answer: than. 'Hardly' goes with 'when'. Source: PMS GK PDF p.293.",
+   "section": "PMS/PPSC Past Papers · J-27 · PPSC Assistant BS-16 2026",
    "sources": [
-    "PMS GK PDF p.299"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "i",
-   "syllabusSubPoint": "all"
-  },
-  {
-   "id": 5507,
-   "srcId": "pms-gk-5507",
-   "text": "'طشت از بام ہونا' means?",
-   "options": {
-    "A": "World Bank",
-    "B": "Confused / puzzled",
-    "C": "The blind to write",
-    "D": "A secret becoming public"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: A secret becoming public. It is a common idiom. Source: PMS GK PDF p.299.",
-   "section": "PMS/PPSC Past Papers · J-30 · PPSC Sergeant / Senior Inspector /",
-   "sources": [
-    "PMS GK PDF p.299"
+    "PMS GK PDF p.293"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -3726,10 +4364,10 @@
    "srcId": "pms-gk-5514",
    "text": "Antonym of 'Cajole'?",
    "options": {
-    "A": "Painter, muralist and calligrapher",
-    "B": "Jaime Ferrán",
+    "A": "Coax",
+    "B": "Flatter",
     "C": "Dissuade / deter",
-    "D": "Hazrat Juwairiyah"
+    "D": "Persuade"
    },
    "answer": "C",
    "explanation": "Correct answer: Dissuade / deter. Cajole means to coax. Source: PMS GK PDF p.299.",
@@ -3748,9 +4386,9 @@
    "srcId": "pms-gk-5515",
    "text": "Synonym of 'Benediction'?",
    "options": {
-    "A": "Al-Mamun",
-    "B": "Adobe",
-    "C": "Namibia",
+    "A": "Curse",
+    "B": "Sermon",
+    "C": "Consecration",
     "D": "Blessing"
    },
    "answer": "D",
@@ -3770,9 +4408,9 @@
    "srcId": "pms-gk-5516",
    "text": "'On cloud nine' means?",
    "options": {
-    "A": "Alessandro Volta",
-    "B": "Deputy Nazir Ahmad",
-    "C": "Ankara, Türkiye",
+    "A": "Lost in daydreams",
+    "B": "Feeling deeply unwell",
+    "C": "Bursting with anger",
     "D": "Extremely happy"
    },
    "answer": "D",
@@ -3788,14 +4426,36 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 5517,
+   "srcId": "pms-gk-5517",
+   "text": "'He has refrained ___ smoking.'",
+   "options": {
+    "A": "of",
+    "B": "to",
+    "C": "from",
+    "D": "against"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: from. Refrain from. Source: PMS GK PDF p.299.",
+   "section": "PMS/PPSC Past Papers · J-30 · PPSC Sergeant / Senior Inspector /",
+   "sources": [
+    "PMS GK PDF p.299"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 5518,
    "srcId": "pms-gk-5518",
    "text": "'Hit the nail on the head' means?",
    "options": {
-    "A": "Calm / peaceful",
+    "A": "Work until exhausted",
     "B": "Be exactly right",
-    "C": "Little Boy",
-    "D": "Goods whose import or export is banned"
+    "C": "Speak with deliberate bluntness",
+    "D": "Settle a deal at once"
    },
    "answer": "B",
    "explanation": "Correct answer: Be exactly right. Similar to 'bang on'. Source: PMS GK PDF p.299.",
@@ -3810,13 +4470,35 @@
    "syllabusSubPoint": "all"
   },
   {
+   "id": 5550,
+   "srcId": "pms-gk-5550",
+   "text": "'She takes ___ her grandmother' (resembles)?",
+   "options": {
+    "A": "after",
+    "B": "up",
+    "C": "to",
+    "D": "off"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: after. 'Take up' means to start a hobby. Source: PMS GK PDF p.301.",
+   "section": "PMS/PPSC Past Papers · J-31 · PPSC Assistant Director (General Cadre) 2025 –",
+   "sources": [
+    "PMS GK PDF p.301"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
    "id": 5551,
    "srcId": "pms-gk-5551",
    "text": "Synonym of 'Connoisseur'?",
    "options": {
-    "A": "Nazir Sabir",
-    "B": "Fiji(country island near australia)",
-    "C": "Men's team squash and men's cricket",
+    "A": "A lover of fine food only",
+    "B": "A harsh public critic",
+    "C": "An amateur art student",
     "D": "Expert judge of art or taste"
    },
    "answer": "D",
@@ -3832,57 +4514,13 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5553,
-   "srcId": "pms-gk-5553",
-   "text": "'اندھیر نگری چوپٹ راج' means?",
-   "options": {
-    "A": "Muhammad Waseem",
-    "B": "Marlborough House, London",
-    "C": "Article 245",
-    "D": "Lawlessness / misrule"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: Lawlessness / misrule. It is a famous Bhartendu satire. Source: PMS GK PDF p.301.",
-   "section": "PMS/PPSC Past Papers · J-31 · PPSC Assistant Director (General Cadre) 2025 –",
-   "sources": [
-    "PMS GK PDF p.301"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "i",
-   "syllabusSubPoint": "all"
-  },
-  {
-   "id": 5555,
-   "srcId": "pms-gk-5555",
-   "text": "'آج مرے کل دوسرا دن' means?",
-   "options": {
-    "A": "USA, UK, France, Germany, Italy, Japan, Canada",
-    "B": "The dead are soon forgotten; life is transient",
-    "C": "A program that converses with users in natural language",
-    "D": "Water conducts electricity and spreads burning oil"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: The dead are soon forgotten; life is transient. It is a common idiom. Source: PMS GK PDF p.301.",
-   "section": "PMS/PPSC Past Papers · J-31 · PPSC Assistant Director (General Cadre) 2025 –",
-   "sources": [
-    "PMS GK PDF p.301"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "i",
-   "syllabusSubPoint": "all"
-  },
-  {
    "id": 5595,
    "srcId": "pms-gk-5595",
    "text": "Synonym of 'Abasement'?",
    "options": {
-    "A": "COP21",
-    "B": "Plato",
-    "C": "Sialkot",
+    "A": "Elevation",
+    "B": "Praise",
+    "C": "Dignity",
     "D": "Humiliation"
    },
    "answer": "D",
@@ -3898,17 +4536,17 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5598,
-   "srcId": "pms-gk-5598",
-   "text": "'یوسفِ بے کارواں' means?",
+   "id": 5596,
+   "srcId": "pms-gk-5596",
+   "text": "A verb + -ing used as a noun?",
    "options": {
-    "A": "One left alone and helpless",
-    "B": "Basic Exchange and Cooperation Agreement",
-    "C": "Style manual for research papers",
-    "D": "Freeze Panes"
+    "A": "Participle",
+    "B": "Infinitive",
+    "C": "Gerundive",
+    "D": "Gerund"
    },
-   "answer": "A",
-   "explanation": "Correct answer: One left alone and helpless. It refers to the story of Yusuf. Source: PMS GK PDF p.303.",
+   "answer": "D",
+   "explanation": "Correct answer: Gerund. Example: 'Swimming is fun.' Source: PMS GK PDF p.303.",
    "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
    "sources": [
     "PMS GK PDF p.303"
@@ -3924,13 +4562,35 @@
    "srcId": "pms-gk-5630",
    "text": "Antonym of 'Facsimile'?",
    "options": {
-    "A": "Proteins",
+    "A": "Duplicate",
     "B": "Original",
-    "C": "Swat",
-    "D": "Cyprus"
+    "C": "Replica",
+    "D": "Imitation"
    },
    "answer": "B",
    "explanation": "Correct answer: Original. A facsimile is an exact copy. Source: PMS GK PDF p.305.",
+   "section": "PMS/PPSC Past Papers · J-33 · PPSC General Knowledge & Subject Specific",
+   "sources": [
+    "PMS GK PDF p.305"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5631,
+   "srcId": "pms-gk-5631",
+   "text": "Correct: 'Many a soldier ___ his life.'",
+   "options": {
+    "A": "lose",
+    "B": "lost",
+    "C": "have lost",
+    "D": "are losing"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: lost. 'Many a' takes a singular verb. Source: PMS GK PDF p.305.",
    "section": "PMS/PPSC Past Papers · J-33 · PPSC General Knowledge & Subject Specific",
    "sources": [
     "PMS GK PDF p.305"
@@ -3947,12 +4607,34 @@
    "text": "Antonym of 'Fickle'?",
    "options": {
     "A": "Steadfast",
-    "B": "Dram",
-    "C": "Belgium",
-    "D": "Kathmandu"
+    "B": "Capricious",
+    "C": "Erratic",
+    "D": "Volatile"
    },
    "answer": "A",
    "explanation": "Correct answer: Steadfast. Fickle means changeable. Source: PMS GK PDF p.305.",
+   "section": "PMS/PPSC Past Papers · J-33 · PPSC General Knowledge & Subject Specific",
+   "sources": [
+    "PMS GK PDF p.305"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5633,
+   "srcId": "pms-gk-5633",
+   "text": "Correct spelling?",
+   "options": {
+    "A": "Questionaire",
+    "B": "Questionnare",
+    "C": "Questionnaire",
+    "D": "Questionairre"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Questionnaire. It has a double n. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.305.",
    "section": "PMS/PPSC Past Papers · J-33 · PPSC General Knowledge & Subject Specific",
    "sources": [
     "PMS GK PDF p.305"
@@ -3968,10 +4650,10 @@
    "srcId": "pms-gk-5674",
    "text": "'Kick the bucket' means?",
    "options": {
-    "A": "12th Nabawi",
+    "A": "To give up a struggle",
     "B": "To die",
-    "C": "Abu Bakr, Umar, Usman, Ali",
-    "D": "File Transfer Protocol"
+    "C": "To leave in a hurry",
+    "D": "To waste one's money"
    },
    "answer": "B",
    "explanation": "Correct answer: To die. It is informal. Source: PMS GK PDF p.307.",
@@ -3990,9 +4672,9 @@
    "srcId": "pms-gk-5675",
    "text": "'Have a bee in one's bonnet' means?",
    "options": {
-    "A": "PM's Apna Ghar scheme",
-    "B": "Peter Mutharika",
-    "C": "Elon Musk",
+    "A": "Be suddenly very angry",
+    "B": "Feel cheerful for no reason",
+    "C": "Keep a secret from others",
     "D": "Be obsessed with an idea"
    },
    "answer": "D",
@@ -4013,9 +4695,9 @@
    "text": "Synonym of 'Opprobrium'?",
    "options": {
     "A": "Disgrace",
-    "B": "Water",
-    "C": "Ultrasonic",
-    "D": "Aconcagua"
+    "B": "Praise",
+    "C": "Esteem",
+    "D": "Acclaim"
    },
    "answer": "A",
    "explanation": "Correct answer: Disgrace. It means public shame. Source: PMS GK PDF p.309.",
@@ -4034,10 +4716,10 @@
    "srcId": "pms-gk-5711",
    "text": "Antonym of 'Acme'?",
    "options": {
-    "A": "Peace Prize",
-    "B": "Painter, muralist and calligrapher",
+    "A": "Zenith / peak",
+    "B": "Apex / summit",
     "C": "Nadir / abyss",
-    "D": "Jaime Ferrán"
+    "D": "Pinnacle / crest"
    },
    "answer": "C",
    "explanation": "Correct answer: Nadir / abyss. Acme means the peak. Source: PMS GK PDF p.309.",
@@ -4052,17 +4734,17 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5715,
-   "srcId": "pms-gk-5715",
-   "text": "'اوکھلی میں سر دینا' means?",
+   "id": 5712,
+   "srcId": "pms-gk-5712",
+   "text": "'Envious ___ them.'",
    "options": {
-    "A": "Knowingly courting trouble",
-    "B": "Chagai, Balochistan",
-    "C": "Ottomans (Selim I) and Safavids",
-    "D": "Launch a rocket into space"
+    "A": "of",
+    "B": "to",
+    "C": "for",
+    "D": "with"
    },
    "answer": "A",
-   "explanation": "Correct answer: Knowingly courting trouble. It is an idiom. Source: PMS GK PDF p.309.",
+   "explanation": "Correct answer: of. Jealous of. Source: PMS GK PDF p.309.",
    "section": "PMS/PPSC Past Papers · J-35 · PPSC Assistant BS-16 2025",
    "sources": [
     "PMS GK PDF p.309"
@@ -4074,17 +4756,17 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5716,
-   "srcId": "pms-gk-5716",
-   "text": "'یک جان دو قالب' means?",
+   "id": 5713,
+   "srcId": "pms-gk-5713",
+   "text": "'Irrelevant ___ the issue.'",
    "options": {
-    "A": "Mount Judi",
-    "B": "Inseparable friends",
-    "C": "AI that interprets images and video",
-    "D": "Virtual Private Network"
+    "A": "for",
+    "B": "of",
+    "C": "with",
+    "D": "to"
    },
-   "answer": "B",
-   "explanation": "Correct answer: Inseparable friends. Two bodies, one soul. Source: PMS GK PDF p.309.",
+   "answer": "D",
+   "explanation": "Correct answer: to. Relevant to. Source: PMS GK PDF p.309.",
    "section": "PMS/PPSC Past Papers · J-35 · PPSC Assistant BS-16 2025",
    "sources": [
     "PMS GK PDF p.309"
@@ -4096,17 +4778,17 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5718,
-   "srcId": "pms-gk-5718",
-   "text": "'چار حرف بھیجنا' means?",
+   "id": 5714,
+   "srcId": "pms-gk-5714",
+   "text": "Olfactory relates to?",
    "options": {
-    "A": "To curse / condemn",
-    "B": "Simón Bolívar",
-    "C": "Samuel P. Huntington",
-    "D": "Astola Island"
+    "A": "Smell",
+    "B": "Hearing",
+    "C": "Taste",
+    "D": "Sight"
    },
    "answer": "A",
-   "explanation": "Correct answer: To curse / condemn. It is an idiom. Source: PMS GK PDF p.309.",
+   "explanation": "Correct answer: Smell. Auditory relates to hearing and gustatory to taste. Source: PMS GK PDF p.309.",
    "section": "PMS/PPSC Past Papers · J-35 · PPSC Assistant BS-16 2025",
    "sources": [
     "PMS GK PDF p.309"
@@ -4122,10 +4804,10 @@
    "srcId": "pms-gk-5725",
    "text": "Synonym of 'Obdurate'?",
    "options": {
-    "A": "Coal",
+    "A": "Flexible",
     "B": "Stubborn",
-    "C": "Damascus",
-    "D": "Sagarmatha"
+    "C": "Obedient",
+    "D": "Durable"
    },
    "answer": "B",
    "explanation": "Correct answer: Stubborn. Similar words are obstinate and intransigent. Source: PMS GK PDF p.309.",
@@ -4144,10 +4826,10 @@
    "srcId": "pms-gk-5726",
    "text": "'Resuscitate' means?",
    "options": {
-    "A": "Encrypted",
-    "B": "Cairo",
+    "A": "Suffocate",
+    "B": "Exhaust",
     "C": "Revive",
-    "D": "EEG"
+    "D": "Abandon"
    },
    "answer": "C",
    "explanation": "Correct answer: Revive. CPR is cardiopulmonary resuscitation. Source: PMS GK PDF p.309.",
@@ -4166,10 +4848,10 @@
    "srcId": "pms-gk-5727",
    "text": "Antonym of 'Abdicate'?",
    "options": {
-    "A": "Concave",
+    "A": "Resign",
     "B": "Assume",
-    "C": "Coulomb",
-    "D": "Fluorine"
+    "C": "Renounce",
+    "D": "Relinquish"
    },
    "answer": "B",
    "explanation": "Correct answer: Assume. Edward VIII abdicated in 1936. Source: PMS GK PDF p.309.",
@@ -4189,9 +4871,9 @@
    "text": "Antonym of 'Eminent'?",
    "options": {
     "A": "Obscure",
-    "B": "Jakarta",
-    "C": "Traveller",
-    "D": "Sargodha"
+    "B": "Famous",
+    "C": "Renowned",
+    "D": "Distinguished"
    },
    "answer": "A",
    "explanation": "Correct answer: Obscure. Eminent means renowned. Source: PMS GK PDF p.309.",
@@ -4210,9 +4892,9 @@
    "srcId": "pms-gk-5729",
    "text": "Antonym of 'Deplete'?",
    "options": {
-    "A": "DeepSeek",
-    "B": "Cookies",
-    "C": "Baltistan",
+    "A": "Exhaust",
+    "B": "Drain",
+    "C": "Consume",
     "D": "Replenish"
    },
    "answer": "D",
@@ -4233,12 +4915,34 @@
    "text": "Antonym of 'Callous'?",
    "options": {
     "A": "Sensitive",
-    "B": "Perseverance",
-    "C": "Hertz",
-    "D": "Distance"
+    "B": "Unfeeling",
+    "C": "Heartless",
+    "D": "Cruel"
    },
    "answer": "A",
    "explanation": "Correct answer: Sensitive. Callous means unfeeling. Source: PMS GK PDF p.310.",
+   "section": "PMS/PPSC Past Papers · J-36 · PPSC Sub-Inspector (Punjab Police) 2025",
+   "sources": [
+    "PMS GK PDF p.310"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5731,
+   "srcId": "pms-gk-5731",
+   "text": "One who does wrong?",
+   "options": {
+    "A": "Benefactor",
+    "B": "Malefactor",
+    "C": "Philanthropist",
+    "D": "Samaritan"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Malefactor. A benefactor does good. Source: PMS GK PDF p.310.",
    "section": "PMS/PPSC Past Papers · J-36 · PPSC Sub-Inspector (Punjab Police) 2025",
    "sources": [
     "PMS GK PDF p.310"
@@ -4254,13 +4958,57 @@
    "srcId": "pms-gk-5732",
    "text": "'Red-letter day' means?",
    "options": {
-    "A": "Bites of infected animals",
-    "B": "Robert Hooke",
+    "A": "A sorrowful, tragic day",
+    "B": "A dull, ordinary day",
     "C": "A memorable, happy day",
-    "D": "Beta cells of the islets of Langerhans"
+    "D": "A secret, hidden day"
    },
    "answer": "C",
    "explanation": "Correct answer: A memorable, happy day. Church calendars marked feasts in red. Source: PMS GK PDF p.310.",
+   "section": "PMS/PPSC Past Papers · J-36 · PPSC Sub-Inspector (Punjab Police) 2025",
+   "sources": [
+    "PMS GK PDF p.310"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5733,
+   "srcId": "pms-gk-5733",
+   "text": "Home for rabbits?",
+   "options": {
+    "A": "Sty",
+    "B": "Kennel",
+    "C": "Hutch",
+    "D": "Coop"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Hutch. Burrow is the wild rabbit's home. Source: PMS GK PDF p.310.",
+   "section": "PMS/PPSC Past Papers · J-36 · PPSC Sub-Inspector (Punjab Police) 2025",
+   "sources": [
+    "PMS GK PDF p.310"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5734,
+   "srcId": "pms-gk-5734",
+   "text": "One who knows everything?",
+   "options": {
+    "A": "Omniscient",
+    "B": "Omnipotent",
+    "C": "Omnipresent",
+    "D": "Infallible"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Omniscient. Omnipotent means all-powerful. Source: PMS GK PDF p.310.",
    "section": "PMS/PPSC Past Papers · J-36 · PPSC Sub-Inspector (Punjab Police) 2025",
    "sources": [
     "PMS GK PDF p.310"
@@ -4276,9 +5024,9 @@
    "srcId": "pms-gk-5735",
    "text": "'Hole-and-corner' means?",
    "options": {
-    "A": "Sheikh Tamim bin Hamad Al Thani",
-    "B": "Fitna al-Hindustan",
-    "C": "Dick Schoof",
+    "A": "Open / public",
+    "B": "Honest / frank",
+    "C": "Loud / showy",
     "D": "Secret / underhand"
    },
    "answer": "D",
@@ -4298,10 +5046,10 @@
    "srcId": "pms-gk-5736",
    "text": "'Call a spade a spade' means?",
    "options": {
-    "A": "North Africa",
+    "A": "Speak in riddles",
     "B": "Speak plainly",
-    "C": "Ibn Kathir",
-    "D": "Indus, Jhelum and Chenab"
+    "C": "Avoid the blunt truth",
+    "D": "Work with simple tools"
    },
    "answer": "B",
    "explanation": "Correct answer: Speak plainly. It means being blunt. Source: PMS GK PDF p.310.",
@@ -4320,10 +5068,10 @@
    "srcId": "pms-gk-5737",
    "text": "'Nip in the bud' means?",
    "options": {
-    "A": "Baloch Liberation Army",
+    "A": "Encourage at the very start",
     "B": "Stop at the very start",
-    "C": "136th out of 182",
-    "D": "USA, Mexico and Canada"
+    "C": "Finish at the last moment",
+    "D": "Cut flowers for display"
    },
    "answer": "B",
    "explanation": "Correct answer: Stop at the very start. It comes from gardening. Source: PMS GK PDF p.310.",
@@ -4343,9 +5091,9 @@
    "text": "'Bury the hatchet' means?",
    "options": {
     "A": "Make peace",
-    "B": "Sahir Ludhianvi",
-    "C": "Hazrat Talha bin Ubaidullah",
-    "D": "A deceiver"
+    "B": "Start a quarrel",
+    "C": "Hide a weapon",
+    "D": "Break a promise"
    },
    "answer": "A",
    "explanation": "Correct answer: Make peace. It is a Native American custom. Source: PMS GK PDF p.310.",
@@ -4364,10 +5112,10 @@
    "srcId": "pms-gk-5739",
    "text": "'Face the music' means?",
    "options": {
-    "A": "Normal view",
-    "B": "Barack Obama",
+    "A": "Perform on a stage",
+    "B": "Ignore a warning",
     "C": "Accept the consequences",
-    "D": "Hazrat Ibrahim"
+    "D": "Enjoy a celebration"
    },
    "answer": "C",
    "explanation": "Correct answer: Accept the consequences. It is an idiom. Source: PMS GK PDF p.310.",
@@ -4382,20 +5130,42 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5754,
-   "srcId": "pms-gk-5754",
-   "text": "'نمک پاشی کرنا' means?",
+   "id": 5740,
+   "srcId": "pms-gk-5740",
+   "text": "Correct: 'Ten ___ of cattle.'",
    "options": {
-    "A": "Assembly of Experts",
-    "B": "Innovation-driven economic growth",
-    "C": "Adding to someone's pain",
-    "D": "Lt Gen Inam Haider Malik"
+    "A": "heads",
+    "B": "head",
+    "C": "herds",
+    "D": "flocks"
    },
-   "answer": "C",
-   "explanation": "Correct answer: Adding to someone's pain. Literally, sprinkling salt on a wound. Source: PMS GK PDF p.311.",
+   "answer": "B",
+   "explanation": "Correct answer: head. 'Head' stays singular for cattle. Source: PMS GK PDF p.310.",
    "section": "PMS/PPSC Past Papers · J-36 · PPSC Sub-Inspector (Punjab Police) 2025",
    "sources": [
-    "PMS GK PDF p.311"
+    "PMS GK PDF p.310"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5778,
+   "srcId": "pms-gk-5778",
+   "text": "'His father deals ___ used cars.'",
+   "options": {
+    "A": "with",
+    "B": "in",
+    "C": "on",
+    "D": "at"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: in. Deal in goods; deal with people or problems. Source: PMS GK PDF p.312.",
+   "section": "PMS/PPSC Past Papers · J-37 · PPSC Junior Clerk 2025 (Paper 2)",
+   "sources": [
+    "PMS GK PDF p.312"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -4409,9 +5179,9 @@
    "text": "Synonym of 'Inebriated'?",
    "options": {
     "A": "Drunk",
-    "B": "Bat",
-    "C": "LIGO",
-    "D": "Osmosis"
+    "B": "Sober",
+    "C": "Thirsty",
+    "D": "Alert"
    },
    "answer": "A",
    "explanation": "Correct answer: Drunk. Sober is the opposite. Source: PMS GK PDF p.312.",
@@ -4426,64 +5196,20 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 5781,
-   "srcId": "pms-gk-5781",
-   "text": "'گندم نما جو فروش' means?",
+   "id": 5780,
+   "srcId": "pms-gk-5780",
+   "text": "Docility: Surrender:: Unrest:?",
    "options": {
-    "A": "Bloodiest British battle of World War I",
-    "B": "Paris, France",
-    "C": "A deceiver",
-    "D": "Thomas Hobbes"
+    "A": "Peace",
+    "B": "Rebellion",
+    "C": "Obedience",
+    "D": "Harmony"
    },
-   "answer": "C",
-   "explanation": "Correct answer: A deceiver. It is an idiom. Source: PMS GK PDF p.312.",
+   "answer": "B",
+   "explanation": "Correct answer: Rebellion. Each leads to the other. Source: PMS GK PDF p.312.",
    "section": "PMS/PPSC Past Papers · J-37 · PPSC Junior Clerk 2025 (Paper 2)",
    "sources": [
     "PMS GK PDF p.312"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "i",
-   "syllabusSubPoint": "all"
-  },
-  {
-   "id": 5783,
-   "srcId": "pms-gk-5783",
-   "text": "'طوطی بولنا' means?",
-   "options": {
-    "A": "Ayatollah Ruhollah Khomeini",
-    "B": "Black Sea and Sea of Marmara",
-    "C": "To be famous / dominant",
-    "D": "Storting / Folketing / Riksdag"
-   },
-   "answer": "C",
-   "explanation": "Correct answer: To be famous / dominant. It is an idiom. Source: PMS GK PDF p.312.",
-   "section": "PMS/PPSC Past Papers · J-37 · PPSC Junior Clerk 2025 (Paper 2)",
-   "sources": [
-    "PMS GK PDF p.312"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "i",
-   "syllabusSubPoint": "all"
-  },
-  {
-   "id": 5801,
-   "srcId": "pms-gk-5801",
-   "text": "'Plug and play' means?",
-   "options": {
-    "A": "Faraday's law of electromagnetic induction",
-    "B": "10 (2 silver, 8 bronze), 29th on the table",
-    "C": "Devices work without manual driver installation",
-    "D": "Collapse of the Novi Sad railway station canopy"
-   },
-   "answer": "C",
-   "explanation": "Correct answer: Devices work without manual driver installation. It is common with USB devices. Source: PMS GK PDF p.313.",
-   "section": "PMS/PPSC Past Papers · J-38 · PPSC Junior Clerk 2025 (Paper 3)",
-   "sources": [
-    "PMS GK PDF p.313"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -4496,10 +5222,10 @@
    "srcId": "pms-gk-5806",
    "text": "Synonym of 'Indignation'?",
    "options": {
-    "A": "Sibi Mela",
-    "B": "Article 153",
+    "A": "Delight / pleasure",
+    "B": "Apathy / indifference",
     "C": "Exasperation / anger",
-    "D": "Central equatorial Pacific"
+    "D": "Fear / dread"
    },
    "answer": "C",
    "explanation": "Correct answer: Exasperation / anger. It means anger at injustice. Source: PMS GK PDF p.313.",
@@ -4518,10 +5244,10 @@
    "srcId": "pms-gk-5807",
    "text": "'Flog a dead horse' means?",
    "options": {
-    "A": "Alassane Ouattara",
-    "B": "Payload specialist",
+    "A": "Celebrate a victory already won",
+    "B": "Abandon a task at the first check",
     "C": "Waste effort on a lost cause",
-    "D": "London Palladium"
+    "D": "Punish a person who cannot reply"
    },
    "answer": "C",
    "explanation": "Correct answer: Waste effort on a lost cause. It is an idiom. Source: PMS GK PDF p.313.",
@@ -4540,10 +5266,10 @@
    "srcId": "pms-gk-5808",
    "text": "Antonym of 'Foe'?",
    "options": {
-    "A": "Tanzania",
+    "A": "Enemy",
     "B": "Ally",
-    "C": "Eritrea",
-    "D": "Uprising"
+    "C": "Rival",
+    "D": "Adversary"
    },
    "answer": "B",
    "explanation": "Correct answer: Ally. A foe is an enemy. Source: PMS GK PDF p.313.",
@@ -4562,14 +5288,36 @@
    "srcId": "pms-gk-5809",
    "text": "'A cat's paw' means?",
    "options": {
-    "A": "Dr Muhammad Yunus",
+    "A": "A friend who betrays a secret",
     "B": "A person used as a tool by others",
-    "C": "iCube-Qamar, on China's Chang'e-6",
-    "D": "Khurram Daud"
+    "C": "Someone who recovers from every fall",
+    "D": "A leader who rules by fear"
    },
    "answer": "B",
    "explanation": "Correct answer: A person used as a tool by others. It comes from Aesop. Source: PMS GK PDF p.313.",
    "section": "PMS/PPSC Past Papers · J-38 · PPSC Junior Clerk 2025 (Paper 3)",
+   "sources": [
+    "PMS GK PDF p.313"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all"
+  },
+  {
+   "id": 5815,
+   "srcId": "pms-gk-5815",
+   "text": "Turabian is a?",
+   "options": {
+    "A": "Dictionary of scientific terms",
+    "B": "Manual of parliamentary procedure",
+    "C": "Handbook of laboratory methods",
+    "D": "Style manual for research papers"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Style manual for research papers. APA and MLA are other style guides. Source: PMS GK PDF p.313.",
+   "section": "PMS/PPSC Past Papers · J-39 · PPSC Assistant Superintendent Jail 2025",
    "sources": [
     "PMS GK PDF p.313"
    ],
@@ -4585,9 +5333,9 @@
    "text": "'Up the ante' means?",
    "options": {
     "A": "Lower the stakes",
-    "B": "An intricate problem",
+    "B": "Call the bluff",
     "C": "Fold one's hand",
-    "D": "Call the bluff"
+    "D": "Show one's cards"
    },
    "answer": "C",
    "explanation": "Correct answer: Fold one's hand. It comes from poker. Source: PMS GK PDF p.315.",
@@ -4606,10 +5354,10 @@
    "srcId": "pms-gk-5843",
    "text": "Synonym of 'Peevish'?",
    "options": {
-    "A": "Caspian Sea",
-    "B": "Marie Curie",
+    "A": "Cheerful / lively",
+    "B": "Serene / composed",
     "C": "Petulant / irritable",
-    "D": "Péter Magyar / António José Seguro"
+    "D": "Kind / gentle"
    },
    "answer": "C",
    "explanation": "Correct answer: Petulant / irritable. It is a common synonym question. Source: PMS GK PDF p.315.",
@@ -4628,10 +5376,10 @@
    "srcId": "pms-gk-5844",
    "text": "Synonym of 'Voracious'?",
    "options": {
-    "A": "1 July to 30 June",
-    "B": "Dead Sea",
+    "A": "Timid / shy",
+    "B": "Meagre / scanty",
     "C": "Greedy / ravenous",
-    "D": "Neil Armstrong"
+    "D": "Content / satisfied"
    },
    "answer": "C",
    "explanation": "Correct answer: Greedy / ravenous. For example, a voracious reader. Source: PMS GK PDF p.315.",
@@ -4651,34 +5399,12 @@
    "text": "'Dark horse' means?",
    "options": {
     "A": "An unexpected winner",
-    "B": "Bt cotton",
-    "C": "Small intestine",
-    "D": "Rio Earth Summit"
+    "B": "A certain favourite",
+    "C": "A hidden danger in a race",
+    "D": "A loser who was expected to win"
    },
    "answer": "A",
    "explanation": "Correct answer: An unexpected winner. It comes from horse racing. Source: PMS GK PDF p.315.",
-   "section": "PMS/PPSC Past Papers · J-39 · PPSC Assistant Superintendent Jail 2025",
-   "sources": [
-    "PMS GK PDF p.315"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "i",
-   "syllabusSubPoint": "all"
-  },
-  {
-   "id": 5847,
-   "srcId": "pms-gk-5847",
-   "text": "'سبز باغ دکھانا' means?",
-   "options": {
-    "A": "A Muslim who met a Companion",
-    "B": "Hazrat Idris",
-    "C": "Baloch Liberation Army",
-    "D": "To make false promises"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: To make false promises. It is an idiom. Source: PMS GK PDF p.315.",
    "section": "PMS/PPSC Past Papers · J-39 · PPSC Assistant Superintendent Jail 2025",
    "sources": [
     "PMS GK PDF p.315"

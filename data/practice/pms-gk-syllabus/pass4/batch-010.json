@@ -1,0 +1,1005 @@
+{
+  "batch": 10,
+  "items": [
+    {
+      "id": 901,
+      "subPoint": "a.i",
+      "options": {
+        "A": "Second review of the EFF and first review of the RSF",
+        "B": "Third review of the EFF and second review of the RSF",
+        "C": "Fourth review of the EFF and third review of the RSF",
+        "D": "First review of the EFF and second review of the RSF"
+      }
+    },
+    {
+      "id": 902,
+      "subPoint": "a.i",
+      "options": {
+        "A": "$14.5 billion",
+        "B": "$12.7 billion",
+        "C": "$16.0 billion",
+        "D": "$11.4 billion"
+      }
+    },
+    {
+      "id": 903,
+      "subPoint": "a.i",
+      "options": {
+        "A": "SDR 914 million",
+        "B": "SDR 814 million",
+        "C": "SDR 1,014 million",
+        "D": "SDR 760 million"
+      }
+    },
+    {
+      "id": 904,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "Fragile States Index",
+        "B": "Global Terrorism Index",
+        "C": "Global Peace Index",
+        "D": "Basel AML Index"
+      }
+    },
+    {
+      "id": 905,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "UNDP Gender Inequality Index",
+        "B": "Social Institutions and Gender Index",
+        "C": "Women, Peace and Security Index",
+        "D": "WEF Global Gender Gap Report"
+      }
+    },
+    {
+      "id": 906,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "Global Competitiveness Index",
+        "B": "Network Readiness Index",
+        "C": "Global Innovation Index",
+        "D": "Global Knowledge Index"
+      }
+    },
+    {
+      "id": 907,
+      "subPoint": "e.iii",
+      "options": {
+        "A": "Global Food Security Index",
+        "B": "Food Sustainability Index",
+        "C": "Global Hunger Index",
+        "D": "Hunger and Nutrition Commitment Index"
+      }
+    },
+    {
+      "id": 908,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "Positive Peace Index",
+        "B": "Global Conflict Risk Index",
+        "C": "Normandy Index",
+        "D": "Global Peace Index"
+      }
+    },
+    {
+      "id": 909,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "Human Development Report 2025",
+        "B": "Human Development Report 2024",
+        "C": "Human Development Report 2023",
+        "D": "Human Development Report 2026"
+      }
+    },
+    {
+      "id": 910,
+      "subPoint": "a.i",
+      "options": {
+        "A": "Global Hunger Index",
+        "B": "Human Development Index",
+        "C": "Corruption Perceptions Index",
+        "D": "Press Freedom Index"
+      }
+    },
+    {
+      "id": 911,
+      "subPoint": "d.v",
+      "options": {
+        "A": "Climate Risk Index 2025",
+        "B": "Climate Change Performance Index 2026",
+        "C": "ND-GAIN Index 2026",
+        "D": "Climate Risk Index 2026"
+      }
+    },
+    {
+      "id": 912,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "Arton Capital Passport Index",
+        "B": "Quality of Nationality Index",
+        "C": "Global Mobility Index",
+        "D": "Henley Passport Index"
+      }
+    },
+    {
+      "id": 913,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "WIPO",
+        "B": "UNDP",
+        "C": "OECD",
+        "D": "World Bank"
+      }
+    },
+    {
+      "id": 914,
+      "subPoint": "a.ix",
+      "options": {
+        "A": "UN Women",
+        "B": "World Economic Forum",
+        "C": "International Labour Organization",
+        "D": "UNESCO"
+      }
+    },
+    {
+      "id": 915,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "Economic opportunity, literacy, life expectancy, parliamentary representation",
+        "B": "Economic participation, educational attainment, health and survival, political empowerment",
+        "C": "Labour-force share, school enrolment, maternal health, cabinet seats",
+        "D": "Wages, schooling, reproductive health, and legal rights"
+      }
+    },
+    {
+      "id": 916,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "Sri Lanka",
+        "B": "Bangladesh",
+        "C": "Maldives (Malé)",
+        "D": "Nepal"
+      }
+    },
+    {
+      "id": 917,
+      "subPoint": "e.iii",
+      "options": {
+        "A": "122",
+        "B": "127",
+        "C": "119",
+        "D": "136"
+      }
+    },
+    {
+      "id": 918,
+      "subPoint": "e.iii",
+      "options": {
+        "A": "10.0–19.9",
+        "B": "35.0–49.9",
+        "C": "20.0–34.9",
+        "D": "15.0–24.9"
+      }
+    },
+    {
+      "id": 919,
+      "subPoint": "e.iii",
+      "options": {
+        "A": "25.5",
+        "B": "36.2",
+        "C": "39.4",
+        "D": "32.8"
+      }
+    },
+    {
+      "id": 920,
+      "subPoint": "e.iii",
+      "options": {
+        "A": "Afghanistan",
+        "B": "Pakistan",
+        "C": "India (New Delhi)",
+        "D": "Bhutan (Thimphu)"
+      }
+    },
+    {
+      "id": 921,
+      "subPoint": "e.iii",
+      "options": {
+        "A": "84th",
+        "B": "94th",
+        "C": "100th",
+        "D": "105th"
+      }
+    },
+    {
+      "id": 922,
+      "subPoint": "e.iv",
+      "options": {
+        "A": "30.6%",
+        "B": "36.8%",
+        "C": "33.6%",
+        "D": "28.4%"
+      }
+    },
+    {
+      "id": 923,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "Freedom in the World",
+        "B": "Polity Index",
+        "C": "Varieties of Democracy Index",
+        "D": "Democracy Index"
+      }
+    },
+    {
+      "id": 924,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "New Zealand",
+        "B": "Ireland (Dublin)",
+        "C": "Austria",
+        "D": "Iceland"
+      }
+    },
+    {
+      "id": 925,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "94",
+        "B": "99",
+        "C": "103",
+        "D": "86"
+      }
+    },
+    {
+      "id": 926,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "59",
+        "B": "64",
+        "C": "52",
+        "D": "61"
+      }
+    },
+    {
+      "id": 927,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "8.574",
+        "B": "8.324",
+        "C": "8.875",
+        "D": "7.946"
+      }
+    },
+    {
+      "id": 928,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "1,139",
+        "B": "980",
+        "C": "1,045",
+        "D": "1,245"
+      }
+    },
+    {
+      "id": 929,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "280%",
+        "B": "180%",
+        "C": "220%",
+        "D": "28%"
+      }
+    },
+    {
+      "id": 930,
+      "subPoint": "a.viii",
+      "options": {
+        "A": "He served as Mossad director",
+        "B": "He served as Air Force commander",
+        "C": "He served as Shin Bet chief",
+        "D": "He served as IDF Chief of Staff"
+      }
+    },
+    {
+      "id": 931,
+      "subPoint": "a.viii",
+      "options": {
+        "A": "Yashar",
+        "B": "Likud",
+        "C": "Yesh Atid",
+        "D": "National Unity"
+      }
+    },
+    {
+      "id": 932,
+      "subPoint": "a.viii",
+      "options": {
+        "A": "Amir Ohana",
+        "B": "Benny Gantz",
+        "C": "Matan Kahana",
+        "D": "Yair Lapid"
+      }
+    },
+    {
+      "id": 933,
+      "subPoint": "a.viii",
+      "options": {
+        "A": "15",
+        "B": "19",
+        "C": "21",
+        "D": "22"
+      }
+    },
+    {
+      "id": 934,
+      "subPoint": "a.ii",
+      "options": {
+        "A": "Pakistan and India's government",
+        "B": "Pakistan and Afghanistan's Taliban government",
+        "C": "Afghanistan's Taliban government and the United States",
+        "D": "Pakistan and Iran's government"
+      }
+    },
+    {
+      "id": 935,
+      "subPoint": "a.ii",
+      "options": {
+        "A": "Doha",
+        "B": "Istanbul",
+        "C": "Ankara",
+        "D": "Muscat"
+      }
+    },
+    {
+      "id": 936,
+      "subPoint": "a.ii",
+      "options": {
+        "A": "Saudi Arabia",
+        "B": "Qatar",
+        "C": "China (Beijing)",
+        "D": "United Arab Emirates (Abu Dhabi)"
+      }
+    },
+    {
+      "id": 937,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "9 October 2026",
+        "B": "10 October 2026",
+        "C": "9 October 2025",
+        "D": "6 October 2026"
+      }
+    },
+    {
+      "id": 938,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "International Court of Justice",
+        "B": "African Court on Human and Peoples' Rights",
+        "C": "International Criminal Court",
+        "D": "International Tribunal for the Law of the Sea"
+      }
+    },
+    {
+      "id": 939,
+      "subPoint": "a.ix",
+      "options": {
+        "A": "Navanethem (Navi) Pillay",
+        "B": "Richard Goldstone",
+        "C": "Dikgang Moseneke",
+        "D": "Albie Sachs"
+      }
+    },
+    {
+      "id": 940,
+      "subPoint": "a.i",
+      "options": {
+        "A": "234 Articles",
+        "B": "250 Articles",
+        "C": "280 Articles",
+        "D": "298 Articles"
+      }
+    },
+    {
+      "id": 941,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "12 March 1949, Liaquat Ali Khan",
+        "B": "12 March 1949, Khawaja Nazimuddin",
+        "C": "7 March 1949, Liaquat Ali Khan",
+        "D": "12 March 1950, Liaquat Ali Khan"
+      }
+    },
+    {
+      "id": 942,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "23 March 1955",
+        "B": "2 March 1956",
+        "C": "23 May 1956",
+        "D": "23 March 1956"
+      }
+    },
+    {
+      "id": 943,
+      "subPoint": "a.i",
+      "options": {
+        "A": "Pakhtunkhwa",
+        "B": "Hazara",
+        "C": "Afghania",
+        "D": "Khyber Pakhtunkhwa"
+      }
+    },
+    {
+      "id": 944,
+      "subPoint": "a.i",
+      "options": {
+        "A": "Free and compulsory education for children aged 6–14",
+        "B": "Free and compulsory education for children aged 5–16",
+        "C": "Free and compulsory education for children aged 5–18",
+        "D": "Free and compulsory education for children aged 4–16"
+      }
+    },
+    {
+      "id": 945,
+      "subPoint": "a.i",
+      "options": {
+        "A": "Emergency proclamation",
+        "B": "Removal of judges",
+        "C": "High treason",
+        "D": "Contempt of court"
+      }
+    },
+    {
+      "id": 946,
+      "subPoint": "a.i",
+      "options": {
+        "A": "25th Amendment",
+        "B": "18th Amendment",
+        "C": "26th Amendment",
+        "D": "22nd Amendment"
+      }
+    },
+    {
+      "id": 947,
+      "subPoint": "a.i",
+      "options": {
+        "A": "23rd Amendment",
+        "B": "21st Amendment",
+        "C": "20th Amendment",
+        "D": "24th Amendment"
+      }
+    },
+    {
+      "id": 948,
+      "subPoint": "a.i",
+      "options": {
+        "A": "13th Amendment",
+        "B": "17th Amendment",
+        "C": "8th Amendment",
+        "D": "18th Amendment"
+      }
+    },
+    {
+      "id": 949,
+      "subPoint": "a.i",
+      "options": {
+        "A": "Council of Common Interests",
+        "B": "National Finance Commission",
+        "C": "National Economic Council",
+        "D": "National Security Council"
+      }
+    },
+    {
+      "id": 950,
+      "subPoint": "a.i",
+      "options": {
+        "A": "Article 160",
+        "B": "Article 156",
+        "C": "Article 154",
+        "D": "Article 153"
+      }
+    },
+    {
+      "id": 951,
+      "subPoint": "a.i",
+      "options": {
+        "A": "State religion",
+        "B": "National language",
+        "C": "Principles of policy",
+        "D": "Fundamental rights"
+      }
+    },
+    {
+      "id": 952,
+      "subPoint": "a.i",
+      "options": {
+        "A": "40 years",
+        "B": "45 years",
+        "C": "35 years",
+        "D": "30 years"
+      }
+    },
+    {
+      "id": 953,
+      "subPoint": "a.i",
+      "options": {
+        "A": "104",
+        "B": "100",
+        "C": "96",
+        "D": "92"
+      }
+    },
+    {
+      "id": 954,
+      "subPoint": "a.i",
+      "options": {
+        "A": "Advisory opinion on questions referred by the President",
+        "B": "Appellate jurisdiction over High Court judgments",
+        "C": "Transfer of cases between High Courts",
+        "D": "Original jurisdiction in matters of public importance and fundamental rights"
+      }
+    },
+    {
+      "id": 955,
+      "subPoint": "a.i",
+      "options": {
+        "A": "Local government",
+        "B": "Provincial governments",
+        "C": "Caretaker governments",
+        "D": "Tribal areas"
+      }
+    },
+    {
+      "id": 956,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "1877",
+        "B": "1864",
+        "C": "1875",
+        "D": "1886"
+      }
+    },
+    {
+      "id": 957,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Tehzeeb-ul-Akhlaq",
+        "B": "Khutbat-e-Ahmadiya",
+        "C": "Tabyeen-ul-Kalam",
+        "D": "Asbab-e-Baghawat-e-Hind"
+      }
+    },
+    {
+      "id": 958,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "1905 (Lord Curzon) / 1912",
+        "B": "1905 (Lord Curzon) / 1911",
+        "C": "1906 (Lord Minto) / 1911",
+        "D": "1904 (Lord Curzon) / 1911"
+      }
+    },
+    {
+      "id": 959,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Nawab Mohsin-ul-Mulk",
+        "B": "Nawab Salimullah",
+        "C": "Nawab Viqar-ul-Mulk",
+        "D": "Sir Aga Khan III"
+      }
+    },
+    {
+      "id": 960,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "30 December 1906, Dhaka",
+        "B": "1 October 1906, Simla",
+        "C": "30 December 1906, Aligarh",
+        "D": "30 December 1905, Dhaka"
+      }
+    },
+    {
+      "id": 961,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Minto–Morley Reforms",
+        "B": "Montagu–Chelmsford Reforms",
+        "C": "Lucknow Pact",
+        "D": "Communal Award"
+      }
+    },
+    {
+      "id": 962,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Muslim League and the British Crown",
+        "B": "Congress and the Muslim League",
+        "C": "Congress and the British Government",
+        "D": "Muslim League and the Khilafat Committee"
+      }
+    },
+    {
+      "id": 963,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Maulana Abul Kalam Azad",
+        "B": "Hasrat Mohani",
+        "C": "Hakim Ajmal Khan",
+        "D": "Ali Brothers"
+      }
+    },
+    {
+      "id": 964,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Lahore",
+        "B": "Jalandhar",
+        "C": "Amritsar",
+        "D": "Tarn Taran"
+      }
+    },
+    {
+      "id": 965,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "It had no Muslim member",
+        "B": "It rejected separate electorates",
+        "C": "It had no Indian member",
+        "D": "It proposed immediate partition"
+      }
+    },
+    {
+      "id": 966,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "March 1928",
+        "B": "January 1929",
+        "C": "March 1929",
+        "D": "December 1929"
+      }
+    },
+    {
+      "id": 967,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "29 December 1930",
+        "B": "29 December 1929",
+        "C": "30 December 1930",
+        "D": "29 November 1930"
+      }
+    },
+    {
+      "id": 968,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Allama Iqbal, 'Allahabad Address'",
+        "B": "Muhammad Ali Jinnah, 'Now or Never'",
+        "C": "Chaudhry Rahmat Ali, 'Pakistan: The Fatherland'",
+        "D": "Chaudhry Rahmat Ali, 'Now or Never'"
+      }
+    },
+    {
+      "id": 969,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Delhi",
+        "B": "Simla",
+        "C": "London",
+        "D": "Bombay"
+      }
+    },
+    {
+      "id": 970,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Dyarchy in the provinces",
+        "B": "Provincial autonomy",
+        "C": "Complete independence",
+        "D": "Adult franchise"
+      }
+    },
+    {
+      "id": 971,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "22 October 1939",
+        "B": "22 December 1938",
+        "C": "12 December 1939",
+        "D": "22 December 1939"
+      }
+    },
+    {
+      "id": 972,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "23 March 1940",
+        "B": "24 March 1940",
+        "C": "23 March 1939",
+        "D": "22 March 1940"
+      }
+    },
+    {
+      "id": 973,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "1940",
+        "B": "1946",
+        "C": "1942",
+        "D": "1943"
+      }
+    },
+    {
+      "id": 974,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Poona",
+        "B": "Wardha",
+        "C": "Bombay",
+        "D": "Calcutta"
+      }
+    },
+    {
+      "id": 975,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Lord Wavell",
+        "B": "Lord Mountbatten",
+        "C": "Sir Stafford Cripps",
+        "D": "Lord Linlithgow"
+      }
+    },
+    {
+      "id": 976,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "27 of 30",
+        "B": "All 25",
+        "C": "28 of 30",
+        "D": "All 30"
+      }
+    },
+    {
+      "id": 977,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Simon, Cadogan, and Attlee",
+        "B": "Wavell, Cripps, and Alexander",
+        "C": "Pethick-Lawrence, Stafford Cripps, A.V. Alexander",
+        "D": "Pethick-Lawrence, Attlee, and Cripps"
+      }
+    },
+    {
+      "id": 978,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "16 July 1946",
+        "B": "16 August 1946",
+        "C": "14 August 1946",
+        "D": "19 August 1946"
+      }
+    },
+    {
+      "id": 979,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Lord Wavell",
+        "B": "Lord Mountbatten",
+        "C": "Sir Cyril Radcliffe",
+        "D": "Clement Attlee"
+      }
+    },
+    {
+      "id": 980,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Khawaja Nazimuddin / Liaquat Ali Khan",
+        "B": "Quaid-e-Azam M.A. Jinnah / Khawaja Nazimuddin",
+        "C": "Ghulam Muhammad / Chaudhry Muhammad Ali",
+        "D": "Quaid-e-Azam M.A. Jinnah / Liaquat Ali Khan"
+      }
+    },
+    {
+      "id": 981,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Abdur Rahman Chughtai",
+        "B": "Syed Amiruddin Kidwai",
+        "C": "Ahmed Ghulam Ali Chagla",
+        "D": "Sadequain"
+      }
+    },
+    {
+      "id": 982,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "11 September 1947",
+        "B": "11 September 1948",
+        "C": "11 August 1948",
+        "D": "14 September 1948"
+      }
+    },
+    {
+      "id": 983,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "16 October 1950, Company Bagh, Rawalpindi",
+        "B": "16 September 1951, Company Bagh, Rawalpindi",
+        "C": "16 October 1951, Company Bagh, Lahore",
+        "D": "16 October 1951, Company Bagh, Rawalpindi"
+      }
+    },
+    {
+      "id": 984,
+      "subPoint": "a.v",
+      "options": {
+        "A": "Soviet Union",
+        "B": "United Kingdom",
+        "C": "USA",
+        "D": "China (Beijing)"
+      }
+    },
+    {
+      "id": 985,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Ayub Khan",
+        "B": "Ghulam Muhammad",
+        "C": "Iskander Mirza",
+        "D": "Khawaja Nazimuddin"
+      }
+    },
+    {
+      "id": 986,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "1954 / 1970",
+        "B": "1955 / 1971",
+        "C": "1956 / 1969",
+        "D": "1955 / 1970"
+      }
+    },
+    {
+      "id": 987,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Rawalpindi",
+        "B": "Dacca",
+        "C": "Islamabad",
+        "D": "Murree"
+      }
+    },
+    {
+      "id": 988,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "1957",
+        "B": "1958",
+        "C": "1955",
+        "D": "1950"
+      }
+    },
+    {
+      "id": 989,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "1971 war with India",
+        "B": "1948 war with India",
+        "C": "1999 war with India",
+        "D": "1965 war with India"
+      }
+    },
+    {
+      "id": 990,
+      "subPoint": "a.vii",
+      "options": {
+        "A": "Ayub Khan and Lal Bahadur Shastri",
+        "B": "Z.A. Bhutto and Indira Gandhi",
+        "C": "Z.A. Bhutto and Lal Bahadur Shastri",
+        "D": "Yahya Khan and Indira Gandhi"
+      }
+    },
+    {
+      "id": 991,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "1965",
+        "B": "1977",
+        "C": "1970",
+        "D": "1971"
+      }
+    },
+    {
+      "id": 992,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "11 May 1998 (Chagai), plus 13 May",
+        "B": "28 May 1999 (Chagai), plus 30 May",
+        "C": "28 May 1998 (Chagai), plus 30 May",
+        "D": "30 May 1998 (Chagai), plus 28 May"
+      }
+    },
+    {
+      "id": 993,
+      "subPoint": "a.v",
+      "options": {
+        "A": "21 May 1950",
+        "B": "21 May 1951",
+        "C": "9 May 1951",
+        "D": "21 June 1951"
+      }
+    },
+    {
+      "id": 994,
+      "subPoint": "a.v",
+      "options": {
+        "A": "1955 and 1956",
+        "B": "1954 and 1955",
+        "C": "1953 and 1954",
+        "D": "1954 and 1958"
+      }
+    },
+    {
+      "id": 995,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Benazir Bhutto",
+        "B": "Fatima Jinnah",
+        "C": "Fehmida Mirza",
+        "D": "Nusrat Bhutto"
+      }
+    },
+    {
+      "id": 996,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Justice Tahira Safdar",
+        "B": "Justice Ayesha Malik",
+        "C": "Justice Musarrat Hilali",
+        "D": "Justice Aalia Neelum"
+      }
+    },
+    {
+      "id": 997,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "Naila Kiani",
+        "B": "Samina Baig",
+        "C": "Nazir Sabir",
+        "D": "Hassan Sadpara"
+      }
+    },
+    {
+      "id": 998,
+      "subPoint": "a.i",
+      "options": {
+        "A": "1 July 1948",
+        "B": "1 July 1947",
+        "C": "1 May 1948",
+        "D": "14 August 1948"
+      }
+    },
+    {
+      "id": 999,
+      "subPoint": "a.i",
+      "options": {
+        "A": "1951 / 2023",
+        "B": "1951 / 2017",
+        "C": "1961 / 2023",
+        "D": "1951 / 2022"
+      }
+    },
+    {
+      "id": 1000,
+      "subPoint": "a.v",
+      "options": {
+        "A": "2013",
+        "B": "2015",
+        "C": "2012",
+        "D": "2016"
+      }
+    }
+  ]
+}

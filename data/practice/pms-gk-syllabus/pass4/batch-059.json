@@ -1,0 +1,1005 @@
+{
+  "batch": 59,
+  "items": [
+    {
+      "id": 5801,
+      "subPoint": "f.i",
+      "options": {
+        "A": "Devices work only after a driver disc is inserted",
+        "B": "The system boots without any operating system",
+        "C": "Devices work without manual driver installation",
+        "D": "Programs update themselves without a connection"
+      }
+    },
+    {
+      "id": 5802,
+      "subPoint": "f.i",
+      "options": {
+        "A": "4 bytes",
+        "B": "1 byte",
+        "C": "8 bytes",
+        "D": "2 bytes"
+      }
+    },
+    {
+      "id": 5803,
+      "subPoint": "f.i",
+      "options": {
+        "A": "Inkjet",
+        "B": "Laser",
+        "C": "Dot-matrix",
+        "D": "Dye-sublimation"
+      }
+    },
+    {
+      "id": 5804,
+      "subPoint": "g.i",
+      "options": {
+        "A": "88,000",
+        "B": "100,000",
+        "C": "96,000",
+        "D": "64,000"
+      }
+    },
+    {
+      "id": 5805,
+      "subPoint": "g.i",
+      "options": {
+        "A": "29.140",
+        "B": "38.272",
+        "C": "19.998",
+        "D": "20.008"
+      }
+    },
+    {
+      "id": 5806,
+      "subPoint": "i.all",
+      "options": {
+        "A": "Delight / pleasure",
+        "B": "Apathy / indifference",
+        "C": "Exasperation / anger",
+        "D": "Fear / dread"
+      }
+    },
+    {
+      "id": 5807,
+      "subPoint": "i.all",
+      "options": {
+        "A": "Celebrate a victory already won",
+        "B": "Abandon a task at the first check",
+        "C": "Waste effort on a lost cause",
+        "D": "Punish a person who cannot reply"
+      }
+    },
+    {
+      "id": 5808,
+      "subPoint": "i.all",
+      "options": {
+        "A": "Enemy",
+        "B": "Ally",
+        "C": "Rival",
+        "D": "Adversary"
+      }
+    },
+    {
+      "id": 5809,
+      "subPoint": "i.all",
+      "options": {
+        "A": "A friend who betrays a secret",
+        "B": "A person used as a tool by others",
+        "C": "Someone who recovers from every fall",
+        "D": "A leader who rules by fear"
+      }
+    },
+    {
+      "id": 5810,
+      "subPoint": "j.all",
+      "options": {
+        "A": "Musa (AS) and Pharaoh's court",
+        "B": "Ibrahim (AS) and Nimrod's fire",
+        "C": "Yusuf (AS) and the well",
+        "D": "Nuh (AS) and the flood"
+      }
+    },
+    {
+      "id": 5811,
+      "subPoint": "j.all",
+      "options": {
+        "A": "Laqab",
+        "B": "Takhallus",
+        "C": "Urf",
+        "D": "Kunyat"
+      }
+    },
+    {
+      "id": 5812,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Musa bin Nusair",
+        "B": "Tariq bin Ziyad",
+        "C": "Abd al-Aziz bin Musa bin Nusair",
+        "D": "Abd al-Rahman I"
+      }
+    },
+    {
+      "id": 5813,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Roscosmos",
+        "B": "NASA",
+        "C": "CNSA",
+        "D": "ISRO"
+      }
+    },
+    {
+      "id": 5814,
+      "subPoint": "h.i",
+      "options": {
+        "A": "Émile Durkheim",
+        "B": "Max Weber (Economy and Society)",
+        "C": "Herbert Spencer",
+        "D": "Auguste Comte"
+      }
+    },
+    {
+      "id": 5815,
+      "subPoint": "i.all",
+      "options": {
+        "A": "Dictionary of scientific terms",
+        "B": "Manual of parliamentary procedure",
+        "C": "Handbook of laboratory methods",
+        "D": "Style manual for research papers"
+      }
+    },
+    {
+      "id": 5816,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "1994",
+        "B": "in 2006",
+        "C": "in 2018",
+        "D": "1998"
+      }
+    },
+    {
+      "id": 5817,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Nawaz Sharif",
+        "B": "Ghulam Ishaq Khan",
+        "C": "Ayub Khan",
+        "D": "Zia-ul-Haq"
+      }
+    },
+    {
+      "id": 5818,
+      "subPoint": "a.i",
+      "options": {
+        "A": "1998",
+        "B": "2011",
+        "C": "2017",
+        "D": "2023"
+      }
+    },
+    {
+      "id": 5819,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Akbar",
+        "B": "Sher Shah Suri",
+        "C": "Jahangir",
+        "D": "Emperor Shah Jahan"
+      }
+    },
+    {
+      "id": 5820,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Lord Wellesley",
+        "B": "Lord Dalhousie",
+        "C": "Lord Canning",
+        "D": "Lord Curzon"
+      }
+    },
+    {
+      "id": 5821,
+      "subPoint": "h.i",
+      "options": {
+        "A": "John Marshall",
+        "B": "Mortimer Wheeler",
+        "C": "James Prinsep",
+        "D": "Alexander Cunningham"
+      }
+    },
+    {
+      "id": 5822,
+      "subPoint": "a.i",
+      "options": {
+        "A": "2019",
+        "B": "2020",
+        "C": "in 2022",
+        "D": "2021"
+      }
+    },
+    {
+      "id": 5823,
+      "subPoint": "a.i",
+      "options": {
+        "A": "2016",
+        "B": "2017",
+        "C": "2018",
+        "D": "in 2019"
+      }
+    },
+    {
+      "id": 5824,
+      "subPoint": "a.vii",
+      "options": {
+        "A": "India's Uri strikes",
+        "B": "The Kargil conflict",
+        "C": "Operation Brasstacks",
+        "D": "India's Balakot strike"
+      }
+    },
+    {
+      "id": 5825,
+      "subPoint": "a.vii",
+      "options": {
+        "A": "Siachen Glacier",
+        "B": "Rann of Kutch",
+        "C": "Gulf of Khambhat",
+        "D": "the Indus delta"
+      }
+    },
+    {
+      "id": 5826,
+      "subPoint": "a.i",
+      "options": {
+        "A": "200 nautical miles",
+        "B": "12 nautical miles",
+        "C": "24 nautical miles",
+        "D": "350 nautical miles"
+      }
+    },
+    {
+      "id": 5827,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "9th",
+        "B": "8th",
+        "C": "11th",
+        "D": "10th"
+      }
+    },
+    {
+      "id": 5828,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "France",
+        "B": "Australia",
+        "C": "United Kingdom",
+        "D": "Norway (Oslo)"
+      }
+    },
+    {
+      "id": 5829,
+      "subPoint": "a.ii",
+      "options": {
+        "A": "About 596 km",
+        "B": "About 909 km",
+        "C": "About 2,430 km",
+        "D": "About 1,046 km"
+      }
+    },
+    {
+      "id": 5830,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Georgia",
+        "B": "France",
+        "C": "Russia",
+        "D": "Switzerland (Bern)"
+      }
+    },
+    {
+      "id": 5831,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Asia",
+        "B": "South America",
+        "C": "Europe",
+        "D": "Africa"
+      }
+    },
+    {
+      "id": 5832,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Mount Vesuvius",
+        "B": "Stromboli",
+        "C": "Mount Vulcano",
+        "D": "Mount Etna"
+      }
+    },
+    {
+      "id": 5833,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "59° E to 66.3° E",
+        "B": "63° E to 84.7° E",
+        "C": "60° E to 70.9° E",
+        "D": "61° E to 75.5° E"
+      }
+    },
+    {
+      "id": 5834,
+      "subPoint": "h.iii",
+      "options": {
+        "A": "Wind speed",
+        "B": "Air pressure",
+        "C": "Relative humidity",
+        "D": "Rainfall"
+      }
+    },
+    {
+      "id": 5835,
+      "subPoint": "h.ii",
+      "options": {
+        "A": "Nikola Tesla",
+        "B": "Guglielmo Marconi",
+        "C": "Heinrich Hertz",
+        "D": "Alexander Graham Bell"
+      }
+    },
+    {
+      "id": 5836,
+      "subPoint": "f.iii",
+      "options": {
+        "A": "IMAP4",
+        "B": "POP2",
+        "C": "HTTP/1.1",
+        "D": "POP3"
+      }
+    },
+    {
+      "id": 5837,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Hazrat Abbas",
+        "B": "Abu Talib",
+        "C": "Hazrat Hamza",
+        "D": "Abu Lahab"
+      }
+    },
+    {
+      "id": 5838,
+      "subPoint": "k.all",
+      "options": {
+        "A": "8 months",
+        "B": "7 months",
+        "C": "10 months",
+        "D": "12 months"
+      }
+    },
+    {
+      "id": 5839,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Hazrat Zubair bin al-Awwam",
+        "B": "Hazrat Talha bin Ubaidullah",
+        "C": "Hazrat Mus'ab bin Umair",
+        "D": "Hazrat Abu Dujana"
+      }
+    },
+    {
+      "id": 5840,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Hazrat Abu Bakr (RA), commander Khalid bin Walid",
+        "B": "Hazrat Uthman (RA), commander Abdullah bin Abi Sarh",
+        "C": "Hazrat Umar (RA), commander Amr bin al-As",
+        "D": "Hazrat Ali (RA), commander Malik bin al-Harith"
+      }
+    },
+    {
+      "id": 5841,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Baghdad",
+        "B": "Basra",
+        "C": "Nishapur",
+        "D": "Cairo"
+      }
+    },
+    {
+      "id": 5842,
+      "subPoint": "i.all",
+      "options": {
+        "A": "Lower the stakes",
+        "B": "Call the bluff",
+        "C": "Fold one's hand",
+        "D": "Show one's cards"
+      }
+    },
+    {
+      "id": 5843,
+      "subPoint": "i.all",
+      "options": {
+        "A": "Cheerful / lively",
+        "B": "Serene / composed",
+        "C": "Petulant / irritable",
+        "D": "Kind / gentle"
+      }
+    },
+    {
+      "id": 5844,
+      "subPoint": "i.all",
+      "options": {
+        "A": "Timid / shy",
+        "B": "Meagre / scanty",
+        "C": "Greedy / ravenous",
+        "D": "Content / satisfied"
+      }
+    },
+    {
+      "id": 5845,
+      "subPoint": "i.all",
+      "options": {
+        "A": "An unexpected winner",
+        "B": "A certain favourite",
+        "C": "A hidden danger in a race",
+        "D": "A loser who was expected to win"
+      }
+    },
+    {
+      "id": 5846,
+      "subPoint": "j.all",
+      "options": {
+        "A": "سر",
+        "B": "دل",
+        "C": "پاؤں",
+        "D": "منہ"
+      }
+    },
+    {
+      "id": 5847,
+      "subPoint": "j.all",
+      "options": {
+        "A": "To display real prosperity",
+        "B": "To conceal a secret plan",
+        "C": "To praise a fertile garden",
+        "D": "To make false promises"
+      }
+    },
+    {
+      "id": 5848,
+      "subPoint": "j.all",
+      "options": {
+        "A": "شہزادی",
+        "B": "بی بی",
+        "C": "میاں",
+        "D": "وزیر"
+      }
+    },
+    {
+      "id": 5849,
+      "subPoint": "j.all",
+      "options": {
+        "A": "Sifat-e-Mutlaq",
+        "B": "Sifat-e-Tafzeeli",
+        "C": "Sifat-e-Nisbati",
+        "D": "Ism-e-Sifat"
+      }
+    },
+    {
+      "id": 5850,
+      "subPoint": "j.all",
+      "options": {
+        "A": "Ism-e-Fa'il",
+        "B": "Ism-e-Maf'ool",
+        "C": "Ism-e-Zarf",
+        "D": "Ism-e-Masdar"
+      }
+    },
+    {
+      "id": 5851,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Bahrain",
+        "B": "Maldives",
+        "C": "Comoros",
+        "D": "Brunei"
+      }
+    },
+    {
+      "id": 5852,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Jogendra Nath Mandal",
+        "B": "Liaquat Ali Khan",
+        "C": "Abdur Rab Nishtar",
+        "D": "I.I. Chundrigar"
+      }
+    },
+    {
+      "id": 5853,
+      "subPoint": "d.v",
+      "options": {
+        "A": "17",
+        "B": "8",
+        "C": "15",
+        "D": "18 goals"
+      }
+    },
+    {
+      "id": 5854,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Jahangir",
+        "B": "Emperor Shah Jahan",
+        "C": "Emperor Aurangzeb",
+        "D": "Akbar"
+      }
+    },
+    {
+      "id": 5855,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "Novak Djokovic",
+        "B": "Rafael Nadal",
+        "C": "Roger Federer",
+        "D": "Pete Sampras"
+      }
+    },
+    {
+      "id": 5856,
+      "subPoint": "a.i",
+      "options": {
+        "A": "Taunsa",
+        "B": "Jinnah",
+        "C": "Chashma",
+        "D": "Sukkur"
+      }
+    },
+    {
+      "id": 5857,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Lord Curzon",
+        "B": "Lord Hardinge",
+        "C": "Lord Minto",
+        "D": "Lord Chelmsford"
+      }
+    },
+    {
+      "id": 5858,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Operation Polo",
+        "B": "Operation Vijay",
+        "C": "Operation Gibraltar",
+        "D": "Operation Cactus"
+      }
+    },
+    {
+      "id": 5859,
+      "subPoint": "a.viii",
+      "options": {
+        "A": "Ajman",
+        "B": "Fujairah",
+        "C": "Sharjah",
+        "D": "Bahrain"
+      }
+    },
+    {
+      "id": 5860,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "France",
+        "B": "Italy",
+        "C": "Spain (Madrid)",
+        "D": "United Kingdom"
+      }
+    },
+    {
+      "id": 5861,
+      "subPoint": "a.i",
+      "options": {
+        "A": "1941",
+        "B": "1948",
+        "C": "1951",
+        "D": "in 1961"
+      }
+    },
+    {
+      "id": 5862,
+      "subPoint": "a.iii",
+      "options": {
+        "A": "Joint Defence Cooperation Accord",
+        "B": "Strategic Partnership Council",
+        "C": "Mutual Security Assistance Pact",
+        "D": "Strategic Mutual Defence Agreement"
+      }
+    },
+    {
+      "id": 5863,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "Paris Saint-Germain",
+        "B": "Inter Milan",
+        "C": "Real Madrid",
+        "D": "Manchester City"
+      }
+    },
+    {
+      "id": 5864,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "Deuterium",
+        "B": "Protium",
+        "C": "Para-hydrogen",
+        "D": "Tritium"
+      }
+    },
+    {
+      "id": 5865,
+      "subPoint": "h.ii",
+      "options": {
+        "A": "William Harvey",
+        "B": "Galen",
+        "C": "Ibn al-Nafis",
+        "D": "Marcello Malpighi"
+      }
+    },
+    {
+      "id": 5866,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "Liver",
+        "B": "Kidney",
+        "C": "Pancreas",
+        "D": "Spleen"
+      }
+    },
+    {
+      "id": 5867,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "Plasma",
+        "B": "Platelets",
+        "C": "Fibrinogen",
+        "D": "Haemoglobin"
+      }
+    },
+    {
+      "id": 5868,
+      "subPoint": "b.vi",
+      "options": {
+        "A": "Chiniot",
+        "B": "Dilband",
+        "C": "Chilghazi",
+        "D": "Kalabagh"
+      }
+    },
+    {
+      "id": 5869,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Hazrat Umar",
+        "B": "Hazrat Abu Bakr",
+        "C": "Hazrat Uthman",
+        "D": "Hazrat Ali"
+      }
+    },
+    {
+      "id": 5870,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Abdullah bin Masud",
+        "B": "Ubayy bin Ka'b",
+        "C": "Muadh bin Jabal",
+        "D": "Zaid bin Thabit"
+      }
+    },
+    {
+      "id": 5871,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Qamus",
+        "B": "Na'im",
+        "C": "al-Shiqq",
+        "D": "al-Watih"
+      }
+    },
+    {
+      "id": 5872,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Huroof-e-Muqatta'at",
+        "B": "Huroof-e-Tahajji",
+        "C": "Ayaat-e-Mutashabihat",
+        "D": "Huruf al-Madd"
+      }
+    },
+    {
+      "id": 5873,
+      "subPoint": "a.i",
+      "options": {
+        "A": "Federal Board of Revenue",
+        "B": "Sindh Revenue Board",
+        "C": "Punjab Board of Revenue",
+        "D": "Punjab Revenue Authority"
+      }
+    },
+    {
+      "id": 5874,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "NASDAQ",
+        "B": "New York Stock Exchange",
+        "C": "Shanghai Stock Exchange",
+        "D": "London Stock Exchange"
+      }
+    },
+    {
+      "id": 5875,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Sodium",
+        "B": "Chlorine",
+        "C": "Magnesium",
+        "D": "calcium ions"
+      }
+    },
+    {
+      "id": 5876,
+      "subPoint": "a.ix",
+      "options": {
+        "A": "Photographer",
+        "B": "Novelist",
+        "C": "a painter",
+        "D": "Sculptor"
+      }
+    },
+    {
+      "id": 5877,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Lord Linlithgow",
+        "B": "Lord Mountbatten",
+        "C": "Lord Irwin",
+        "D": "Lord Wavell"
+      }
+    },
+    {
+      "id": 5878,
+      "subPoint": "f.i",
+      "options": {
+        "A": "Steve Jobs and Steve Wozniak",
+        "B": "Larry Page and Sergey Brin",
+        "C": "Bill Hewlett and David Packard",
+        "D": "Bill Gates and Paul Allen"
+      }
+    },
+    {
+      "id": 5879,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Minnesota",
+        "B": "Alaska",
+        "C": "Michigan",
+        "D": "Wisconsin"
+      }
+    },
+    {
+      "id": 5880,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "12 years",
+        "B": "15 years",
+        "C": "16 years",
+        "D": "18 years"
+      }
+    },
+    {
+      "id": 5881,
+      "subPoint": "a.vii",
+      "options": {
+        "A": "5 August 2018",
+        "B": "5 August 2019",
+        "C": "31 October 2019",
+        "D": "6 August 2019"
+      }
+    },
+    {
+      "id": 5882,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Damascus",
+        "B": "Baghdad",
+        "C": "Kufa",
+        "D": "Cordoba"
+      }
+    },
+    {
+      "id": 5883,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6 countries",
+        "D": "8 countries"
+      }
+    },
+    {
+      "id": 5884,
+      "subPoint": "k.all",
+      "options": {
+        "A": "The Crusaders under Richard the Lionheart",
+        "B": "The Mongols under Hulagu Khan",
+        "C": "The Seljuks under Tughril Beg",
+        "D": "The Timurids under Timur"
+      }
+    },
+    {
+      "id": 5885,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "Jordan Henderson",
+        "B": "Tyson Fury",
+        "C": "Lewis Hamilton",
+        "D": "Stuart Broad"
+      }
+    },
+    {
+      "id": 5886,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "Basic Exchange and Cooperation Agreement",
+        "B": "Bilateral Exchange and Coordination Agreement",
+        "C": "Basic Economic and Commercial Arrangement",
+        "D": "Border Exchange and Cooperation Accord"
+      }
+    },
+    {
+      "id": 5887,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "Peshawar Museum",
+        "B": "Lahore Museum",
+        "C": "Taxila Museum",
+        "D": "National Museum Karachi"
+      }
+    },
+    {
+      "id": 5888,
+      "subPoint": "a.i",
+      "options": {
+        "A": "North Waziristan",
+        "B": "South Waziristan",
+        "C": "Swat Valley",
+        "D": "Bajaur Agency"
+      }
+    },
+    {
+      "id": 5889,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "1969",
+        "B": "1970",
+        "C": "in 1962",
+        "D": "2002"
+      }
+    },
+    {
+      "id": 5890,
+      "subPoint": "a.i",
+      "options": {
+        "A": "1955–60",
+        "B": "1950–55",
+        "C": "1951–56",
+        "D": "1960–65"
+      }
+    },
+    {
+      "id": 5891,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Sher Shah Suri",
+        "B": "Akbar",
+        "C": "Babur",
+        "D": "Humayun"
+      }
+    },
+    {
+      "id": 5892,
+      "subPoint": "a.v",
+      "options": {
+        "A": "United States",
+        "B": "USSR",
+        "C": "United Kingdom (London)",
+        "D": "China (Beijing)"
+      }
+    },
+    {
+      "id": 5893,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "232(2)(b)",
+        "B": "245(1)(a)",
+        "C": "6(2)(a)",
+        "D": "58(2)(b)"
+      }
+    },
+    {
+      "id": 5894,
+      "subPoint": "a.iv",
+      "options": {
+        "A": "Kazakhstan, Uzbekistan, Afghanistan, Pakistan",
+        "B": "Kyrgyzstan, Tajikistan, Iran, India",
+        "C": "Kyrgyzstan, Tajikistan, Afghanistan, Pakistan",
+        "D": "Tajikistan, Turkmenistan, China, Pakistan"
+      }
+    },
+    {
+      "id": 5895,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Justice Nasira Iqbal",
+        "B": "Justice Majida Razvi",
+        "C": "Justice Tahira Safdar",
+        "D": "Justice Ayesha A. Malik"
+      }
+    },
+    {
+      "id": 5896,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "Nawaf Salam",
+        "B": "Joan Donoghue",
+        "C": "Julia Sebutinde",
+        "D": "Yuji Iwasawa"
+      }
+    },
+    {
+      "id": 5897,
+      "subPoint": "a.iv",
+      "options": {
+        "A": "2026–2028",
+        "B": "2025–2027",
+        "C": "2021–2023",
+        "D": "2024–2026"
+      }
+    },
+    {
+      "id": 5898,
+      "subPoint": "a.iv",
+      "options": {
+        "A": "Munir Akram",
+        "B": "Asim Iftikhar Ahmad",
+        "C": "Maleeha Lodhi",
+        "D": "Masood Khan"
+      }
+    },
+    {
+      "id": 5899,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "Belarus",
+        "B": "Romania",
+        "C": "Qatar",
+        "D": "Malaysia"
+      }
+    },
+    {
+      "id": 5900,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "Uruguay",
+        "B": "Argentina",
+        "C": "Italy",
+        "D": "Brazil (Brasília)"
+      }
+    }
+  ]
+}

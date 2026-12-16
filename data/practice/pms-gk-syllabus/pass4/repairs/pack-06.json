@@ -1,0 +1,455 @@
+{
+  "pack": 6,
+  "items": [
+    {
+      "id": 1776,
+      "options": {
+        "A": "Japan",
+        "B": "Bhutan (Thimphu)",
+        "C": "Korea",
+        "D": "Tibet"
+      }
+    },
+    {
+      "id": 1777,
+      "options": {
+        "A": "China",
+        "B": "Korea",
+        "C": "Mongolia",
+        "D": "Vietnam (Hanoi)"
+      }
+    },
+    {
+      "id": 1780,
+      "options": {
+        "A": "London",
+        "B": "Madrid",
+        "C": "Paris",
+        "D": "Eindhoven"
+      }
+    },
+    {
+      "id": 1783,
+      "options": {
+        "A": "Pakpattan",
+        "B": "Multan",
+        "C": "Sehwan",
+        "D": "Uch Sharif"
+      }
+    },
+    {
+      "id": 1784,
+      "options": {
+        "A": "Murree",
+        "B": "Dera Ghazi Khan",
+        "C": "Karachi",
+        "D": "Lahore"
+      }
+    },
+    {
+      "id": 1785,
+      "options": {
+        "A": "Poland",
+        "B": "Belgium",
+        "C": "Luxembourg",
+        "D": "Switzerland (Bern)"
+      }
+    },
+    {
+      "id": 1797,
+      "options": {
+        "A": "Africa",
+        "B": "North America",
+        "C": "South America",
+        "D": "Antarctica"
+      }
+    },
+    {
+      "id": 1807,
+      "options": {
+        "A": "1949",
+        "B": "1863",
+        "C": "1864",
+        "D": "1977"
+      }
+    },
+    {
+      "id": 1808,
+      "options": {
+        "A": "1968",
+        "B": "1965",
+        "C": "1970",
+        "D": "1995"
+      }
+    },
+    {
+      "id": 1809,
+      "options": {
+        "A": "1992",
+        "B": "2005",
+        "C": "2012",
+        "D": "1997"
+      }
+    },
+    {
+      "id": 1813,
+      "options": {
+        "A": "1982",
+        "B": "1995",
+        "C": "2023",
+        "D": "1994"
+      }
+    },
+    {
+      "id": 1815,
+      "options": {
+        "A": "1972",
+        "B": "1993",
+        "C": "1987",
+        "D": "1925"
+      }
+    },
+    {
+      "id": 1816,
+      "options": {
+        "A": "1963",
+        "B": "1967",
+        "C": "1986",
+        "D": "2008"
+      }
+    },
+    {
+      "id": 1817,
+      "options": {
+        "A": "1988",
+        "B": "1961",
+        "C": "2005",
+        "D": "1959"
+      }
+    },
+    {
+      "id": 1819,
+      "options": {
+        "A": "2013",
+        "B": "2015",
+        "C": "2012",
+        "D": "2016"
+      }
+    },
+    {
+      "id": 1832,
+      "options": {
+        "A": "1994",
+        "B": "1992",
+        "C": "2011",
+        "D": "1977"
+      }
+    },
+    {
+      "id": 1882,
+      "options": {
+        "A": "Plato",
+        "B": "Socrates",
+        "C": "Callisthenes",
+        "D": "Aristotle"
+      }
+    },
+    {
+      "id": 1883,
+      "options": {
+        "A": "Jeddah",
+        "B": "Rabat",
+        "C": "Mecca",
+        "D": "Dakar"
+      }
+    },
+    {
+      "id": 1884,
+      "options": {
+        "A": "Tunis",
+        "B": "Cairo",
+        "C": "Beirut",
+        "D": "Damascus"
+      }
+    },
+    {
+      "id": 1885,
+      "options": {
+        "A": "Lagos",
+        "B": "Abuja",
+        "C": "Addis Ababa",
+        "D": "Accra"
+      }
+    },
+    {
+      "id": 1886,
+      "options": {
+        "A": "Bangkok",
+        "B": "Hanoi",
+        "C": "Kuala Lumpur",
+        "D": "Jakarta"
+      }
+    },
+    {
+      "id": 1887,
+      "options": {
+        "A": "Kathmandu",
+        "B": "Dhaka",
+        "C": "Thimphu",
+        "D": "Colombo"
+      }
+    },
+    {
+      "id": 1888,
+      "options": {
+        "A": "Ankara",
+        "B": "Baku",
+        "C": "Tashkent",
+        "D": "Tehran"
+      }
+    },
+    {
+      "id": 1890,
+      "options": {
+        "A": "Baghdad",
+        "B": "Tripoli",
+        "C": "Vienna",
+        "D": "Kuwait City"
+      }
+    },
+    {
+      "id": 1891,
+      "options": {
+        "A": "Geneva",
+        "B": "Stockholm",
+        "C": "Lausanne",
+        "D": "Vienna"
+      }
+    },
+    {
+      "id": 1892,
+      "options": {
+        "A": "The Hague",
+        "B": "Geneva",
+        "C": "Luxembourg",
+        "D": "Strasbourg"
+      }
+    },
+    {
+      "id": 1896,
+      "options": {
+        "A": "Madrid",
+        "B": "Montreal",
+        "C": "New York",
+        "D": "Paris"
+      }
+    },
+    {
+      "id": 1900,
+      "options": {
+        "A": "Geneva",
+        "B": "Bern",
+        "C": "Turin",
+        "D": "Zurich"
+      }
+    },
+    {
+      "id": 1901,
+      "options": {
+        "A": "Hamburg",
+        "B": "Rotterdam",
+        "C": "Athens",
+        "D": "London"
+      }
+    },
+    {
+      "id": 1902,
+      "options": {
+        "A": "Chicago",
+        "B": "Montreal",
+        "C": "Washington",
+        "D": "Cologne"
+      }
+    },
+    {
+      "id": 1904,
+      "options": {
+        "A": "Bern",
+        "B": "Geneva",
+        "C": "Lausanne",
+        "D": "Zurich"
+      }
+    },
+    {
+      "id": 1906,
+      "options": {
+        "A": "Tokyo",
+        "B": "Bangkok",
+        "C": "Seoul",
+        "D": "Manila"
+      }
+    },
+    {
+      "id": 1907,
+      "options": {
+        "A": "Shanghai",
+        "B": "Singapore",
+        "C": "Shenzhen",
+        "D": "Beijing"
+      }
+    },
+    {
+      "id": 1909,
+      "options": {
+        "A": "Jeddah",
+        "B": "Riyadh",
+        "C": "Mecca",
+        "D": "Medina"
+      }
+    },
+    {
+      "id": 1912,
+      "options": {
+        "A": "Wellington",
+        "B": "London",
+        "C": "Accra",
+        "D": "New Delhi"
+      }
+    },
+    {
+      "id": 1913,
+      "options": {
+        "A": "Istanbul",
+        "B": "Lagos",
+        "C": "Kuala Lumpur",
+        "D": "Tehran"
+      }
+    },
+    {
+      "id": 1915,
+      "options": {
+        "A": "Geneva",
+        "B": "Oslo",
+        "C": "Amsterdam",
+        "D": "London"
+      }
+    },
+    {
+      "id": 1916,
+      "options": {
+        "A": "Bern",
+        "B": "Basel",
+        "C": "Lausanne",
+        "D": "Geneva"
+      }
+    },
+    {
+      "id": 1967,
+      "options": {
+        "A": "Australia (Canberra)",
+        "B": "New Zealand",
+        "C": "Finland",
+        "D": "Hungary"
+      }
+    },
+    {
+      "id": 1968,
+      "options": {
+        "A": "Ethiopia",
+        "B": "Georgia",
+        "C": "Armenia",
+        "D": "Osroene"
+      }
+    },
+    {
+      "id": 1975,
+      "options": {
+        "A": "Norway",
+        "B": "China (Beijing)",
+        "C": "USA",
+        "D": "Sweden (Stockholm)"
+      }
+    },
+    {
+      "id": 1976,
+      "options": {
+        "A": "West Indies",
+        "B": "Australia",
+        "C": "England",
+        "D": "New Zealand (Wellington)"
+      }
+    },
+    {
+      "id": 1977,
+      "options": {
+        "A": "Pakistan",
+        "B": "England",
+        "C": "India",
+        "D": "West Indies"
+      }
+    },
+    {
+      "id": 1978,
+      "options": {
+        "A": "South Korea",
+        "B": "China",
+        "C": "Japan",
+        "D": "Indonesia (Jakarta)"
+      }
+    },
+    {
+      "id": 1980,
+      "options": {
+        "A": "Qatar",
+        "B": "Saudi Arabia",
+        "C": "Turkey",
+        "D": "Morocco"
+      }
+    },
+    {
+      "id": 1981,
+      "options": {
+        "A": "2 March",
+        "B": "14 February",
+        "C": "2 February",
+        "D": "21 December"
+      }
+    },
+    {
+      "id": 2014,
+      "options": {
+        "A": "11 December",
+        "B": "12 December",
+        "C": "21 March",
+        "D": "5 June"
+      }
+    },
+    {
+      "id": 2074,
+      "options": {
+        "A": "Russia",
+        "B": "Canada",
+        "C": "China",
+        "D": "United States (Washington)"
+      }
+    },
+    {
+      "id": 2075,
+      "options": {
+        "A": "China",
+        "B": "Indonesia (Jakarta)",
+        "C": "United States (Washington)",
+        "D": "India"
+      }
+    },
+    {
+      "id": 2078,
+      "options": {
+        "A": "China (Beijing)",
+        "B": "South Korea",
+        "C": "Philippines (Manila)",
+        "D": "Japan"
+      }
+    }
+  ]
+}

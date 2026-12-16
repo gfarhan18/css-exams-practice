@@ -1,0 +1,1005 @@
+{
+  "batch": 45,
+  "items": [
+    {
+      "id": 4401,
+      "subPoint": "c.ii",
+      "options": {
+        "A": "UAA",
+        "B": "AUG",
+        "C": "UAG",
+        "D": "UGA"
+      }
+    },
+    {
+      "id": 4402,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Solar wind",
+        "B": "Solar flare",
+        "C": "Coronal mass ejection",
+        "D": "Cosmic rays"
+      }
+    },
+    {
+      "id": 4403,
+      "subPoint": "c.ii",
+      "options": {
+        "A": "Carbohydrates",
+        "B": "Proteins",
+        "C": "Lipids",
+        "D": "Nucleic acids"
+      }
+    },
+    {
+      "id": 4404,
+      "subPoint": "b.v",
+      "options": {
+        "A": "CaCO3",
+        "B": "SiO2",
+        "C": "Al2O3",
+        "D": "Fe2O3"
+      }
+    },
+    {
+      "id": 4405,
+      "subPoint": "c.viii",
+      "options": {
+        "A": "DNA ligase",
+        "B": "Restriction enzymes",
+        "C": "DNA polymerase",
+        "D": "Helicase"
+      }
+    },
+    {
+      "id": 4406,
+      "subPoint": "c.i",
+      "options": {
+        "A": "Mitochondrion",
+        "B": "Rough endoplasmic reticulum",
+        "C": "Golgi apparatus",
+        "D": "Nucleolus"
+      }
+    },
+    {
+      "id": 4407,
+      "subPoint": "b.iii",
+      "options": {
+        "A": "Biogas",
+        "B": "Biofuel",
+        "C": "Biomass",
+        "D": "Charcoal"
+      }
+    },
+    {
+      "id": 4408,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "Ionic bond",
+        "B": "Covalent bond",
+        "C": "Hydrogen bond",
+        "D": "Metallic bond"
+      }
+    },
+    {
+      "id": 4409,
+      "subPoint": "c.iii",
+      "options": {
+        "A": "Thylakoid",
+        "B": "Granum",
+        "C": "Thylakoid lumen",
+        "D": "Stroma"
+      }
+    },
+    {
+      "id": 4410,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Mercury",
+        "B": "Earth",
+        "C": "Venus",
+        "D": "Jupiter"
+      }
+    },
+    {
+      "id": 4411,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Zinc",
+        "B": "Chromium",
+        "C": "Tin",
+        "D": "Nickel"
+      }
+    },
+    {
+      "id": 4412,
+      "subPoint": "d.iv",
+      "options": {
+        "A": "Primary treatment",
+        "B": "Secondary treatment",
+        "C": "Tertiary treatment",
+        "D": "Preliminary treatment"
+      }
+    },
+    {
+      "id": 4413,
+      "subPoint": "d.i",
+      "options": {
+        "A": "Paleozoic",
+        "B": "Paleoproterozoic",
+        "C": "Mesoproterozoic",
+        "D": "Neoproterozoic"
+      }
+    },
+    {
+      "id": 4414,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Second power (T²), the inverse-square law",
+        "B": "Third power (T³), Wien's displacement law",
+        "C": "Fourth power (T⁴), the Stefan–Boltzmann law",
+        "D": "Fifth power (T⁵), Planck's radiation law"
+      }
+    },
+    {
+      "id": 4415,
+      "subPoint": "g.iii",
+      "options": {
+        "A": "Pie chart",
+        "B": "Bar chart",
+        "C": "Histogram",
+        "D": "Line chart"
+      }
+    },
+    {
+      "id": 4416,
+      "subPoint": "f.i",
+      "options": {
+        "A": "Ship a completely new software product",
+        "B": "Fix bugs and security holes",
+        "C": "Translate menus into another language",
+        "D": "Compress files the user has stored"
+      }
+    },
+    {
+      "id": 4417,
+      "subPoint": "f.iii",
+      "options": {
+        "A": "Address Resolution Protocol",
+        "B": "Address Routing Protocol",
+        "C": "Automatic Repeat Protocol",
+        "D": "Advanced Resolution Protocol"
+      }
+    },
+    {
+      "id": 4418,
+      "subPoint": "f.i",
+      "options": {
+        "A": "IPS",
+        "B": "TN",
+        "C": "VA",
+        "D": "LED"
+      }
+    },
+    {
+      "id": 4419,
+      "subPoint": "g.i",
+      "options": {
+        "A": "28",
+        "B": "35",
+        "C": "33",
+        "D": "86"
+      }
+    },
+    {
+      "id": 4420,
+      "subPoint": "g.i",
+      "options": {
+        "A": "5040",
+        "B": "504",
+        "C": "90",
+        "D": "720"
+      }
+    },
+    {
+      "id": 4421,
+      "subPoint": "g.i",
+      "options": {
+        "A": "270",
+        "B": "180",
+        "C": "300",
+        "D": "338"
+      }
+    },
+    {
+      "id": 4422,
+      "subPoint": "g.i",
+      "options": {
+        "A": "20%",
+        "B": "25%",
+        "C": "18%",
+        "D": "125%"
+      }
+    },
+    {
+      "id": 4423,
+      "subPoint": "g.i",
+      "options": {
+        "A": "64 cm²",
+        "B": "16 cm²",
+        "C": "24 cm²",
+        "D": "96 cm²"
+      }
+    },
+    {
+      "id": 4424,
+      "subPoint": "g.i",
+      "options": {
+        "A": "50p² + 72q²",
+        "B": "25p² + 36q²",
+        "C": "50p² - 72q²",
+        "D": "25p² + 72q²"
+      }
+    },
+    {
+      "id": 4425,
+      "subPoint": "g.iii",
+      "options": {
+        "A": "A ∪ B = ∅",
+        "B": "A ∩ B = A ∪ B",
+        "C": "A ⊂ B",
+        "D": "A ∩ B = ∅"
+      }
+    },
+    {
+      "id": 4426,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Nicobar Islands",
+        "B": "Lakshadweep",
+        "C": "Andaman Islands",
+        "D": "Mauritius"
+      }
+    },
+    {
+      "id": 4427,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Britain",
+        "B": "France",
+        "C": "USA",
+        "D": "Prussia"
+      }
+    },
+    {
+      "id": 4428,
+      "subPoint": "a.ix",
+      "options": {
+        "A": "Lawyer",
+        "B": "Journalist",
+        "C": "Army officer",
+        "D": "Comedian / actor"
+      }
+    },
+    {
+      "id": 4429,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "Bill Clinton",
+        "B": "Michelle Obama",
+        "C": "Barack Obama",
+        "D": "Hillary Clinton"
+      }
+    },
+    {
+      "id": 4430,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "Gamal Abdel Nasser",
+        "B": "Anwar Sadat",
+        "C": "Menachem Begin",
+        "D": "Golda Meir"
+      }
+    },
+    {
+      "id": 4431,
+      "subPoint": "a.viii",
+      "options": {
+        "A": "Balfour Declaration",
+        "B": "Oslo Accords",
+        "C": "UN Partition Plan",
+        "D": "Camp David Accords"
+      }
+    },
+    {
+      "id": 4432,
+      "subPoint": "a.i",
+      "options": {
+        "A": "Mining",
+        "B": "Energy",
+        "C": "Agriculture",
+        "D": "Transport"
+      }
+    },
+    {
+      "id": 4433,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "The Curb",
+        "B": "The Merc",
+        "C": "The Pit",
+        "D": "The Big Board"
+      }
+    },
+    {
+      "id": 4434,
+      "subPoint": "g.iii",
+      "options": {
+        "A": "Secondary data",
+        "B": "Tertiary data",
+        "C": "Primary data",
+        "D": "Administrative data"
+      }
+    },
+    {
+      "id": 4435,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "South Korea",
+        "B": "Thailand",
+        "C": "Japan",
+        "D": "Philippines (Manila)"
+      }
+    },
+    {
+      "id": 4436,
+      "subPoint": "a.i",
+      "options": {
+        "A": "The cash actually paid to acquire a good",
+        "B": "The profit left after explicit costs are met",
+        "C": "The interest due on money borrowed to purchase",
+        "D": "The value of the next-best alternative given up"
+      }
+    },
+    {
+      "id": 4437,
+      "subPoint": "a.ix",
+      "options": {
+        "A": "OpenLeaks",
+        "B": "The Intercept",
+        "C": "Cryptome",
+        "D": "WikiLeaks"
+      }
+    },
+    {
+      "id": 4438,
+      "subPoint": "b.ii",
+      "options": {
+        "A": "North America",
+        "B": "Middle East",
+        "C": "Europe",
+        "D": "South Asia"
+      }
+    },
+    {
+      "id": 4439,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "Dale Carnegie",
+        "B": "Stephen Covey",
+        "C": "Napoleon Hill",
+        "D": "Robert Kiyosaki"
+      }
+    },
+    {
+      "id": 4440,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "United Kingdom",
+        "B": "United States",
+        "C": "Italy",
+        "D": "Germany (Berlin)"
+      }
+    },
+    {
+      "id": 4441,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "Imports exceed exports",
+        "B": "Exports equal imports",
+        "C": "Capital inflows exceed capital outflows",
+        "D": "Exports exceed imports"
+      }
+    },
+    {
+      "id": 4442,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "Sir Arthur Conan Doyle",
+        "B": "Agatha Christie",
+        "C": "Edgar Allan Poe",
+        "D": "Wilkie Collins"
+      }
+    },
+    {
+      "id": 4443,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "Being in the dark",
+        "B": "Being in open spaces",
+        "C": "Being in deep water",
+        "D": "Being alone"
+      }
+    },
+    {
+      "id": 4444,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Muhammad bin Tughlaq",
+        "B": "Sher Shah Suri",
+        "C": "Alauddin Khilji",
+        "D": "Firuz Shah Tughlaq"
+      }
+    },
+    {
+      "id": 4445,
+      "subPoint": "a.v",
+      "options": {
+        "A": "2009, Brussels",
+        "B": "2007, Brussels",
+        "C": "2009, Islamabad",
+        "D": "2012, Lisbon"
+      }
+    },
+    {
+      "id": 4446,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "Javed Miandad",
+        "B": "Imran Khan",
+        "C": "Wasim Akram",
+        "D": "Inzamam-ul-Haq"
+      }
+    },
+    {
+      "id": 4447,
+      "subPoint": "a.ix",
+      "options": {
+        "A": "Benazir Bhutto",
+        "B": "Malala Yousafzai",
+        "C": "Israr Khan Kakar",
+        "D": "Bilawal Bhutto Zardari"
+      }
+    },
+    {
+      "id": 4448,
+      "subPoint": "a.vii",
+      "options": {
+        "A": "Indian National Congress and All-India Muslim League",
+        "B": "Praja Parishad and Kisan Mazdoor Conference",
+        "C": "Awami League and National Awami Party",
+        "D": "National Conference (Sheikh Abdullah) and Muslim Conference"
+      }
+    },
+    {
+      "id": 4449,
+      "subPoint": "a.v",
+      "options": {
+        "A": "2 August 1963",
+        "B": "8 May 1963",
+        "C": "1 March 1963",
+        "D": "2 March 1963"
+      }
+    },
+    {
+      "id": 4450,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Sir Syed Ahmad Khan",
+        "B": "Nawab Abdul Latif",
+        "C": "Syed Ameer Ali",
+        "D": "Nawab Mohsin-ul-Mulk"
+      }
+    },
+    {
+      "id": 4451,
+      "subPoint": "a.vii",
+      "options": {
+        "A": "Pakistan",
+        "B": "Bangladesh (Dhaka)",
+        "C": "India",
+        "D": "Sri Lanka (Colombo)"
+      }
+    },
+    {
+      "id": 4452,
+      "subPoint": "a.i",
+      "options": {
+        "A": "$7 billion Extended Fund Facility",
+        "B": "$6 billion Extended Fund Facility",
+        "C": "$2 billion Stand-By Arrangement",
+        "D": "$3 billion Stand-By Arrangement"
+      }
+    },
+    {
+      "id": 4453,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Land surrounded by water on all sides",
+        "B": "Land surrounded by water on three sides",
+        "C": "Land forming a narrow bridge between two larger areas",
+        "D": "Land that meets the sea along one side only"
+      }
+    },
+    {
+      "id": 4454,
+      "subPoint": "a.viii",
+      "options": {
+        "A": "Somalia",
+        "B": "Yemen",
+        "C": "Oman",
+        "D": "Saudi Arabia"
+      }
+    },
+    {
+      "id": 4455,
+      "subPoint": "d.i",
+      "options": {
+        "A": "Bowl-shaped hollows carved by glacial ice",
+        "B": "Winding ridges of gravel left by meltwater",
+        "C": "Oval hills of till shaped under moving ice",
+        "D": "Rock debris deposited by glaciers"
+      }
+    },
+    {
+      "id": 4456,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Greece",
+        "B": "Spain",
+        "C": "Italy",
+        "D": "Spain (Madrid)"
+      }
+    },
+    {
+      "id": 4457,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Zambia",
+        "B": "Zimbabwe",
+        "C": "Malawi",
+        "D": "Botswana"
+      }
+    },
+    {
+      "id": 4458,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Swat River",
+        "B": "Kabul River",
+        "C": "Indus River",
+        "D": "Kunar River"
+      }
+    },
+    {
+      "id": 4459,
+      "subPoint": "b.ii",
+      "options": {
+        "A": "Coastal landslides",
+        "B": "Undersea volcanic eruptions",
+        "C": "Hurricane storm surges",
+        "D": "Undersea earthquakes"
+      }
+    },
+    {
+      "id": 4460,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Chagai",
+        "B": "Tharparkar",
+        "C": "Bahawalpur",
+        "D": "Khuzdar"
+      }
+    },
+    {
+      "id": 4461,
+      "subPoint": "b.vi",
+      "options": {
+        "A": "India",
+        "B": "United States (Washington)",
+        "C": "China",
+        "D": "Colombia"
+      }
+    },
+    {
+      "id": 4462,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "Ukraine",
+        "B": "Russia",
+        "C": "Georgia",
+        "D": "Moldova"
+      }
+    },
+    {
+      "id": 4463,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Tajikistan",
+        "B": "Uzbekistan",
+        "C": "Kazakhstan",
+        "D": "Kyrgyzstan (Bishkek)"
+      }
+    },
+    {
+      "id": 4464,
+      "subPoint": "d.i",
+      "options": {
+        "A": "Four",
+        "B": "Eight",
+        "C": "Five",
+        "D": "Nine"
+      }
+    },
+    {
+      "id": 4465,
+      "subPoint": "h.iii",
+      "options": {
+        "A": "Length",
+        "B": "Volume",
+        "C": "Weight",
+        "D": "Temperature"
+      }
+    },
+    {
+      "id": 4466,
+      "subPoint": "h.iii",
+      "options": {
+        "A": "Atmospheric pressure",
+        "B": "Sugar concentration",
+        "C": "Electrical resistance",
+        "D": "Relative humidity"
+      }
+    },
+    {
+      "id": 4467,
+      "subPoint": "c.viii",
+      "options": {
+        "A": "Translation",
+        "B": "Transcription",
+        "C": "Replication",
+        "D": "Reverse transcription"
+      }
+    },
+    {
+      "id": 4468,
+      "subPoint": "c.i",
+      "options": {
+        "A": "Phagocytosis",
+        "B": "Pinocytosis",
+        "C": "Exocytosis",
+        "D": "Osmosis"
+      }
+    },
+    {
+      "id": 4469,
+      "subPoint": "c.vi",
+      "options": {
+        "A": "Mortality",
+        "B": "Natality",
+        "C": "Fecundity",
+        "D": "Emigration"
+      }
+    },
+    {
+      "id": 4470,
+      "subPoint": "b.iii",
+      "options": {
+        "A": "Non-renewable",
+        "B": "Renewable",
+        "C": "Inexhaustible",
+        "D": "Perpetual"
+      }
+    },
+    {
+      "id": 4471,
+      "subPoint": "f.iii",
+      "options": {
+        "A": "Syntax",
+        "B": "Protocol",
+        "C": "Topology",
+        "D": "Bandwidth"
+      }
+    },
+    {
+      "id": 4472,
+      "subPoint": "f.i",
+      "options": {
+        "A": "Assembly language",
+        "B": "High-level language",
+        "C": "Machine language",
+        "D": "Bytecode"
+      }
+    },
+    {
+      "id": 4473,
+      "subPoint": "g.iii",
+      "options": {
+        "A": "280",
+        "B": "240",
+        "C": "320",
+        "D": "47"
+      }
+    },
+    {
+      "id": 4474,
+      "subPoint": "g.ii",
+      "options": {
+        "A": "60 km/h",
+        "B": "90 km/h",
+        "C": "27 km/h",
+        "D": "75 km/h"
+      }
+    },
+    {
+      "id": 4475,
+      "subPoint": "g.iii",
+      "options": {
+        "A": "≈55.00",
+        "B": "≈54.69",
+        "C": "≈58.33",
+        "D": "≈52.61"
+      }
+    },
+    {
+      "id": 4476,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Madinah",
+        "B": "Kufa",
+        "C": "Basra",
+        "D": "Baghdad"
+      }
+    },
+    {
+      "id": 4477,
+      "subPoint": "k.all",
+      "options": {
+        "A": "Marmaduke Pickthall",
+        "B": "Karen Armstrong",
+        "C": "Charles Le Gai Eaton",
+        "D": "Martin Lings"
+      }
+    },
+    {
+      "id": 4478,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "6",
+        "B": "7 players",
+        "C": "22",
+        "D": "5"
+      }
+    },
+    {
+      "id": 4479,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "18th century",
+        "B": "19th century",
+        "C": "16th century",
+        "D": "20th century"
+      }
+    },
+    {
+      "id": 4480,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "The British Prime Minister",
+        "B": "The Archbishop of Canterbury",
+        "C": "The Speaker of the House of Commons",
+        "D": "The British monarch"
+      }
+    },
+    {
+      "id": 4481,
+      "subPoint": "a.vi",
+      "options": {
+        "A": "Northern Mali",
+        "B": "Southern Somalia",
+        "C": "North-western Nigeria",
+        "D": "North-eastern Nigeria"
+      }
+    },
+    {
+      "id": 4482,
+      "subPoint": "a.ix",
+      "options": {
+        "A": "Pakistani origin",
+        "B": "Indian origin",
+        "C": "Afghan origin",
+        "D": "Bangladeshi origin"
+      }
+    },
+    {
+      "id": 4483,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "1927",
+        "B": "1928",
+        "C": "1930",
+        "D": "1935"
+      }
+    },
+    {
+      "id": 4484,
+      "subPoint": "a.vii",
+      "options": {
+        "A": "Sindh",
+        "B": "Balochistan",
+        "C": "Khyber Pakhtunkhwa (Peshawar)",
+        "D": "Punjab (Lahore)"
+      }
+    },
+    {
+      "id": 4485,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Khilji dynasty, 1290",
+        "B": "Tughlaq dynasty, 1320",
+        "C": "Sayyid dynasty, 1414",
+        "D": "Mamluk (Slave) dynasty, 1206"
+      }
+    },
+    {
+      "id": 4486,
+      "subPoint": "a.xii",
+      "options": {
+        "A": "1952 Helsinki",
+        "B": "1960 Rome",
+        "C": "1948 London",
+        "D": "1956 Melbourne"
+      }
+    },
+    {
+      "id": 4487,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "10",
+        "B": "6 seats",
+        "C": "20 reserved seats",
+        "D": "60"
+      }
+    },
+    {
+      "id": 4488,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Major Aziz Bhatti and Pilot Officer Rashid Minhas",
+        "B": "Major Shabbir Sharif and Sowar Muhammad Hussain",
+        "C": "Capt. Karnal Sher Khan and Havildar Lalak Jan",
+        "D": "Captain Muhammad Sarwar and Major Tufail Muhammad"
+      }
+    },
+    {
+      "id": 4489,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Swami Dayanand Saraswati",
+        "B": "Raja Ram Mohan Roy",
+        "C": "Swami Vivekananda",
+        "D": "Keshab Chandra Sen"
+      }
+    },
+    {
+      "id": 4490,
+      "subPoint": "a.xi",
+      "options": {
+        "A": "Liaquat Ali Khan",
+        "B": "Muhammad Ali Bogra",
+        "C": "Huseyn Shaheed Suhrawardy",
+        "D": "Khawaja Nazimuddin"
+      }
+    },
+    {
+      "id": 4491,
+      "subPoint": "a.i",
+      "options": {
+        "A": "1988–93",
+        "B": "1993–98",
+        "C": "1998–2003",
+        "D": "1983–88"
+      }
+    },
+    {
+      "id": 4492,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Gilgit",
+        "B": "Hunza",
+        "C": "Skardu",
+        "D": "Shigar"
+      }
+    },
+    {
+      "id": 4493,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Nepal",
+        "B": "Pakistan",
+        "C": "India",
+        "D": "Tajikistan"
+      }
+    },
+    {
+      "id": 4494,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "M-2",
+        "B": "M-4",
+        "C": "M-3",
+        "D": "M-5"
+      }
+    },
+    {
+      "id": 4495,
+      "subPoint": "a.i",
+      "options": {
+        "A": "Subsistence crop",
+        "B": "Fodder crop",
+        "C": "Rabi crop",
+        "D": "Cash crop"
+      }
+    },
+    {
+      "id": 4496,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Masherbrum (K1)",
+        "B": "Broad Peak (K3)",
+        "C": "Gasherbrum II (K4)",
+        "D": "K2"
+      }
+    },
+    {
+      "id": 4497,
+      "subPoint": "a.xif",
+      "options": {
+        "A": "Bogotá",
+        "B": "Lima",
+        "C": "Quito",
+        "D": "Caracas"
+      }
+    },
+    {
+      "id": 4498,
+      "subPoint": "a.viii",
+      "options": {
+        "A": "Syria and Israel",
+        "B": "Lebanon and Israel",
+        "C": "Jordan and Israel",
+        "D": "Egypt and Israel"
+      }
+    },
+    {
+      "id": 4499,
+      "subPoint": "g.iii",
+      "options": {
+        "A": "Ethnography",
+        "B": "Anthropology",
+        "C": "Cartography",
+        "D": "Demography"
+      }
+    },
+    {
+      "id": 4500,
+      "subPoint": "h.ii",
+      "options": {
+        "A": "Anders Celsius",
+        "B": "Daniel Gabriel Fahrenheit",
+        "C": "Galileo Galilei",
+        "D": "Lord Kelvin"
+      }
+    }
+  ]
+}

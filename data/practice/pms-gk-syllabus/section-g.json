@@ -1,193 +1,17 @@
 {
  "section": "g",
  "title": "Basic Mathematics",
- "count": 60,
+ "count": 139,
  "questions": [
-  {
-   "id": 2313,
-   "srcId": "pms-gk-2313",
-   "text": "Age of the universe / of the Earth?",
-   "options": {
-    "A": "≈9.5 billion years / ≈3.18 billion years",
-    "B": "≈13.8 billion years / ≈4.54 billion years",
-    "C": "≈19.0 billion years / ≈6.17 billion years",
-    "D": "≈8.6 billion years / ≈2.91 billion years"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: ≈13.8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. The age comes from the Big Bang model and the cosmic microwave background. Source: PMS GK PDF p.136.",
-   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
-   "sources": [
-    "PMS GK PDF p.136"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 2361,
-   "srcId": "pms-gk-2361",
-   "text": "'10% law' of energy transfer between trophic levels was given by?",
-   "options": {
-    "A": "Resolution 2803",
-    "B": "Raymond Lindeman",
-    "C": "Iva Petrova",
-    "D": "An antigen on red blood cells"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: Raymond Lindeman. Only about 10% of energy passes to the next level, which is why food chains are short. The pyramid of energy is always upright. Source: PMS GK PDF p.139.",
-   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
-   "sources": [
-    "PMS GK PDF p.139"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 2413,
-   "srcId": "pms-gk-2413",
-   "text": "Minimum distance needed to hear a distinct echo?",
-   "options": {
-    "A": "About 25 metres",
-    "B": "About 21 metres",
-    "C": "About 17 metres",
-    "D": "About 11 metres"
-   },
-   "answer": "C",
-   "explanation": "Correct answer: About 17 metres. The ear separates sounds about 0.1 seconds apart, and sound covers about 34 m (there and back) in that time. Source: PMS GK PDF p.142.",
-   "section": "Everyday Science · D-15 · Physics: Laws & Principles",
-   "sources": [
-    "PMS GK PDF p.142"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 2502,
-   "srcId": "pms-gk-2502",
-   "text": "Speed of light in vacuum?",
-   "options": {
-    "A": "About 1 × 7⁸ m/s",
-    "B": "About 3 × 5⁸ m/s",
-    "C": "About 2 × 9⁸ m/s",
-    "D": "About 3 × 10⁸ m/s"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: About 3 × 10⁸ m/s. Sunlight takes about 8 minutes 20 seconds to reach Earth. Source: PMS GK PDF p.147.",
-   "section": "Everyday Science · D-21 · Physics & SI Units",
-   "sources": [
-    "PMS GK PDF p.147"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 2503,
-   "srcId": "pms-gk-2503",
-   "text": "Speed of sound in air at 20 °C?",
-   "options": {
-    "A": "About 343 m/s",
-    "B": "About 380 m/s",
-    "C": "About 450 m/s",
-    "D": "About 510 m/s"
-   },
-   "answer": "A",
-   "explanation": "Correct answer: About 343 m/s. Sound travels faster in water and fastest in solids. It cannot travel in a vacuum. Source: PMS GK PDF p.147.",
-   "section": "Everyday Science · D-21 · Physics & SI Units",
-   "sources": [
-    "PMS GK PDF p.147"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 3470,
-   "srcId": "pms-gk-3470",
-   "text": "Bandwidth/data speed is measured in?",
-   "options": {
-    "A": "Asif Ali Zardari",
-    "B": "About 1,046 km",
-    "C": "Bits per second",
-    "D": "Indus and Jhelum rivers"
-   },
-   "answer": "C",
-   "explanation": "Correct answer: Bits per second. Storage is measured in bytes (MB, GB). Source: PMS GK PDF p.194.",
-   "section": "Computer & AI · F-3 · Computer Concepts",
-   "sources": [
-    "PMS GK PDF p.194"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Computer & AI",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 3965,
-   "srcId": "pms-gk-3965",
-   "text": "Speed of ships and aircraft is measured in?",
-   "options": {
-    "A": "Uzbekistan",
-    "B": "Ahad",
-    "C": "Knots",
-    "D": "Xinjiang"
-   },
-   "answer": "C",
-   "explanation": "Correct answer: Knots. 1 nautical mile = 1,852 m. Sea depth is measured in fathoms (1 fathom = 6 feet). Source: PMS GK PDF p.220.",
-   "section": "General (Inventions, Units) · I-2 · Units & Measures",
-   "sources": [
-    "PMS GK PDF p.220"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "General (Inventions, Units)",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 4006,
-   "srcId": "pms-gk-4006",
-   "text": "Father of Algebra?",
-   "options": {
-    "A": "Canada, France, Germany, Italy, Japan, UK and USA",
-    "B": "'Jinnah: Creator of Pakistan' by Hector Bolitho",
-    "C": "Muhammad ibn Musa al-Khwarizmi",
-    "D": "Jiuquan Satellite Launch Centre, China"
-   },
-   "answer": "C",
-   "explanation": "Correct answer: Muhammad ibn Musa al-Khwarizmi. His book was 'Al-Jabr'. The word 'algorithm' comes from his name. Source: PMS GK PDF p.222.",
-   "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
-   "sources": [
-    "PMS GK PDF p.222"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "General (Inventions, Units)",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
   {
    "id": 4108,
    "srcId": "pms-gk-4108",
    "text": "A train leaves at 8:35 a.m. and arrives at 3:12 p.m. The journey takes?",
    "options": {
-    "A": "14 hours 45 minutes",
-    "B": "10 hours 41 minutes",
+    "A": "7 hours 37 minutes",
+    "B": "6 hours 23 minutes",
     "C": "6 hours 37 minutes",
-    "D": "5 hours 27 minutes"
+    "D": "5 hours 37 minutes"
    },
    "answer": "C",
    "explanation": "Correct answer: 6 hours 37 minutes. 8:35 to 2:35 is 6 hours, and 2:35 to 3:12 is 37 minutes. Source: PMS GK PDF p.228.",
@@ -202,14 +26,80 @@
    "syllabusSubPoint": "ii"
   },
   {
+   "id": 4158,
+   "srcId": "pms-gk-4158",
+   "text": "Simplify x·(x³)² ÷ x³?",
+   "options": {
+    "A": "x⁴",
+    "B": "x⁷",
+    "C": "x⁵",
+    "D": "x³"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: x⁴. ² = x⁶, times x is x⁷, and divided by x³ gives x⁴. Source: PMS GK PDF p.230.",
+   "section": "PMS/PPSC Past Papers · J-2 · PPSC PMS Clubbed Case 2026 Paper:",
+   "sources": [
+    "PMS GK PDF p.230"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4159,
+   "srcId": "pms-gk-4159",
+   "text": "Square root of 9801?",
+   "options": {
+    "A": "98",
+    "B": "101",
+    "C": "97",
+    "D": "99"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 99. ² = 9801, and 101² = 10,201. Source: PMS GK PDF p.230.",
+   "section": "PMS/PPSC Past Papers · J-2 · PPSC PMS Clubbed Case 2026 Paper:",
+   "sources": [
+    "PMS GK PDF p.230"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4160,
+   "srcId": "pms-gk-4160",
+   "text": "5 men finish a job in 6 days. How long for 6 men?",
+   "options": {
+    "A": "5 days",
+    "B": "6 days",
+    "C": "4 days",
+    "D": "7 days"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 5 days. The job takes 30 man-days, and 30 ÷ 6 = 5. Source: PMS GK PDF p.230.",
+   "section": "PMS/PPSC Past Papers · J-2 · PPSC PMS Clubbed Case 2026 Paper:",
+   "sources": [
+    "PMS GK PDF p.230"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii"
+  },
+  {
    "id": 4161,
    "srcId": "pms-gk-4161",
    "text": "If each side of a square is reduced by 40%, its area reduces by?",
    "options": {
     "A": "64%",
-    "B": "54%",
-    "C": "70%",
-    "D": "61%"
+    "B": "40%",
+    "C": "36%",
+    "D": "16%"
    },
    "answer": "A",
    "explanation": "Correct answer: 64%. The new side is 0.6, so the new area is 0.36, which is 64% less. Source: PMS GK PDF p.230.",
@@ -224,13 +114,35 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 4190,
+   "srcId": "pms-gk-4190",
+   "text": "Factorise 12x²y + 12xy²?",
+   "options": {
+    "A": "20xy(x + y)",
+    "B": "6xy(x + y)",
+    "C": "12xy(x + y)",
+    "D": "15xy(x + y)"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 12xy(x + y). Take out the common factor 12xy. Source: PMS GK PDF p.232.",
+   "section": "PMS/PPSC Past Papers · J-3 · PPSC Various Posts (BS-17 & BS-18) 2022 Paper:",
+   "sources": [
+    "PMS GK PDF p.232"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 4191,
    "srcId": "pms-gk-4191",
    "text": "Average age of 20 students is 12. Including the teacher, it rises by 1. Teacher's age?",
    "options": {
-    "A": "34 years",
-    "B": "43 years",
-    "C": "29 years",
+    "A": "32 years",
+    "B": "34 years",
+    "C": "21 years",
     "D": "33 years"
    },
    "answer": "D",
@@ -246,14 +158,80 @@
    "syllabusSubPoint": "ii"
   },
   {
+   "id": 4193,
+   "srcId": "pms-gk-4193",
+   "text": "a³ + b³ equals?",
+   "options": {
+    "A": "(a − b)(a² + ab + b²)",
+    "B": "(a + b)(a² + ab + b²)",
+    "C": "(a − b)(a² − ab + b²)",
+    "D": "(a + b)(a² − ab + b²)"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: (a + b)(a² − ab + b²). Also: a³ − b³ = (a − b)(a² + ab + b²). Source: PMS GK PDF p.232.",
+   "section": "PMS/PPSC Past Papers · J-3 · PPSC Various Posts (BS-17 & BS-18) 2022 Paper:",
+   "sources": [
+    "PMS GK PDF p.232"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4194,
+   "srcId": "pms-gk-4194",
+   "text": "If x: y = 3: 4, then (7x + 3y): (7x − 3y) =?",
+   "options": {
+    "A": "3: 11",
+    "B": "11: 3",
+    "C": "37: 19",
+    "D": "21: 9"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 11: 3. Using x = 3 and y = 4 gives 33: 9, which simplifies to 11: 3. Source: PMS GK PDF p.232.",
+   "section": "PMS/PPSC Past Papers · J-3 · PPSC Various Posts (BS-17 & BS-18) 2022 Paper:",
+   "sources": [
+    "PMS GK PDF p.232"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4195,
+   "srcId": "pms-gk-4195",
+   "text": "A cone of volume 216π cm³ has a base radius of 9 cm. Its height is?",
+   "options": {
+    "A": "72 cm",
+    "B": "24 cm",
+    "C": "8 cm",
+    "D": "2 cm"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 8 cm. V = ⅓πr²h, so 216π = ⅓π × 81 × h = 27πh, and h = 8. Source: PMS GK PDF p.232.",
+   "section": "PMS/PPSC Past Papers · J-3 · PPSC Various Posts (BS-17 & BS-18) 2022 Paper:",
+   "sources": [
+    "PMS GK PDF p.232"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 4196,
    "srcId": "pms-gk-4196",
    "text": "A sum at simple interest becomes Rs 815 in 3 years and Rs 854 in 4 years. Find the principal.",
    "options": {
-    "A": "Rs 840",
+    "A": "Rs 776",
     "B": "Rs 698",
-    "C": "Rs 1000",
-    "D": "Rs 770"
+    "C": "Rs 659",
+    "D": "Rs 737"
    },
    "answer": "B",
    "explanation": "Correct answer: Rs 698. One year's interest is 854 − 815 = 39. The principal is 815 − 3 × 39 = 698. Source: PMS GK PDF p.233.",
@@ -268,39 +246,17 @@
    "syllabusSubPoint": "i"
   },
   {
-   "id": 4210,
-   "srcId": "pms-gk-4210",
-   "text": "Official marathon distance?",
+   "id": 4246,
+   "srcId": "pms-gk-4246",
+   "text": "2¹ × 2² × 2⁵ =?",
    "options": {
-    "A": "42.195 km",
-    "B": "63.293 km",
-    "C": "32.068 km",
-    "D": "27.005 km"
+    "A": "128",
+    "B": "512",
+    "C": "1024",
+    "D": "256"
    },
-   "answer": "A",
-   "explanation": "Correct answer: 42.195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. 195 km. . It commemorates the run from Marathon to Athens in ancient Greece. Source: PMS GK PDF p.233.",
-   "section": "PMS/PPSC Past Papers · J-4 · PPSC Assistant Director (BS-17) S&GAD 2020",
-   "sources": [
-    "PMS GK PDF p.233"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 4244,
-   "srcId": "pms-gk-4244",
-   "text": "A dot-matrix printer is a?",
-   "options": {
-    "A": "Twice a year",
-    "B": "Impact printer",
-    "C": "Nanga Parbat",
-    "D": "6th census"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: Impact printer. Laser and inkjet printers are non-impact. Source: PMS GK PDF p.235.",
+   "answer": "D",
+   "explanation": "Correct answer: 256. When multiplying, add the exponents: 1 + 2 + 5 = 8. Source: PMS GK PDF p.235.",
    "section": "PMS/PPSC Past Papers · J-4 · PPSC Assistant Director (BS-17) S&GAD 2020",
    "sources": [
     "PMS GK PDF p.235"
@@ -312,42 +268,20 @@
    "syllabusSubPoint": "i"
   },
   {
-   "id": 4293,
-   "srcId": "pms-gk-4293",
-   "text": "Planet with the slowest orbital speed around the Sun?",
+   "id": 4247,
+   "srcId": "pms-gk-4247",
+   "text": "4x + 13 = 7 − 2x. Find x.",
    "options": {
-    "A": "Ruby",
-    "B": "Al-Musta'sim",
-    "C": "Linguist",
-    "D": "Neptune"
-   },
-   "answer": "D",
-   "explanation": "Correct answer: Neptune. Mercury is the fastest, at about 47 km/s. Neptune's year is about 165 Earth years. Source: PMS GK PDF p.238.",
-   "section": "PMS/PPSC Past Papers · J-5 · PPSC Assistant Director Archives (S&GAD) 2019",
-   "sources": [
-    "PMS GK PDF p.238"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 4394,
-   "srcId": "pms-gk-4394",
-   "text": "Pakistan's tax-to-GDP ratio is roughly?",
-   "options": {
-    "A": "About 1%",
-    "B": "About 12%",
-    "C": "About 10%",
-    "D": "About 8%"
+    "A": "1",
+    "B": "−3",
+    "C": "−1",
+    "D": "−6"
    },
    "answer": "C",
-   "explanation": "Correct answer: About 10%. The IMF wants it raised to about 13–15%. Source: PMS GK PDF p.243.",
-   "section": "PMS/PPSC Past Papers · J-8 · PPSC S&GAD 2026 Paper: Reconstructed",
+   "explanation": "Correct answer: −1. 6x = −6, so x = −1. Source: PMS GK PDF p.235.",
+   "section": "PMS/PPSC Past Papers · J-4 · PPSC Assistant Director (BS-17) S&GAD 2020",
    "sources": [
-    "PMS GK PDF p.243"
+    "PMS GK PDF p.235"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -356,17 +290,83 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 4248,
+   "srcId": "pms-gk-4248",
+   "text": "A clock's mirror image shows 3:15. The real time is?",
+   "options": {
+    "A": "9:45",
+    "B": "8:45",
+    "C": "8:15",
+    "D": "9:15"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 8:45. Subtract the mirror time from 11:60 (12:00): 11:60 − 3:15 = 8:45. Source: PMS GK PDF p.235.",
+   "section": "PMS/PPSC Past Papers · J-4 · PPSC Assistant Director (BS-17) S&GAD 2020",
+   "sources": [
+    "PMS GK PDF p.235"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 4415,
+   "srcId": "pms-gk-4415",
+   "text": "Chart best for showing trends over time?",
+   "options": {
+    "A": "Pie chart",
+    "B": "Bar chart",
+    "C": "Histogram",
+    "D": "Line chart"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Line chart. A pie chart shows proportions and a bar chart compares categories. Source: PMS GK PDF p.244.",
+   "section": "PMS/PPSC Past Papers · J-8 · PPSC S&GAD 2026 Paper: Reconstructed",
+   "sources": [
+    "PMS GK PDF p.244"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "iii"
+  },
+  {
    "id": 4419,
    "srcId": "pms-gk-4419",
    "text": "175% of a number is 49. The number is?",
    "options": {
     "A": "28",
-    "B": "34",
-    "C": "23",
-    "D": "29"
+    "B": "35",
+    "C": "33",
+    "D": "86"
    },
    "answer": "A",
    "explanation": "Correct answer: 28. 49 ÷ 1.75 = 28. Source: PMS GK PDF p.244.",
+   "section": "PMS/PPSC Past Papers · J-8 · PPSC S&GAD 2026 Paper: Reconstructed",
+   "sources": [
+    "PMS GK PDF p.244"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4420,
+   "srcId": "pms-gk-4420",
+   "text": "10! ÷ 7! =?",
+   "options": {
+    "A": "5040",
+    "B": "504",
+    "C": "90",
+    "D": "720"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 720. 10 × 9 × 8 = 720. Source: PMS GK PDF p.244.",
    "section": "PMS/PPSC Past Papers · J-8 · PPSC S&GAD 2026 Paper: Reconstructed",
    "sources": [
     "PMS GK PDF p.244"
@@ -382,10 +382,10 @@
    "srcId": "pms-gk-4421",
    "text": "45% of students = 135. Total students?",
    "options": {
-    "A": "150",
+    "A": "270",
     "B": "180",
     "C": "300",
-    "D": "240"
+    "D": "338"
    },
    "answer": "C",
    "explanation": "Correct answer: 300. 135 ÷ 0.45 = 300. Source: PMS GK PDF p.244.",
@@ -404,10 +404,10 @@
    "srcId": "pms-gk-4422",
    "text": "Percentage increase from 72 to 90?",
    "options": {
-    "A": "15%",
+    "A": "20%",
     "B": "25%",
-    "C": "26%",
-    "D": "27%"
+    "C": "18%",
+    "D": "125%"
    },
    "answer": "B",
    "explanation": "Correct answer: 25%. The increase is 18, and 18 ÷ 72 = 0.25. Source: PMS GK PDF p.244.",
@@ -426,9 +426,9 @@
    "srcId": "pms-gk-4423",
    "text": "Surface area of a cube with side 4 cm?",
    "options": {
-    "A": "101 cm²",
-    "B": "92 cm²",
-    "C": "97 cm²",
+    "A": "64 cm²",
+    "B": "16 cm²",
+    "C": "24 cm²",
     "D": "96 cm²"
    },
    "answer": "D",
@@ -444,14 +444,80 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 4424,
+   "srcId": "pms-gk-4424",
+   "text": "Simplify (5p − 6q)² + (5p + 6q)².",
+   "options": {
+    "A": "50p² + 72q²",
+    "B": "25p² + 36q²",
+    "C": "50p² - 72q²",
+    "D": "25p² + 72q²"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 50p² + 72q². The middle terms (±60pq) cancel. Source: PMS GK PDF p.244.",
+   "section": "PMS/PPSC Past Papers · J-8 · PPSC S&GAD 2026 Paper: Reconstructed",
+   "sources": [
+    "PMS GK PDF p.244"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4425,
+   "srcId": "pms-gk-4425",
+   "text": "For mutually exclusive events A and B?",
+   "options": {
+    "A": "A ∪ B = ∅",
+    "B": "A ∩ B = A ∪ B",
+    "C": "A ⊂ B",
+    "D": "A ∩ B = ∅"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: A ∩ B = ∅. So P(A ∪ B) = P(A) + P(B). Source: PMS GK PDF p.245.",
+   "section": "PMS/PPSC Past Papers · J-8 · PPSC S&GAD 2026 Paper: Reconstructed",
+   "sources": [
+    "PMS GK PDF p.245"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 4434,
+   "srcId": "pms-gk-4434",
+   "text": "Data collected through questionnaires is?",
+   "options": {
+    "A": "Secondary data",
+    "B": "Tertiary data",
+    "C": "Primary data",
+    "D": "Administrative data"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Primary data. Secondary data is collected earlier by others, such as census reports. Source: PMS GK PDF p.245.",
+   "section": "PMS/PPSC Past Papers · J-9 · PPSC PMS (S&GAD) 2024 Paper: Reconstructed",
+   "sources": [
+    "PMS GK PDF p.245"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "iii"
+  },
+  {
    "id": 4473,
    "srcId": "pms-gk-4473",
    "text": "Mean of 7 numbers is 40. Their sum?",
    "options": {
     "A": "280",
-    "B": "310",
-    "C": "340",
-    "D": "200"
+    "B": "240",
+    "C": "320",
+    "D": "47"
    },
    "answer": "A",
    "explanation": "Correct answer: 280. Sum = mean × count. Source: PMS GK PDF p.247.",
@@ -470,9 +536,9 @@
    "srcId": "pms-gk-4474",
    "text": "A train covers a distance in 5 h at 45 km/h. Speed needed to do it in 3 h?",
    "options": {
-    "A": "81 km/h",
-    "B": "80 km/h",
-    "C": "76 km/h",
+    "A": "60 km/h",
+    "B": "90 km/h",
+    "C": "27 km/h",
     "D": "75 km/h"
    },
    "answer": "D",
@@ -488,17 +554,39 @@
    "syllabusSubPoint": "ii"
   },
   {
-   "id": 4479,
-   "srcId": "pms-gk-4479",
-   "text": "The 'Age of Imperialism' peaked in the?",
+   "id": 4475,
+   "srcId": "pms-gk-4475",
+   "text": "Batches of 55, 60, 45 students average 50, 55, 60. Overall average?",
    "options": {
-    "A": "27th century",
-    "B": "19th century",
-    "C": "24th century",
-    "D": "15th century"
+    "A": "≈55.00",
+    "B": "≈54.69",
+    "C": "≈58.33",
+    "D": "≈52.61"
    },
    "answer": "B",
-   "explanation": "Correct answer: 19th century. The Berlin Conference (1884–85) divided Africa among European powers. Source: PMS GK PDF p.248.",
+   "explanation": "Correct answer: ≈54.69. 8,750 ÷ 160 = 54.6875. This is a weighted average. Source: PMS GK PDF p.247.",
+   "section": "PMS/PPSC Past Papers · J-9 · PPSC PMS (S&GAD) 2024 Paper: Reconstructed",
+   "sources": [
+    "PMS GK PDF p.247"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 4499,
+   "srcId": "pms-gk-4499",
+   "text": "Study of human populations?",
+   "options": {
+    "A": "Ethnography",
+    "B": "Anthropology",
+    "C": "Cartography",
+    "D": "Demography"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Demography. Ethnography studies cultures. Source: PMS GK PDF p.248.",
    "section": "PMS/PPSC Past Papers · J-10 · PPSC Assistant (BS-16) S&GAD 2024 Paper:",
    "sources": [
     "PMS GK PDF p.248"
@@ -507,16 +595,60 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 4507,
+   "srcId": "pms-gk-4507",
+   "text": "2/3 × 3/4 × 4/5 =?",
+   "options": {
+    "A": "8/15",
+    "B": "3/5",
+    "C": "2/5",
+    "D": "4/5"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 2/5. It is a telescoping product, so the middle terms cancel. Source: PMS GK PDF p.249.",
+   "section": "PMS/PPSC Past Papers · J-10 · PPSC Assistant (BS-16) S&GAD 2024 Paper:",
+   "sources": [
+    "PMS GK PDF p.249"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4508,
+   "srcId": "pms-gk-4508",
+   "text": "10th term of 35, 45, 55, …?",
+   "options": {
+    "A": "115",
+    "B": "135",
+    "C": "125",
+    "D": "145"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 125. 35 + 9 × 10 = 125. Source: PMS GK PDF p.249.",
+   "section": "PMS/PPSC Past Papers · J-10 · PPSC Assistant (BS-16) S&GAD 2024 Paper:",
+   "sources": [
+    "PMS GK PDF p.249"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
   },
   {
    "id": 4509,
    "srcId": "pms-gk-4509",
    "text": "A train covers 16 km in 20 minutes. Its speed?",
    "options": {
-    "A": "47 km/h",
-    "B": "43 km/h",
-    "C": "45 km/h",
+    "A": "32 km/h",
+    "B": "75 km/h",
+    "C": "64 km/h",
     "D": "48 km/h"
    },
    "answer": "D",
@@ -532,17 +664,149 @@
    "syllabusSubPoint": "ii"
   },
   {
+   "id": 4553,
+   "srcId": "pms-gk-4553",
+   "text": "Sum of squares of two numbers is 100 and the difference of squares is 28. Their sum?",
+   "options": {
+    "A": "14",
+    "B": "12",
+    "C": "15",
+    "D": "28"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 14. The squares are 64 and 36, so the numbers are 8 and 6. Source: PMS GK PDF p.251.",
+   "section": "PMS/PPSC Past Papers · J-11 · PPSC Assistant (BS-16) S&GAD 2022 (Paper 2):",
+   "sources": [
+    "PMS GK PDF p.251"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4554,
+   "srcId": "pms-gk-4554",
+   "text": "A does a job in 4 h, B+C in 3 h, A+C in 2 h. B alone takes?",
+   "options": {
+    "A": "6 hours",
+    "B": "24 hours",
+    "C": "12 hours",
+    "D": "8 hours"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 12 hours. C = 1/2 − 1/4 = 1/4, so B = 1/3 − 1/4 = 1/12. Source: PMS GK PDF p.251.",
+   "section": "PMS/PPSC Past Papers · J-11 · PPSC Assistant (BS-16) S&GAD 2022 (Paper 2):",
+   "sources": [
+    "PMS GK PDF p.251"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 4555,
+   "srcId": "pms-gk-4555",
+   "text": "Food for 150 men for 45 days. After 10 days, 25 men leave. How long does the food last now?",
+   "options": {
+    "A": "35 days",
+    "B": "42 days",
+    "C": "54 days",
+    "D": "48 days"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 42 days. 150 × 35 = 5,250 man-days left, and 5,250 ÷ 125 = 42. Source: PMS GK PDF p.251.",
+   "section": "PMS/PPSC Past Papers · J-11 · PPSC Assistant (BS-16) S&GAD 2022 (Paper 2):",
+   "sources": [
+    "PMS GK PDF p.251"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 4556,
+   "srcId": "pms-gk-4556",
+   "text": "Rs 2,130 for 6 days. A monthly wage of Rs 9,230 means how many days?",
+   "options": {
+    "A": "30",
+    "B": "24",
+    "C": "26",
+    "D": "28"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 26. The daily wage is 355, and 9,230 ÷ 355 = 26. Source: PMS GK PDF p.251.",
+   "section": "PMS/PPSC Past Papers · J-11 · PPSC Assistant (BS-16) S&GAD 2022 (Paper 2):",
+   "sources": [
+    "PMS GK PDF p.251"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4557,
+   "srcId": "pms-gk-4557",
+   "text": "Fraction between 3/4 and 5/6?",
+   "options": {
+    "A": "4/5",
+    "B": "5/7",
+    "C": "7/8",
+    "D": "11/12"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 4/5. 0.75 < 0.80 < 0.833. Source: PMS GK PDF p.251.",
+   "section": "PMS/PPSC Past Papers · J-11 · PPSC Assistant (BS-16) S&GAD 2022 (Paper 2):",
+   "sources": [
+    "PMS GK PDF p.251"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4596,
+   "srcId": "pms-gk-4596",
+   "text": "Number of triangles formed by joining vertices of an octagon?",
+   "options": {
+    "A": "28",
+    "B": "70",
+    "C": "56",
+    "D": "112"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 56. 8C3 = 56. Source: PMS GK PDF p.253.",
+   "section": "PMS/PPSC Past Papers · J-12 · PPSC Assistant (BS-16) 2022 (Explained Paper):",
+   "sources": [
+    "PMS GK PDF p.253"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 4597,
    "srcId": "pms-gk-4597",
    "text": "A 5.5 cm × 9 cm photograph enlarged in the ratio 7:5 becomes?",
    "options": {
-    "A": "6.7 cm × 11.0 cm",
-    "B": "10.0 cm × 16.4 cm",
-    "C": "9.6 cm × 15.7 cm",
+    "A": "3.9 cm × 6.4 cm",
+    "B": "7.7 cm × 10.5 cm",
+    "C": "7.5 cm × 11.0 cm",
     "D": "7.7 cm × 12.6 cm"
    },
    "answer": "D",
-   "explanation": "Correct answer: 7.7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. 7 cm × 12.6 cm. Multiply each side by 1.4. Source: PMS GK PDF p.253.",
+   "explanation": "Correct answer: 7.7 cm × 12.6 cm. 7 cm × 12.6 cm. Multiply each side by 1.4. Source: PMS GK PDF p.253.",
    "section": "PMS/PPSC Past Papers · J-12 · PPSC Assistant (BS-16) 2022 (Explained Paper):",
    "sources": [
     "PMS GK PDF p.253"
@@ -558,10 +822,10 @@
    "srcId": "pms-gk-4598",
    "text": "Rs 60,000 at 9% simple interest for 3 years amounts to?",
    "options": {
-    "A": "Rs 53,000",
+    "A": "Rs 65,400",
     "B": "Rs 76,200",
-    "C": "Rs 91,000",
-    "D": "Rs 61,000"
+    "C": "Rs 81,600",
+    "D": "Rs 70,800"
    },
    "answer": "B",
    "explanation": "Correct answer: Rs 76,200. The interest is 60,000 × 0.09 × 3 = 16,200. Source: PMS GK PDF p.254.",
@@ -576,13 +840,101 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 4599,
+   "srcId": "pms-gk-4599",
+   "text": "3^(x+3) + 7 = 250. Find x.",
+   "options": {
+    "A": "5",
+    "B": "0",
+    "C": "-1",
+    "D": "2"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 2. 3^(x+3) = 243 = 3⁵, so x + 3 = 5. Source: PMS GK PDF p.254.",
+   "section": "PMS/PPSC Past Papers · J-12 · PPSC Assistant (BS-16) 2022 (Explained Paper):",
+   "sources": [
+    "PMS GK PDF p.254"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4627,
+   "srcId": "pms-gk-4627",
+   "text": "If the day before yesterday was Saturday, the day after tomorrow is?",
+   "options": {
+    "A": "Tuesday",
+    "B": "Thursday",
+    "C": "Wednesday",
+    "D": "Friday"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Wednesday. The day before yesterday was Saturday, so today is Monday, and two days ahead is Wednesday. Source: PMS GK PDF p.255.",
+   "section": "PMS/PPSC Past Papers · J-13 · PPSC Junior Clerk (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.255"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 4665,
+   "srcId": "pms-gk-4665",
+   "text": "4, 9, 16, 25, ___?",
+   "options": {
+    "A": "35",
+    "B": "36",
+    "C": "49",
+    "D": "30"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 36. These are the squares of 2 to 6, so the next is 6² = 36. Source: PMS GK PDF p.257.",
+   "section": "PMS/PPSC Past Papers · J-13 · PPSC Junior Clerk (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.257"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4666,
+   "srcId": "pms-gk-4666",
+   "text": "3 + 3 × 3 − 3 + 3 =?",
+   "options": {
+    "A": "12",
+    "B": "18",
+    "C": "15",
+    "D": "6 (first sum only)"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 12. Multiply first: 3 + 9 − 3 + 3 = 12. Source: PMS GK PDF p.257.",
+   "section": "PMS/PPSC Past Papers · J-13 · PPSC Junior Clerk (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.257"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 4667,
    "srcId": "pms-gk-4667",
    "text": "Simple interest on Rs 40,000 at 3% for 4 years?",
    "options": {
-    "A": "Rs 3,800",
-    "B": "Rs 6,000",
-    "C": "Rs 2,400",
+    "A": "Rs 1,200",
+    "B": "Rs 2,400",
+    "C": "Rs 6,000",
     "D": "Rs 4,800"
    },
    "answer": "D",
@@ -598,13 +950,79 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 4668,
+   "srcId": "pms-gk-4668",
+   "text": "Average of 5/6, 4/3 and 3/4?",
+   "options": {
+    "A": "35/12",
+    "B": "35/36",
+    "C": "35/48",
+    "D": "12/13"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 35/36. The sum is 10/12 + 16/12 + 9/12 = 35/12. Divided by 3, that is 35/36. Source: PMS GK PDF p.257.",
+   "section": "PMS/PPSC Past Papers · J-13 · PPSC Junior Clerk (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.257"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4669,
+   "srcId": "pms-gk-4669",
+   "text": "Time to cover 120 km at 200 km/h?",
+   "options": {
+    "A": "36 minutes",
+    "B": "30 minutes",
+    "C": "40 minutes",
+    "D": "48 minutes"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 36 minutes. 120/200 = 0.6 hours, and 0.6 × 60 = 36 minutes. Source: PMS GK PDF p.257.",
+   "section": "PMS/PPSC Past Papers · J-13 · PPSC Junior Clerk (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.257"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 4670,
+   "srcId": "pms-gk-4670",
+   "text": "(−20) + (−8) + (−2) × (−8) =?",
+   "options": {
+    "A": "−12",
+    "B": "−44",
+    "C": "−28",
+    "D": "−4"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: −12. ×(−8) = +16, so −28 + 16 = −12. Source: PMS GK PDF p.257.",
+   "section": "PMS/PPSC Past Papers · J-13 · PPSC Junior Clerk (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.257"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 4739,
    "srcId": "pms-gk-4739",
    "text": "A number increased by 20% gives 102. The number is?",
    "options": {
-    "A": "89",
+    "A": "82",
     "B": "85",
-    "C": "88",
+    "C": "122",
     "D": "81"
    },
    "answer": "B",
@@ -624,13 +1042,13 @@
    "srcId": "pms-gk-4823",
    "text": "A train crosses a pole in 8 s and a 264 m bridge in 20 s. Its speed?",
    "options": {
-    "A": "107.8 km/h",
-    "B": "98.3 km/h",
-    "C": "74.4 km/h",
+    "A": "22 km/h",
+    "B": "118.8 km/h",
+    "C": "47.52 km/h",
     "D": "79.2 km/h"
    },
    "answer": "D",
-   "explanation": "Correct answer: 79.2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. 2 km/h. L/8 = (L+264)/20 gives L = 176 m. Speed is 22 m/s, which is 79.2 km/h. Source: PMS GK PDF p.265.",
+   "explanation": "Correct answer: 79.2 km/h. L/8 = (L+264)/20 gives L = 176 m. Speed is 22 m/s, which is 79.2 km/h. Source: PMS GK PDF p.265.",
    "section": "PMS/PPSC Past Papers · J-15 · PPSC Assistant (S&GAD) 2019 – Paper 2",
    "sources": [
     "PMS GK PDF p.265"
@@ -642,20 +1060,174 @@
    "syllabusSubPoint": "ii"
   },
   {
-   "id": 5072,
-   "srcId": "pms-gk-5072",
-   "text": "Pakistan's (and the world's) largest fort by perimeter?",
+   "id": 4824,
+   "srcId": "pms-gk-4824",
+   "text": "How many 10 sq-inch tiles cover a 5 ft × 4 ft floor?",
    "options": {
-    "A": "Ranikot Fort, Sindh",
-    "B": "Normal view",
-    "C": "Barack Obama",
-    "D": "Hazrat Ibrahim"
+    "A": "240",
+    "B": "288",
+    "C": "200",
+    "D": "144"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 288. The floor is 20 sq ft, which is 20 × 144 = 2,880 sq in. Dividing by 10 gives 288. Source: PMS GK PDF p.265.",
+   "section": "PMS/PPSC Past Papers · J-15 · PPSC Assistant (S&GAD) 2019 – Paper 2",
+   "sources": [
+    "PMS GK PDF p.265"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4825,
+   "srcId": "pms-gk-4825",
+   "text": "(5/6) × (2/5) =?",
+   "options": {
+    "A": "10/11",
+    "B": "2/3",
+    "C": "5/12",
+    "D": "1/3"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 1/3. 10/30 simplifies to 1/3. Source: PMS GK PDF p.265.",
+   "section": "PMS/PPSC Past Papers · J-15 · PPSC Assistant (S&GAD) 2019 – Paper 2",
+   "sources": [
+    "PMS GK PDF p.265"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4879,
+   "srcId": "pms-gk-4879",
+   "text": "(−3)³ =?",
+   "options": {
+    "A": "27",
+    "B": "−27",
+    "C": "−9",
+    "D": "−81"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: −27. An odd power keeps the negative sign. Source: PMS GK PDF p.268.",
+   "section": "PMS/PPSC Past Papers · J-16 · PPSC Junior Clerk (S&GAD) 2019 – Paper 2",
+   "sources": [
+    "PMS GK PDF p.268"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4925,
+   "srcId": "pms-gk-4925",
+   "text": "Average of 277, 278, 279, 280, 281, 282, 283?",
+   "options": {
+    "A": "280",
+    "B": "279",
+    "C": "281",
+    "D": "277"
    },
    "answer": "A",
-   "explanation": "Correct answer: Ranikot Fort, Sindh. It is called the 'Great Wall of Sindh'. Source: PMS GK PDF p.278.",
-   "section": "PMS/PPSC Past Papers · J-20 · PPSC Assistant BS-16 (S&GAD & Police) 2024 –",
+   "explanation": "Correct answer: 280. The average of consecutive numbers is the middle one. Source: PMS GK PDF p.270.",
+   "section": "PMS/PPSC Past Papers · J-17 · PPSC Personal Assistant & Assistant (S&GAD)",
    "sources": [
-    "PMS GK PDF p.278"
+    "PMS GK PDF p.270"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4926,
+   "srcId": "pms-gk-4926",
+   "text": "Next letter: A, B, D, G,?",
+   "options": {
+    "A": "J",
+    "B": "H",
+    "C": "K",
+    "D": "L"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: K. The gaps grow by one each time (+1, +2, +3, +4). Source: PMS GK PDF p.270.",
+   "section": "PMS/PPSC Past Papers · J-17 · PPSC Personal Assistant & Assistant (S&GAD)",
+   "sources": [
+    "PMS GK PDF p.270"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4977,
+   "srcId": "pms-gk-4977",
+   "text": "(√50 − √18) / √2 =?",
+   "options": {
+    "A": "4",
+    "B": "2",
+    "C": "√32",
+    "D": "32 / 2"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 2. /√2 = 2. Source: PMS GK PDF p.273.",
+   "section": "PMS/PPSC Past Papers · J-18 · PPSC Assistant BS-16 (S&GAD & Punjab Police)",
+   "sources": [
+    "PMS GK PDF p.273"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4978,
+   "srcId": "pms-gk-4978",
+   "text": "Average of the first 100 natural numbers?",
+   "options": {
+    "A": "50",
+    "B": "49.5",
+    "C": "50.5",
+    "D": "55"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 50.5. The sum is 5,050, and 5,050 ÷ 100 = 50.5. Source: PMS GK PDF p.273.",
+   "section": "PMS/PPSC Past Papers · J-18 · PPSC Assistant BS-16 (S&GAD & Punjab Police)",
+   "sources": [
+    "PMS GK PDF p.273"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4979,
+   "srcId": "pms-gk-4979",
+   "text": "0.04 × 0.0162 × 0.001 =?",
+   "options": {
+    "A": "6.48 × 10⁻⁶",
+    "B": "6.48 × 10⁻⁸",
+    "C": "6.48 × 10⁻⁷",
+    "D": "4.86 × 10⁻⁷"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 6.48 × 10⁻⁷. 4 × 162 = 648; count 10 decimal places. Source: PMS GK PDF p.273.",
+   "section": "PMS/PPSC Past Papers · J-18 · PPSC Assistant BS-16 (S&GAD & Punjab Police)",
+   "sources": [
+    "PMS GK PDF p.273"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -686,13 +1258,123 @@
    "syllabusSubPoint": "ii"
   },
   {
+   "id": 5087,
+   "srcId": "pms-gk-5087",
+   "text": "Two numbers sum to 138 and differ by 68. The smaller?",
+   "options": {
+    "A": "70",
+    "B": "34",
+    "C": "103",
+    "D": "35"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 35. ÷ 2 = 35. Source: PMS GK PDF p.278.",
+   "section": "PMS/PPSC Past Papers · J-20 · PPSC Assistant BS-16 (S&GAD & Police) 2024 –",
+   "sources": [
+    "PMS GK PDF p.278"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5088,
+   "srcId": "pms-gk-5088",
+   "text": "Next in 5, 13, 25, 41, 61,?",
+   "options": {
+    "A": "81",
+    "B": "83",
+    "C": "87",
+    "D": "85"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 85. The gaps grow by 4 each time (8, 12, 16, 20, 24). Source: PMS GK PDF p.278.",
+   "section": "PMS/PPSC Past Papers · J-20 · PPSC Assistant BS-16 (S&GAD & Police) 2024 –",
+   "sources": [
+    "PMS GK PDF p.278"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5143,
+   "srcId": "pms-gk-5143",
+   "text": "0.003 × 0.02 =?",
+   "options": {
+    "A": "0.0006",
+    "B": "0.000006",
+    "C": "0.00006",
+    "D": "0.006"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 0.00006. 3 × 2 = 6, with 5 decimal places. Source: PMS GK PDF p.281.",
+   "section": "PMS/PPSC Past Papers · J-21 · PPSC Assistant (S&GAD) 2024 – Paper 3",
+   "sources": [
+    "PMS GK PDF p.281"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5144,
+   "srcId": "pms-gk-5144",
+   "text": "15th term of 20, 15, 10, …?",
+   "options": {
+    "A": "−55",
+    "B": "−45",
+    "C": "−40",
+    "D": "−50"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: −50. a + 14d = 20 − 70. Source: PMS GK PDF p.281.",
+   "section": "PMS/PPSC Past Papers · J-21 · PPSC Assistant (S&GAD) 2024 – Paper 3",
+   "sources": [
+    "PMS GK PDF p.281"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5145,
+   "srcId": "pms-gk-5145",
+   "text": "Two numbers: sum 25, difference 13. Product?",
+   "options": {
+    "A": "228",
+    "B": "325",
+    "C": "95",
+    "D": "114"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 114. The numbers are 19 and 6. Source: PMS GK PDF p.281.",
+   "section": "PMS/PPSC Past Papers · J-21 · PPSC Assistant (S&GAD) 2024 – Paper 3",
+   "sources": [
+    "PMS GK PDF p.281"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 5146,
    "srcId": "pms-gk-5146",
    "text": "Ratio of 8 inches to 7 feet?",
    "options": {
-    "A": "4: 23",
+    "A": "8: 7",
     "B": "2: 21",
-    "C": "12: 31",
+    "C": "4: 35",
     "D": "2: 18"
    },
    "answer": "B",
@@ -708,13 +1390,57 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 5200,
+   "srcId": "pms-gk-5200",
+   "text": "Two numbers: sum 67, difference 3. The larger?",
+   "options": {
+    "A": "32",
+    "B": "35",
+    "C": "70",
+    "D": "38"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 35. ÷ 2 = 35. Source: PMS GK PDF p.284.",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "sources": [
+    "PMS GK PDF p.284"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5201,
+   "srcId": "pms-gk-5201",
+   "text": "(x − 2)(x + 3) =?",
+   "options": {
+    "A": "x² − x − 6",
+    "B": "x² + x − 6",
+    "C": "x² + 5x − 6",
+    "D": "x² + x + 6"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: x² + x − 6. Use FOIL to expand. Source: PMS GK PDF p.284.",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "sources": [
+    "PMS GK PDF p.284"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 5202,
    "srcId": "pms-gk-5202",
    "text": "A car covers 150 km in 3 hours. Distance in 8 hours?",
    "options": {
-    "A": "360 km",
-    "B": "520 km",
-    "C": "320 km",
+    "A": "300 km",
+    "B": "450 km",
+    "C": "240 km",
     "D": "400 km"
    },
    "answer": "D",
@@ -730,14 +1456,168 @@
    "syllabusSubPoint": "ii"
   },
   {
+   "id": 5203,
+   "srcId": "pms-gk-5203",
+   "text": "If 4 = √(64/(3x+1)), x =?",
+   "options": {
+    "A": "5",
+    "B": "x = 3",
+    "C": "1",
+    "D": "0"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 1. 6(3x+1) = 64, so 3x+1 = 4. Source: PMS GK PDF p.284.",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "sources": [
+    "PMS GK PDF p.284"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5204,
+   "srcId": "pms-gk-5204",
+   "text": "Next in 2, 1, 3, 4, 7,?",
+   "options": {
+    "A": "10",
+    "B": "14 in the series",
+    "C": "11",
+    "D": "12 in the series"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 11. Each term is the sum of the previous two (Lucas numbers). Source: PMS GK PDF p.284.",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "sources": [
+    "PMS GK PDF p.284"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5235,
+   "srcId": "pms-gk-5235",
+   "text": "9x − 12 = 72 → x =?",
+   "options": {
+    "A": "20/3",
+    "B": "24/3",
+    "C": "32/3",
+    "D": "28/3"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 28/3. 9x = 84. Source: PMS GK PDF p.285.",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "sources": [
+    "PMS GK PDF p.285"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5236,
+   "srcId": "pms-gk-5236",
+   "text": "(9x² − 6x) ÷ 3x =?",
+   "options": {
+    "A": "3x − 6",
+    "B": "6x − 2",
+    "C": "3x − 2",
+    "D": "3x + 2"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 3x − 2. Factor out 3x. Source: PMS GK PDF p.286.",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "sources": [
+    "PMS GK PDF p.286"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5237,
+   "srcId": "pms-gk-5237",
+   "text": "Real roots of 2x² − √5x + 1 = 0?",
+   "options": {
+    "A": "Two",
+    "B": "One",
+    "C": "None",
+    "D": "A repeated root"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: None. b² − 4ac = 5 − 8 = −3. Source: PMS GK PDF p.286.",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "sources": [
+    "PMS GK PDF p.286"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5238,
+   "srcId": "pms-gk-5238",
+   "text": "1/3 × 3/2 ÷ 1/2 =?",
+   "options": {
+    "A": "1/2",
+    "B": "1/4",
+    "C": "3",
+    "D": "1"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 1. ÷ (1/2) = 1. Source: PMS GK PDF p.286.",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "sources": [
+    "PMS GK PDF p.286"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5239,
+   "srcId": "pms-gk-5239",
+   "text": "As a tower's shadow lengthens, the Sun's elevation?",
+   "options": {
+    "A": "Increases",
+    "B": "Stays constant",
+    "C": "Fluctuates",
+    "D": "Decreases"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Decreases. Shadows are longest at sunrise and sunset. Source: PMS GK PDF p.286.",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "sources": [
+    "PMS GK PDF p.286"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 5240,
    "srcId": "pms-gk-5240",
    "text": "Volume of a cone (r = 10 cm, h = 30 cm)?",
    "options": {
     "A": "1000π cm³",
-    "B": "1005π cm³",
-    "C": "997π cm³",
-    "D": "995π cm³"
+    "B": "3000π cm³",
+    "C": "100π cm³",
+    "D": "300π cm³"
    },
    "answer": "A",
    "explanation": "Correct answer: 1000π cm³. V = (1/3)πr²h. Source: PMS GK PDF p.286.",
@@ -752,13 +1632,35 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 5241,
+   "srcId": "pms-gk-5241",
+   "text": "30 km in 50 minutes =?",
+   "options": {
+    "A": "36 km/h",
+    "B": "25 km/h",
+    "C": "30 km/h",
+    "D": "50 km/h"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 36 km/h. 30 ÷ (5/6). Source: PMS GK PDF p.286.",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "sources": [
+    "PMS GK PDF p.286"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii"
+  },
+  {
    "id": 5242,
    "srcId": "pms-gk-5242",
    "text": "Distance between (0, 5) and (−5, 0)?",
    "options": {
-    "A": "4√1",
-    "B": "15√12",
-    "C": "6√3",
+    "A": "5√5",
+    "B": "10",
+    "C": "2√5",
     "D": "5√2"
    },
    "answer": "D",
@@ -771,17 +1673,61 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5243,
+   "srcId": "pms-gk-5243",
+   "text": "(100)^1.5 =?",
+   "options": {
+    "A": "150",
+    "B": "1000",
+    "C": "10000",
+    "D": "100"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 1000. 10³. Source: PMS GK PDF p.286.",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "sources": [
+    "PMS GK PDF p.286"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5274,
+   "srcId": "pms-gk-5274",
+   "text": "Missing term: 7, 13, 21,?, 43, 57",
+   "options": {
+    "A": "31",
+    "B": "29",
+    "C": "30",
+    "D": "33"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 31. The gaps are 6, 8, 10, 12, 14. Source: PMS GK PDF p.287.",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "sources": [
+    "PMS GK PDF p.287"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
   },
   {
    "id": 5275,
    "srcId": "pms-gk-5275",
    "text": "Area of an equilateral triangle with perimeter 60 cm?",
    "options": {
-    "A": "96√2 cm²",
+    "A": "400√3 cm²",
     "B": "100√3 cm²",
-    "C": "103√6 cm²",
-    "D": "106√9 cm²"
+    "C": "900√3 cm²",
+    "D": "20√3 cm²"
    },
    "answer": "B",
    "explanation": "Correct answer: 100√3 cm². Side = 20; area = (√3/4) × 400. Source: PMS GK PDF p.287.",
@@ -800,10 +1746,10 @@
    "srcId": "pms-gk-5276",
    "text": "Area of one face of a cube with volume 343 m³?",
    "options": {
-    "A": "46 m²",
-    "B": "47 m²",
+    "A": "294 m²",
+    "B": "7 m²",
     "C": "49 m²",
-    "D": "41 m²"
+    "D": "343 m²"
    },
    "answer": "C",
    "explanation": "Correct answer: 49 m². Side = 7 m. Source: PMS GK PDF p.287.",
@@ -818,17 +1764,259 @@
    "syllabusSubPoint": "i"
   },
   {
-   "id": 5348,
-   "srcId": "pms-gk-5348",
-   "text": "Area of a circle inscribed in a 64 cm² square?",
+   "id": 5277,
+   "srcId": "pms-gk-5277",
+   "text": "Wrong term in 2, 4, 7, 14, 17, 34, 37, 64?",
    "options": {
-    "A": "About 59.32 cm²",
-    "B": "About 32.17 cm²",
-    "C": "About 50.27 cm²",
-    "D": "About 25.13 cm²"
+    "A": "37",
+    "B": "34",
+    "C": "64",
+    "D": "17"
    },
    "answer": "C",
-   "explanation": "Correct answer: About 50.27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². 27 cm². . The radius is 4. Source: PMS GK PDF p.291.",
+   "explanation": "Correct answer: 64. The pattern alternates ×2 and +3. Source: PMS GK PDF p.287.",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "sources": [
+    "PMS GK PDF p.287"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5278,
+   "srcId": "pms-gk-5278",
+   "text": "7: 8:: 196:?",
+   "options": {
+    "A": "224",
+    "B": "256",
+    "C": "216",
+    "D": "204"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 224. 196 = 7 × 28, so 8 × 28 = 224. Source: PMS GK PDF p.288.",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "sources": [
+    "PMS GK PDF p.288"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5279,
+   "srcId": "pms-gk-5279",
+   "text": "201 × 199 =?",
+   "options": {
+    "A": "40,000",
+    "B": "39,999",
+    "C": "39,800",
+    "D": "40,201"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 39,999. = 40,000 − 1. Source: PMS GK PDF p.288.",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "sources": [
+    "PMS GK PDF p.288"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5280,
+   "srcId": "pms-gk-5280",
+   "text": "Remainder of (x⁵¹ + 51) ÷ (x + 1)?",
+   "options": {
+    "A": "52",
+    "B": "51",
+    "C": "50",
+    "D": "49"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 50. Substitute x = −1: −1 + 51. Source: PMS GK PDF p.288.",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "sources": [
+    "PMS GK PDF p.288"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5281,
+   "srcId": "pms-gk-5281",
+   "text": "Roots of 2x² + 5x − 12 = 0?",
+   "options": {
+    "A": "−3/2 and 4",
+    "B": "3/2 and −4",
+    "C": "3/2 and 4",
+    "D": "2/3 and −4"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 3/2 and −4. = 0. Source: PMS GK PDF p.288.",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "sources": [
+    "PMS GK PDF p.288"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5282,
+   "srcId": "pms-gk-5282",
+   "text": "16x² + 24x + 9 =?",
+   "options": {
+    "A": "(4x − 3)²",
+    "B": "(4x + 3)²",
+    "C": "(8x + 3)²",
+    "D": "(4x + 9)²"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: (4x + 3)². It is a perfect square trinomial. Source: PMS GK PDF p.288.",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "sources": [
+    "PMS GK PDF p.288"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5283,
+   "srcId": "pms-gk-5283",
+   "text": "2³ × 3² − 5² =?",
+   "options": {
+    "A": "97",
+    "B": "47",
+    "C": "72",
+    "D": "39"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 47. 72 − 25. Source: PMS GK PDF p.288.",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "sources": [
+    "PMS GK PDF p.288"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5318,
+   "srcId": "pms-gk-5318",
+   "text": "(−1)³⁰⁰ =?",
+   "options": {
+    "A": "−1",
+    "B": "0",
+    "C": "1",
+    "D": "300"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 1. An even power of −1 is always 1. Source: PMS GK PDF p.289.",
+   "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
+   "sources": [
+    "PMS GK PDF p.289"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5319,
+   "srcId": "pms-gk-5319",
+   "text": "(m^(1/3) · n^(−2))^(3/5) =?",
+   "options": {
+    "A": "m^(1/3) · n^(−6/5)",
+    "B": "m^(1/5) · n^(−6/5)",
+    "C": "m^(1/5) · n^(−2/5)",
+    "D": "m^(3/5) · n^(−6/5)"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: m^(1/5) · n^(−6/5). Multiply the exponents. Source: PMS GK PDF p.289.",
+   "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
+   "sources": [
+    "PMS GK PDF p.289"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5320,
+   "srcId": "pms-gk-5320",
+   "text": "In 2, 6, 18, …, 486, the 4th term from the end?",
+   "options": {
+    "A": "54",
+    "B": "18",
+    "C": "162",
+    "D": "6"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 18. Counting back: 486, 162, 54, 18. Source: PMS GK PDF p.289.",
+   "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
+   "sources": [
+    "PMS GK PDF p.289"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5321,
+   "srcId": "pms-gk-5321",
+   "text": "Quadratic with sum of roots −4 and product 3?",
+   "options": {
+    "A": "x² − 4x + 3 = 0",
+    "B": "x² + 4x + 3 = 0",
+    "C": "x² + 4x − 3 = 0",
+    "D": "x² − 4x − 3 = 0"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: x² + 4x + 3 = 0. x² − (sum)x + product. Source: PMS GK PDF p.289.",
+   "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
+   "sources": [
+    "PMS GK PDF p.289"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5347,
+   "srcId": "pms-gk-5347",
+   "text": "A 13 m ladder 5 m from a wall reaches a height of?",
+   "options": {
+    "A": "8 m",
+    "B": "18 m",
+    "C": "12 m",
+    "D": "14 m"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 12 m. 5-12-13 is a Pythagorean triple. Source: PMS GK PDF p.291.",
    "section": "PMS/PPSC Past Papers · J-26 · PPSC Assistant 2026 (Paper 5)",
    "sources": [
     "PMS GK PDF p.291"
@@ -840,36 +2028,80 @@
    "syllabusSubPoint": "i"
   },
   {
-   "id": 5364,
-   "srcId": "pms-gk-5364",
-   "text": "Distance from the start to the first hurdle in the men's 400 m hurdles?",
+   "id": 5348,
+   "srcId": "pms-gk-5348",
+   "text": "Area of a circle inscribed in a 64 cm² square?",
    "options": {
-    "A": "50 m",
-    "B": "42 m",
-    "C": "47 m",
-    "D": "45 m"
+    "A": "About 25.13 cm²",
+    "B": "About 201.06 cm²",
+    "C": "About 50.27 cm²",
+    "D": "About 12.57 cm²"
    },
-   "answer": "D",
-   "explanation": "Correct answer: 45 m. There are 10 hurdles in the race. Source: PMS GK PDF p.292.",
-   "section": "PMS/PPSC Past Papers · J-27 · PPSC Assistant BS-16 2026",
+   "answer": "C",
+   "explanation": "Correct answer: About 50.27 cm². The radius is 4. Source: PMS GK PDF p.291.",
+   "section": "PMS/PPSC Past Papers · J-26 · PPSC Assistant 2026 (Paper 5)",
    "sources": [
-    "PMS GK PDF p.292"
+    "PMS GK PDF p.291"
    ],
    "caveat": "",
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "g",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5349,
+   "srcId": "pms-gk-5349",
+   "text": "Roots of 2x² − 3x − 2 = 0?",
+   "options": {
+    "A": "−2 and 1/2",
+    "B": "2 and 1/2",
+    "C": "−2 and −1/2",
+    "D": "2 and −1/2"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 2 and −1/2. Source: PMS GK PDF p.291.",
+   "section": "PMS/PPSC Past Papers · J-26 · PPSC Assistant 2026 (Paper 5)",
+   "sources": [
+    "PMS GK PDF p.291"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5391,
+   "srcId": "pms-gk-5391",
+   "text": "2/3 + 3/4 =?",
+   "options": {
+    "A": "5/7",
+    "B": "17/24",
+    "C": "17/12",
+    "D": "5/12"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 17/12. 8/12 + 9/12. Source: PMS GK PDF p.293.",
+   "section": "PMS/PPSC Past Papers · J-27 · PPSC Assistant BS-16 2026",
+   "sources": [
+    "PMS GK PDF p.293"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
   },
   {
    "id": 5392,
    "srcId": "pms-gk-5392",
    "text": "Area of a triangle with base 28 and height 12?",
    "options": {
-    "A": "130",
-    "B": "150",
+    "A": "336",
+    "B": "84",
     "C": "168",
-    "D": "120"
+    "D": "140"
    },
    "answer": "C",
    "explanation": "Correct answer: 168. ½ × 28 × 12. Source: PMS GK PDF p.293.",
@@ -888,10 +2120,10 @@
    "srcId": "pms-gk-5393",
    "text": "Side of a square with perimeter 256 cm?",
    "options": {
-    "A": "69 cm",
-    "B": "60 cm",
+    "A": "128 cm",
+    "B": "16 cm",
     "C": "64 cm",
-    "D": "66 cm"
+    "D": "32 cm"
    },
    "answer": "C",
    "explanation": "Correct answer: 64 cm. 256 ÷ 4. Source: PMS GK PDF p.293.",
@@ -906,14 +2138,58 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 5394,
+   "srcId": "pms-gk-5394",
+   "text": "15th term of 12, 9, 6, …?",
+   "options": {
+    "A": "−30",
+    "B": "−33",
+    "C": "−27",
+    "D": "−36"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: −30. 12 + 14 × (−3). Source: PMS GK PDF p.293.",
+   "section": "PMS/PPSC Past Papers · J-27 · PPSC Assistant BS-16 2026",
+   "sources": [
+    "PMS GK PDF p.293"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5441,
+   "srcId": "pms-gk-5441",
+   "text": "If 5 men take 6 days, 6 men take?",
+   "options": {
+    "A": "4 days",
+    "B": "6 days",
+    "C": "5 days",
+    "D": "30 days"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 5 days. 30 man-days. Source: PMS GK PDF p.295.",
+   "section": "PMS/PPSC Past Papers · J-28 · PPSC PMS Phase-I 2026 (GK MCQs)",
+   "sources": [
+    "PMS GK PDF p.295"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii"
+  },
+  {
    "id": 5442,
    "srcId": "pms-gk-5442",
    "text": "Ratio 1: x: 5 sums to 11. x =?",
    "options": {
-    "A": "8",
+    "A": "6",
     "B": "5",
-    "C": "4",
-    "D": "2"
+    "C": "4 parts",
+    "D": "7 parts"
    },
    "answer": "B",
    "explanation": "Correct answer: 5. 11 − 6. Source: PMS GK PDF p.296.",
@@ -928,17 +2204,83 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 5450,
+   "srcId": "pms-gk-5450",
+   "text": "Best chart for trends over time?",
+   "options": {
+    "A": "Pie chart",
+    "B": "Line chart",
+    "C": "Bar chart",
+    "D": "Histogram"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Line chart. Pie charts show proportions. Source: PMS GK PDF p.296.",
+   "section": "PMS/PPSC Past Papers · J-29 · PPSC PMS Phase-II 2026 (GK MCQs)",
+   "sources": [
+    "PMS GK PDF p.296"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 5465,
+   "srcId": "pms-gk-5465",
+   "text": "Mutually exclusive events satisfy?",
+   "options": {
+    "A": "A ∪ B = ∅",
+    "B": "A ∩ B = S",
+    "C": "A ∩ B = ∅",
+    "D": "A ∪ B = A"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: A ∩ B = ∅. They cannot happen together. Source: PMS GK PDF p.297.",
+   "section": "PMS/PPSC Past Papers · J-29 · PPSC PMS Phase-II 2026 (GK MCQs)",
+   "sources": [
+    "PMS GK PDF p.297"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "iii"
+  },
+  {
    "id": 5466,
    "srcId": "pms-gk-5466",
    "text": "135 boys are 45% of participants. Total?",
    "options": {
     "A": "300",
-    "B": "220",
-    "C": "600",
-    "D": "210"
+    "B": "180",
+    "C": "245",
+    "D": "600"
    },
    "answer": "A",
    "explanation": "Correct answer: 300. 135 ÷ 0.45. Source: PMS GK PDF p.297.",
+   "section": "PMS/PPSC Past Papers · J-29 · PPSC PMS Phase-II 2026 (GK MCQs)",
+   "sources": [
+    "PMS GK PDF p.297"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5468,
+   "srcId": "pms-gk-5468",
+   "text": "10! ÷ 7! =?",
+   "options": {
+    "A": "5040",
+    "B": "720",
+    "C": "90",
+    "D": "504"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 720. 10 × 9 × 8. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.297.",
    "section": "PMS/PPSC Past Papers · J-29 · PPSC PMS Phase-II 2026 (GK MCQs)",
    "sources": [
     "PMS GK PDF p.297"
@@ -955,12 +2297,56 @@
    "text": "LCM and HCF of 18 and 144?",
    "options": {
     "A": "LCM 144, HCF 18",
-    "B": "Refraction of light",
-    "C": "They are in continuous free fall",
-    "D": "60–100 beats per minute"
+    "B": "LCM 2592, HCF 1",
+    "C": "LCM 72, HCF 36",
+    "D": "LCM 288, HCF 9"
    },
    "answer": "A",
    "explanation": "Correct answer: LCM 144, HCF 18. 18 divides 144. Source: PMS GK PDF p.298.",
+   "section": "PMS/PPSC Past Papers · J-30 · PPSC Sergeant / Senior Inspector /",
+   "sources": [
+    "PMS GK PDF p.298"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5500,
+   "srcId": "pms-gk-5500",
+   "text": "Two numbers differ by 6 and their squares differ by 168?",
+   "options": {
+    "A": "17 and 11",
+    "B": "19 and 13",
+    "C": "13 and 7",
+    "D": "21 and 15"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 17 and 11. a + b = 168 ÷ 6 = 28. Source: PMS GK PDF p.298.",
+   "section": "PMS/PPSC Past Papers · J-30 · PPSC Sergeant / Senior Inspector /",
+   "sources": [
+    "PMS GK PDF p.298"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5501,
+   "srcId": "pms-gk-5501",
+   "text": "If x: y = 6: 5 and z: y = 9: 25, x: z =?",
+   "options": {
+    "A": "6: 9",
+    "B": "54: 125",
+    "C": "25: 9",
+    "D": "10: 3"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 10: 3. Make y equal to 25: x = 30, z = 9. Source: PMS GK PDF p.298.",
    "section": "PMS/PPSC Past Papers · J-30 · PPSC Sergeant / Senior Inspector /",
    "sources": [
     "PMS GK PDF p.298"
@@ -976,9 +2362,9 @@
    "srcId": "pms-gk-5502",
    "text": "Triangle with sides in ratio 3: 4: 5 and area 216 cm². Perimeter?",
    "options": {
-    "A": "73 cm",
-    "B": "80 cm",
-    "C": "69 cm",
+    "A": "60 cm",
+    "B": "48 cm",
+    "C": "84 cm",
     "D": "72 cm"
    },
    "answer": "D",
@@ -994,17 +2380,39 @@
    "syllabusSubPoint": "i"
   },
   {
-   "id": 5547,
-   "srcId": "pms-gk-5547",
-   "text": "Average Earth–Moon distance?",
+   "id": 5503,
+   "srcId": "pms-gk-5503",
+   "text": "For any prime p > 3, p² − 1 is divisible by?",
    "options": {
-    "A": "About 310,000 km",
-    "B": "About 384,400 km",
-    "C": "About 500,000 km",
-    "D": "About 190,000 km"
+    "A": "divisor 18",
+    "B": "24",
+    "C": "16",
+    "D": "divisor 36"
    },
    "answer": "B",
-   "explanation": "Correct answer: About 384,400 km. Light takes about 1.3 seconds to cross it. Source: PMS GK PDF p.301.",
+   "explanation": "Correct answer: 24. contains factors 8 and 3. Source: PMS GK PDF p.299.",
+   "section": "PMS/PPSC Past Papers · J-30 · PPSC Sergeant / Senior Inspector /",
+   "sources": [
+    "PMS GK PDF p.299"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5548,
+   "srcId": "pms-gk-5548",
+   "text": "Multiplying by 3 instead of dividing by 3 increases the result by?",
+   "options": {
+    "A": "900%",
+    "B": "300%",
+    "C": "800%",
+    "D": "200%"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 800%. x·3 ÷ (x/3) = 9 times, which is an 800% increase. Source: PMS GK PDF p.301.",
    "section": "PMS/PPSC Past Papers · J-31 · PPSC Assistant Director (General Cadre) 2025 –",
    "sources": [
     "PMS GK PDF p.301"
@@ -1013,20 +2421,108 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5549,
+   "srcId": "pms-gk-5549",
+   "text": "A circle and a square have equal perimeters. Which has the larger area?",
+   "options": {
+    "A": "Circle",
+    "B": "Square",
+    "C": "Equilateral triangle",
+    "D": "Rectangle"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Circle. The circle encloses the most area for a given perimeter. Source: PMS GK PDF p.301.",
+   "section": "PMS/PPSC Past Papers · J-31 · PPSC Assistant Director (General Cadre) 2025 –",
+   "sources": [
+    "PMS GK PDF p.301"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5587,
+   "srcId": "pms-gk-5587",
+   "text": "A and B finish work in 12 days; A, B and C in 8. C alone?",
+   "options": {
+    "A": "24 days",
+    "B": "4 days",
+    "C": "48 days",
+    "D": "20 days"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 24 days. 1/8 − 1/12 = 1/24. Source: PMS GK PDF p.303.",
+   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
+   "sources": [
+    "PMS GK PDF p.303"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
    "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 5588,
+   "srcId": "pms-gk-5588",
+   "text": "If 4⁻⁷ × 4ˣ = 1, x =?",
+   "options": {
+    "A": "-7",
+    "B": "7",
+    "C": "0",
+    "D": "14"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 7. The exponents must sum to 0. Source: PMS GK PDF p.303.",
+   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
+   "sources": [
+    "PMS GK PDF p.303"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5589,
+   "srcId": "pms-gk-5589",
+   "text": "A(p, 0) and B(0, p) are 8 apart. p =?",
+   "options": {
+    "A": "8√2",
+    "B": "√32 = 4√2",
+    "C": "√8 = 2√2",
+    "D": "8"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: √32 = 4√2. √(2p²) = 8. Source: PMS GK PDF p.303.",
+   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
+   "sources": [
+    "PMS GK PDF p.303"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
   },
   {
    "id": 5590,
    "srcId": "pms-gk-5590",
    "text": "Volume of a cylinder with r = 4 cm, h = 10 cm?",
    "options": {
-    "A": "About 553.0 cm³",
+    "A": "About 251.3 cm³",
     "B": "About 502.7 cm³",
-    "C": "About 628.4 cm³",
-    "D": "About 754.0 cm³"
+    "C": "About 160.0 cm³",
+    "D": "About 2010.6 cm³"
    },
    "answer": "B",
-   "explanation": "Correct answer: About 502.7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. . V = πr²h. Source: PMS GK PDF p.303.",
+   "explanation": "Correct answer: About 502.7 cm³. V = πr²h. Source: PMS GK PDF p.303.",
    "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
    "sources": [
     "PMS GK PDF p.303"
@@ -1042,10 +2538,10 @@
    "srcId": "pms-gk-5591",
    "text": "Time for Rs 450 to earn Rs 81 at 4.5% simple interest?",
    "options": {
-    "A": "3 years",
+    "A": "2 full years",
     "B": "4 years",
-    "C": "12 years",
-    "D": "2 years"
+    "C": "4.5 years",
+    "D": "5 years"
    },
    "answer": "B",
    "explanation": "Correct answer: 4 years. 81 = 450 × 4.5 × t / 100. Source: PMS GK PDF p.303.",
@@ -1065,9 +2561,9 @@
    "text": "Volume of a sphere with r = 3 cm?",
    "options": {
     "A": "36π cm³",
-    "B": "26π cm³",
-    "C": "41π cm³",
-    "D": "38π cm³"
+    "B": "27π cm³",
+    "C": "108π cm³",
+    "D": "12π cm³"
    },
    "answer": "A",
    "explanation": "Correct answer: 36π cm³. π × 27. Source: PMS GK PDF p.303.",
@@ -1082,13 +2578,79 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 5593,
+   "srcId": "pms-gk-5593",
+   "text": "5 + 51 + (−3) + 7 + (−5.1) =?",
+   "options": {
+    "A": "54.9",
+    "B": "65.1",
+    "C": "47.9",
+    "D": "57.9"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 54.9. It is simple arithmetic. Source: PMS GK PDF p.303.",
+   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
+   "sources": [
+    "PMS GK PDF p.303"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5594,
+   "srcId": "pms-gk-5594",
+   "text": "Point (0, −7) lies on the?",
+   "options": {
+    "A": "x-axis",
+    "B": "Origin",
+    "C": "y-axis",
+    "D": "Fourth quadrant"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: y-axis. x is 0. Source: PMS GK PDF p.303.",
+   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
+   "sources": [
+    "PMS GK PDF p.303"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5628,
+   "srcId": "pms-gk-5628",
+   "text": "How many 3 cm cubes can be cut from an 18 cm cube?",
+   "options": {
+    "A": "216",
+    "B": "36",
+    "C": "108",
+    "D": "343"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 216. ³ = 6³. Source: PMS GK PDF p.305.",
+   "section": "PMS/PPSC Past Papers · J-33 · PPSC General Knowledge & Subject Specific",
+   "sources": [
+    "PMS GK PDF p.305"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 5629,
    "srcId": "pms-gk-5629",
    "text": "LCM of 27 and 63?",
    "options": {
-    "A": "380",
-    "B": "94",
-    "C": "230",
+    "A": "378",
+    "B": "567",
+    "C": "1701",
     "D": "189"
    },
    "answer": "D",
@@ -1104,17 +2666,193 @@
    "syllabusSubPoint": "i"
   },
   {
+   "id": 5668,
+   "srcId": "pms-gk-5668",
+   "text": "Simplify (x² + x − 20)/(x² − 4)",
+   "options": {
+    "A": "(x + 5)(x − 4) / ((x + 2)(x − 2))",
+    "B": "(x − 5)(x + 4) / ((x + 2)(x − 2))",
+    "C": "(x − 4) / (x + 2)",
+    "D": "(x + 5) / (x − 2)"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: (x + 5)(x − 4) / ((x + 2)(x − 2)). There are no common factors to cancel. Source: PMS GK PDF p.307.",
+   "section": "PMS/PPSC Past Papers · J-34 · PPSC Junior Clerk 2025",
+   "sources": [
+    "PMS GK PDF p.307"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5669,
+   "srcId": "pms-gk-5669",
+   "text": "3x − 54 = 36 → x =?",
+   "options": {
+    "A": "6",
+    "B": "30",
+    "C": "number 12",
+    "D": "90"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 30. 3x = 90. Source: PMS GK PDF p.307.",
+   "section": "PMS/PPSC Past Papers · J-34 · PPSC Junior Clerk 2025",
+   "sources": [
+    "PMS GK PDF p.307"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5670,
+   "srcId": "pms-gk-5670",
+   "text": "A 20-mark error raises the class average by 0.5. Class size?",
+   "options": {
+    "A": "10 students",
+    "B": "20",
+    "C": "40",
+    "D": "80 students"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 40. 20 ÷ 0.5. Source: PMS GK PDF p.307.",
+   "section": "PMS/PPSC Past Papers · J-34 · PPSC Junior Clerk 2025",
+   "sources": [
+    "PMS GK PDF p.307"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 5671,
+   "srcId": "pms-gk-5671",
+   "text": "If (x − y)² = 44 and xy = 22, x² + y² =?",
+   "options": {
+    "A": "66",
+    "B": "22",
+    "C": "88",
+    "D": "132"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 88. x² + y² = (x−y)² + 2xy. Source: PMS GK PDF p.307.",
+   "section": "PMS/PPSC Past Papers · J-34 · PPSC Junior Clerk 2025",
+   "sources": [
+    "PMS GK PDF p.307"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5672,
+   "srcId": "pms-gk-5672",
+   "text": "A coach leaves at 22:55 and arrives at 06:05. Journey time?",
+   "options": {
+    "A": "6 h 10 min",
+    "B": "7 h 10 min",
+    "C": "8 h 10 min",
+    "D": "7 h 50 min"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 7 h 10 min. It crosses midnight. Source: PMS GK PDF p.307.",
+   "section": "PMS/PPSC Past Papers · J-34 · PPSC Junior Clerk 2025",
+   "sources": [
+    "PMS GK PDF p.307"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 5673,
+   "srcId": "pms-gk-5673",
+   "text": "A: B = 2: 3 and B: C = 4: 7; total Rs 410,000. B's share?",
+   "options": {
+    "A": "Rs 80,000",
+    "B": "Rs 210,000",
+    "C": "Rs 120,000",
+    "D": "Rs 102,500"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Rs 120,000. The combined ratio is 8: 12: 21 (sum 41). Source: PMS GK PDF p.307.",
+   "section": "PMS/PPSC Past Papers · J-34 · PPSC Junior Clerk 2025",
+   "sources": [
+    "PMS GK PDF p.307"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 5706,
    "srcId": "pms-gk-5706",
    "text": "36% of 1,450,000?",
    "options": {
     "A": "522,000",
-    "B": "310,000",
-    "C": "780,000",
-    "D": "570,000"
+    "B": "435,000",
+    "C": "580,000",
+    "D": "504,000"
    },
    "answer": "A",
-   "explanation": "Correct answer: 522,000. 0.36 × 1,450,000. Source: PMS GK PDF p.308.",
+   "explanation": "Correct answer: 522,000. 36 × 1,450,000. Source: PMS GK PDF p.308.",
+   "section": "PMS/PPSC Past Papers · J-35 · PPSC Assistant BS-16 2025",
+   "sources": [
+    "PMS GK PDF p.308"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5707,
+   "srcId": "pms-gk-5707",
+   "text": "Multiples of 5 from 15 to 100 inclusive?",
+   "options": {
+    "A": "17",
+    "B": "20 numbers",
+    "C": "19 numbers",
+    "D": "18"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 18. /5 + 1. Source: PMS GK PDF p.308.",
+   "section": "PMS/PPSC Past Papers · J-35 · PPSC Assistant BS-16 2025",
+   "sources": [
+    "PMS GK PDF p.308"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5708,
+   "srcId": "pms-gk-5708",
+   "text": "X² + Y² − XY with X = 11, Y = 9?",
+   "options": {
+    "A": "103",
+    "B": "202",
+    "C": "301",
+    "D": "4"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 103. 121 + 81 − 99. Source: PMS GK PDF p.308.",
    "section": "PMS/PPSC Past Papers · J-35 · PPSC Assistant BS-16 2025",
    "sources": [
     "PMS GK PDF p.308"
@@ -1130,7 +2868,7 @@
    "srcId": "pms-gk-5709",
    "text": "Volume of a sphere with radius 2r?",
    "options": {
-    "A": "(4/3)π(2r)³",
+    "A": "(4/3)πr³",
     "B": "(8/3)πr³",
     "C": "(16/3)πr³",
     "D": "(32/3)πr³"
@@ -1152,16 +2890,60 @@
    "srcId": "pms-gk-5752",
    "text": "220% of X is 44. 44% of X?",
    "options": {
-    "A": "5.4",
-    "B": "11.6",
+    "A": "19.36",
+    "B": "4.4",
     "C": "8.8",
-    "D": "7.1"
+    "D": "17.6"
    },
    "answer": "C",
-   "explanation": "Correct answer: 8.8. 8. 8. 8. 8. 8. 8. 8. 8. 8. 8. 8. 8. 8. X = 20. Source: PMS GK PDF p.310.",
+   "explanation": "Correct answer: 8.8. X = 20. Source: PMS GK PDF p.310.",
    "section": "PMS/PPSC Past Papers · J-36 · PPSC Sub-Inspector (Punjab Police) 2025",
    "sources": [
     "PMS GK PDF p.310"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5753,
+   "srcId": "pms-gk-5753",
+   "text": "5 − 3x/2 = 7 − x/2 → x =?",
+   "options": {
+    "A": "2",
+    "B": "−1",
+    "C": "x = 4",
+    "D": "−2"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: −2. −x = 2. Source: PMS GK PDF p.310.",
+   "section": "PMS/PPSC Past Papers · J-36 · PPSC Sub-Inspector (Punjab Police) 2025",
+   "sources": [
+    "PMS GK PDF p.310"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5773,
+   "srcId": "pms-gk-5773",
+   "text": "Interior angle 162°. Number of sides?",
+   "options": {
+    "A": "18",
+    "B": "19 sides",
+    "C": "36 sides",
+    "D": "20"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: 20. The exterior angle is 18°, and 360 ÷ 18 = 20. Source: PMS GK PDF p.311.",
+   "section": "PMS/PPSC Past Papers · J-37 · PPSC Junior Clerk 2025 (Paper 2)",
+   "sources": [
+    "PMS GK PDF p.311"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -1174,13 +2956,13 @@
    "srcId": "pms-gk-5774",
    "text": "Simple interest on Rs 15,580 at 5% for 1.5 years?",
    "options": {
-    "A": "Rs 817.95",
+    "A": "Rs 779.00",
     "B": "Rs 1,168.50",
-    "C": "Rs 1,285.35",
-    "D": "Rs 1,051.65"
+    "C": "Rs 1,558.00",
+    "D": "Rs 2,337.00"
    },
    "answer": "B",
-   "explanation": "Correct answer: Rs 1,168.50. 50. 50. 50. 50. 50. 50. 50. 50. 50. 50. 50. 50. 50. 15,580 × 0.05 × 1.5. Source: PMS GK PDF p.312.",
+   "explanation": "Correct answer: Rs 1,168.50. 15,580 × 0.05 × 1.5. Source: PMS GK PDF p.312.",
    "section": "PMS/PPSC Past Papers · J-37 · PPSC Junior Clerk 2025 (Paper 2)",
    "sources": [
     "PMS GK PDF p.312"
@@ -1196,13 +2978,35 @@
    "srcId": "pms-gk-5775",
    "text": "A chair sold for Rs 720 at a 25% loss. Price for a 25% gain?",
    "options": {
-    "A": "Rs 1,100",
+    "A": "Rs 900",
     "B": "Rs 1,200",
-    "C": "Rs 900",
-    "D": "Rs 1,300"
+    "C": "Rs 960",
+    "D": "Rs 1,440"
    },
    "answer": "B",
    "explanation": "Correct answer: Rs 1,200. Cost price = 960. Source: PMS GK PDF p.312.",
+   "section": "PMS/PPSC Past Papers · J-37 · PPSC Junior Clerk 2025 (Paper 2)",
+   "sources": [
+    "PMS GK PDF p.312"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5776,
+   "srcId": "pms-gk-5776",
+   "text": "If log₂ x = 5, x =?",
+   "options": {
+    "A": "32",
+    "B": "16",
+    "C": "64",
+    "D": "x = 10"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 32. 2⁵. Source: PMS GK PDF p.312.",
    "section": "PMS/PPSC Past Papers · J-37 · PPSC Junior Clerk 2025 (Paper 2)",
    "sources": [
     "PMS GK PDF p.312"
@@ -1218,10 +3022,10 @@
    "srcId": "pms-gk-5804",
    "text": "20% more than 80,000?",
    "options": {
-    "A": "67,000",
-    "B": "86,000",
+    "A": "88,000",
+    "B": "100,000",
     "C": "96,000",
-    "D": "140,000"
+    "D": "64,000"
    },
    "answer": "C",
    "explanation": "Correct answer: 96,000. 80,000 × 1.2. Source: PMS GK PDF p.313.",
@@ -1236,86 +3040,20 @@
    "syllabusSubPoint": "i"
   },
   {
-   "id": 6049,
-   "srcId": "pms-gk-6049",
-   "text": "Volume of blood pumped per heartbeat?",
+   "id": 5805,
+   "srcId": "pms-gk-5805",
+   "text": "13.133 + 16.007 − 9.132 =?",
    "options": {
-    "A": "19th century",
-    "B": "Stroke volume",
-    "C": "Fix bugs and security holes",
-    "D": "Punjab Civil Secretariat, Lahore"
+    "A": "29.140",
+    "B": "38.272",
+    "C": "19.998",
+    "D": "20.008"
    },
-   "answer": "B",
-   "explanation": "Correct answer: Stroke volume. Cardiac output = stroke volume × heart rate. Source: PMS GK PDF p.325.",
-   "section": "PMS/PPSC Past Papers · J-42 · PMS-relevant GK from BS-17 Papers",
+   "answer": "D",
+   "explanation": "Correct answer: 20.008. It is straightforward arithmetic. Source: PMS GK PDF p.313.",
+   "section": "PMS/PPSC Past Papers · J-38 · PPSC Junior Clerk 2025 (Paper 3)",
    "sources": [
-    "PMS GK PDF p.325"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 6074,
-   "srcId": "pms-gk-6074",
-   "text": "Area of Khyber Pakhtunkhwa (after the FATA merger)?",
-   "options": {
-    "A": "1 July to 30 June",
-    "B": "About 74,521 km²",
-    "C": "About 101,741 km²",
-    "D": "1 July 1970"
-   },
-   "answer": "C",
-   "explanation": "Correct answer: About 101,741 km². Balochistan is about 347,190 km². Source: PMS GK PDF p.326.",
-   "section": "PMS/PPSC Past Papers · J-42 · PMS-relevant GK from BS-17 Papers",
-   "sources": [
-    "PMS GK PDF p.326"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 6092,
-   "srcId": "pms-gk-6092",
-   "text": "Muslim mathematician who popularised zero and algebra?",
-   "options": {
-    "A": "Afghanistan",
-    "B": "Eyelid",
-    "C": "Al-Khwarizmi",
-    "D": "Bogotá"
-   },
-   "answer": "C",
-   "explanation": "Correct answer: Al-Khwarizmi. His book was 'Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala'. Source: PMS GK PDF p.327.",
-   "section": "PMS/PPSC Past Papers · J-43 · PMS-relevant GK from BS-17 Papers 2025 (AD",
-   "sources": [
-    "PMS GK PDF p.327"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "g",
-   "syllabusSubPoint": "i"
-  },
-  {
-   "id": 6346,
-   "srcId": "pms-gk-6346",
-   "text": "Element with the highest percentage in the human body (by mass)?",
-   "options": {
-    "A": "Oxygen",
-    "B": "Vietnam",
-    "C": "UAE",
-    "D": "Kharian"
-   },
-   "answer": "A",
-   "explanation": "Correct answer: Oxygen. Carbon is about 18%. Source: PMS GK PDF p.340.",
-   "section": "PMS/PPSC Past Papers · J-46 · PMS-relevant GK from BS-17 Papers (Lecturer",
-   "sources": [
-    "PMS GK PDF p.340"
+    "PMS GK PDF p.313"
    ],
    "caveat": "",
    "alreadyCorrect": false,

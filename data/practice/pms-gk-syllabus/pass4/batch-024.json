@@ -1,0 +1,1005 @@
+{
+  "batch": 24,
+  "items": [
+    {
+      "id": 2301,
+      "subPoint": "e.v",
+      "options": {
+        "A": "Penicillium fungi",
+        "B": "Aspergillus fungi",
+        "C": "Fusarium fungi",
+        "D": "Rhizopus fungi"
+      }
+    },
+    {
+      "id": 2302,
+      "subPoint": "e.ii",
+      "options": {
+        "A": "Diffusion",
+        "B": "Fermentation",
+        "C": "Capillary action",
+        "D": "Osmosis"
+      }
+    },
+    {
+      "id": 2303,
+      "subPoint": "h.ii",
+      "options": {
+        "A": "Wilhelm Röntgen",
+        "B": "Henri Becquerel",
+        "C": "William Crookes",
+        "D": "Philipp Lenard"
+      }
+    },
+    {
+      "id": 2304,
+      "subPoint": "h.ii",
+      "options": {
+        "A": "Eugen Goldstein (1886) / Rutherford (1911) / James Chadwick (1932)",
+        "B": "J.J. Thomson (1897) / Rutherford (≈1919) / James Chadwick",
+        "C": "J.J. Thomson (1897) / James Chadwick (1932) / Rutherford (1911)",
+        "D": "Rutherford (1911) / J.J. Thomson (1897) / James Chadwick (1932)"
+      }
+    },
+    {
+      "id": 2305,
+      "subPoint": "f.iv",
+      "options": {
+        "A": "Total internal reflection",
+        "B": "Refraction",
+        "C": "Diffraction",
+        "D": "Dispersion"
+      }
+    },
+    {
+      "id": 2306,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "Concave mirror",
+        "B": "Plane mirror",
+        "C": "Convex mirror",
+        "D": "Parabolic mirror"
+      }
+    },
+    {
+      "id": 2307,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "Alternating current (AC), by mutual induction",
+        "B": "Direct current (DC), by mutual induction",
+        "C": "Alternating current (AC), by self-induction",
+        "D": "Direct current (DC), by electrostatic induction"
+      }
+    },
+    {
+      "id": 2308,
+      "subPoint": "d.viii",
+      "options": {
+        "A": "Chemical energy into electrical energy",
+        "B": "Heat energy into light energy",
+        "C": "Light energy into electrical energy",
+        "D": "Electrical energy into light energy"
+      }
+    },
+    {
+      "id": 2309,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "Higher pressure raises water's boiling point",
+        "B": "Lower pressure raises water's boiling point",
+        "C": "Higher pressure lowers water's boiling point",
+        "D": "Trapped steam lowers the cooking temperature"
+      }
+    },
+    {
+      "id": 2310,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "About 7.9 km/s",
+        "B": "About 11.2 km/h",
+        "C": "About 11.2 km/s",
+        "D": "About 2.4 km/s"
+      }
+    },
+    {
+      "id": 2311,
+      "subPoint": "b.i",
+      "options": {
+        "A": "About 20,200 km",
+        "B": "About 42,164 km",
+        "C": "About 400 km",
+        "D": "About 35,786 km"
+      }
+    },
+    {
+      "id": 2312,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "About 1/6",
+        "B": "About 1/4",
+        "C": "About 3/8",
+        "D": "About 1/3"
+      }
+    },
+    {
+      "id": 2313,
+      "subPoint": "b.i",
+      "options": {
+        "A": "≈4.54 billion years / ≈13.8 billion years",
+        "B": "≈13.8 billion years / ≈4.54 billion years",
+        "C": "≈15.0 billion years / ≈3.80 billion years",
+        "D": "≈10.8 billion years / ≈6.00 billion years"
+      }
+    },
+    {
+      "id": 2314,
+      "subPoint": "h.iii",
+      "options": {
+        "A": "Becquerel",
+        "B": "Hertz",
+        "C": "Newton",
+        "D": "Watt"
+      }
+    },
+    {
+      "id": 2315,
+      "subPoint": "h.ii",
+      "options": {
+        "A": "Willem Einthoven",
+        "B": "Daniel Fahrenheit",
+        "C": "Joseph Lister",
+        "D": "René Laennec"
+      }
+    },
+    {
+      "id": 2316,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "≈760 kPa",
+        "B": "≈76.0 kPa",
+        "C": "≈101.3 kPa",
+        "D": "≈1.013 kPa"
+      }
+    },
+    {
+      "id": 2317,
+      "subPoint": "h.ii",
+      "options": {
+        "A": "Lothar Meyer",
+        "B": "Dmitri Mendeleev",
+        "C": "John Newlands",
+        "D": "Henry Moseley"
+      }
+    },
+    {
+      "id": 2318,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "6.022 × 10²³",
+        "B": "6.022 × 10²²",
+        "C": "6.022 × 10²⁴",
+        "D": "3.011 × 10²³"
+      }
+    },
+    {
+      "id": 2319,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "Carbon-12",
+        "B": "Carbon-13",
+        "C": "Carbon-14",
+        "D": "Uranium-238"
+      }
+    },
+    {
+      "id": 2320,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Hydrated iron(II) oxide",
+        "B": "Iron(II) hydroxide",
+        "C": "Copper(II) carbonate",
+        "D": "Hydrated iron(III) oxide"
+      }
+    },
+    {
+      "id": 2321,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Nitric acid",
+        "B": "Sulphuric acid",
+        "C": "Hydrochloric acid",
+        "D": "Ammonia"
+      }
+    },
+    {
+      "id": 2322,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Conc. H2SO4 and HNO3",
+        "B": "Conc. HCl and H2SO4",
+        "C": "Dil. HCl and HNO3",
+        "D": "Conc. HCl and HNO3"
+      }
+    },
+    {
+      "id": 2323,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Sulphur",
+        "B": "Phosphorus",
+        "C": "Chlorine",
+        "D": "Carbon"
+      }
+    },
+    {
+      "id": 2324,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Sodium and potassium",
+        "B": "Calcium and magnesium",
+        "C": "Zinc and copper",
+        "D": "Calcium and sodium"
+      }
+    },
+    {
+      "id": 2325,
+      "subPoint": "b.v",
+      "options": {
+        "A": "CaCl2",
+        "B": "Ca(OH)2",
+        "C": "CaCO3",
+        "D": "CaOCl2"
+      }
+    },
+    {
+      "id": 2326,
+      "subPoint": "h.ii",
+      "options": {
+        "A": "Louis Vicat",
+        "B": "Joseph Aspdin",
+        "C": "John Smeaton",
+        "D": "Joseph Monier"
+      }
+    },
+    {
+      "id": 2327,
+      "subPoint": "b.v",
+      "options": {
+        "A": "Teflon",
+        "B": "Bakelite",
+        "C": "Nylon",
+        "D": "Melamine"
+      }
+    },
+    {
+      "id": 2328,
+      "subPoint": "h.ii",
+      "options": {
+        "A": "Louis Pasteur",
+        "B": "Waldemar Haffkine",
+        "C": "Edward Jenner",
+        "D": "Albert Sabin"
+      }
+    },
+    {
+      "id": 2329,
+      "subPoint": "c.v",
+      "options": {
+        "A": "India",
+        "B": "Liberia",
+        "C": "Pakistan",
+        "D": "Nepal"
+      }
+    },
+    {
+      "id": 2330,
+      "subPoint": "c.v",
+      "options": {
+        "A": "CD8 T-cytotoxic cells",
+        "B": "CD4 T-helper cells",
+        "C": "CD19 B-lymphocytes",
+        "D": "CD34 haematopoietic stem cells"
+      }
+    },
+    {
+      "id": 2331,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Salmonella Typhi",
+        "B": "Vibrio cholerae",
+        "C": "Shigella dysenteriae",
+        "D": "Escherichia coli"
+      }
+    },
+    {
+      "id": 2332,
+      "subPoint": "c.ii",
+      "options": {
+        "A": "Myoglobin",
+        "B": "Albumin",
+        "C": "Haemoglobin",
+        "D": "Haemocyanin"
+      }
+    },
+    {
+      "id": 2333,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "Pulmonary artery",
+        "B": "Aorta",
+        "C": "Carotid artery",
+        "D": "Femoral artery"
+      }
+    },
+    {
+      "id": 2334,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "Serotonin",
+        "B": "Cortisol",
+        "C": "Melatonin",
+        "D": "Thyroxine"
+      }
+    },
+    {
+      "id": 2335,
+      "subPoint": "c.viii",
+      "options": {
+        "A": "Autosomal dominant disorders",
+        "B": "Autosomal recessive disorders",
+        "C": "Y-linked disorders",
+        "D": "X-linked recessive disorders"
+      }
+    },
+    {
+      "id": 2336,
+      "subPoint": "h.ii",
+      "options": {
+        "A": "Anton van Leeuwenhoek",
+        "B": "Robert Hooke",
+        "C": "Robert Brown",
+        "D": "Theodor Schwann"
+      }
+    },
+    {
+      "id": 2337,
+      "subPoint": "h.ii",
+      "options": {
+        "A": "Charles Darwin",
+        "B": "John Ray",
+        "C": "Carl Linnaeus",
+        "D": "Ernst Mayr"
+      }
+    },
+    {
+      "id": 2338,
+      "subPoint": "c.iii",
+      "options": {
+        "A": "Azotobacter",
+        "B": "Nitrobacter",
+        "C": "Frankia",
+        "D": "Rhizobium"
+      }
+    },
+    {
+      "id": 2339,
+      "subPoint": "c.iii",
+      "options": {
+        "A": "Gibberellin",
+        "B": "Auxin",
+        "C": "Ethylene",
+        "D": "Cytokinin"
+      }
+    },
+    {
+      "id": 2340,
+      "subPoint": "c.iii",
+      "options": {
+        "A": "Amorphophallus titanum",
+        "B": "Rafflesia arnoldii",
+        "C": "Victoria amazonica",
+        "D": "Corypha umbraculifera"
+      }
+    },
+    {
+      "id": 2341,
+      "subPoint": "c.iii",
+      "options": {
+        "A": "Guttation",
+        "B": "Translocation",
+        "C": "Transpiration",
+        "D": "Respiration"
+      }
+    },
+    {
+      "id": 2342,
+      "subPoint": "c.v",
+      "options": {
+        "A": "About 126–150 mg/dL",
+        "B": "About 40–60 mg/dL",
+        "C": "About 140–199 mg/dL",
+        "D": "About 70–100 mg/dL"
+      }
+    },
+    {
+      "id": 2343,
+      "subPoint": "e.i",
+      "options": {
+        "A": "Vitamin C",
+        "B": "Vitamin A",
+        "C": "Vitamin E",
+        "D": "Vitamin B"
+      }
+    },
+    {
+      "id": 2344,
+      "subPoint": "e.i",
+      "options": {
+        "A": "Oily fish (salmon, sardines) and flaxseed",
+        "B": "Fatty red meat (beef, mutton) and butter",
+        "C": "Citrus fruits (oranges, lemons) and spinach",
+        "D": "Whole cereals (wheat, rice) and potatoes"
+      }
+    },
+    {
+      "id": 2345,
+      "subPoint": "e.ii",
+      "options": {
+        "A": "Honey",
+        "B": "Ghee",
+        "C": "White rice",
+        "D": "Molasses"
+      }
+    },
+    {
+      "id": 2346,
+      "subPoint": "e.i",
+      "options": {
+        "A": "Iron",
+        "B": "Calcium",
+        "C": "Fluoride",
+        "D": "Phosphorus"
+      }
+    },
+    {
+      "id": 2347,
+      "subPoint": "e.i",
+      "options": {
+        "A": "Complete hydrogenation of vegetable oils",
+        "B": "Cold pressing of oilseeds",
+        "C": "Partial hydrogenation of vegetable oils",
+        "D": "Fermentation of dairy fats"
+      }
+    },
+    {
+      "id": 2348,
+      "subPoint": "e.i",
+      "options": {
+        "A": "Protein",
+        "B": "Carbohydrate",
+        "C": "Fat",
+        "D": "Vitamin"
+      }
+    },
+    {
+      "id": 2349,
+      "subPoint": "d.ii",
+      "options": {
+        "A": "−18°C",
+        "B": "15°C",
+        "C": "−15°C",
+        "D": "−33°C"
+      }
+    },
+    {
+      "id": 2350,
+      "subPoint": "d.i",
+      "options": {
+        "A": "Western tropical Pacific Ocean",
+        "B": "Tropical Atlantic Ocean",
+        "C": "Central and eastern tropical Pacific Ocean",
+        "D": "Northern Indian Ocean"
+      }
+    },
+    {
+      "id": 2351,
+      "subPoint": "d.iii",
+      "options": {
+        "A": "Control of persistent organic pollutants",
+        "B": "Transboundary movement of hazardous wastes",
+        "C": "Prior informed consent for hazardous chemicals",
+        "D": "Protection of the ozone layer"
+      }
+    },
+    {
+      "id": 2352,
+      "subPoint": "d.iii",
+      "options": {
+        "A": "Transboundary movement of hazardous wastes",
+        "B": "Conservation of migratory species of wild animals",
+        "C": "Wetlands of international importance",
+        "D": "International trade in endangered species of wild fauna and flora"
+      }
+    },
+    {
+      "id": 2353,
+      "subPoint": "d.iii",
+      "options": {
+        "A": "Lead pollution",
+        "B": "Mercury pollution",
+        "C": "Cadmium pollution",
+        "D": "Sulphur dioxide emissions"
+      }
+    },
+    {
+      "id": 2354,
+      "subPoint": "d.iii",
+      "options": {
+        "A": "Access to genetic resources and benefit-sharing",
+        "B": "Liability for damage from oil spills",
+        "C": "Biosafety of living modified organisms",
+        "D": "Phase-out of ozone-depleting substances"
+      }
+    },
+    {
+      "id": 2355,
+      "subPoint": "d.iii",
+      "options": {
+        "A": "1992",
+        "B": "1977",
+        "C": "1994",
+        "D": "1995"
+      }
+    },
+    {
+      "id": 2356,
+      "subPoint": "d.iii",
+      "options": {
+        "A": "International trade in endangered species of wild fauna and flora",
+        "B": "World cultural and natural heritage",
+        "C": "Migratory species of wild animals",
+        "D": "Long-range transboundary air pollution"
+      }
+    },
+    {
+      "id": 2357,
+      "subPoint": "d.iv",
+      "options": {
+        "A": "Eutrophication",
+        "B": "Biomagnification",
+        "C": "Oligotrophication",
+        "D": "Hypoxia"
+      }
+    },
+    {
+      "id": 2358,
+      "subPoint": "c.vi",
+      "options": {
+        "A": "Bioaccumulation",
+        "B": "Bioconcentration",
+        "C": "Biomagnification",
+        "D": "Bioremediation"
+      }
+    },
+    {
+      "id": 2359,
+      "subPoint": "d.ii",
+      "options": {
+        "A": "1974",
+        "B": "1985",
+        "C": "1987",
+        "D": "1986"
+      }
+    },
+    {
+      "id": 2360,
+      "subPoint": "d.ii",
+      "options": {
+        "A": "A protective layer in the stratosphere",
+        "B": "A harmful secondary pollutant",
+        "C": "A harmless primary pollutant",
+        "D": "A natural nutrient in rainwater"
+      }
+    },
+    {
+      "id": 2361,
+      "subPoint": "c.vi",
+      "options": {
+        "A": "Charles Elton",
+        "B": "Raymond Lindeman",
+        "C": "Eugene Odum",
+        "D": "Arthur Tansley"
+      }
+    },
+    {
+      "id": 2362,
+      "subPoint": "a.ix",
+      "options": {
+        "A": "Gland, Switzerland",
+        "B": "Geneva, Switzerland",
+        "C": "Morges, Switzerland",
+        "D": "Fontainebleau, France"
+      }
+    },
+    {
+      "id": 2363,
+      "subPoint": "d.v",
+      "options": {
+        "A": "Green carbon",
+        "B": "Black carbon",
+        "C": "Brown carbon",
+        "D": "Blue carbon"
+      }
+    },
+    {
+      "id": 2364,
+      "subPoint": "d.viii",
+      "options": {
+        "A": "Jhimpir–Gharo Wind Corridor, Thatta",
+        "B": "Quaid-e-Azam Solar Park, Bahawalpur",
+        "C": "Neelum–Jhelum Hydropower Project, Muzaffarabad",
+        "D": "Sahiwal Coal Power Plant, Sahiwal"
+      }
+    },
+    {
+      "id": 2365,
+      "subPoint": "c.vii",
+      "options": {
+        "A": "34",
+        "B": "25",
+        "C": "36",
+        "D": "37"
+      }
+    },
+    {
+      "id": 2366,
+      "subPoint": "d.vi",
+      "options": {
+        "A": "Sulphurous smog",
+        "B": "Photochemical smog",
+        "C": "Oxidising smog",
+        "D": "Arctic haze"
+      }
+    },
+    {
+      "id": 2367,
+      "subPoint": "d.i",
+      "options": {
+        "A": "Mantle",
+        "B": "Crust",
+        "C": "Outer core",
+        "D": "Inner core"
+      }
+    },
+    {
+      "id": 2368,
+      "subPoint": "h.ii",
+      "options": {
+        "A": "Harry Hess",
+        "B": "Arthur Holmes",
+        "C": "Alfred Wegener",
+        "D": "Tuzo Wilson"
+      }
+    },
+    {
+      "id": 2369,
+      "subPoint": "d.i",
+      "options": {
+        "A": "Arabian and Eurasian plates",
+        "B": "Indian and Eurasian plates",
+        "C": "African and Eurasian plates",
+        "D": "Nazca and South American plates"
+      }
+    },
+    {
+      "id": 2370,
+      "subPoint": "d.i",
+      "options": {
+        "A": "Sedimentary rocks",
+        "B": "Igneous rocks",
+        "C": "Metamorphic rocks",
+        "D": "Clastic rocks"
+      }
+    },
+    {
+      "id": 2371,
+      "subPoint": "d.i",
+      "options": {
+        "A": "Lava",
+        "B": "Tephra",
+        "C": "Magma",
+        "D": "Scoria"
+      }
+    },
+    {
+      "id": 2372,
+      "subPoint": "b.i",
+      "options": {
+        "A": "The Moon comes between the Sun and Earth",
+        "B": "Earth comes between the Sun and Moon",
+        "C": "The Sun comes between the Earth and Moon",
+        "D": "The Earth comes between the Sun and Mars"
+      }
+    },
+    {
+      "id": 2373,
+      "subPoint": "b.i",
+      "options": {
+        "A": "First quarter and third quarter",
+        "B": "New moon and full moon",
+        "C": "Crescent moon and gibbous moon",
+        "D": "Full moon and last quarter"
+      }
+    },
+    {
+      "id": 2374,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Earth and Mars",
+        "B": "Mars and Jupiter",
+        "C": "Jupiter and Saturn",
+        "D": "Venus and Mars"
+      }
+    },
+    {
+      "id": 2375,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Titan",
+        "B": "Callisto",
+        "C": "Io",
+        "D": "Ganymede"
+      }
+    },
+    {
+      "id": 2376,
+      "subPoint": "b.i",
+      "options": {
+        "A": "M87*",
+        "B": "Cygnus X-1",
+        "C": "Ton 618",
+        "D": "V404 Cygni"
+      }
+    },
+    {
+      "id": 2377,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Virgo",
+        "B": "KAGRA",
+        "C": "LIGO",
+        "D": "LISA"
+      }
+    },
+    {
+      "id": 2378,
+      "subPoint": "b.iv",
+      "options": {
+        "A": "Fermilab's Tevatron",
+        "B": "Brookhaven's RHIC",
+        "C": "CERN's Large Hadron Collider",
+        "D": "DESY's HERA"
+      }
+    },
+    {
+      "id": 2379,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Voyager 2",
+        "B": "Pioneer 10",
+        "C": "Pioneer 11",
+        "D": "Voyager 1"
+      }
+    },
+    {
+      "id": 2380,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Curiosity",
+        "B": "Perseverance",
+        "C": "Opportunity",
+        "D": "Spirit"
+      }
+    },
+    {
+      "id": 2381,
+      "subPoint": "b.i",
+      "options": {
+        "A": "China's Chang'e-5",
+        "B": "China's Chang'e-4",
+        "C": "Soviet Luna 24",
+        "D": "China's Chang'e-6"
+      }
+    },
+    {
+      "id": 2382,
+      "subPoint": "b.i",
+      "options": {
+        "A": "200 km altitude, about every 90 minutes",
+        "B": "400 km altitude, about every 90 minutes",
+        "C": "400 km altitude, about every 24 hours",
+        "D": "35,786 km altitude, about every 24 hours"
+      }
+    },
+    {
+      "id": 2383,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Chandrayaan-3",
+        "B": "Chandrayaan-2",
+        "C": "Chandrayaan-1",
+        "D": "Aditya-L1"
+      }
+    },
+    {
+      "id": 2384,
+      "subPoint": "b.i",
+      "options": {
+        "A": "Elliptical galaxy",
+        "B": "Barred spiral galaxy",
+        "C": "Irregular galaxy",
+        "D": "Lenticular galaxy"
+      }
+    },
+    {
+      "id": 2385,
+      "subPoint": "e.iv",
+      "options": {
+        "A": "Height (m) ÷ weight (kg)²",
+        "B": "Weight (kg) ÷ height (m)²",
+        "C": "Weight (kg) ÷ height (cm)²",
+        "D": "Height (m)² ÷ weight (kg)"
+      }
+    },
+    {
+      "id": 2386,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Dietary deficiency of iron",
+        "B": "Autoimmune destruction of platelets",
+        "C": "Genetic disorder of haemoglobin production",
+        "D": "Bacterial infection of the bone marrow"
+      }
+    },
+    {
+      "id": 2387,
+      "subPoint": "c.v",
+      "options": {
+        "A": "A vaccine exists for Hep C, and antivirals cannot cure it",
+        "B": "No vaccine exists for Hep B, but antivirals can cure it",
+        "C": "No vaccine exists for Hep C, but it is curable with antivirals",
+        "D": "Neither hepatitis has a vaccine, and neither can be cured"
+      }
+    },
+    {
+      "id": 2388,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Measles, mumps, rubella, varicella and polio",
+        "B": "Tuberculosis, polio, measles, yellow fever and cholera",
+        "C": "Diphtheria, tetanus, pertussis, hepatitis A and polio",
+        "D": "Diphtheria, tetanus, pertussis, hepatitis B and Hib"
+      }
+    },
+    {
+      "id": 2389,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Clostridium botulinum",
+        "B": "Clostridium perfringens",
+        "C": "Clostridium tetani",
+        "D": "Bacillus anthracis"
+      }
+    },
+    {
+      "id": 2390,
+      "subPoint": "c.v",
+      "options": {
+        "A": "LDL",
+        "B": "VLDL",
+        "C": "HDL",
+        "D": "IDL"
+      }
+    },
+    {
+      "id": 2391,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Angina pectoris",
+        "B": "Cardiac arrest",
+        "C": "Myocardial ischaemia",
+        "D": "Myocardial infarction"
+      }
+    },
+    {
+      "id": 2392,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "Acetylcholine",
+        "B": "Glutamate",
+        "C": "Dopamine",
+        "D": "GABA"
+      }
+    },
+    {
+      "id": 2393,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Lymphatic tissues",
+        "B": "Blood-forming tissues",
+        "C": "Skin pigment cells",
+        "D": "Glandular epithelium"
+      }
+    },
+    {
+      "id": 2394,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Cataract",
+        "B": "Glaucoma",
+        "C": "Myopia",
+        "D": "Conjunctivitis"
+      }
+    },
+    {
+      "id": 2395,
+      "subPoint": "c.iv",
+      "options": {
+        "A": "T-lymphocytes",
+        "B": "Neutrophils",
+        "C": "B-lymphocytes",
+        "D": "Macrophages"
+      }
+    },
+    {
+      "id": 2396,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Ionising X-rays and computed slices",
+        "B": "Strong magnetic fields and radio waves",
+        "C": "High-frequency sound waves and echoes",
+        "D": "Radioactive tracers and gamma cameras"
+      }
+    },
+    {
+      "id": 2397,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Uric acid",
+        "B": "Calcium oxalate",
+        "C": "Struvite",
+        "D": "Cystine"
+      }
+    },
+    {
+      "id": 2398,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Bacterium",
+        "B": "Virus",
+        "C": "Fungus",
+        "D": "Protozoan"
+      }
+    },
+    {
+      "id": 2399,
+      "subPoint": "e.i",
+      "options": {
+        "A": "Plant foods",
+        "B": "Animal foods",
+        "C": "Leafy vegetables",
+        "D": "Whole grains"
+      }
+    },
+    {
+      "id": 2400,
+      "subPoint": "c.v",
+      "options": {
+        "A": "Contaminated drinking water",
+        "B": "Bites of infected animals",
+        "C": "Mosquito bites",
+        "D": "Undercooked meat"
+      }
+    }
+  ]
+}

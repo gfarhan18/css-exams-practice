@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-16 — PMS GK syllabus pass 4 (question-specific distractors)
+
+### Changed
+- **Distractors:** All **6,346** items now have three wrong options written for that question (same type as the keyed answer). Correct answers are unchanged from `e2a25b9`. Recycled filler (Amnesty International, Human Rights Watch, “None of the above”, “Not publicly confirmed”) is gone.
+- **Classification:** Science, IT, maths, English, Urdu and Islamic items are out of section a. **a.xi** (Pakistan and world history) is **735**. **a.xif** (world countries) is **783**.
+- **Explanations:** The “Correct answer:” rewriter no longer splits decimals such as “Rs18.771 trillion” or “8.8”.
+- **Build:** `scripts/build-pms-gk-syllabus.py` applies only `pass4/batch-*.json`. It does not run the old distractor pool. `manual-map.json` is version 4 with empty `optionOverrides`.
+- **Gates:** `scripts/verify-pms-gk-pass4.py` checks pool collisions, repeated filler, banned phrases, digit type, and the locked answer. Whitelist is 97 legitimate place, person and science repeats.
+
 ## 2026-12-16 — PMS GK syllabus pass 3 (manual map, a.xif, distractors)
 
 ### Changed

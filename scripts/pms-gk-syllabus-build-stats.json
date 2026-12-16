@@ -1,117 +1,127 @@
 {
-  "moved_from_prev_classification": 4017,
-  "explanations_rewritten": 180,
-  "distractor_sets_fixed": 64,
-  "a_xi_count": 665,
+  "moved_from_prev_classification": 3382,
+  "explanations_cleaned": 175,
+  "option_sets_replaced_from_pass4": 6129,
+  "a_xi_count": 735,
   "counts": {
-    "a.i": 391,
-    "a.xi": 665,
-    "a.xif": 1799,
-    "a.vii": 26,
-    "a.ii": 10,
-    "a.iv": 166,
-    "a.viii": 160,
-    "a.ix": 309,
-    "a.vi": 103,
-    "a.xii": 263,
-    "a.v": 51,
-    "k.all": 322,
-    "h.i": 34,
-    "b.v": 123,
-    "b.i": 110,
-    "c.iv": 171,
-    "c.v": 32,
-    "b.iv": 226,
-    "h.ii": 91,
-    "c.ii": 17,
-    "c.viii": 69,
-    "c.iii": 105,
-    "d.ii": 41,
-    "d.iii": 6,
-    "c.vi": 3,
-    "e.ii": 2,
-    "g.ii": 19,
-    "h.iii": 94,
-    "b.vi": 5,
-    "e.i": 2,
-    "g.i": 40,
-    "d.iv": 1,
-    "d.i": 275,
-    "b.iii": 59,
-    "f.i": 106,
-    "f.ii": 35,
-    "f.vi": 7,
-    "f.v": 56,
-    "f.iv": 5,
-    "f.vii": 1,
-    "j.all": 119,
-    "i.all": 213,
-    "a.iii": 10,
-    "g.iii": 1,
-    "b.ii": 2,
-    "a.x": 1
+    "a.i": 443,
+    "a.ix": 154,
+    "b.i": 163,
+    "a.v": 52,
+    "f.iv": 19,
+    "h.ii": 134,
+    "b.ii": 52,
+    "a.xi": 735,
+    "a.vii": 84,
+    "a.iii": 46,
+    "a.ii": 26,
+    "a.iv": 53,
+    "a.viii": 125,
+    "a.vi": 434,
+    "a.xif": 783,
+    "d.iii": 61,
+    "h.i": 115,
+    "a.xii": 567,
+    "b.v": 159,
+    "b.iv": 148,
+    "c.v": 97,
+    "b.vi": 26,
+    "f.v": 43,
+    "d.i": 99,
+    "e.iii": 15,
+    "a.x": 2,
+    "f.iii": 43,
+    "f.vii": 18,
+    "d.v": 11,
+    "e.iv": 4,
+    "c.iii": 89,
+    "k.all": 408,
+    "d.viii": 16,
+    "b.iii": 48,
+    "c.vii": 7,
+    "f.i": 74,
+    "c.viii": 33,
+    "d.vii": 6,
+    "d.ii": 27,
+    "h.iii": 72,
+    "c.i": 15,
+    "c.iv": 132,
+    "d.vi": 7,
+    "e.ii": 7,
+    "e.i": 10,
+    "e.v": 1,
+    "c.ii": 19,
+    "d.iv": 7,
+    "c.vi": 13,
+    "c.x": 4,
+    "f.ii": 54,
+    "f.vi": 17,
+    "j.all": 184,
+    "i.all": 246,
+    "g.ii": 17,
+    "g.i": 113,
+    "g.iii": 9
   },
   "sample_reclassifications": [
     {
-      "id": 16,
-      "text": "Which consortium won the bid for 75% of PIA in December 2025?",
-      "from": "g.i",
-      "to": "a.i"
-    },
-    {
-      "id": 21,
-      "text": "Which train was hijacked by the BLA in March 2025?",
-      "from": "g.ii",
-      "to": "a.i"
-    },
-    {
-      "id": 22,
-      "text": "The deadliest attack in Pakistan in the first half of 2026, a train bombing, hap",
-      "from": "g.ii",
-      "to": "a.i"
-    },
-    {
       "id": 25,
       "text": "Who is Pakistan's first astronaut?",
-      "from": "a.iv",
-      "to": "a.xi"
+      "from": "a.xi",
+      "to": "a.ix"
     },
     {
       "id": 26,
       "text": "Spacecraft that carried Pakistan's first astronaut?",
-      "from": "a.i",
-      "to": "a.xi"
+      "from": "a.xi",
+      "to": "b.i"
     },
     {
       "id": 27,
       "text": "Pakistan's backup astronaut candidate trained in China?",
+      "from": "a.xi",
+      "to": "a.ix"
+    },
+    {
+      "id": 28,
+      "text": "Launch site of the Shenzhou-24 mission?",
       "from": "a.i",
-      "to": "a.xi"
+      "to": "a.v"
     },
     {
       "id": 29,
       "text": "Which other 'first' flew on Shenzhou-24 along with Pakistan's astronaut?",
-      "from": "a.i",
-      "to": "a.xi"
+      "from": "a.xi",
+      "to": "a.ix"
     },
     {
       "id": 30,
       "text": "Pakistan\u2013China agreement for a Pakistani astronaut was signed between SUPARCO an",
-      "from": "a.i",
-      "to": "a.xif"
+      "from": "a.xif",
+      "to": "a.v"
     },
     {
-      "id": 39,
-      "text": "GLOF stands for?",
-      "from": "f.i",
-      "to": "a.i"
+      "id": 31,
+      "text": "Pakistan's first lunar mission (2024)?",
+      "from": "a.i",
+      "to": "b.i"
     },
     {
-      "id": 42,
-      "text": "Which constitutional amendment created the Federal Constitutional Court?",
+      "id": 32,
+      "text": "PAKSAT-MM1, launched in May 2024, is a?",
       "from": "a.i",
-      "to": "a.xi"
+      "to": "f.iv"
+    },
+    {
+      "id": 33,
+      "text": "Pakistan's first satellite?",
+      "from": "a.i",
+      "to": "h.ii"
+    },
+    {
+      "id": 34,
+      "text": "Rehbar-I, launched in 1962 from Sonmiani, made Pakistan the first in South Asia ",
+      "from": "a.i",
+      "to": "h.ii"
     }
-  ],
-  "moved_vs_production_main": 4017
+  ]
 }

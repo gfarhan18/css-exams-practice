@@ -1,17 +1,369 @@
 {
  "section": "e",
  "title": "Food Sciences",
- "count": 4,
+ "count": 37,
  "questions": [
+  {
+   "id": 763,
+   "srcId": "pms-gk-0763",
+   "text": "Pakistan's rank in the Global Hunger Index 2026?",
+   "options": {
+    "A": "99th out of 122",
+    "B": "106th out of 122",
+    "C": "112th out of 122",
+    "D": "102nd out of 122"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 106th out of 122. Only Afghanistan (28.6) is worse in South Asia. Source: PMS GK PDF p.51.",
+   "section": "Current Affairs · CA-54 · Global Indices & Reports 2026: Pakistan's",
+   "sources": [
+    "PMS GK PDF p.51"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 764,
+   "srcId": "pms-gk-0764",
+   "text": "What is the global Global Hunger Index score for 2026?",
+   "options": {
+    "A": "23.5",
+    "B": "16.4",
+    "C": "18.1",
+    "D": "20.0"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 18.1. The South Asian regional score is 23.5. Source: PMS GK PDF p.51.",
+   "section": "Current Affairs · CA-54 · Global Indices & Reports 2026: Pakistan's",
+   "sources": [
+    "PMS GK PDF p.51"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 765,
+   "srcId": "pms-gk-0765",
+   "text": "Which four indicators make up the Global Hunger Index?",
+   "options": {
+    "A": "Undernourishment, child stunting, anaemia and low birth weight",
+    "B": "Food availability, food access, food utilisation and stability",
+    "C": "Undernourishment, child stunting, child wasting and child mortality",
+    "D": "Child stunting, child underweight, anaemia and child mortality"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Undernourishment, child stunting, child wasting and child mortality. The 2026 report uses 2021–2025 data. Source: PMS GK PDF p.51.",
+   "section": "Current Affairs · CA-54 · Global Indices & Reports 2026: Pakistan's",
+   "sources": [
+    "PMS GK PDF p.51"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 767,
+   "srcId": "pms-gk-0767",
+   "text": "Share of Pakistan's population undernourished, per GHI 2026?",
+   "options": {
+    "A": "33.6%",
+    "B": "16.1%",
+    "C": "12.8%",
+    "D": "19.4%"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 16.1%. About 33.6% of under-fives are stunted. Source: PMS GK PDF p.52.",
+   "section": "Current Affairs · CA-54 · Global Indices & Reports 2026: Pakistan's",
+   "sources": [
+    "PMS GK PDF p.52"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 787,
+   "srcId": "pms-gk-0787",
+   "text": "What does the Global Report on Food Crises 2026 say about Pakistan?",
+   "options": {
+    "A": "It ranks 4th among countries with acute food insecurity",
+    "B": "It is outside the 20 worst countries for acute food insecurity",
+    "C": "It is among the top 10 countries with acute food insecurity",
+    "D": "It is 15th, with under 1 million people in acute food insecurity"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: It is among the top 10 countries with acute food insecurity. About 9 million faced 'crisis' conditions and 1.7 million faced 'emergency'. Source: PMS GK PDF p.53.",
+   "section": "Current Affairs · CA-54 · Global Indices & Reports 2026: Pakistan's",
+   "sources": [
+    "PMS GK PDF p.53"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 788,
+   "srcId": "pms-gk-0788",
+   "text": "What was the title of the Global Hunger Index 2026 theme?",
+   "options": {
+    "A": "Hunger and Food Systems in Conflict Settings",
+    "B": "No Security Without Food Security",
+    "C": "Food Systems Transformation and Local Governance",
+    "D": "The Power of Youth in Shaping Food Systems"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: No Security Without Food Security. It was released around 14 October 2026. Source: PMS GK PDF p.53.",
+   "section": "Current Affairs · CA-54 · Global Indices & Reports 2026: Pakistan's",
+   "sources": [
+    "PMS GK PDF p.53"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 793,
+   "srcId": "pms-gk-0793",
+   "text": "The report that classifies hunger as 'serious' for scores of 20.0–34.9 is?",
+   "options": {
+    "A": "Global Food Security Index",
+    "B": "Global Nutrition Report",
+    "C": "State of Food Security and Nutrition in the World",
+    "D": "Global Hunger Index"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Global Hunger Index. Pakistan's 25.5 is in this band. Source: PMS GK PDF p.53.",
+   "section": "Current Affairs · CA-54 · Global Indices & Reports 2026: Pakistan's",
+   "sources": [
+    "PMS GK PDF p.53"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 880,
+   "srcId": "pms-gk-0880",
+   "text": "How many more people could face acute food insecurity by end-2027 because of El Niño, per UN food agencies?",
+   "options": {
+    "A": "About 35 million",
+    "B": "About 49 million",
+    "C": "About 62 million",
+    "D": "About 28 million"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: About 49 million. Droughts and floods hit crops in vulnerable regions. Source: PMS GK PDF p.58.",
+   "section": "Current Affairs · CA-56 · Latest to 12 Dec 2026: UN Secretary-General",
+   "sources": [
+    "PMS GK PDF p.58"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 907,
+   "srcId": "pms-gk-0907",
+   "text": "In which 2026 index is Pakistan ranked 106th of 122?",
+   "options": {
+    "A": "Global Food Security Index",
+    "B": "Food Sustainability Index",
+    "C": "Global Hunger Index",
+    "D": "Hunger and Nutrition Commitment Index"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Global Hunger Index. The score was 25.5. Source: PMS GK PDF p.60.",
+   "section": "Current Affairs · CA-57 · Exam-Style Rankings and Reports 2025–26:",
+   "sources": [
+    "PMS GK PDF p.60"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 917,
+   "srcId": "pms-gk-0917",
+   "text": "How many countries does the Global Hunger Index 2026 rank?",
+   "options": {
+    "A": "122",
+    "B": "127",
+    "C": "119",
+    "D": "136"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 122. Countries with low scores are not ranked. Source: PMS GK PDF p.60.",
+   "section": "Current Affairs · CA-57 · Exam-Style Rankings and Reports 2025–26:",
+   "sources": [
+    "PMS GK PDF p.60"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 918,
+   "srcId": "pms-gk-0918",
+   "text": "What score band does GHI call 'serious'?",
+   "options": {
+    "A": "10.0–19.9",
+    "B": "35.0–49.9",
+    "C": "20.0–34.9",
+    "D": "15.0–24.9"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 20.0–34.9. 0–34.9. 0–34.9. 0–34.9. Pakistan scored 25.5. Source: PMS GK PDF p.61.",
+   "section": "Current Affairs · CA-57 · Exam-Style Rankings and Reports 2025–26:",
+   "sources": [
+    "PMS GK PDF p.61"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 919,
+   "srcId": "pms-gk-0919",
+   "text": "What was Pakistan's Global Hunger Index score in 2000?",
+   "options": {
+    "A": "25.5",
+    "B": "36.2",
+    "C": "39.4",
+    "D": "32.8"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 36.2. It has improved to 25.5 in 2026. Source: PMS GK PDF p.61.",
+   "section": "Current Affairs · CA-57 · Exam-Style Rankings and Reports 2025–26:",
+   "sources": [
+    "PMS GK PDF p.61"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 920,
+   "srcId": "pms-gk-0920",
+   "text": "Which South Asian country has the worst GHI 2026 score?",
+   "options": {
+    "A": "Afghanistan",
+    "B": "Pakistan",
+    "C": "India (New Delhi)",
+    "D": "Bhutan (Thimphu)"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Afghanistan. Pakistan's 25.5 is next. Source: PMS GK PDF p.61.",
+   "section": "Current Affairs · CA-57 · Exam-Style Rankings and Reports 2025–26:",
+   "sources": [
+    "PMS GK PDF p.61"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 921,
+   "srcId": "pms-gk-0921",
+   "text": "India's rank in the GHI 2026?",
+   "options": {
+    "A": "84th",
+    "B": "94th",
+    "C": "100th",
+    "D": "105th"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 100th. Bangladesh was 84th. Source: PMS GK PDF p.61.",
+   "section": "Current Affairs · CA-57 · Exam-Style Rankings and Reports 2025–26:",
+   "sources": [
+    "PMS GK PDF p.61"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 922,
+   "srcId": "pms-gk-0922",
+   "text": "What is Pakistan's under-five stunting rate in GHI 2026?",
+   "options": {
+    "A": "30.6%",
+    "B": "36.8%",
+    "C": "33.6%",
+    "D": "28.4%"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 33.6%. It is the highest dimension of concern. Source: PMS GK PDF p.61.",
+   "section": "Current Affairs · CA-57 · Exam-Style Rankings and Reports 2025–26:",
+   "sources": [
+    "PMS GK PDF p.61"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iv"
+  },
+  {
+   "id": 2276,
+   "srcId": "pms-gk-2276",
+   "text": "Protein deficiency in children causes?",
+   "options": {
+    "A": "Kwashiorkor",
+    "B": "Marasmus",
+    "C": "Osteomalacia",
+    "D": "Keratomalacia"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Kwashiorkor. Marasmus is caused by an overall shortage of calories and protein. Iron deficiency causes anaemia. Source: PMS GK PDF p.133.",
+   "section": "Everyday Science · D-5 · Biology: Diseases, Nutrition & Discoveries",
+   "sources": [
+    "PMS GK PDF p.133"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iv"
+  },
   {
    "id": 2296,
    "srcId": "pms-gk-2296",
    "text": "Pasteurisation was developed by?",
    "options": {
-    "A": "Yellow River",
-    "B": "Union victory in the US Civil War",
+    "A": "Nicolas Appert",
+    "B": "Joseph Lister",
     "C": "Louis Pasteur",
-    "D": "Ursula von der Leyen / António Costa"
+    "D": "Antonie van Leeuwenhoek"
    },
    "answer": "C",
    "explanation": "Correct answer: Louis Pasteur. Milk is heated to about 72°C for 15 seconds (HTST) to kill harmful microbes without boiling it. UHT milk is heated to about 135°C. Source: PMS GK PDF p.135.",
@@ -26,13 +378,123 @@
    "syllabusSubPoint": "ii"
   },
   {
+   "id": 2297,
+   "srcId": "pms-gk-2297",
+   "text": "Energy from 1 gram of fat?",
+   "options": {
+    "A": "9 kcal",
+    "B": "4 kcal",
+    "C": "7 kcal",
+    "D": "5 kcal"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 9 kcal. Carbohydrates and protein give about 4 kcal per gram, and alcohol about 7. Source: PMS GK PDF p.135.",
+   "section": "Everyday Science · D-7 · Food Science",
+   "sources": [
+    "PMS GK PDF p.135"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 2298,
+   "srcId": "pms-gk-2298",
+   "text": "Sugar found in milk?",
+   "options": {
+    "A": "Fructose",
+    "B": "Sucrose",
+    "C": "Lactose",
+    "D": "Maltose"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Lactose. Fruit sugar is fructose, table sugar sucrose, malt sugar maltose and blood sugar glucose. Lactose intolerance is a lack of the enzyme lactase. Source: PMS GK PDF p.135.",
+   "section": "Everyday Science · D-7 · Food Science",
+   "sources": [
+    "PMS GK PDF p.135"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 2299,
+   "srcId": "pms-gk-2299",
+   "text": "Yeast fermentation produces?",
+   "options": {
+    "A": "Lactic acid and carbon dioxide",
+    "B": "Ethanol and carbon dioxide",
+    "C": "Ethanol and water",
+    "D": "Acetic acid and carbon dioxide"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Ethanol and carbon dioxide. The CO2 makes bread dough rise. Lactic-acid bacteria turn milk into yoghurt. Source: PMS GK PDF p.135.",
+   "section": "Everyday Science · D-7 · Food Science",
+   "sources": [
+    "PMS GK PDF p.135"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 2300,
+   "srcId": "pms-gk-2300",
+   "text": "Gluten is found in?",
+   "options": {
+    "A": "Rice, maize and millet",
+    "B": "Wheat, barley and rye",
+    "C": "Sorghum, rice and maize",
+    "D": "Buckwheat, quinoa and millet"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Wheat, barley and rye. Gluten triggers coeliac disease in sensitive people. Rice and maize are gluten-free. Source: PMS GK PDF p.135.",
+   "section": "Everyday Science · D-7 · Food Science",
+   "sources": [
+    "PMS GK PDF p.135"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 2301,
+   "srcId": "pms-gk-2301",
+   "text": "Aflatoxins in stored grains and nuts are produced by?",
+   "options": {
+    "A": "Penicillium fungi",
+    "B": "Aspergillus fungi",
+    "C": "Fusarium fungi",
+    "D": "Rhizopus fungi"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Aspergillus fungi. Aflatoxins cause liver cancer, and humid storage encourages them. They are a major food-safety concern for maize and groundnuts. Source: PMS GK PDF p.135.",
+   "section": "Everyday Science · D-7 · Food Science",
+   "sources": [
+    "PMS GK PDF p.135"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "v"
+  },
+  {
    "id": 2302,
    "srcId": "pms-gk-2302",
    "text": "Preserving food with salt or sugar works by?",
    "options": {
-    "A": "Ammonia",
-    "B": "Luminosity",
-    "C": "Euclid",
+    "A": "Diffusion",
+    "B": "Fermentation",
+    "C": "Capillary action",
     "D": "Osmosis"
    },
    "answer": "D",
@@ -48,14 +510,124 @@
    "syllabusSubPoint": "ii"
   },
   {
+   "id": 2343,
+   "srcId": "pms-gk-2343",
+   "text": "Beta-carotene in carrots is converted by the body into?",
+   "options": {
+    "A": "Vitamin C",
+    "B": "Vitamin A",
+    "C": "Vitamin E",
+    "D": "Vitamin B"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Vitamin A. protects vision, and its deficiency causes night blindness. Source: PMS GK PDF p.138.",
+   "section": "Everyday Science · D-11 · Food & Nutrition",
+   "sources": [
+    "PMS GK PDF p.138"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 2344,
+   "srcId": "pms-gk-2344",
+   "text": "Omega-3 fatty acids are abundant in?",
+   "options": {
+    "A": "Oily fish (salmon, sardines) and flaxseed",
+    "B": "Fatty red meat (beef, mutton) and butter",
+    "C": "Citrus fruits (oranges, lemons) and spinach",
+    "D": "Whole cereals (wheat, rice) and potatoes"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Oily fish (salmon, sardines) and flaxseed. They support heart and brain health and are unsaturated fats. Source: PMS GK PDF p.138.",
+   "section": "Everyday Science · D-11 · Food & Nutrition",
+   "sources": [
+    "PMS GK PDF p.138"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 2345,
+   "srcId": "pms-gk-2345",
+   "text": "Food that naturally almost never spoils?",
+   "options": {
+    "A": "Honey",
+    "B": "Ghee",
+    "C": "White rice",
+    "D": "Molasses"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Honey. Its low water content, acidity and hydrogen peroxide stop microbes from growing. Source: PMS GK PDF p.138.",
+   "section": "Everyday Science · D-11 · Food & Nutrition",
+   "sources": [
+    "PMS GK PDF p.138"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 2346,
+   "srcId": "pms-gk-2346",
+   "text": "Main mineral for strong bones and teeth?",
+   "options": {
+    "A": "Iron",
+    "B": "Calcium",
+    "C": "Fluoride",
+    "D": "Phosphorus"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Calcium. Milk and dairy are rich sources. A lack of calcium leads to osteoporosis in adults. Source: PMS GK PDF p.138.",
+   "section": "Everyday Science · D-11 · Food & Nutrition",
+   "sources": [
+    "PMS GK PDF p.138"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 2347,
+   "srcId": "pms-gk-2347",
+   "text": "Trans fats are mainly produced by?",
+   "options": {
+    "A": "Complete hydrogenation of vegetable oils",
+    "B": "Cold pressing of oilseeds",
+    "C": "Partial hydrogenation of vegetable oils",
+    "D": "Fermentation of dairy fats"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Partial hydrogenation of vegetable oils. They raise 'bad' LDL cholesterol. WHO calls for eliminating industrial trans fats, and Pakistan has set limits on them. Source: PMS GK PDF p.138.",
+   "section": "Everyday Science · D-11 · Food & Nutrition",
+   "sources": [
+    "PMS GK PDF p.138"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 2348,
    "srcId": "pms-gk-2348",
    "text": "Most important nutrient for growth and tissue repair?",
    "options": {
     "A": "Protein",
-    "B": "Incorrigible",
-    "C": "Maliki",
-    "D": "At-Tawbah"
+    "B": "Carbohydrate",
+    "C": "Fat",
+    "D": "Vitamin"
    },
    "answer": "A",
    "explanation": "Correct answer: Protein. s are made of amino acids, 9 of which are essential. Good sources are pulses, eggs, meat and milk. Source: PMS GK PDF p.138.",
@@ -70,24 +642,178 @@
    "syllabusSubPoint": "i"
   },
   {
-   "id": 3969,
-   "srcId": "pms-gk-3969",
-   "text": "1 calorie is the heat needed to raise 1 g of water by?",
+   "id": 2385,
+   "srcId": "pms-gk-2385",
+   "text": "Body Mass Index (BMI) is calculated as?",
    "options": {
-    "A": "1°C",
-    "B": "6°C",
-    "C": "2°C",
-    "D": "9°C"
+    "A": "Height (m) ÷ weight (kg)²",
+    "B": "Weight (kg) ÷ height (m)²",
+    "C": "Weight (kg) ÷ height (cm)²",
+    "D": "Height (m)² ÷ weight (kg)"
    },
-   "answer": "A",
-   "explanation": "Correct answer: 1°C. 1 calorie is about 4.184 joules. Food 'Calories' are really kilocalories. Source: PMS GK PDF p.220.",
-   "section": "General (Inventions, Units) · I-2 · Units & Measures",
+   "answer": "B",
+   "explanation": "Correct answer: Weight (kg) ÷ height (m)². Normal is 18.5–24.9, overweight 25–29.9 and obese 30 or more. Source: PMS GK PDF p.141.",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
    "sources": [
-    "PMS GK PDF p.220"
+    "PMS GK PDF p.141"
    ],
    "caveat": "",
    "alreadyCorrect": false,
-   "category": "General (Inventions, Units)",
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iv"
+  },
+  {
+   "id": 2399,
+   "srcId": "pms-gk-2399",
+   "text": "Vitamin B12 is found naturally mainly in?",
+   "options": {
+    "A": "Plant foods",
+    "B": "Animal foods",
+    "C": "Leafy vegetables",
+    "D": "Whole grains"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Animal foods. Strict vegans risk deficiency, which causes anaemia and nerve damage. Source: PMS GK PDF p.141.",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "sources": [
+    "PMS GK PDF p.141"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 2776,
+   "srcId": "pms-gk-2776",
+   "text": "Bread and yoghurt making use?",
+   "options": {
+    "A": "Yeast (fermentation) / Lactobacillus",
+    "B": "Penicillium",
+    "C": "Acetobacter",
+    "D": "Rhizopus"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Yeast (fermentation) / Lactobacillus. Yeast releases CO₂ that makes dough rise. Source: PMS GK PDF p.160.",
+   "section": "Everyday Science · D-30 · Biology: Plants, Animals & Microbes",
+   "sources": [
+    "PMS GK PDF p.160"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 2783,
+   "srcId": "pms-gk-2783",
+   "text": "Kwashiorkor is caused by deficiency of?",
+   "options": {
+    "A": "Protein",
+    "B": "Carbohydrate",
+    "C": "Calories",
+    "D": "Iron"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Protein. Marasmus is deficiency of both protein and calories. Source: PMS GK PDF p.160.",
+   "section": "Everyday Science · D-30 · Biology: Plants, Animals & Microbes",
+   "sources": [
+    "PMS GK PDF p.160"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iv"
+  },
+  {
+   "id": 3040,
+   "srcId": "pms-gk-3040",
+   "text": "Which international day is celebrated on 16 October?",
+   "options": {
+    "A": "International Day of Rural Women",
+    "B": "World Food Safety Day",
+    "C": "World Food Day",
+    "D": "World Soil Day"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: World Food Day. It marks the founding of the FAO in 1945. Source: PMS GK PDF p.172.",
+   "section": "Everyday Science · D-35 · Agriculture, Soil & Crops: Science of Pakistan's",
+   "sources": [
+    "PMS GK PDF p.172"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 4103,
+   "srcId": "pms-gk-4103",
+   "text": "'HPP' in food processing stands for?",
+   "options": {
+    "A": "High Pressure Pasteurisation",
+    "B": "Hot Pressure Processing",
+    "C": "Hydrostatic Pasteurisation Process",
+    "D": "High Pressure Processing"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: High Pressure Processing. It kills microbes without heat, so it keeps flavour and nutrients, for example in juices. Source: PMS GK PDF p.227.",
+   "section": "PMS/PPSC Past Papers · J-1 · PPSC PMS (S&GAD) 2021 Paper: Reconstructed",
+   "sources": [
+    "PMS GK PDF p.227"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 4149,
+   "srcId": "pms-gk-4149",
+   "text": "Removing the inedible central part of a fruit is called?",
+   "options": {
+    "A": "Coring",
+    "B": "Peeling",
+    "C": "Pitting",
+    "D": "Blanching"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Coring. Others: peeling, pitting (removing stones) and blanching (brief scalding). Source: PMS GK PDF p.230.",
+   "section": "PMS/PPSC Past Papers · J-2 · PPSC PMS Clubbed Case 2026 Paper:",
+   "sources": [
+    "PMS GK PDF p.230"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 5036,
+   "srcId": "pms-gk-5036",
+   "text": "Mineral needed for bones, teeth and blood clotting?",
+   "options": {
+    "A": "Iron",
+    "B": "Phosphorus",
+    "C": "Potassium",
+    "D": "Calcium"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Calcium. Vitamin D is needed to absorb it. Source: PMS GK PDF p.276.",
+   "section": "PMS/PPSC Past Papers · J-19 · PPSC Protocol Assistant BS-12 (S&GAD) 2024",
+   "sources": [
+    "PMS GK PDF p.276"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
    "syllabusSection": "e",
    "syllabusSubPoint": "i"
   }
