@@ -201,8 +201,9 @@
     const wrongCount = answers.filter((a, k) => a && a !== subj.questions[k].answer).length;
     const doneCount = answers.filter(Boolean).length;
 
-    const dir = subj.rtl ? ` dir="rtl" lang="pnb"` : "";
-    app.className = "container" + (subj.rtl ? " rtl" : "");
+    const qRtl = subj.rtl || (state.pgk && pgkHasUrdu(q.text));
+    const dir = qRtl ? ` dir="rtl" lang="ur"` : "";
+    app.className = "container" + (qRtl ? " rtl" : "");
     app.innerHTML = `
       <div class="quiz-head">
         <div><h2>${esc(subj.title)} <span class="year-tag">${esc(state.tag)}</span></h2><div class="sub"><bdi>${esc(subj.subtitle)}</bdi></div></div>
@@ -223,7 +224,7 @@
         <div class="feedback" id="fb"></div>
       </article>
       <div class="actions">
-        <button class="btn secondary" id="quitBtn">${state.practice ? "← Practice bank" : "← Subjects"}</button>
+        <button class="btn secondary" id="quitBtn">${state.pgk ? "← Syllabus" : state.practice ? "← Practice bank" : "← Subjects"}</button>
         <span class="live-score">Correct <b>${correctCount}</b> · Wrong <i>${wrongCount}</i></span>
         <div style="display:flex;gap:10px">
           ${i > 0 ? `<button class="btn secondary" id="prevBtn">Back</button>` : ""}
@@ -321,10 +322,18 @@
         </div>
       </section>`;
     const pr = state.practice;
-    document.getElementById("retryBtn").addEventListener("click", () => pr ? startPractice(pr.bank, pr.pack, pr.qidx) : startQuiz(subj.id));
+    document.getElementById("retryBtn").addEventListener("click", () => {
+      if (pr && pr.bank === "pms-gk-syllabus") startPgkPack(pr.secId, pr.pack, pr.qidx);
+      else if (pr) startPractice(pr.bank, pr.pack, pr.qidx);
+      else startQuiz(subj.id);
+    });
     document.getElementById("backBtn").addEventListener("click", leaveQuiz);
     const np = document.getElementById("nextPackBtn");
-    if (np) np.addEventListener("click", () => { state = null; go("practice/" + pr.bank + "/" + pr.nextId); });
+    if (np) np.addEventListener("click", () => {
+      state = null;
+      if (pr.bank === "pms-gk-syllabus") go("pms/gk-syllabus/" + pr.secId + "/" + pr.nextId);
+      else go("practice/" + pr.bank + "/" + pr.nextId);
+    });
     renderSidebar();
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
@@ -461,6 +470,9 @@
         <div class="overall">${overall}</div>
       </section>
       <div class="disclaimer" role="note"><b>${keyLabel}</b> ${esc(keyNote(b))}</div>
+      ${bid === "pms-gk-mcqs" && PGK ? `<a class="bank-banner" href="#pms/gk-syllabus"><span class="bank-ic" aria-hidden="true">📋</span>
+        <span class="bank-txt"><strong>Study by official PPSC GK syllabus</strong><small>Sections a–k · ${PGK.total} MCQs · sets of ${PGK.setSize}</small></span>
+        <span class="bank-go" aria-hidden="true">→</span></a>` : ""}
 
       ${yearPacks.length ? `<h2 class="sec-title">${yearTitle} <small>${yearSmall}</small></h2>
       <section class="pack-strip">
@@ -699,8 +711,12 @@
 
   function leaveQuiz() {
     const pr = state && state.practice;
+    const pgkBack = state && state.pgkBack;
     state = null;
-    if (pr) go("practice/" + pr.bank); else { app.className = "container"; renderHome(); }
+    if (pgkBack) go(pgkBack);
+    else if (pr && pr.bank === "pms-gk-syllabus") go("pms/gk-syllabus/" + pr.secId);
+    else if (pr) go("practice/" + pr.bank);
+    else { app.className = "container"; renderHome(); }
   }
 
   /* ================= SUBJECTIVE (Part-II past papers) ================= */
@@ -714,6 +730,49 @@
   const PMS_STORE = "pmsPapers.subject";
   const totalPMSPapers = PMD.subjects.reduce((a, s) => a + s.papers.length, 0);
   const pmYrRange = s => s.papers.length ? Math.min(...s.papers.map(p => p.year)) + "–" + Math.max(...s.papers.map(p => p.year)) : "—";
+
+  /* ================= PMS GK by Syllabus (6,346 MCQs) ================= */
+  const PGK = window.PMS_GK_SYLLABUS || null;
+  const PGK_SCORE_KEY = "cssMcqPractice.pms-gk-syllabus.scores.v1";
+  const pgkSectionData = {};
+  const pgkSectionLoads = {};
+  let curPMSGk = null;
+  let curPgkSec = null;
+  function pgkHasUrdu(s) { return /[\u0600-\u06FF]/.test(s || ""); }
+  function loadPgkScores() { try { return JSON.parse(localStorage.getItem(PGK_SCORE_KEY)) || {}; } catch (e) { return {}; } }
+  function ensurePgkSection(secId) {
+    if (!PGK) return Promise.reject(new Error("no syllabus data"));
+    if (pgkSectionData[secId]) return Promise.resolve(pgkSectionData[secId]);
+    const sec = PGK.sections.find(s => s.id === secId);
+    if (!sec) return Promise.reject(new Error("unknown section"));
+    if (pgkSectionLoads[secId]) return pgkSectionLoads[secId];
+    pgkSectionLoads[secId] = fetch(sec.dataUrl).then(r => {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(doc => {
+      const byId = {};
+      doc.questions.forEach(q => { byId[q.id] = q; });
+      pgkSectionData[secId] = { doc, byId };
+      return pgkSectionData[secId];
+    }).catch(err => { delete pgkSectionLoads[secId]; throw err; });
+    return pgkSectionLoads[secId];
+  }
+  function findPgkPack(secId, packId) {
+    const sec = PGK && PGK.sections.find(s => s.id === secId);
+    if (!sec) return null;
+    for (const sp of sec.subPoints) {
+      const pack = sp.packs.find(p => p.id === packId);
+      if (pack) return { sec, sp, pack, kind: "sub" };
+    }
+    const pack = (sec.sectionSets || []).find(p => p.id === packId);
+    if (pack) return { sec, sp: null, pack, kind: "section" };
+    return null;
+  }
+  function pgkPackBtn(pack, sc, cls) {
+    const r = sc[pack.id], pc = pctOf(r);
+    return `<button class="${cls} ${lvl(pc)}" data-pgk-p="${pack.id}" title="${esc(pack.title)} · ${pack.count} MCQs">
+      <strong>${esc(pack.label)}</strong><small>${pack.count} MCQs${r ? ` · ${r.best}/${r.total}` : ""}</small></button>`;
+  }
 
   /* ================= SYLLABUS ================= */
   const SD = window.SYLLABUS_DATA || { subjects: [], groups: [] };
@@ -998,12 +1057,20 @@
   }
 
   function renderPMSNav() {
-    subList.innerHTML = PMD.subjects.map(s => `<button class="sub-item ${curPMSSubj === s.id ? "active" : ""}" data-s="${s.id}" aria-pressed="${curPMSSubj === s.id}">
+    const pgkOn = curPMSGk === "home" || curPMSGk === "section";
+    const pgkLine = PGK ? `<button class="sub-item ${pgkOn ? "active" : ""}" data-pgk="1" aria-pressed="${pgkOn}">
+        <span class="sub-ic" aria-hidden="true">🧠</span>
+        <span class="sub-txt"><strong>PMS GK by Syllabus</strong><small>${PGK.total} MCQs · PPSC GK syllabus a–k</small></span>
+      </button>` : "";
+    subList.innerHTML = pgkLine + PMD.subjects.map(s => `<button class="sub-item ${curPMSSubj === s.id && !pgkOn ? "active" : ""}" data-s="${s.id}" aria-pressed="${curPMSSubj === s.id && !pgkOn}">
         <span class="sub-ic" aria-hidden="true">${s.icon}</span>
         <span class="sub-txt"><strong>${esc(s.name)}</strong><small>${s.papers.length} papers · ${pmYrRange(s)}</small></span>
       </button>`).join("");
-    subList.querySelectorAll(".sub-item").forEach(b => b.addEventListener("click", () => go("pms/" + b.dataset.s)));
-    subjInfo.innerHTML = `<div class="info-card"><strong>${totalPMSPapers} papers</strong><small>${PMD.subjects.length} subject · ${PMD.years[0]}–${PMD.years[PMD.years.length - 1]}</small></div>` +
+    subList.querySelectorAll(".sub-item[data-s]").forEach(b => b.addEventListener("click", () => go("pms/" + b.dataset.s)));
+    const pgkBtn = subList.querySelector("[data-pgk]");
+    if (pgkBtn) pgkBtn.addEventListener("click", () => go("pms/gk-syllabus"));
+    subjInfo.innerHTML = (PGK ? `<div class="info-card"><strong>${PGK.total} GK MCQs</strong><small>Syllabus topic packs of ${PGK.setSize}</small></div>` : "") +
+      `<div class="info-card"><strong>${totalPMSPapers} papers</strong><small>${PMD.subjects.length} subject · ${PMD.years[0]}–${PMD.years[PMD.years.length - 1]}</small></div>` +
       (PMD.gaps || []).map(g => `<div class="gap"><span class="node" aria-hidden="true"></span><span><strong>${esc(g.range)}</strong><small>${esc(g.note)}</small></span></div>`).join("");
   }
 
@@ -1085,11 +1152,113 @@
     window.scrollTo({ top: 0 });
   }
 
+  /* ================= PMS GK SYLLABUS PAGES ================= */
+  function renderPMSGKSyllabusHome() {
+    if (!PGK) { renderPMSHome(); return; }
+    curPMSSubj = null; curPMSPaper = null; curPgkSec = null; curPMSGk = "home";
+    setMode("pms");
+    document.title = "PMS GK by Syllabus · " + PGK.total + " MCQs";
+    app.innerHTML = `
+      <section class="hero">
+        <h1>PMS General Knowledge — by PPSC syllabus.</h1>
+        <p>All <b>${PGK.total}</b> MCQs from the PMS GK bank mapped to the official PPSC CCE General Knowledge syllabus (sections a–k). Open a section, pick a sub-point, then practise in sets of ${PGK.setSize} with instant feedback and explanations.</p>
+        <div class="overall"><span class="pill">Total MCQs: <b>${PGK.total}</b></span><span class="pill">Sections: <b>${PGK.sections.length}</b></span></div>
+      </section>
+      <a class="bank-banner" href="#practice/pms-gk-mcqs"><span class="bank-ic" aria-hidden="true">📚</span>
+        <span class="bank-txt"><strong>Prefer the classic topic bank?</strong><small>Original ten-topic layout · same ${PGK.total} questions</small></span>
+        <span class="bank-go" aria-hidden="true">→</span></a>
+      <section class="grid">
+        ${PGK.sections.map(s => `<button class="subject" data-sec="${s.id}" aria-label="Open syllabus section ${s.id}">
+          <span class="year-badge">${s.id.toUpperCase()}</span>
+          <div class="icon" aria-hidden="true">📋</div>
+          <h3>${esc(s.title)}</h3>
+          <p class="sub">Section ${s.id} · ${s.count} MCQs</p>
+          <div class="meta"><span>${s.subPoints.length} sub-points</span><span class="best">View sets</span></div>
+        </button>`).join("")}
+      </section>
+      <p class="help">Syllabus wording follows the PPSC CCE GK objective paper outline. Keys follow the source PDF (practice keys, not official PPSC keys).</p>`;
+    app.querySelectorAll("[data-sec]").forEach(b => b.addEventListener("click", () => go("pms/gk-syllabus/" + b.dataset.sec)));
+    renderPMSNav();
+    window.scrollTo({ top: 0 });
+  }
+
+  function renderPgkSection(secId) {
+    if (!PGK) return renderPMSGKSyllabusHome();
+    const sec = PGK.sections.find(s => s.id === secId);
+    if (!sec) return renderPMSGKSyllabusHome();
+    curPMSSubj = null; curPMSPaper = null; curPgkSec = secId; curPMSGk = "section";
+    setMode("pms");
+    document.title = "Section " + secId.toUpperCase() + " · " + sec.title;
+    const sc = loadPgkScores();
+    app.innerHTML = `
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="#pms/gk-syllabus">PMS GK Syllabus</a><span>›</span><b>Section ${sec.id.toUpperCase()}: ${esc(sec.title)}</b></nav>
+      <section class="hero compact">
+        <h1><span aria-hidden="true">📋</span> ${sec.id.toUpperCase()}. ${esc(sec.title)}</h1>
+        <p>${sec.count} MCQs across ${sec.subPoints.length} syllabus sub-points · sets of ${PGK.setSize}.</p>
+      </section>
+      <h2 class="sec-title">Whole section <small>${sec.sectionSets.length} mixed sets of ~${PGK.setSize} (all sub-points)</small></h2>
+      <section class="set-grid">${sec.sectionSets.map(p => pgkPackBtn(p, sc, "set-card")).join("")}</section>
+      ${sec.subPoints.filter(sp => sp.count > 0).map(sp => `
+        <h2 class="sec-title">${sec.id}.${sp.id} <small>${esc(sp.label)} · ${sp.count} MCQs</small></h2>
+        <section class="set-grid">${sp.packs.map(p => pgkPackBtn(p, sc, "set-card")).join("")}</section>`).join("")}
+      <p class="help"><a class="btn secondary" href="#pms/gk-syllabus">← All sections</a></p>`;
+    app.querySelectorAll("[data-pgk-p]").forEach(b => b.addEventListener("click", () => startPgkPack(secId, b.dataset.pgkP)));
+    renderPMSNav();
+    window.scrollTo({ top: 0 });
+  }
+
+  function startPgkPack(secId, packId, reuseQids) {
+    const meta = findPgkPack(secId, packId);
+    if (!meta) return renderPgkSection(secId);
+    app.className = "container";
+    app.innerHTML = `<section class="hero compact"><h1>Loading set…</h1></section>`;
+    ensurePgkSection(secId).then(() => {
+      const byId = pgkSectionData[secId].byId;
+      const qids = reuseQids || meta.pack.questionIds;
+      const questions = qids.map((bankId, k) => {
+        const q = byId[bankId];
+        const tag = meta.sp ? `${secId}.${meta.sp.id}` : `${secId} (all)`;
+        return Object.assign({}, q, { id: k + 1, section: `Syllabus ${tag} · Bank #${bankId}` });
+      });
+      let nextId = null, nextLabel = "";
+      const allPacks = meta.kind === "sub"
+        ? meta.sp.packs
+        : meta.sec.sectionSets;
+      const ix = allPacks.findIndex(p => p.id === packId);
+      if (ix >= 0 && ix < allPacks.length - 1) {
+        nextId = allPacks[ix + 1].id;
+        nextLabel = allPacks[ix + 1].title;
+      }
+      const subj = {
+        id: packId,
+        title: "PMS GK · " + meta.pack.title,
+        subtitle: `Section ${secId.toUpperCase()} ${meta.sec.title} · ${questions.length} MCQs`,
+        rtl: false,
+        answerKeyNote: "Practice key from source PDF — not an official PPSC key. " + (PGK.answerKeyNote || ""),
+        questions,
+      };
+      curPMSGk = "play";
+      state = {
+        subj, year, tag: "PMS GK", pgk: true, pgkBack: "pms/gk-syllabus/" + secId,
+        i: 0, answers: new Array(questions.length).fill(null),
+        practice: { bank: "pms-gk-syllabus", secId, pack: packId, qidx: qids, nextId, nextLabel },
+      };
+      document.title = subj.title + " · PMS GK Syllabus";
+      setHash("pms/gk-syllabus/" + secId + "/" + packId);
+      renderPMSNav();
+      renderQuestion();
+      window.scrollTo({ top: 0 });
+    }).catch(() => {
+      app.innerHTML = `<p class="help">Could not load questions for this set. Check your connection and try again.</p>`;
+    });
+  }
+
   /* ================= PMS PAGES ================= */
   let curPMSSubj = null, curPMSPaper = null;
 
   function renderPMSHome() {
-    curPMSSubj = null; curPMSPaper = null; setMode("pms");
+    curPMSSubj = null; curPMSPaper = null; curPMSGk = null; curPgkSec = null;
+    setMode("pms");
     document.title = "PMS Past Papers · Punjab PMS";
     app.innerHTML = `
       <section class="hero">
@@ -1097,6 +1266,9 @@
         <p>Punjab Provincial Management Service past papers from PPSC. Pick a subject to see papers by year, then open any year to read or download that paper.</p>
         <div class="overall"><span class="pill">Subjects: <b>${PMD.subjects.length}</b></span><span class="pill">Papers: <b>${totalPMSPapers}</b></span><span class="pill">Years: <b>${PMD.years[PMD.years.length - 1]}–${PMD.years[0]}</b></span></div>
       </section>
+      ${PGK ? `<a class="bank-banner" href="#pms/gk-syllabus"><span class="bank-ic" aria-hidden="true">🧠</span>
+        <span class="bank-txt"><strong>PMS GK by Syllabus — ${PGK.total} MCQs</strong><small>PPSC GK syllabus sections a–k · sets of ${PGK.setSize}</small></span>
+        <span class="bank-go" aria-hidden="true">→</span></a>` : ""}
       <section class="grid">
         ${PMD.subjects.map(s => `<button class="subject" data-s="${s.id}" aria-label="Open ${esc(s.name)} past papers">
           <div class="icon" aria-hidden="true">${s.icon}</div>
@@ -1199,6 +1371,23 @@
       state = null; return renderPracticeHome(bid);
     }
     if (parts[0] === "pms") {
+      if (parts[1] === "gk-syllabus") {
+        if (!PGK) return renderPMSHome();
+        if (state && state.pgk && !state.study && !confirmLeave()) {
+          const back = state.practice ? "pms/gk-syllabus/" + state.practice.secId + "/" + state.practice.pack : "pms/gk-syllabus";
+          setHash(back); return;
+        }
+        if (parts.length < 3) { state = null; return renderPMSGKSyllabusHome(); }
+        const secId = parts[2];
+        const packId = parts[3];
+        if (!secId || !PGK.sections.some(s => s.id === secId)) { state = null; return renderPMSGKSyllabusHome(); }
+        if (packId && findPgkPack(secId, packId)) {
+          if (state && state.pgk && state.practice && state.practice.pack === packId) return;
+          return startPgkPack(secId, packId);
+        }
+        state = null;
+        return renderPgkSection(secId);
+      }
       if (state && !confirmLeave()) { setHash(year + "/" + state.subj.id); return; }
       state = null;
       const sid = PMSUB[parts[1]] ? parts[1] : null;
