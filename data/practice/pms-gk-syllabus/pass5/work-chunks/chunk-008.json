@@ -1,0 +1,3381 @@
+{
+  "chunk": 8,
+  "ids": [
+    2134,
+    2136,
+    2137,
+    2138,
+    2140,
+    2142,
+    2143,
+    2144,
+    2145,
+    2146,
+    2147,
+    2149,
+    2150,
+    2151,
+    2152,
+    2153,
+    2154,
+    2155,
+    2156,
+    2157,
+    2158,
+    2159,
+    2160,
+    2161,
+    2162,
+    2163,
+    2165,
+    2167,
+    2168,
+    2169,
+    2170,
+    2171,
+    2172,
+    2173,
+    2174,
+    2175,
+    2176,
+    2177,
+    2179,
+    2180,
+    2181,
+    2182,
+    2184,
+    2185,
+    2186,
+    2187,
+    2188,
+    2190,
+    2191,
+    2192,
+    2193,
+    2194,
+    2195,
+    2196,
+    2197,
+    2199,
+    2200,
+    2201,
+    2202,
+    2203,
+    2204,
+    2206,
+    2207,
+    2209,
+    2210,
+    2211,
+    2212,
+    2213,
+    2214,
+    2216,
+    2217,
+    2219,
+    2220,
+    2221,
+    2222,
+    2224,
+    2225,
+    2226,
+    2228,
+    2232,
+    2234,
+    2235,
+    2236,
+    2238,
+    2239,
+    2240,
+    2241,
+    2242,
+    2244,
+    2245,
+    2246,
+    2248,
+    2250,
+    2252,
+    2253,
+    2254,
+    2256,
+    2258,
+    2259,
+    2260
+  ],
+  "items": [
+    {
+      "id": 2134,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which country is the largest by area?",
+      "answer": "C",
+      "correct": "Russia",
+      "options": {
+        "A": "Ladakh",
+        "B": "Kazakhstan",
+        "C": "Russia",
+        "D": "Chomolungma"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ladakh",
+          "fromId": 3416,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Kazakhstan",
+          "fromId": 3317,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Chomolungma",
+          "fromId": 3241,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2136,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which country has the largest population (2024–25)?",
+      "answer": "D",
+      "correct": "India",
+      "options": {
+        "A": "Spam",
+        "B": "Namibia",
+        "C": "Mississippi",
+        "D": "India"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Spam",
+          "fromId": 3472,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "B",
+          "text": "Namibia",
+          "fromId": 3385,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Mississippi",
+          "fromId": 3313,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2137,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which is the most densely populated country (excluding micro-states)?",
+      "answer": "A",
+      "correct": "Bangladesh",
+      "options": {
+        "A": "Bangladesh",
+        "B": "Cellulose",
+        "C": "Vacuum",
+        "D": "Nucleus"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Cellulose",
+          "fromId": 2748,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Vacuum",
+          "fromId": 2660,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Nucleus",
+          "fromId": 2545,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2138,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which country has the longest coastline?",
+      "answer": "B",
+      "correct": "Canada",
+      "options": {
+        "A": "Larkana",
+        "B": "Canada",
+        "C": "Falls",
+        "D": "Amritsar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Larkana",
+          "fromId": 1309,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Falls",
+          "fromId": 1115,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2140,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which is the largest country in Africa by area (since 2011)?",
+      "answer": "C",
+      "correct": "Algeria",
+      "options": {
+        "A": "Sedimentary",
+        "B": "Outdated",
+        "C": "Algeria",
+        "D": "Illegible"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Outdated",
+          "fromId": 3879,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Illegible",
+          "fromId": 3833,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 2142,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Which is the least populated country in the world?",
+      "answer": "A",
+      "correct": "Vatican City",
+      "options": {
+        "A": "Vatican City",
+        "B": "Multan and Mirpur Khas",
+        "C": "Cholistan desert",
+        "D": "The Federal Cabinet / Prime Minister"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Multan and Mirpur Khas",
+          "fromId": 1362,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Cholistan desert",
+          "fromId": 1288,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2143,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "The Himalayas lie along which mountain-building boundary?",
+      "answer": "A",
+      "correct": "Collision of Indian and Eurasian plates",
+      "options": {
+        "A": "Collision of Indian and Eurasian plates",
+        "B": "Shaukat Siddiqui",
+        "C": "Yayoi Kusama",
+        "D": "National Archives of Pakistan, Islamabad"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Shaukat Siddiqui",
+          "fromId": 3895,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "Yayoi Kusama",
+          "fromId": 205,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2144,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "The Hindu Kush range mainly lies in?",
+      "answer": "D",
+      "correct": "Afghanistan and Pakistan",
+      "options": {
+        "A": "Muhammad ibn Musa al-Khwarizmi",
+        "B": "Swat Valley",
+        "C": "India's Balakot strike",
+        "D": "Afghanistan and Pakistan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Muhammad ibn Musa al-Khwarizmi",
+          "fromId": 4006,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "C",
+          "text": "India's Balakot strike",
+          "fromId": 5824,
+          "fromSp": "g.i"
+        }
+      ]
+    },
+    {
+      "id": 2145,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.i",
+      "text": "The Karakoram Highway links Pakistan with?",
+      "answer": "D",
+      "correct": "China",
+      "options": {
+        "A": "Literature",
+        "B": "Won",
+        "C": "Khowar",
+        "D": "China"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Literature",
+          "fromId": 1627,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Khowar",
+          "fromId": 6202,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2146,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.xi",
+      "text": "Highest paved international border crossing in the world?",
+      "answer": "A",
+      "correct": "Khunjerab Pass",
+      "options": {
+        "A": "Khunjerab Pass",
+        "B": "Napoleon Hill",
+        "C": "Abdul Malik bin Marwan",
+        "D": "Urdu and Bengali"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Napoleon Hill",
+          "fromId": 4439,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Abdul Malik bin Marwan",
+          "fromId": 4362,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Urdu and Bengali",
+          "fromId": 4301,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2147,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the UN headquarters?",
+      "answer": "B",
+      "correct": "New York City",
+      "options": {
+        "A": "Gianni Infantino",
+        "B": "New York City",
+        "C": "Donald Trump",
+        "D": "Debt servicing / markup"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Gianni Infantino",
+          "fromId": 118,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Donald Trump",
+          "fromId": 54,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Debt servicing / markup",
+          "fromId": 2,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2149,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "How many permanent members does the UN Security Council have?",
+      "answer": "C",
+      "correct": "5",
+      "options": {
+        "A": "3",
+        "B": "6",
+        "C": "5",
+        "D": "2"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "3",
+          "fromId": 5053,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "6",
+          "fromId": 478,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "2",
+          "fromId": 4599,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2150,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "How many non-permanent members does the UNSC have?",
+      "answer": "D",
+      "correct": "10",
+      "options": {
+        "A": "18",
+        "B": "20",
+        "C": "2",
+        "D": "10"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "18",
+          "fromId": 4960,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "20",
+          "fromId": 1481,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "2",
+          "fromId": 4599,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2151,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the International Court of Justice (ICJ) located?",
+      "answer": "C",
+      "correct": "The Hague, Netherlands",
+      "options": {
+        "A": "Geneva, Switzerland",
+        "B": "New York, USA",
+        "C": "The Hague, Netherlands",
+        "D": "Brussels, Belgium"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Geneva, Switzerland",
+          "fromId": 1517,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Brussels, Belgium",
+          "fromId": 1528,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2152,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the International Criminal Court (ICC) located?",
+      "answer": "C",
+      "correct": "The Hague, Netherlands",
+      "options": {
+        "A": "Geneva, Switzerland",
+        "B": "New York, USA",
+        "C": "The Hague, Netherlands",
+        "D": "Brussels, Belgium"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Geneva, Switzerland",
+          "fromId": 1517,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Brussels, Belgium",
+          "fromId": 1528,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2153,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the WHO headquartered?",
+      "answer": "A",
+      "correct": "Geneva, Switzerland",
+      "options": {
+        "A": "Geneva, Switzerland",
+        "B": "Trojan horse",
+        "C": "The Hindu press",
+        "D": "To tempt with false promises"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Trojan horse",
+          "fromId": 4661,
+          "fromSp": "f.vi"
+        },
+        {
+          "letter": "C",
+          "text": "The Hindu press",
+          "fromId": 4591,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "To tempt with false promises",
+          "fromId": 4520,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 2154,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is UNESCO headquartered?",
+      "answer": "A",
+      "correct": "Paris, France",
+      "options": {
+        "A": "Paris, France",
+        "B": "Oman (Musandam peninsula) and the UAE",
+        "C": "Indian mathematicians",
+        "D": "Beijing, China"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Oman (Musandam peninsula) and the UAE",
+          "fromId": 893,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Indian mathematicians",
+          "fromId": 3957,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Beijing, China",
+          "fromId": 1531,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2155,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the World Bank headquartered?",
+      "answer": "B",
+      "correct": "Washington, D.C",
+      "options": {
+        "A": "New York, USA",
+        "B": "Washington, D.C",
+        "C": "Geneva, Switzerland",
+        "D": "London, UK"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Geneva, Switzerland",
+          "fromId": 1517,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "London, UK",
+          "fromId": 1534,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2156,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the WTO headquartered?",
+      "answer": "C",
+      "correct": "Geneva, Switzerland",
+      "options": {
+        "A": "Khunjerab–Sost crossing",
+        "B": "Ali Shaath",
+        "C": "Geneva, Switzerland",
+        "D": "Joseph Aoun"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Khunjerab–Sost crossing",
+          "fromId": 352,
+          "fromSp": "a.ii"
+        },
+        {
+          "letter": "B",
+          "text": "Ali Shaath",
+          "fromId": 283,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Joseph Aoun",
+          "fromId": 210,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2157,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the OPEC headquarters?",
+      "answer": "D",
+      "correct": "Vienna, Austria",
+      "options": {
+        "A": "Geneva, Switzerland",
+        "B": "Riyadh, Saudi Arabia",
+        "C": "Doha, Qatar",
+        "D": "Vienna, Austria"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Geneva, Switzerland",
+          "fromId": 1517,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Riyadh, Saudi Arabia",
+          "fromId": 1538,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Doha, Qatar",
+          "fromId": 271,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2158,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the ILO headquartered?",
+      "answer": "C",
+      "correct": "Geneva, Switzerland",
+      "options": {
+        "A": "Mickey Arthur",
+        "B": "Kaghan Valley with Chilas",
+        "C": "Geneva, Switzerland",
+        "D": "Input device"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Mickey Arthur",
+          "fromId": 4810,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Kaghan Valley with Chilas",
+          "fromId": 4730,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Input device",
+          "fromId": 4645,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2159,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the OIC headquartered?",
+      "answer": "A",
+      "correct": "Jeddah, Saudi Arabia",
+      "options": {
+        "A": "Jeddah, Saudi Arabia",
+        "B": "National Archives of Pakistan, Islamabad",
+        "C": "Federal Republic: 'Islamic Republic of Pakistan'",
+        "D": "USA and USSR"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "National Archives of Pakistan, Islamabad",
+          "fromId": 5532,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Federal Republic: 'Islamic Republic of Pakistan'",
+          "fromId": 1070,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "USA and USSR",
+          "fromId": 1610,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2160,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "OIC was formed in which year?",
+      "answer": "B",
+      "correct": "1969",
+      "options": {
+        "A": "1971",
+        "B": "1969",
+        "C": "1964",
+        "D": "1970"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1971",
+          "fromId": 6082,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "1964",
+          "fromId": 1646,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "1970",
+          "fromId": 991,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2161,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the Arab League headquartered?",
+      "answer": "A",
+      "correct": "Cairo, Egypt",
+      "options": {
+        "A": "Cairo, Egypt",
+        "B": "Beijing, China",
+        "C": "Yangjiang Seashore Launch Centre, China",
+        "D": "Pakistan Agricultural Research Council"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Beijing, China",
+          "fromId": 1531,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Yangjiang Seashore Launch Centre, China",
+          "fromId": 226,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Pakistan Agricultural Research Council",
+          "fromId": 3201,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2162,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the African Union headquartered?",
+      "answer": "C",
+      "correct": "Addis Ababa, Ethiopia",
+      "options": {
+        "A": "Shah Waliullah Dehlvi",
+        "B": "Impact printer",
+        "C": "Addis Ababa, Ethiopia",
+        "D": "Begum Shaista Suhrawardy Ikramullah"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Shah Waliullah Dehlvi",
+          "fromId": 4307,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Impact printer",
+          "fromId": 4244,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "D",
+          "text": "Begum Shaista Suhrawardy Ikramullah",
+          "fromId": 4182,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2163,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is ASEAN headquartered?",
+      "answer": "A",
+      "correct": "Jakarta, Indonesia",
+      "options": {
+        "A": "Jakarta, Indonesia",
+        "B": "Michelle Bachelet (Chile) and Macky Sall",
+        "C": "Nairobi",
+        "D": "Norwegian Academy of Science and Letters"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Michelle Bachelet (Chile) and Macky Sall",
+          "fromId": 327,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Norwegian Academy of Science and Letters",
+          "fromId": 190,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2165,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is NATO headquartered?",
+      "answer": "B",
+      "correct": "Brussels, Belgium",
+      "options": {
+        "A": "Depth of water",
+        "B": "Brussels, Belgium",
+        "C": "Pulmonary artery",
+        "D": "Igneous rocks"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Depth of water",
+          "fromId": 2498,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Pulmonary artery",
+          "fromId": 2434,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Igneous rocks",
+          "fromId": 2370,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2167,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the European Central Bank located?",
+      "answer": "B",
+      "correct": "Frankfurt, Germany",
+      "options": {
+        "A": "Miami (Trump National Doral), USA",
+        "B": "Frankfurt, Germany",
+        "C": "Paris, France",
+        "D": "Kyrgyzstan, Tajikistan, Afghanistan, Pakistan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Miami (Trump National Doral), USA",
+          "fromId": 238,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Paris, France",
+          "fromId": 1518,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Kyrgyzstan, Tajikistan, Afghanistan, Pakistan",
+          "fromId": 5894,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2168,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the Asian Development Bank headquartered?",
+      "answer": "A",
+      "correct": "Manila, Philippines",
+      "options": {
+        "A": "Manila, Philippines",
+        "B": "Tokyo, Japan",
+        "C": "Singapore",
+        "D": "Geneva"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Singapore",
+          "fromId": 784,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Geneva",
+          "fromId": 70,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2169,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the Asian Infrastructure Investment Bank (AIIB) headquartered?",
+      "answer": "A",
+      "correct": "Beijing, China",
+      "options": {
+        "A": "Beijing, China",
+        "B": "Paris, France",
+        "C": "Mongolia and China",
+        "D": "Republic of China"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Paris, France",
+          "fromId": 1518,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Mongolia and China",
+          "fromId": 3326,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Republic of China",
+          "fromId": 5563,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2170,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the New Development Bank (BRICS bank) headquartered?",
+      "answer": "D",
+      "correct": "Shanghai, China",
+      "options": {
+        "A": "Pakistan Agricultural Research Council",
+        "B": "New Jersey, USA",
+        "C": "Collision of Indian and Eurasian plates",
+        "D": "Shanghai, China"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Pakistan Agricultural Research Council",
+          "fromId": 3201,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "New Jersey, USA",
+          "fromId": 5361,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Collision of Indian and Eurasian plates",
+          "fromId": 2143,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2171,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the IAEA headquartered?",
+      "answer": "A",
+      "correct": "Vienna, Austria",
+      "options": {
+        "A": "Vienna, Austria",
+        "B": "Geneva, Switzerland",
+        "C": "Paris, France",
+        "D": "New York, USA"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Geneva, Switzerland",
+          "fromId": 1517,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Paris, France",
+          "fromId": 1518,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2172,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the UNHCR headquartered?",
+      "answer": "D",
+      "correct": "Geneva, Switzerland",
+      "options": {
+        "A": "New York, United States",
+        "B": "Vienna, Austria",
+        "C": "Nairobi, Kenya",
+        "D": "Geneva, Switzerland"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Vienna, Austria",
+          "fromId": 1520,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Nairobi, Kenya",
+          "fromId": 2290,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2173,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is UNICEF headquartered?",
+      "answer": "D",
+      "correct": "New York City",
+      "options": {
+        "A": "Pacific Ocean",
+        "B": "Czech koruna",
+        "C": "Ottoman victory over the Allies",
+        "D": "New York City"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Pacific Ocean",
+          "fromId": 2127,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Czech koruna",
+          "fromId": 2036,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Ottoman victory over the Allies",
+          "fromId": 1940,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2174,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the FAO headquartered?",
+      "answer": "D",
+      "correct": "Rome, Italy",
+      "options": {
+        "A": "Kylian Mbappé",
+        "B": "Viktor Orbán",
+        "C": "Venezuela 'doublet' quakes",
+        "D": "Rome, Italy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Kylian Mbappé",
+          "fromId": 383,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Viktor Orbán",
+          "fromId": 319,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Venezuela 'doublet' quakes",
+          "fromId": 229,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2175,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the Interpol headquarters?",
+      "answer": "A",
+      "correct": "Lyon, France",
+      "options": {
+        "A": "Lyon, France",
+        "B": "Cambridge, UK",
+        "C": "Riyadh, Saudi Arabia",
+        "D": "Shenzhen, China"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Cambridge, UK",
+          "fromId": 4233,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Riyadh, Saudi Arabia",
+          "fromId": 1538,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Shenzhen, China",
+          "fromId": 235,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2176,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the International Olympic Committee headquartered?",
+      "answer": "C",
+      "correct": "Lausanne, Switzerland",
+      "options": {
+        "A": "Geneva, Switzerland",
+        "B": "Paris, France",
+        "C": "Lausanne, Switzerland",
+        "D": "Zurich, Switzerland"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Geneva, Switzerland",
+          "fromId": 1517,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Paris, France",
+          "fromId": 1518,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2177,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is FIFA headquartered?",
+      "answer": "C",
+      "correct": "Zurich, Switzerland",
+      "options": {
+        "A": "Geneva, Switzerland",
+        "B": "Lausanne, Switzerland",
+        "C": "Zurich, Switzerland",
+        "D": "Paris, France"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Geneva, Switzerland",
+          "fromId": 1517,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Lausanne, Switzerland",
+          "fromId": 1539,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Paris, France",
+          "fromId": 1518,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2179,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the Commonwealth Secretariat?",
+      "answer": "C",
+      "correct": "London, UK",
+      "options": {
+        "A": "Muhammad ibn Musa al-Khwarizmi",
+        "B": "Lyon, France",
+        "C": "London, UK",
+        "D": "Jiuquan Satellite Launch Centre, China"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Muhammad ibn Musa al-Khwarizmi",
+          "fromId": 4006,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "B",
+          "text": "Lyon, France",
+          "fromId": 1533,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Jiuquan Satellite Launch Centre, China",
+          "fromId": 228,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2180,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the Shanghai Cooperation Organisation (SCO) secretariat?",
+      "answer": "D",
+      "correct": "Beijing, China",
+      "options": {
+        "A": "Abu Dhabi, UAE",
+        "B": "Indian Ocean",
+        "C": "Seljuks of Rum",
+        "D": "Beijing, China"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Indian Ocean",
+          "fromId": 3353,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Seljuks of Rum",
+          "fromId": 5916,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2181,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "When did Pakistan become a full SCO member?",
+      "answer": "B",
+      "correct": "2017",
+      "options": {
+        "A": "2023",
+        "B": "2017",
+        "C": "2022",
+        "D": "2009"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "2022",
+          "fromId": 2606,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "2009",
+          "fromId": 133,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2182,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Which international group is called G7?",
+      "answer": "C",
+      "correct": "Canada, France, Germany, Italy, Japan, UK and USA",
+      "options": {
+        "A": "India, China, Afghanistan, Iran",
+        "B": "India's Balakot strike",
+        "C": "Canada, France, Germany, Italy, Japan, UK and USA",
+        "D": "Shanghai, China"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "India, China, Afghanistan, Iran",
+          "fromId": 3329,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "India's Balakot strike",
+          "fromId": 5824,
+          "fromSp": "g.i"
+        }
+      ]
+    },
+    {
+      "id": 2184,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "BRICS originally stood for?",
+      "answer": "C",
+      "correct": "Brazil, Russia, India, China",
+      "options": {
+        "A": "USA, UK, France, Russia, China",
+        "B": "Evian-les-Bains, France",
+        "C": "Brazil, Russia, India, China",
+        "D": "Sukkur Barrage"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "USA, UK, France, Russia, China",
+          "fromId": 1513,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "B",
+          "text": "Evian-les-Bains, France",
+          "fromId": 170,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Sukkur Barrage",
+          "fromId": 3017,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 2185,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Which country hosted the BRICS summit in 2024?",
+      "answer": "B",
+      "correct": "Russia",
+      "options": {
+        "A": "Đồng",
+        "B": "Russia",
+        "C": "India",
+        "D": "Bangkok"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Đồng",
+          "fromId": 2045,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "India",
+          "fromId": 119,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Bangkok",
+          "fromId": 1789,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2186,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Which country hosted the BRICS summit in 2025?",
+      "answer": "A",
+      "correct": "Brazil",
+      "options": {
+        "A": "Brazil",
+        "B": "Na",
+        "C": "Al-Khwarizmi",
+        "D": "Malaria"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Na",
+          "fromId": 2977,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Al-Khwarizmi",
+          "fromId": 2918,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Malaria",
+          "fromId": 2871,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 2187,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the Commonwealth of Independent States headquartered?",
+      "answer": "D",
+      "correct": "Minsk, Belarus",
+      "options": {
+        "A": "Commander, National Strategic Command",
+        "B": "Assam, Kerala, Tamil Nadu, West Bengal",
+        "C": "Nicolás Maduro",
+        "D": "Minsk, Belarus"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Commander, National Strategic Command",
+          "fromId": 454,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Assam, Kerala, Tamil Nadu, West Bengal",
+          "fromId": 379,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Nicolás Maduro",
+          "fromId": 318,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2188,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the International Maritime Organization (IMO) headquartered?",
+      "answer": "D",
+      "correct": "London, UK",
+      "options": {
+        "A": "Geneva, Switzerland",
+        "B": "Rome, Italy",
+        "C": "New York, USA",
+        "D": "London, UK"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Geneva, Switzerland",
+          "fromId": 1517,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Rome, Italy",
+          "fromId": 1519,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2190,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the World Intellectual Property Organization (WIPO)?",
+      "answer": "B",
+      "correct": "Geneva, Switzerland",
+      "options": {
+        "A": "NASA, Roscosmos, ESA, JAXA, CSA",
+        "B": "Geneva, Switzerland",
+        "C": "Synthetic fibre",
+        "D": "Light travels faster than sound"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "NASA, Roscosmos, ESA, JAXA, CSA",
+          "fromId": 2843,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Synthetic fibre",
+          "fromId": 2737,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Light travels faster than sound",
+          "fromId": 2664,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2191,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the Universal Postal Union located?",
+      "answer": "C",
+      "correct": "Bern, Switzerland",
+      "options": {
+        "A": "Geneva, Switzerland",
+        "B": "Paris, France",
+        "C": "Bern, Switzerland",
+        "D": "Vienna, Austria"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Geneva, Switzerland",
+          "fromId": 1517,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Paris, France",
+          "fromId": 1518,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Vienna, Austria",
+          "fromId": 1520,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2192,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the UN Environment Programme (UNEP) headquartered?",
+      "answer": "D",
+      "correct": "Nairobi, Kenya",
+      "options": {
+        "A": "Geneva, Switzerland",
+        "B": "Paris, France",
+        "C": "New York, USA",
+        "D": "Nairobi, Kenya"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Geneva, Switzerland",
+          "fromId": 1517,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Paris, France",
+          "fromId": 1518,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2193,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the UN Development Programme (UNDP)?",
+      "answer": "D",
+      "correct": "New York City",
+      "options": {
+        "A": "Geneva, Switzerland",
+        "B": "Rome, Italy",
+        "C": "Nairobi, Kenya",
+        "D": "New York City"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Geneva, Switzerland",
+          "fromId": 1517,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Rome, Italy",
+          "fromId": 1519,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Nairobi, Kenya",
+          "fromId": 2290,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2194,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the Bank for International Settlements?",
+      "answer": "A",
+      "correct": "Basel, Switzerland",
+      "options": {
+        "A": "Basel, Switzerland",
+        "B": "Wind speed",
+        "C": "Charles de Gaulle",
+        "D": "Granada, Spain"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Wind speed",
+          "fromId": 5834,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Charles de Gaulle",
+          "fromId": 1662,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Granada, Spain",
+          "fromId": 5684,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2195,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is Amnesty International headquartered?",
+      "answer": "D",
+      "correct": "London, UK",
+      "options": {
+        "A": "Rome",
+        "B": "India, China, Afghanistan, Iran",
+        "C": "India's Balakot strike",
+        "D": "London, UK"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Rome",
+          "fromId": 1779,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "India, China, Afghanistan, Iran",
+          "fromId": 3329,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "India's Balakot strike",
+          "fromId": 5824,
+          "fromSp": "g.i"
+        }
+      ]
+    },
+    {
+      "id": 2196,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is Transparency International headquartered?",
+      "answer": "D",
+      "correct": "Berlin, Germany",
+      "options": {
+        "A": "Yayoi Kusama",
+        "B": "Drug Regulatory Authority of Pakistan",
+        "C": "Nepal, Bhutan, Afghanistan",
+        "D": "Berlin, Germany"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Yayoi Kusama",
+          "fromId": 205,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Drug Regulatory Authority of Pakistan",
+          "fromId": 3200,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Nepal, Bhutan, Afghanistan",
+          "fromId": 5302,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2197,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the Organisation for the Prohibition of Chemical Weapons (OPCW)?",
+      "answer": "B",
+      "correct": "The Hague, Netherlands",
+      "options": {
+        "A": "Geneva, Switzerland",
+        "B": "The Hague, Netherlands",
+        "C": "Vienna, Austria",
+        "D": "Brussels, Belgium"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Geneva, Switzerland",
+          "fromId": 1517,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Vienna, Austria",
+          "fromId": 1520,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Brussels, Belgium",
+          "fromId": 1528,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2199,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Where is the Economic Cooperation Organisation (ECO) secretariat?",
+      "answer": "C",
+      "correct": "Tehran, Iran",
+      "options": {
+        "A": "New Delhi, India",
+        "B": "Pakistan Meteorological Department",
+        "C": "Tehran, Iran",
+        "D": "Washington DC, USA"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "New Delhi, India",
+          "fromId": 174,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Pakistan Meteorological Department",
+          "fromId": 3071,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Washington DC, USA",
+          "fromId": 5163,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2200,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "What was ECO's predecessor formed by Pakistan, Iran and Turkey in 1964?",
+      "answer": "B",
+      "correct": "Regional Cooperation for Development",
+      "options": {
+        "A": "Uninterruptible Power Supply",
+        "B": "Regional Cooperation for Development",
+        "C": "Has no moving parts and is much faster",
+        "D": "Quetta and Sibi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Uninterruptible Power Supply",
+          "fromId": 3530,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Has no moving parts and is much faster",
+          "fromId": 3468,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "Quetta and Sibi",
+          "fromId": 3412,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2201,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "CENTO was earlier known as?",
+      "answer": "B",
+      "correct": "Baghdad Pact",
+      "options": {
+        "A": "Kao Kim Hourn",
+        "B": "Baghdad Pact",
+        "C": "IMF and World Bank",
+        "D": "Non-Aligned Movement"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Kao Kim Hourn",
+          "fromId": 1855,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "IMF and World Bank",
+          "fromId": 1806,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Non-Aligned Movement",
+          "fromId": 1735,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2202,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "SEATO was formed in which year?",
+      "answer": "A",
+      "correct": "1954",
+      "options": {
+        "A": "1954",
+        "B": "1953",
+        "C": "1964",
+        "D": "1969"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "1953",
+          "fromId": 4040,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "1964",
+          "fromId": 1646,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "1969",
+          "fromId": 5993,
+          "fromSp": "a.iii"
+        }
+      ]
+    },
+    {
+      "id": 2203,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Which agreement of 1966 ended the 1965 India–Pakistan war?",
+      "answer": "C",
+      "correct": "Tashkent Declaration",
+      "options": {
+        "A": "Buenos Aires",
+        "B": "Nelson Mandela",
+        "C": "Tashkent Declaration",
+        "D": "Winston Churchill"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Buenos Aires",
+          "fromId": 5795,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Nelson Mandela",
+          "fromId": 1558,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Winston Churchill",
+          "fromId": 1871,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2204,
+      "batchFile": "batch-015.json",
+      "subpoint": "a.iv",
+      "text": "Simla Agreement was signed in which year?",
+      "answer": "C",
+      "correct": "1972",
+      "options": {
+        "A": "1966",
+        "B": "1962",
+        "C": "1972",
+        "D": "1987"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1966",
+          "fromId": 4909,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "1962",
+          "fromId": 2842,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 2206,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Most abundant gas in Earth's atmosphere?",
+      "answer": "D",
+      "correct": "Nitrogen",
+      "options": {
+        "A": "Fedchenko",
+        "B": "Sakesar",
+        "C": "Tanqeed",
+        "D": "Nitrogen"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Fedchenko",
+          "fromId": 5225,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Sakesar",
+          "fromId": 5132,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Tanqeed",
+          "fromId": 5044,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2207,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Lightest gas / most abundant element in the universe?",
+      "answer": "B",
+      "correct": "Hydrogen",
+      "options": {
+        "A": "Drunk",
+        "B": "Hydrogen",
+        "C": "Disgrace",
+        "D": "Three"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Drunk",
+          "fromId": 5779,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Disgrace",
+          "fromId": 5710,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Three",
+          "fromId": 5575,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2209,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Hardest natural substance?",
+      "answer": "A",
+      "correct": "Diamond",
+      "options": {
+        "A": "Diamond",
+        "B": "D₂O",
+        "C": "Parthenocarpy",
+        "D": "Cataract"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Parthenocarpy",
+          "fromId": 2446,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Cataract",
+          "fromId": 2394,
+          "fromSp": "c.v"
+        }
+      ]
+    },
+    {
+      "id": 2210,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Only metal that is liquid at room temperature?",
+      "answer": "A",
+      "correct": "Mercury",
+      "options": {
+        "A": "Mercury",
+        "B": "Covalent",
+        "C": "Solemn",
+        "D": "Karez"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Covalent",
+          "fromId": 5386,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Solemn",
+          "fromId": 5313,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Karez",
+          "fromId": 5226,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2211,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Metal used for bulb filaments, with the highest melting point?",
+      "answer": "A",
+      "correct": "Tungsten",
+      "options": {
+        "A": "Tungsten",
+        "B": "Balochistan",
+        "C": "Electrocardiograph",
+        "D": "Mango"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Balochistan",
+          "fromId": 24,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Electrocardiograph",
+          "fromId": 3103,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Mango",
+          "fromId": 3025,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 2212,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Densest naturally occurring element?",
+      "answer": "D",
+      "correct": "Osmium",
+      "options": {
+        "A": "Mantle",
+        "B": "Lactose",
+        "C": "India",
+        "D": "Osmium"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Mantle",
+          "fromId": 2367,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Lactose",
+          "fromId": 2298,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "India",
+          "fromId": 119,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2213,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Chemical name of 'laughing gas'?",
+      "answer": "B",
+      "correct": "Nitrous oxide",
+      "options": {
+        "A": "Moti Masjid",
+        "B": "Nitrous oxide",
+        "C": "Very close together",
+        "D": "Lira"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Moti Masjid",
+          "fromId": 5131,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Very close together",
+          "fromId": 5041,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Lira",
+          "fromId": 1590,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2214,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "'Dry ice' is solid?",
+      "answer": "C",
+      "correct": "Carbon dioxide",
+      "options": {
+        "A": "Wheat, barley and rye",
+        "B": "Low melting point",
+        "C": "Carbon dioxide",
+        "D": "Ronald Reagan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Wheat, barley and rye",
+          "fromId": 2300,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Low melting point",
+          "fromId": 2567,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Ronald Reagan",
+          "fromId": 6317,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 2216,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "pH of pure water at 25°C?",
+      "answer": "C",
+      "correct": "7",
+      "options": {
+        "A": "13",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "13",
+          "fromId": 5021,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "6",
+          "fromId": 478,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "8",
+          "fromId": 711,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2217,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Acid found in vinegar?",
+      "answer": "B",
+      "correct": "Acetic acid",
+      "options": {
+        "A": "Red blood cells",
+        "B": "Acetic acid",
+        "C": "Watson and Crick",
+        "D": "Electromagnetic (mutual) induction"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Red blood cells",
+          "fromId": 2850,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Watson and Crick",
+          "fromId": 2762,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Electromagnetic (mutual) induction",
+          "fromId": 2671,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 2219,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Galvanisation means coating iron with?",
+      "answer": "A",
+      "correct": "Zinc",
+      "options": {
+        "A": "Zinc",
+        "B": "At-Tawbah",
+        "C": "Router",
+        "D": "RAM"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "At-Tawbah",
+          "fromId": 3647,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Router",
+          "fromId": 3486,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "RAM",
+          "fromId": 3428,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 2220,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Gas that leaked in the 1984 Bhopal disaster?",
+      "answer": "C",
+      "correct": "Methyl isocyanate",
+      "options": {
+        "A": "Gharo–Keti Bandar",
+        "B": "Sedimentary rocks",
+        "C": "Methyl isocyanate",
+        "D": "Alfred Nobel"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Gharo–Keti Bandar",
+          "fromId": 3142,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Sedimentary rocks",
+          "fromId": 3042,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Alfred Nobel",
+          "fromId": 2944,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 2221,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Gas commonly used in fire extinguishers?",
+      "answer": "C",
+      "correct": "Carbon dioxide",
+      "options": {
+        "A": "Nitrogen",
+        "B": "Oxygen",
+        "C": "Carbon dioxide",
+        "D": "Argon"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Nitrogen",
+          "fromId": 2963,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Oxygen",
+          "fromId": 3034,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Argon",
+          "fromId": 6104,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2222,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Main component of natural gas and CNG?",
+      "answer": "B",
+      "correct": "Methane",
+      "options": {
+        "A": "Dirham",
+        "B": "Methane",
+        "C": "Somoni",
+        "D": "Belgium"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Dirham",
+          "fromId": 2051,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Somoni",
+          "fromId": 2028,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Belgium",
+          "fromId": 1785,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2224,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Heavy water (D2O) is used in nuclear reactors as a?",
+      "answer": "B",
+      "correct": "Moderator",
+      "options": {
+        "A": "Thar",
+        "B": "Moderator",
+        "C": "Mehrgarh",
+        "D": "Singapore"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Thar",
+          "fromId": 1192,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Mehrgarh",
+          "fromId": 1011,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Singapore",
+          "fromId": 784,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2225,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "The Sun produces energy by?",
+      "answer": "C",
+      "correct": "Nuclear fusion",
+      "options": {
+        "A": "سب",
+        "B": "پتھر",
+        "C": "Nuclear fusion",
+        "D": "Paltry / trivial"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "سب",
+          "fromId": 5359,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "B",
+          "text": "پتھر",
+          "fromId": 5294,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Paltry / trivial",
+          "fromId": 5244,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 2226,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "SI unit of radioactivity?",
+      "answer": "B",
+      "correct": "Becquerel",
+      "options": {
+        "A": "Tabuk",
+        "B": "Becquerel",
+        "C": "Al-Fatiha",
+        "D": "DDoS"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Tabuk",
+          "fromId": 3766,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Al-Fatiha",
+          "fromId": 3648,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "DDoS",
+          "fromId": 3491,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 2228,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Sound travels fastest in?",
+      "answer": "C",
+      "correct": "Solids",
+      "options": {
+        "A": "Euclid",
+        "B": "Autobiography",
+        "C": "Solids",
+        "D": "Apiary"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Euclid",
+          "fromId": 3976,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "B",
+          "text": "Autobiography",
+          "fromId": 3848,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Apiary",
+          "fromId": 3808,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 2232,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Barometer measures?",
+      "answer": "D",
+      "correct": "Atmospheric pressure",
+      "options": {
+        "A": "Temperature",
+        "B": "Lira",
+        "C": "Wind speed",
+        "D": "Atmospheric pressure"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Temperature",
+          "fromId": 5338,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Lira",
+          "fromId": 1590,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Wind speed",
+          "fromId": 5834,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2234,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Point on the surface directly above an earthquake's origin?",
+      "answer": "D",
+      "correct": "Epicentre",
+      "options": {
+        "A": "Faisalabad",
+        "B": "Akbar",
+        "C": "Seven",
+        "D": "Epicentre"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Faisalabad",
+          "fromId": 4854,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Akbar",
+          "fromId": 4802,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Seven",
+          "fromId": 4760,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 2235,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Why does the sky appear blue?",
+      "answer": "B",
+      "correct": "Rayleigh scattering of sunlight",
+      "options": {
+        "A": "Burkina Faso",
+        "B": "Rayleigh scattering of sunlight",
+        "C": "The White House",
+        "D": "António Guterres"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Burkina Faso",
+          "fromId": 740,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "C",
+          "text": "The White House",
+          "fromId": 664,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "António Guterres",
+          "fromId": 624,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 2236,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "A rainbow is formed by?",
+      "answer": "C",
+      "correct": "Dispersion, refraction and total internal reflection in raindrops",
+      "options": {
+        "A": "Margaret Thatcher",
+        "B": "Gamal Abdel Nasser",
+        "C": "Dispersion, refraction and total internal reflection in raindrops",
+        "D": "The three senior-most SC judges, by a Special Parliamentary Committee"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Margaret Thatcher",
+          "fromId": 5113,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Gamal Abdel Nasser",
+          "fromId": 1653,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "The three senior-most SC judges, by a Special Parliamentary Committee",
+          "fromId": 44,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2238,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "SI unit of electrical resistance?",
+      "answer": "A",
+      "correct": "Ohm",
+      "options": {
+        "A": "Ohm",
+        "B": "Weight",
+        "C": "Hawaii",
+        "D": "Ovum"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Weight",
+          "fromId": 4465,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Hawaii",
+          "fromId": 4385,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Ovum",
+          "fromId": 4294,
+          "fromSp": "c.ii"
+        }
+      ]
+    },
+    {
+      "id": 2239,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Electric fuse wire is made of an alloy with?",
+      "answer": "D",
+      "correct": "Low melting point",
+      "options": {
+        "A": "Rand",
+        "B": "London Palladium",
+        "C": "Annalena Baerbock",
+        "D": "Low melting point"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Rand",
+          "fromId": 1691,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "London Palladium",
+          "fromId": 527,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Annalena Baerbock",
+          "fromId": 445,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2240,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Sound above 20 kHz is called?",
+      "answer": "A",
+      "correct": "Ultrasonic",
+      "options": {
+        "A": "Ultrasonic",
+        "B": "Kilogram",
+        "C": "Hygrometer",
+        "D": "Genetics"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Kilogram",
+          "fromId": 2990,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Hygrometer",
+          "fromId": 2930,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Genetics",
+          "fromId": 2882,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 2241,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.v",
+      "text": "Sound intensity level is measured in?",
+      "answer": "A",
+      "correct": "Decibels",
+      "options": {
+        "A": "Decibels",
+        "B": "Kargil",
+        "C": "Himala",
+        "D": "Jamaica"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Kargil",
+          "fromId": 4800,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Himala",
+          "fromId": 4752,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Jamaica",
+          "fromId": 4690,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2242,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.i",
+      "text": "Hottest planet in the Solar System?",
+      "answer": "D",
+      "correct": "Venus",
+      "options": {
+        "A": "Urdu",
+        "B": "Sialkot",
+        "C": "Falls",
+        "D": "Venus"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Urdu",
+          "fromId": 1453,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Sialkot",
+          "fromId": 1352,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Falls",
+          "fromId": 1115,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2244,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.i",
+      "text": "Planet called the 'Red Planet'?",
+      "answer": "A",
+      "correct": "Mars",
+      "options": {
+        "A": "Mars",
+        "B": "Fragrant",
+        "C": "Zero",
+        "D": "Speak"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Fragrant",
+          "fromId": 5315,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Zero",
+          "fromId": 5228,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Speak",
+          "fromId": 5151,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2245,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.i",
+      "text": "Planet that rotates on its side (axial tilt ≈98°)?",
+      "answer": "B",
+      "correct": "Uranus",
+      "options": {
+        "A": "Palaeontology",
+        "B": "Uranus",
+        "C": "Sabab",
+        "D": "Ushr"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Palaeontology",
+          "fromId": 5083,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Sabab",
+          "fromId": 4987,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Ushr",
+          "fromId": 4888,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2246,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.i",
+      "text": "Brightest planet seen from Earth, called the morning/evening star?",
+      "answer": "A",
+      "correct": "Venus",
+      "options": {
+        "A": "Venus",
+        "B": "Services",
+        "C": "Qatar",
+        "D": "Iceland"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Services",
+          "fromId": 1110,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Qatar",
+          "fromId": 936,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Iceland",
+          "fromId": 745,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2248,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.i",
+      "text": "A light-year is a unit of?",
+      "answer": "B",
+      "correct": "Distance",
+      "options": {
+        "A": "Hutch",
+        "B": "Distance",
+        "C": "CPEC",
+        "D": "Blessing"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hutch",
+          "fromId": 5733,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "CPEC",
+          "fromId": 5692,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Blessing",
+          "fromId": 5515,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 2250,
+      "batchFile": "batch-015.json",
+      "subpoint": "b.i",
+      "text": "The James Webb Space Telescope (launched December 2021) observes mainly in?",
+      "answer": "C",
+      "correct": "Infrared",
+      "options": {
+        "A": "Moskva",
+        "B": "Bolívar",
+        "C": "Infrared",
+        "D": "Hryvnia"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Moskva",
+          "fromId": 2095,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Bolívar",
+          "fromId": 2056,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Hryvnia",
+          "fromId": 2033,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2252,
+      "batchFile": "batch-016.json",
+      "subpoint": "b.i",
+      "text": "First country to land near the Moon's south pole?",
+      "answer": "D",
+      "correct": "India",
+      "options": {
+        "A": "ELIZA",
+        "B": "CPU",
+        "C": "Botswana",
+        "D": "India"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "ELIZA",
+          "fromId": 3503,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "B",
+          "text": "CPU",
+          "fromId": 3431,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Botswana",
+          "fromId": 3327,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 2253,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.iv",
+      "text": "Powerhouse of the cell?",
+      "answer": "B",
+      "correct": "Mitochondria",
+      "options": {
+        "A": "Khattab",
+        "B": "Mitochondria",
+        "C": "Gujarati",
+        "D": "Galaxy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Khattab",
+          "fromId": 4893,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Gujarati",
+          "fromId": 4803,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Galaxy",
+          "fromId": 4728,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 2254,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.iv",
+      "text": "Largest organ of the human body?",
+      "answer": "D",
+      "correct": "Skin",
+      "options": {
+        "A": "Maldives",
+        "B": "Israel",
+        "C": "Electromagnetism",
+        "D": "Skin"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Maldives",
+          "fromId": 5851,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Israel",
+          "fromId": 5755,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Electromagnetism",
+          "fromId": 5698,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2256,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.iv",
+      "text": "Universal blood donor group?",
+      "answer": "C",
+      "correct": "O negative",
+      "options": {
+        "A": "Ho Chi Minh",
+        "B": "Treaty of Versailles",
+        "C": "O negative",
+        "D": "Karl Marx"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ho Chi Minh",
+          "fromId": 1664,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Treaty of Versailles",
+          "fromId": 1608,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Karl Marx",
+          "fromId": 1550,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 2258,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.iv",
+      "text": "Insulin is secreted by?",
+      "answer": "A",
+      "correct": "Beta cells of the islets of Langerhans",
+      "options": {
+        "A": "Beta cells of the islets of Langerhans",
+        "B": "Khunjerab–Sost crossing",
+        "C": "Ali Shaath",
+        "D": "Liberation Day"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Khunjerab–Sost crossing",
+          "fromId": 352,
+          "fromSp": "a.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Ali Shaath",
+          "fromId": 283,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Liberation Day",
+          "fromId": 212,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 2259,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.iv",
+      "text": "'Master gland' of the body?",
+      "answer": "C",
+      "correct": "Pituitary gland",
+      "options": {
+        "A": "Newton / Pascal / Joule / Watt",
+        "B": "Michel Foucault",
+        "C": "Pituitary gland",
+        "D": "Mahmud of Ghazni"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Newton / Pascal / Joule / Watt",
+          "fromId": 2231,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "B",
+          "text": "Michel Foucault",
+          "fromId": 6299,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Mahmud of Ghazni",
+          "fromId": 6205,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 2260,
+      "batchFile": "batch-016.json",
+      "subpoint": "c.iv",
+      "text": "'Fight or flight' hormone?",
+      "answer": "B",
+      "correct": "Adrenaline",
+      "options": {
+        "A": "Al-Razi",
+        "B": "Adrenaline",
+        "C": "AlphaFold",
+        "D": "Kernel"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Al-Razi",
+          "fromId": 3725,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "AlphaFold",
+          "fromId": 3558,
+          "fromSp": "c.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Kernel",
+          "fromId": 3471,
+          "fromSp": "f.i"
+        }
+      ]
+    }
+  ]
+}

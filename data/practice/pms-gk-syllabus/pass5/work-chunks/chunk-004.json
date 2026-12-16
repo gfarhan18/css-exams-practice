@@ -1,0 +1,3129 @@
+{
+  "chunk": 4,
+  "ids": [
+    1279,
+    1280,
+    1281,
+    1284,
+    1288,
+    1289,
+    1290,
+    1291,
+    1293,
+    1295,
+    1301,
+    1302,
+    1306,
+    1307,
+    1309,
+    1311,
+    1312,
+    1316,
+    1318,
+    1319,
+    1320,
+    1321,
+    1322,
+    1327,
+    1329,
+    1330,
+    1332,
+    1333,
+    1334,
+    1335,
+    1336,
+    1337,
+    1340,
+    1341,
+    1342,
+    1344,
+    1348,
+    1352,
+    1353,
+    1354,
+    1355,
+    1357,
+    1358,
+    1359,
+    1360,
+    1361,
+    1364,
+    1365,
+    1366,
+    1367,
+    1369,
+    1370,
+    1371,
+    1372,
+    1374,
+    1375,
+    1376,
+    1377,
+    1378,
+    1379,
+    1380,
+    1381,
+    1382,
+    1383,
+    1384,
+    1385,
+    1386,
+    1387,
+    1388,
+    1389,
+    1390,
+    1391,
+    1392,
+    1393,
+    1394,
+    1395,
+    1396,
+    1397,
+    1398,
+    1404,
+    1406,
+    1412,
+    1421,
+    1426,
+    1431,
+    1437,
+    1446,
+    1453,
+    1459,
+    1465,
+    1467,
+    1469,
+    1470,
+    1476,
+    1481,
+    1486,
+    1487,
+    1488,
+    1489,
+    1490
+  ],
+  "items": [
+    {
+      "id": 1279,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Katas Raj temples are in?",
+      "answer": "A",
+      "correct": "Chakwal district",
+      "options": {
+        "A": "Chakwal district",
+        "B": "Sufiyan Muqeem",
+        "C": "Peace for all, dignity for all",
+        "D": "Morocco, Spain and Portugal"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Sufiyan Muqeem",
+          "fromId": 407,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Morocco, Spain and Portugal",
+          "fromId": 268,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 1280,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Mehrgarh, a Neolithic site (about 7000 BC), is in?",
+      "answer": "D",
+      "correct": "Kachhi plain, Bolan",
+      "options": {
+        "A": "Museum",
+        "B": "Peshawar",
+        "C": "Ranikot Fort, Sindh",
+        "D": "Kachhi plain, Bolan"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Peshawar",
+          "fromId": 4630,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Ranikot Fort, Sindh",
+          "fromId": 5072,
+          "fromSp": "g.i"
+        }
+      ]
+    },
+    {
+      "id": 1281,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Hiran Minar was built by Jahangir in memory of?",
+      "answer": "A",
+      "correct": "His pet antelope 'Mansraj'",
+      "options": {
+        "A": "His pet antelope 'Mansraj'",
+        "B": "Amstel",
+        "C": "Indian Ocean",
+        "D": "Nawab Sadiq Muhammad Khan IV of Bahawalpur"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Amstel",
+          "fromId": 3315,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Indian Ocean",
+          "fromId": 3353,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1284,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Shalimar Gardens (Lahore) were built by?",
+      "answer": "D",
+      "correct": "Shah Jahan",
+      "options": {
+        "A": "Being alone",
+        "B": "The Mediterranean",
+        "C": "Shah Waliullah Dehlvi",
+        "D": "Shah Jahan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Being alone",
+          "fromId": 4443,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "The Mediterranean",
+          "fromId": 4371,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Shah Waliullah Dehlvi",
+          "fromId": 4307,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 1288,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Derawar Fort is in?",
+      "answer": "A",
+      "correct": "Cholistan desert",
+      "options": {
+        "A": "Cholistan desert",
+        "B": "Thar desert",
+        "C": "Plane mirrors",
+        "D": "Contaminated food and water"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Plane mirrors",
+          "fromId": 2573,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Contaminated food and water",
+          "fromId": 2480,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 1289,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Faisal Mosque (Islamabad) was designed by?",
+      "answer": "B",
+      "correct": "Vedat Dalokay",
+      "options": {
+        "A": "Thatta",
+        "B": "Vedat Dalokay",
+        "C": "Ahmad Shah Abdali",
+        "D": "Akbar"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Ahmad Shah Abdali",
+          "fromId": 4955,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Akbar",
+          "fromId": 4802,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1290,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Mazar-e-Quaid was designed by?",
+      "answer": "B",
+      "correct": "Yahya Merchant",
+      "options": {
+        "A": "Indian Ocean",
+        "B": "Yahya Merchant",
+        "C": "Nawab Sadiq Muhammad Khan IV of Bahawalpur",
+        "D": "Shah Jahan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Indian Ocean",
+          "fromId": 3353,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Shah Jahan",
+          "fromId": 4789,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1291,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Pakistan Monument (Islamabad), shaped like flower petals, was designed by?",
+      "answer": "C",
+      "correct": "Arif Masoud",
+      "options": {
+        "A": "Akbar",
+        "B": "Aurangzeb",
+        "C": "Arif Masoud",
+        "D": "Aurangzeb Alamgir"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Akbar",
+          "fromId": 4802,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Aurangzeb",
+          "fromId": 5015,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 1293,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Noor Mahal (1872) was built by?",
+      "answer": "A",
+      "correct": "Nawab Sadiq Muhammad Khan IV of Bahawalpur",
+      "options": {
+        "A": "Nawab Sadiq Muhammad Khan IV of Bahawalpur",
+        "B": "Taxila and Pushkalavati",
+        "C": "Yahya Merchant",
+        "D": "Amstel"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Yahya Merchant",
+          "fromId": 1033,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Amstel",
+          "fromId": 3315,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1295,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Frere Hall in Karachi was named after?",
+      "answer": "D",
+      "correct": "Sir Bartle Frere",
+      "options": {
+        "A": "Amstel",
+        "B": "His pet antelope 'Mansraj'",
+        "C": "Indian Ocean",
+        "D": "Sir Bartle Frere"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Amstel",
+          "fromId": 3315,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Indian Ocean",
+          "fromId": 3353,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1301,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Shrine of Shah Abdul Latif Bhittai is at?",
+      "answer": "A",
+      "correct": "Bhit Shah",
+      "options": {
+        "A": "Bhit Shah",
+        "B": "Kasur",
+        "C": "Lahore",
+        "D": "Multan"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Lahore",
+          "fromId": 436,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Multan",
+          "fromId": 1783,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1302,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Shrine of Baba Farid Ganj Shakar is at?",
+      "answer": "D",
+      "correct": "Pakpattan",
+      "options": {
+        "A": "Kasur",
+        "B": "Lahore",
+        "C": "Multan",
+        "D": "Pakpattan"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Lahore",
+          "fromId": 436,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Multan",
+          "fromId": 1783,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1306,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Shrine of Sultan Bahu is near?",
+      "answer": "D",
+      "correct": "Jhang",
+      "options": {
+        "A": "Peshawar",
+        "B": "Sehwan Sharif",
+        "C": "Shahdara, Lahore",
+        "D": "Jhang"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Peshawar",
+          "fromId": 4630,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Shahdara, Lahore",
+          "fromId": 4232,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1307,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Lok Virsa (National Institute of Folk and Traditional Heritage) is in?",
+      "answer": "C",
+      "correct": "Islamabad",
+      "options": {
+        "A": "Venus",
+        "B": "Tungsten",
+        "C": "Islamabad",
+        "D": "Gobi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Venus",
+          "fromId": 2242,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "B",
+          "text": "Tungsten",
+          "fromId": 2211,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Gobi",
+          "fromId": 2107,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1309,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Mohenjo-daro is in district?",
+      "answer": "A",
+      "correct": "Larkana",
+      "options": {
+        "A": "Larkana",
+        "B": "Murree district",
+        "C": "Museum",
+        "D": "Peshawar"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Murree district",
+          "fromId": 3340,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Peshawar",
+          "fromId": 4630,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1311,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Sikh holy site Gurdwara Panja Sahib is in?",
+      "answer": "B",
+      "correct": "Hasan Abdal",
+      "options": {
+        "A": "Jhang",
+        "B": "Hasan Abdal",
+        "C": "Kasur",
+        "D": "Lahore"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Jhang",
+          "fromId": 3111,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Lahore",
+          "fromId": 436,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1312,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Gurdwara Janam Asthan (birthplace of Guru Nanak) is at?",
+      "answer": "C",
+      "correct": "Nankana Sahib",
+      "options": {
+        "A": "Near the Sun",
+        "B": "Victor Hess",
+        "C": "Nankana Sahib",
+        "D": "Peace for all, dignity for all"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Near the Sun",
+          "fromId": 5436,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "B",
+          "text": "Victor Hess",
+          "fromId": 5337,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 1316,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "Last Governor-General and first President?",
+      "answer": "D",
+      "correct": "Iskander Mirza",
+      "options": {
+        "A": "Abidjan, Côte d'Ivoire",
+        "B": "Abraham Lincoln",
+        "C": "Ahmed al-Sharaa",
+        "D": "Iskander Mirza"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Abraham Lincoln",
+          "fromId": 5953,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Ahmed al-Sharaa",
+          "fromId": 209,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 1318,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "Second PM?",
+      "answer": "D",
+      "correct": "Khawaja Nazimuddin",
+      "options": {
+        "A": "Ahmed al-Sharaa",
+        "B": "Andy Burnham",
+        "C": "Anura Kumara Dissanayake",
+        "D": "Khawaja Nazimuddin"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ahmed al-Sharaa",
+          "fromId": 209,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "B",
+          "text": "Andy Burnham",
+          "fromId": 246,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Anura Kumara Dissanayake",
+          "fromId": 561,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1319,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "Third PM (author of the 'Bogra Formula')?",
+      "answer": "D",
+      "correct": "Muhammad Ali Bogra",
+      "options": {
+        "A": "Andy Burnham",
+        "B": "Anura Kumara Dissanayake",
+        "C": "Asif Ali Zardari",
+        "D": "Muhammad Ali Bogra"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Andy Burnham",
+          "fromId": 246,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Anura Kumara Dissanayake",
+          "fromId": 561,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1320,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "Fourth PM, under whom the 1956 Constitution was passed?",
+      "answer": "A",
+      "correct": "Chaudhry Muhammad Ali",
+      "options": {
+        "A": "Chaudhry Muhammad Ali",
+        "B": "Light energy into electrical energy",
+        "C": "Peace for all, dignity for all",
+        "D": "Lake Titicaca"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Light energy into electrical energy",
+          "fromId": 2308,
+          "fromSp": "c.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Lake Titicaca",
+          "fromId": 2117,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1321,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "Fifth PM (from East Pakistan, Awami League)?",
+      "answer": "C",
+      "correct": "Huseyn Shaheed Suhrawardy",
+      "options": {
+        "A": "Asif Ali Zardari",
+        "B": "Chaudhry Muhammad Ali",
+        "C": "Huseyn Shaheed Suhrawardy",
+        "D": "Claudia Sheinbaum"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Chaudhry Muhammad Ali",
+          "fromId": 1541,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Claudia Sheinbaum",
+          "fromId": 559,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1322,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "Sixth PM, who served only about two months (1957)?",
+      "answer": "D",
+      "correct": "I. I. Chundrigar",
+      "options": {
+        "A": "Olaf Scholz",
+        "B": "Sayed al-Shuhada School",
+        "C": "Ahmed Al Ahmed",
+        "D": "I. I. Chundrigar"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Sayed al-Shuhada School",
+          "fromId": 4179,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Ahmed Al Ahmed",
+          "fromId": 4122,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1327,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "Third President, under whom East Pakistan separated?",
+      "answer": "C",
+      "correct": "General Yahya Khan",
+      "options": {
+        "A": "General Zia-ul-Haq",
+        "B": "Ghulam Ishaq Khan",
+        "C": "General Yahya Khan",
+        "D": "Ghulam Muhammad"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Ghulam Ishaq Khan",
+          "fromId": 5059,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Ghulam Muhammad",
+          "fromId": 1030,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1329,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "President who held a 1984 referendum on Islamisation?",
+      "answer": "C",
+      "correct": "General Zia-ul-Haq",
+      "options": {
+        "A": "Ghulam Muhammad",
+        "B": "Huseyn Shaheed Suhrawardy",
+        "C": "General Zia-ul-Haq",
+        "D": "I. I. Chundrigar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ghulam Muhammad",
+          "fromId": 1030,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Huseyn Shaheed Suhrawardy",
+          "fromId": 6289,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "I. I. Chundrigar",
+          "fromId": 6226,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1330,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "Acting President after Zia (1988) who became President?",
+      "answer": "B",
+      "correct": "Ghulam Ishaq Khan",
+      "options": {
+        "A": "Huseyn Shaheed Suhrawardy",
+        "B": "Ghulam Ishaq Khan",
+        "C": "I. I. Chundrigar",
+        "D": "Iskander Mirza"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Huseyn Shaheed Suhrawardy",
+          "fromId": 6289,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "I. I. Chundrigar",
+          "fromId": 6226,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Iskander Mirza",
+          "fromId": 985,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1332,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "Longest-serving Chairman Senate, also twice acting President?",
+      "answer": "B",
+      "correct": "Wasim Sajjad",
+      "options": {
+        "A": "I. I. Chundrigar",
+        "B": "Wasim Sajjad",
+        "C": "Iskander Mirza",
+        "D": "Javier Milei"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "I. I. Chundrigar",
+          "fromId": 6226,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Iskander Mirza",
+          "fromId": 985,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Javier Milei",
+          "fromId": 558,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1333,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "PM elected in the non-party 1985 elections?",
+      "answer": "C",
+      "correct": "Muhammad Khan Junejo",
+      "options": {
+        "A": "Iskander Mirza",
+        "B": "Javier Milei",
+        "C": "Muhammad Khan Junejo",
+        "D": "Khawaja Nazimuddin"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Iskander Mirza",
+          "fromId": 985,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Javier Milei",
+          "fromId": 558,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Khawaja Nazimuddin",
+          "fromId": 4490,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1334,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "Caretaker PM in 1993 who was a former World Bank official?",
+      "answer": "C",
+      "correct": "Moeen Qureshi",
+      "options": {
+        "A": "Javier Milei",
+        "B": "Khawaja Nazimuddin",
+        "C": "Moeen Qureshi",
+        "D": "Kristalina Georgieva / Ajay Banga"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Javier Milei",
+          "fromId": 558,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Khawaja Nazimuddin",
+          "fromId": 4490,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1335,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "President elected in 1993 (Benazir's second term)?",
+      "answer": "C",
+      "correct": "Farooq Leghari",
+      "options": {
+        "A": "Kristalina Georgieva / Ajay Banga",
+        "B": "Lee Jae-myung",
+        "C": "Farooq Leghari",
+        "D": "Lee Kuan Yew"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Lee Jae-myung",
+          "fromId": 102,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Lee Kuan Yew",
+          "fromId": 1654,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1336,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "President from 1998 to 2001?",
+      "answer": "D",
+      "correct": "Muhammad Rafiq Tarar",
+      "options": {
+        "A": "Kristalina Georgieva / Ajay Banga",
+        "B": "Lee Jae-myung",
+        "C": "Lee Kuan Yew",
+        "D": "Muhammad Rafiq Tarar"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Lee Jae-myung",
+          "fromId": 102,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Lee Kuan Yew",
+          "fromId": 1654,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1337,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "PM from Balochistan elected in 2002?",
+      "answer": "A",
+      "correct": "Mir Zafarullah Khan Jamali",
+      "options": {
+        "A": "Mir Zafarullah Khan Jamali",
+        "B": "Lee Jae-myung",
+        "C": "Lee Kuan Yew",
+        "D": "Lula da Silva"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Lee Jae-myung",
+          "fromId": 102,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Lee Kuan Yew",
+          "fromId": 1654,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1340,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "Who is Pakistan's President (since March 2024, second term)?",
+      "answer": "A",
+      "correct": "Asif Ali Zardari",
+      "options": {
+        "A": "Asif Ali Zardari",
+        "B": "Mark Carney",
+        "C": "Michelle Bachelet",
+        "D": "Mir Zafarullah Khan Jamali"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Mark Carney",
+          "fromId": 101,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Mir Zafarullah Khan Jamali",
+          "fromId": 4860,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 1341,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "Who is Pakistan's Prime Minister (2024–)?",
+      "answer": "A",
+      "correct": "Shehbaz Sharif",
+      "options": {
+        "A": "Shehbaz Sharif",
+        "B": "Mark Carney",
+        "C": "Michelle Bachelet",
+        "D": "Mir Zafarullah Khan Jamali"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Mark Carney",
+          "fromId": 101,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Mir Zafarullah Khan Jamali",
+          "fromId": 4860,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 1342,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "First woman Speaker of the National Assembly?",
+      "answer": "B",
+      "correct": "Dr Fehmida Mirza",
+      "options": {
+        "A": "Markup language",
+        "B": "Dr Fehmida Mirza",
+        "C": "City of Flowers",
+        "D": "Kaghan Valley (Naran) with Chilas"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Markup language",
+          "fromId": 3437,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "City of Flowers",
+          "fromId": 3348,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Kaghan Valley (Naran) with Chilas",
+          "fromId": 3239,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1344,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "First woman Chief Minister in Pakistan?",
+      "answer": "D",
+      "correct": "Maryam Nawaz",
+      "options": {
+        "A": "Benazir Bhutto",
+        "B": "Khawaja Nazimuddin",
+        "C": "Jogendra Nath Mandal",
+        "D": "Maryam Nawaz"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Benazir Bhutto",
+          "fromId": 1465,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Khawaja Nazimuddin",
+          "fromId": 4490,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Jogendra Nath Mandal",
+          "fromId": 4181,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1348,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.ix",
+      "text": "First Pakistani Navy chief?",
+      "answer": "A",
+      "correct": "Vice Admiral Haji Mohammad Siddiq Choudri",
+      "options": {
+        "A": "Vice Admiral Haji Mohammad Siddiq Choudri",
+        "B": "Transistors on a chip roughly double every two years",
+        "C": "Diphtheria, tetanus, pertussis, hepatitis B and Hib",
+        "D": "National Committee for the Administration of Gaza"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Transistors on a chip roughly double every two years",
+          "fromId": 3511,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "C",
+          "text": "Diphtheria, tetanus, pertussis, hepatitis B and Hib",
+          "fromId": 2388,
+          "fromSp": "c.v"
+        },
+        {
+          "letter": "D",
+          "text": "National Committee for the Administration of Gaza",
+          "fromId": 68,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 1352,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "City famous for surgical instruments and sports goods (footballs)?",
+      "answer": "A",
+      "correct": "Sialkot",
+      "options": {
+        "A": "Sialkot",
+        "B": "Global Terrorism Index",
+        "C": "Gobi",
+        "D": "Google researchers"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Gobi",
+          "fromId": 2107,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Google researchers",
+          "fromId": 3453,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 1353,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "City famous for cutlery?",
+      "answer": "D",
+      "correct": "Wazirabad",
+      "options": {
+        "A": "Gobi",
+        "B": "Google researchers",
+        "C": "Graphical User Interface",
+        "D": "Wazirabad"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Gobi",
+          "fromId": 2107,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Google researchers",
+          "fromId": 3453,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Graphical User Interface",
+          "fromId": 3531,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 1354,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "City famous for wooden furniture (inlay work)?",
+      "answer": "B",
+      "correct": "Chiniot",
+      "options": {
+        "A": "Graphical User Interface",
+        "B": "Chiniot",
+        "C": "Graphics Interchange Format",
+        "D": "Gravitational pull of the Moon"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Graphical User Interface",
+          "fromId": 3531,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Graphics Interchange Format",
+          "fromId": 3526,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "Gravitational pull of the Moon",
+          "fromId": 3073,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1355,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "City famous for electric fans?",
+      "answer": "B",
+      "correct": "Gujrat",
+      "options": {
+        "A": "Graphical User Interface",
+        "B": "Gujrat",
+        "C": "Graphics Interchange Format",
+        "D": "Gravitational pull of the Moon"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Graphical User Interface",
+          "fromId": 3531,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Graphics Interchange Format",
+          "fromId": 3526,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "Gravitational pull of the Moon",
+          "fromId": 3073,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1357,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "City famous for its 'Sohan Halwa'?",
+      "answer": "C",
+      "correct": "Multan",
+      "options": {
+        "A": "Gravitational pull of the Moon",
+        "B": "Great Barrier Reef",
+        "C": "Multan",
+        "D": "Great Barrier Reef, Australia"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Gravitational pull of the Moon",
+          "fromId": 3073,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Great Barrier Reef",
+          "fromId": 3077,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Great Barrier Reef, Australia",
+          "fromId": 3262,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1358,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Town famous for 'falooda' and fenugreek (methi)?",
+      "answer": "C",
+      "correct": "Kasur",
+      "options": {
+        "A": "Great Barrier Reef",
+        "B": "Great Barrier Reef, Australia",
+        "C": "Kasur",
+        "D": "Greenland"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Great Barrier Reef",
+          "fromId": 3077,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Great Barrier Reef, Australia",
+          "fromId": 3262,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Greenland",
+          "fromId": 2118,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1359,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Sindhi town famous for kashi (glazed tile) work and lacquerware?",
+      "answer": "C",
+      "correct": "Hala",
+      "options": {
+        "A": "Great Barrier Reef, Australia",
+        "B": "Greenland",
+        "C": "Hala",
+        "D": "Greenwich, London"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Great Barrier Reef, Australia",
+          "fromId": 3262,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Greenland",
+          "fromId": 2118,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Greenwich, London",
+          "fromId": 2131,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1360,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "City famous for 'Peshawari chappal' and Qissa Khwani Bazaar?",
+      "answer": "C",
+      "correct": "Peshawar",
+      "options": {
+        "A": "Greenland",
+        "B": "Greenwich, London",
+        "C": "Peshawar",
+        "D": "Guido van Rossum"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Greenland",
+          "fromId": 2118,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Greenwich, London",
+          "fromId": 2131,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Guido van Rossum",
+          "fromId": 3442,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 1361,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "City famous for Kinnow (citrus)?",
+      "answer": "C",
+      "correct": "Sargodha",
+      "options": {
+        "A": "Greenwich, London",
+        "B": "Guido van Rossum",
+        "C": "Sargodha",
+        "D": "Gujrat"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Greenwich, London",
+          "fromId": 2131,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Guido van Rossum",
+          "fromId": 3442,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 1364,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Town famous for 'Khussa' shoes and Noor Mahal?",
+      "answer": "C",
+      "correct": "Bahawalpur",
+      "options": {
+        "A": "Hala",
+        "B": "Halley's Comet",
+        "C": "Bahawalpur",
+        "D": "Hamoodur Rahman Commission"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Halley's Comet",
+          "fromId": 2834,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "D",
+          "text": "Hamoodur Rahman Commission",
+          "fromId": 1044,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1365,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Town famous for the Khewra Salt Mine?",
+      "answer": "D",
+      "correct": "Khewra",
+      "options": {
+        "A": "Hala",
+        "B": "Halley's Comet",
+        "C": "Hamoodur Rahman Commission",
+        "D": "Khewra"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Halley's Comet",
+          "fromId": 2834,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Hamoodur Rahman Commission",
+          "fromId": 1044,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1366,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Gas field discovered in 1952 in Balochistan?",
+      "answer": "C",
+      "correct": "Sui",
+      "options": {
+        "A": "Halley's Comet",
+        "B": "Hamoodur Rahman Commission",
+        "C": "Sui",
+        "D": "Han Kuang"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Halley's Comet",
+          "fromId": 2834,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "B",
+          "text": "Hamoodur Rahman Commission",
+          "fromId": 1044,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1367,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Copper-gold mine projects in Chagai?",
+      "answer": "C",
+      "correct": "Saindak and Reko Diq",
+      "options": {
+        "A": "Hamoodur Rahman Commission",
+        "B": "Han Kuang",
+        "C": "Saindak and Reko Diq",
+        "D": "Has no moving parts and is much faster"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hamoodur Rahman Commission",
+          "fromId": 1044,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Has no moving parts and is much faster",
+          "fromId": 3468,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 1369,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Oil field in Punjab's Potohar region (first in Pakistan)?",
+      "answer": "A",
+      "correct": "Khaur (1915), then Dhulian and Balkassar",
+      "options": {
+        "A": "Khaur (1915), then Dhulian and Balkassar",
+        "B": "36.2",
+        "C": "36π cm³",
+        "D": "371"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "36π cm³",
+          "fromId": 5592,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "371",
+          "fromId": 3347,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1370,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Pakistan's first steel mill (Karachi) was built with help from?",
+      "answer": "C",
+      "correct": "USSR",
+      "options": {
+        "A": "Hasan Abdal to Khunjerab",
+        "B": "Hazrat Adam",
+        "C": "USSR",
+        "D": "He served as IDF Chief of Staff"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Hazrat Adam",
+          "fromId": 4839,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "D",
+          "text": "He served as IDF Chief of Staff",
+          "fromId": 930,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 1371,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Heavy Mechanical Complex and Heavy Industries are at?",
+      "answer": "B",
+      "correct": "Taxila",
+      "options": {
+        "A": "Hazrat Adam",
+        "B": "Taxila",
+        "C": "He served as IDF Chief of Staff",
+        "D": "Health (life expectancy), education and income"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hazrat Adam",
+          "fromId": 4839,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "C",
+          "text": "He served as IDF Chief of Staff",
+          "fromId": 930,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 1372,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Pakistan Ordnance Factories (POF) are at?",
+      "answer": "D",
+      "correct": "Wah Cantt",
+      "options": {
+        "A": "Nuclear fusion",
+        "B": "Lake Baikal",
+        "C": "Roald Amundsen",
+        "D": "Wah Cantt"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Nuclear fusion",
+          "fromId": 2225,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "B",
+          "text": "Lake Baikal",
+          "fromId": 2114,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Roald Amundsen",
+          "fromId": 1959,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1374,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Pakistan's first nuclear power plant (KANUPP, 1972)?",
+      "answer": "C",
+      "correct": "Karachi",
+      "options": {
+        "A": "Henley & Partners",
+        "B": "Henley Passport Index",
+        "C": "Karachi",
+        "D": "Herodotus"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Henley Passport Index",
+          "fromId": 912,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Herodotus",
+          "fromId": 4059,
+          "fromSp": "h.i"
+        }
+      ]
+    },
+    {
+      "id": 1375,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Tarbela and Ghazi Barotha are on the Indus in district?",
+      "answer": "C",
+      "correct": "Haripur / Swabi (Tarbela), Attock",
+      "options": {
+        "A": "Soon Valley",
+        "B": "Talpur Mirs",
+        "C": "Haripur / Swabi (Tarbela), Attock",
+        "D": "Tharparkar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Soon Valley",
+          "fromId": 5542,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Talpur Mirs",
+          "fromId": 6143,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Tharparkar",
+          "fromId": 3349,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1376,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Mangla Dam is on the?",
+      "answer": "D",
+      "correct": "Jhelum River",
+      "options": {
+        "A": "Ali Brothers",
+        "B": "T. E. Lawrence",
+        "C": "Peace for all, dignity for all",
+        "D": "Jhelum River"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ali Brothers",
+          "fromId": 963,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "T. E. Lawrence",
+          "fromId": 6307,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 1377,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Warsak Dam is on the?",
+      "answer": "B",
+      "correct": "Kabul River",
+      "options": {
+        "A": "Himalayan brown bear",
+        "B": "Kabul River",
+        "C": "Himalayas",
+        "D": "Hingol National Park"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Himalayas",
+          "fromId": 3267,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Hingol National Park",
+          "fromId": 3283,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1378,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Mohmand Dam is on the?",
+      "answer": "B",
+      "correct": "Swat River",
+      "options": {
+        "A": "Himalayas",
+        "B": "Swat River",
+        "C": "Hingol National Park",
+        "D": "Hingol River"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Himalayas",
+          "fromId": 3267,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Hingol National Park",
+          "fromId": 3283,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Hingol River",
+          "fromId": 4338,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1379,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Neelum–Jhelum hydropower project is in?",
+      "answer": "A",
+      "correct": "AJK",
+      "options": {
+        "A": "AJK",
+        "B": "Hingol River",
+        "C": "Hippocrates",
+        "D": "Hit record highs"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Hingol River",
+          "fromId": 4338,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Hippocrates",
+          "fromId": 2275,
+          "fromSp": "h.i"
+        }
+      ]
+    },
+    {
+      "id": 1380,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Dasu and Diamer-Basha dams are on the?",
+      "answer": "D",
+      "correct": "Indus",
+      "options": {
+        "A": "Hingol River",
+        "B": "Hippocrates",
+        "C": "Hit record highs",
+        "D": "Indus"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hingol River",
+          "fromId": 4338,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Hippocrates",
+          "fromId": 2275,
+          "fromSp": "h.i"
+        }
+      ]
+    },
+    {
+      "id": 1381,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Kalabagh Dam (proposed) site is on the?",
+      "answer": "D",
+      "correct": "Indus",
+      "options": {
+        "A": "Hippocrates",
+        "B": "Hit record highs",
+        "C": "Honshu",
+        "D": "Indus"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hippocrates",
+          "fromId": 2275,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "C",
+          "text": "Honshu",
+          "fromId": 3322,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1382,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Hub Dam supplies water to?",
+      "answer": "A",
+      "correct": "Karachi and Lasbela",
+      "options": {
+        "A": "Karachi and Lasbela",
+        "B": "Hit record highs",
+        "C": "Honshu",
+        "D": "Hooghly"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Honshu",
+          "fromId": 3322,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Hooghly",
+          "fromId": 3302,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1383,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Rawal Dam supplies water to?",
+      "answer": "C",
+      "correct": "Islamabad and Rawalpindi",
+      "options": {
+        "A": "Honshu",
+        "B": "Hooghly",
+        "C": "Islamabad and Rawalpindi",
+        "D": "Huang He"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Honshu",
+          "fromId": 3322,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Hooghly",
+          "fromId": 3302,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Huang He",
+          "fromId": 3310,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1384,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Port Qasim is in?",
+      "answer": "D",
+      "correct": "Karachi",
+      "options": {
+        "A": "Hooghly",
+        "B": "Huang He",
+        "C": "Huangpu",
+        "D": "Karachi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hooghly",
+          "fromId": 3302,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Huang He",
+          "fromId": 3310,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Huangpu",
+          "fromId": 3314,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1385,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.v",
+      "text": "Deep-sea port in Balochistan developed under CPEC?",
+      "answer": "C",
+      "correct": "Gwadar",
+      "options": {
+        "A": "Isoprene",
+        "B": "Isotopes",
+        "C": "Gwadar",
+        "D": "Jaime Ferrán"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Isoprene",
+          "fromId": 2736,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "B",
+          "text": "Isotopes",
+          "fromId": 2508,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Jaime Ferrán",
+          "fromId": 5305,
+          "fromSp": "c.v"
+        }
+      ]
+    },
+    {
+      "id": 1386,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Pakistan's highest railway station?",
+      "answer": "A",
+      "correct": "Kan Mehtarzai",
+      "options": {
+        "A": "Kan Mehtarzai",
+        "B": "Huangpu",
+        "C": "Hubble Space Telescope",
+        "D": "Huron, Ontario, Michigan, Erie, Superior"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Huangpu",
+          "fromId": 3314,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Hubble Space Telescope",
+          "fromId": 3180,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "D",
+          "text": "Huron, Ontario, Michigan, Erie, Superior",
+          "fromId": 3323,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1387,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Longest railway tunnel in Pakistan?",
+      "answer": "C",
+      "correct": "Khojak Tunnel",
+      "options": {
+        "A": "Hubble Space Telescope",
+        "B": "Huron, Ontario, Michigan, Erie, Superior",
+        "C": "Khojak Tunnel",
+        "D": "Hybrid computer"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hubble Space Telescope",
+          "fromId": 3180,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "B",
+          "text": "Huron, Ontario, Michigan, Erie, Superior",
+          "fromId": 3323,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Hybrid computer",
+          "fromId": 4924,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 1388,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Karakoram Highway connects?",
+      "answer": "C",
+      "correct": "Hasan Abdal to Khunjerab",
+      "options": {
+        "A": "Hybrid computer",
+        "B": "HyperText Transfer Protocol",
+        "C": "Hasan Abdal to Khunjerab",
+        "D": "IBM Deep Blue"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hybrid computer",
+          "fromId": 4924,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "B",
+          "text": "HyperText Transfer Protocol",
+          "fromId": 3537,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "IBM Deep Blue",
+          "fromId": 3556,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 1389,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Pakistan's first motorway (M-2)?",
+      "answer": "B",
+      "correct": "Lahore–Islamabad",
+      "options": {
+        "A": "Hybrid computer",
+        "B": "Lahore–Islamabad",
+        "C": "HyperText Transfer Protocol",
+        "D": "IBM Deep Blue"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hybrid computer",
+          "fromId": 4924,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "HyperText Transfer Protocol",
+          "fromId": 3537,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "IBM Deep Blue",
+          "fromId": 3556,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 1390,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Islamabad replaced Karachi as the capital in?",
+      "answer": "B",
+      "correct": "1967",
+      "options": {
+        "A": "7",
+        "B": "1967",
+        "C": "7 bits",
+        "D": "7%"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "7",
+          "fromId": 395,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "7 bits",
+          "fromId": 3465,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 1391,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Planner of Islamabad?",
+      "answer": "B",
+      "correct": "Constantinos Doxiadis",
+      "options": {
+        "A": "ICUBE-Q",
+        "B": "Constantinos Doxiadis",
+        "C": "ICUBE-Qamar",
+        "D": "Ibn Sina"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "ICUBE-Q",
+          "fromId": 2839,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "ICUBE-Qamar",
+          "fromId": 3176,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "D",
+          "text": "Ibn Sina",
+          "fromId": 2538,
+          "fromSp": "h.i"
+        }
+      ]
+    },
+    {
+      "id": 1392,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Twin city of Islamabad?",
+      "answer": "D",
+      "correct": "Rawalpindi",
+      "options": {
+        "A": "ICUBE-Q",
+        "B": "ICUBE-Qamar",
+        "C": "Ibn Sina",
+        "D": "Rawalpindi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "ICUBE-Q",
+          "fromId": 2839,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "B",
+          "text": "ICUBE-Qamar",
+          "fromId": 3176,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Ibn Sina",
+          "fromId": 2538,
+          "fromSp": "h.i"
+        }
+      ]
+    },
+    {
+      "id": 1393,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "City called the 'Paris of Asia' (historically)?",
+      "answer": "A",
+      "correct": "Lahore",
+      "options": {
+        "A": "Lahore",
+        "B": "ICUBE-Qamar",
+        "C": "Ibn Sina",
+        "D": "Ibn al-Haytham"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "ICUBE-Qamar",
+          "fromId": 3176,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "Ibn Sina",
+          "fromId": 2538,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "D",
+          "text": "Ibn al-Haytham",
+          "fromId": 2917,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 1394,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "City called 'Mini-London' (diaspora)?",
+      "answer": "B",
+      "correct": "Mirpur",
+      "options": {
+        "A": "Ibn Sina",
+        "B": "Mirpur",
+        "C": "Ibn al-Haytham",
+        "D": "Iceland"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ibn Sina",
+          "fromId": 2538,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "C",
+          "text": "Ibn al-Haytham",
+          "fromId": 2917,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 1395,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "City called 'Green Valley' of KP?",
+      "answer": "B",
+      "correct": "Swat",
+      "options": {
+        "A": "Ibn al-Haytham",
+        "B": "Swat",
+        "C": "Iceland",
+        "D": "Igneous rocks"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ibn al-Haytham",
+          "fromId": 2917,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Igneous rocks",
+          "fromId": 2370,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 1396,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Pakistan's largest city by population?",
+      "answer": "D",
+      "correct": "Karachi",
+      "options": {
+        "A": "Iceland",
+        "B": "Igneous rocks",
+        "C": "Impact printer",
+        "D": "Karachi"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Igneous rocks",
+          "fromId": 2370,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Impact printer",
+          "fromId": 4244,
+          "fromSp": "g.i"
+        }
+      ]
+    },
+    {
+      "id": 1397,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Pakistan's population (7th Census 2023)?",
+      "answer": "A",
+      "correct": "About 241.5 million",
+      "options": {
+        "A": "About 241.5 million",
+        "B": "76 years",
+        "C": "796,096 km²",
+        "D": "8"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "76 years",
+          "fromId": 2585,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "D",
+          "text": "8",
+          "fromId": 2822,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 1398,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Pakistan's literacy rate (Census 2023)?",
+      "answer": "C",
+      "correct": "About 61%",
+      "options": {
+        "A": "796,096 km²",
+        "B": "8",
+        "C": "About 61%",
+        "D": "8 bits"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "8",
+          "fromId": 2822,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "D",
+          "text": "8 bits",
+          "fromId": 3429,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 1404,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.xi",
+      "text": "Which Article gives High Courts the power to issue writs?",
+      "answer": "D",
+      "correct": "Article 199",
+      "options": {
+        "A": "1962",
+        "B": "1973",
+        "C": "2018",
+        "D": "Article 199"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1962",
+          "fromId": 2842,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "2018",
+          "fromId": 2801,
+          "fromSp": "d.ii"
+        }
+      ]
+    },
+    {
+      "id": 1406,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.xi",
+      "text": "Which Article says Supreme Court decisions bind all other courts?",
+      "answer": "B",
+      "correct": "Article 189",
+      "options": {
+        "A": "2018",
+        "B": "Article 189",
+        "C": "21st Amendment",
+        "D": "23 March 1956"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "2018",
+          "fromId": 2801,
+          "fromSp": "d.ii"
+        },
+        {
+          "letter": "D",
+          "text": "23 March 1956",
+          "fromId": 5020,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1412,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.xi",
+      "text": "Which Article deals with the National Finance Commission (NFC)?",
+      "answer": "D",
+      "correct": "Article 160",
+      "options": {
+        "A": "2018",
+        "B": "21st Amendment",
+        "C": "23 March 1956",
+        "D": "Article 160"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "2018",
+          "fromId": 2801,
+          "fromSp": "d.ii"
+        },
+        {
+          "letter": "C",
+          "text": "23 March 1956",
+          "fromId": 5020,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1421,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.iv",
+      "text": "Who elects the President of Pakistan?",
+      "answer": "A",
+      "correct": "Electoral College of Parliament and provincial assemblies",
+      "options": {
+        "A": "Electoral College of Parliament and provincial assemblies",
+        "B": "Collision of Indian and Eurasian plates",
+        "C": "Common visa and passport-free travel zone in Europe",
+        "D": "Compensating vulnerable countries for climate-related losses"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Collision of Indian and Eurasian plates",
+          "fromId": 2143,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Common visa and passport-free travel zone in Europe",
+          "fromId": 6198,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Compensating vulnerable countries for climate-related losses",
+          "fromId": 6110,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1426,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.xi",
+      "text": "Who presides over the joint sitting of Parliament?",
+      "answer": "B",
+      "correct": "Speaker of the National Assembly",
+      "options": {
+        "A": "Karachi",
+        "B": "Speaker of the National Assembly",
+        "C": "Khyber Pakhtunkhwa",
+        "D": "Liaquat Ali Khan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Karachi",
+          "fromId": 1278,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Liaquat Ali Khan",
+          "fromId": 1175,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 1431,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.xi",
+      "text": "Who chairs the Council of Common Interests?",
+      "answer": "A",
+      "correct": "Prime Minister",
+      "options": {
+        "A": "Prime Minister",
+        "B": "Dr Khan Sahib",
+        "C": "General Ayub Khan",
+        "D": "Muhammad Zahir Shah"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Dr Khan Sahib",
+          "fromId": 5058,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "General Ayub Khan",
+          "fromId": 1346,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 1437,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.xi",
+      "text": "Which Amendment created Military Courts for terrorism cases (2015)?",
+      "answer": "B",
+      "correct": "21st Amendment",
+      "options": {
+        "A": "May 2025",
+        "B": "21st Amendment",
+        "C": "May 2026",
+        "D": "Protect 30% of land and sea by 2030"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "May 2025",
+          "fromId": 498,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "May 2026",
+          "fromId": 330,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "D",
+          "text": "Protect 30% of land and sea by 2030",
+          "fromId": 2292,
+          "fromSp": "c.vi"
+        }
+      ]
+    },
+    {
+      "id": 1446,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.xi",
+      "text": "Pakistan's 1962 Constitution was given by?",
+      "answer": "B",
+      "correct": "Ayub Khan",
+      "options": {
+        "A": "Karachi",
+        "B": "Ayub Khan",
+        "C": "Khyber Pakhtunkhwa",
+        "D": "Liaquat Ali Khan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Karachi",
+          "fromId": 1278,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Liaquat Ali Khan",
+          "fromId": 1175,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 1453,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.xi",
+      "text": "Pakistan's national language under Article 251 is?",
+      "answer": "D",
+      "correct": "Urdu",
+      "options": {
+        "A": "Ayub Khan",
+        "B": "Both Houses of Parliament + four Provincial Assemblies",
+        "C": "Caretaker governments & Election Commission",
+        "D": "Urdu"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ayub Khan",
+          "fromId": 1543,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Both Houses of Parliament + four Provincial Assemblies",
+          "fromId": 4864,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1459,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.xi",
+      "text": "Who was the Governor-General who dissolved the first Constituent Assembly (1954)?",
+      "answer": "A",
+      "correct": "Ghulam Muhammad",
+      "options": {
+        "A": "Ghulam Muhammad",
+        "B": "US linguist and public intellectual",
+        "C": "Edmund Hillary & Tenzing Norgay",
+        "D": "John Logie Baird"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Edmund Hillary & Tenzing Norgay",
+          "fromId": 4019,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "D",
+          "text": "John Logie Baird",
+          "fromId": 3952,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 1465,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.iv",
+      "text": "Who was the first woman Prime Minister of Pakistan?",
+      "answer": "A",
+      "correct": "Benazir Bhutto",
+      "options": {
+        "A": "Benazir Bhutto",
+        "B": "Ho Chi Minh",
+        "C": "Hong Kong",
+        "D": "Horse"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Ho Chi Minh",
+          "fromId": 1664,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Hong Kong",
+          "fromId": 669,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Horse",
+          "fromId": 4249,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1467,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.xi",
+      "text": "Which Pakistani leader was the youngest Prime Minister at the time of taking office in 1988?",
+      "answer": "B",
+      "correct": "Benazir Bhutto",
+      "options": {
+        "A": "Ctrl + L",
+        "B": "Benazir Bhutto",
+        "C": "Allama Shibli Nomani",
+        "D": "Martin Lings"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ctrl + L",
+          "fromId": 4653,
+          "fromSp": "f.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Allama Shibli Nomani",
+          "fromId": 4563,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Martin Lings",
+          "fromId": 4477,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 1469,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.iv",
+      "text": "Who is the longest-serving Prime Minister of Pakistan in a single term to date?",
+      "answer": "B",
+      "correct": "Yousaf Raza Gilani",
+      "options": {
+        "A": "Hryvnia",
+        "B": "Yousaf Raza Gilani",
+        "C": "Hujjatullah al-Baligha",
+        "D": "Humour"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hryvnia",
+          "fromId": 2033,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Hujjatullah al-Baligha",
+          "fromId": 5681,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Humour",
+          "fromId": 4749,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1470,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.vii",
+      "text": "The UN-brokered ceasefire ending the first Kashmir war took effect on?",
+      "answer": "A",
+      "correct": "1 January 1949",
+      "options": {
+        "A": "1 January 1949",
+        "B": "3",
+        "C": "5 February",
+        "D": "About 740 km"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "3",
+          "fromId": 5053,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "5 February",
+          "fromId": 2019,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1476,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.xi",
+      "text": "Pakistan Atomic Energy Commission (PAEC) was established in?",
+      "answer": "A",
+      "correct": "1956",
+      "options": {
+        "A": "1956",
+        "B": "10",
+        "C": "10 April 1973",
+        "D": "12"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "10",
+          "fromId": 2150,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "12",
+          "fromId": 3749,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 1481,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.xi",
+      "text": "National Action Plan against terrorism (December 2014) had how many points?",
+      "answer": "B",
+      "correct": "20",
+      "options": {
+        "A": "July 2001",
+        "B": "20",
+        "C": "May 2025",
+        "D": "May 2026"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "May 2025",
+          "fromId": 498,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "May 2026",
+          "fromId": 330,
+          "fromSp": "a.vi"
+        }
+      ]
+    },
+    {
+      "id": 1486,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Highest peak of the Hindu Kush range, in Chitral?",
+      "answer": "D",
+      "correct": "Tirich Mir",
+      "options": {
+        "A": "Manchar Lake",
+        "B": "Mantle",
+        "C": "Mark Carney",
+        "D": "Tirich Mir"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Manchar Lake",
+          "fromId": 3217,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Mantle",
+          "fromId": 2367,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Mark Carney",
+          "fromId": 825,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 1487,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "The Kabul River joins the Indus at?",
+      "answer": "D",
+      "correct": "Attock",
+      "options": {
+        "A": "Mark Carney",
+        "B": "Marka-e-Haq",
+        "C": "Markup language",
+        "D": "Attock"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Mark Carney",
+          "fromId": 825,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Markup language",
+          "fromId": 3437,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 1488,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Longest glacier in the Karakoram?",
+      "answer": "A",
+      "correct": "Siachen Glacier",
+      "options": {
+        "A": "Siachen Glacier",
+        "B": "Mark Carney",
+        "C": "Marka-e-Haq",
+        "D": "Markup language"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Mark Carney",
+          "fromId": 825,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Markup language",
+          "fromId": 3437,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 1489,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Sukkur Barrage (opened 1932) was earlier called?",
+      "answer": "D",
+      "correct": "Lloyd Barrage",
+      "options": {
+        "A": "Proxy war",
+        "B": "Ray Tomlinson",
+        "C": "Larry Collins and Dominique Lapierre",
+        "D": "Lloyd Barrage"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Proxy war",
+          "fromId": 4117,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Ray Tomlinson",
+          "fromId": 3995,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Larry Collins and Dominique Lapierre",
+          "fromId": 3921,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 1490,
+      "batchFile": "batch-010.json",
+      "subpoint": "a.i",
+      "text": "Attabad Lake in Hunza was formed in?",
+      "answer": "C",
+      "correct": "2010",
+      "options": {
+        "A": "1000π cm³",
+        "B": "100th",
+        "C": "2010",
+        "D": "100√3 cm²"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1000π cm³",
+          "fromId": 5240,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "100√3 cm²",
+          "fromId": 5275,
+          "fromSp": "g.i"
+        }
+      ]
+    }
+  ]
+}

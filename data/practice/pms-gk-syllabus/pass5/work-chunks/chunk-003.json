@@ -1,0 +1,3177 @@
+{
+  "chunk": 3,
+  "ids": [
+    813,
+    815,
+    816,
+    817,
+    818,
+    824,
+    825,
+    831,
+    837,
+    839,
+    842,
+    844,
+    846,
+    849,
+    851,
+    854,
+    856,
+    857,
+    858,
+    862,
+    863,
+    865,
+    866,
+    868,
+    870,
+    871,
+    873,
+    883,
+    884,
+    887,
+    888,
+    889,
+    891,
+    892,
+    893,
+    894,
+    895,
+    896,
+    912,
+    916,
+    920,
+    924,
+    933,
+    935,
+    936,
+    956,
+    973,
+    981,
+    985,
+    987,
+    988,
+    1000,
+    1005,
+    1009,
+    1012,
+    1013,
+    1014,
+    1016,
+    1017,
+    1018,
+    1019,
+    1025,
+    1031,
+    1032,
+    1035,
+    1102,
+    1106,
+    1116,
+    1123,
+    1149,
+    1151,
+    1153,
+    1156,
+    1161,
+    1164,
+    1170,
+    1172,
+    1173,
+    1175,
+    1176,
+    1182,
+    1189,
+    1190,
+    1199,
+    1201,
+    1202,
+    1205,
+    1207,
+    1211,
+    1214,
+    1222,
+    1226,
+    1228,
+    1230,
+    1235,
+    1239,
+    1247,
+    1248,
+    1268,
+    1276
+  ],
+  "items": [
+    {
+      "id": 813,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Which countries were elected to the UN Security Council on 3 June 2026 for 2027–28?",
+      "answer": "B",
+      "correct": "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago and Zimbabwe",
+      "options": {
+        "A": "An unspecialised cell that can develop into other cell types",
+        "B": "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago and Zimbabwe",
+        "C": "Armed forces acting in aid of civil power",
+        "D": "Orangi Pilot Project (Karachi) and the Comilla model"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "An unspecialised cell that can develop into other cell types",
+          "fromId": 3096,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Armed forces acting in aid of civil power",
+          "fromId": 1247,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Orangi Pilot Project (Karachi) and the Comilla model",
+          "fromId": 5911,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 815,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Which country won its first-ever UNSC seat in the June 2026 election after a runoff with the Philippines?",
+      "answer": "D",
+      "correct": "Kyrgyzstan",
+      "options": {
+        "A": "Ottawa",
+        "B": "Urdu",
+        "C": "Sialkot",
+        "D": "Kyrgyzstan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ottawa",
+          "fromId": 1599,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Urdu",
+          "fromId": 1453,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Sialkot",
+          "fromId": 1352,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 816,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Which country lost out when Austria and Portugal won the Western European and Others seats in June 2026?",
+      "answer": "C",
+      "correct": "Germany",
+      "options": {
+        "A": "Luminosity",
+        "B": "Sedimentary",
+        "C": "Germany",
+        "D": "Friendly"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Luminosity",
+          "fromId": 4139,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Sedimentary",
+          "fromId": 4093,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Friendly",
+          "fromId": 3891,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 817,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Which members continue on the UNSC through 2027?",
+      "answer": "B",
+      "correct": "Bahrain, Colombia, DR Congo, Latvia and Liberia",
+      "options": {
+        "A": "Peace for all, dignity for all",
+        "B": "Bahrain, Colombia, DR Congo, Latvia and Liberia",
+        "C": "The Reconstruction of Religious Thought in Islam",
+        "D": "Balochistan (Quetta region) and Khyber Pakhtunkhwa"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "The Reconstruction of Religious Thought in Islam",
+          "fromId": 3909,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Balochistan (Quetta region) and Khyber Pakhtunkhwa",
+          "fromId": 3023,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 818,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "How many votes are needed to win a UNSC non-permanent seat in the General Assembly?",
+      "answer": "D",
+      "correct": "Two-thirds of the members present and voting",
+      "options": {
+        "A": "Transistors on a chip roughly double every two years",
+        "B": "Diphtheria, tetanus, pertussis, hepatitis B and Hib",
+        "C": "Peace for all, dignity for all",
+        "D": "Two-thirds of the members present and voting"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Transistors on a chip roughly double every two years",
+          "fromId": 3511,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "B",
+          "text": "Diphtheria, tetanus, pertussis, hepatitis B and Hib",
+          "fromId": 2388,
+          "fromSp": "c.v"
+        }
+      ]
+    },
+    {
+      "id": 824,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "What did Trump rule out at Davos 2026 regarding Greenland?",
+      "answer": "B",
+      "correct": "Using military force to seize it",
+      "options": {
+        "A": "Walter Hunt",
+        "B": "Using military force to seize it",
+        "C": "Groundwater contamination",
+        "D": "Peace for all, dignity for all"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Walter Hunt",
+          "fromId": 4874,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Groundwater contamination",
+          "fromId": 4788,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 825,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Which Canadian Prime Minister described a 'rupture' in the world order at Davos 2026?",
+      "answer": "D",
+      "correct": "Mark Carney",
+      "options": {
+        "A": "Minsk, Belarus",
+        "B": "Yellow River",
+        "C": "Babur defeated Ibrahim Lodi",
+        "D": "Mark Carney"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Minsk, Belarus",
+          "fromId": 2187,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Yellow River",
+          "fromId": 2093,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Babur defeated Ibrahim Lodi",
+          "fromId": 1948,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 831,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "What did S&P rate Pakistan in July 2025?",
+      "answer": "A",
+      "correct": "B-",
+      "options": {
+        "A": "B-",
+        "B": "Xinjiang",
+        "C": "Interjection",
+        "D": "Sindhi"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Xinjiang",
+          "fromId": 4292,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Interjection",
+          "fromId": 4198,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Sindhi",
+          "fromId": 4109,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 837,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Who is the Governor of the State Bank of Pakistan (2026)?",
+      "answer": "C",
+      "correct": "Jameel Ahmad",
+      "options": {
+        "A": "Milky Way",
+        "B": "Tartaric acid",
+        "C": "Jameel Ahmad",
+        "D": "Murtaza Syed"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Milky Way",
+          "fromId": 2825,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "B",
+          "text": "Tartaric acid",
+          "fromId": 2709,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 839,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Which country topped the 2026 Asian Games medal table?",
+      "answer": "B",
+      "correct": "China",
+      "options": {
+        "A": "Hygrometer",
+        "B": "China",
+        "C": "Genetics",
+        "D": "Gharo–Jhimpir"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hygrometer",
+          "fromId": 2930,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Genetics",
+          "fromId": 2882,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Gharo–Jhimpir",
+          "fromId": 2789,
+          "fromSp": "d.ii"
+        }
+      ]
+    },
+    {
+      "id": 842,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Which esport gave Pakistan a bronze at the 2026 Asian Games?",
+      "answer": "B",
+      "correct": "PUBG Mobile",
+      "options": {
+        "A": "Limestone and clay",
+        "B": "PUBG Mobile",
+        "C": "V = IR",
+        "D": "Gwadar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Limestone and clay",
+          "fromId": 2739,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "C",
+          "text": "V = IR",
+          "fromId": 2666,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Gwadar",
+          "fromId": 1385,
+          "fromSp": "a.v"
+        }
+      ]
+    },
+    {
+      "id": 844,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Who won the men's cricket gold at the 2026 Asian Games?",
+      "answer": "A",
+      "correct": "India",
+      "options": {
+        "A": "India",
+        "B": "Mechanical",
+        "C": "Libya",
+        "D": "Jamuna"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Mechanical",
+          "fromId": 5583,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Libya",
+          "fromId": 5480,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Jamuna",
+          "fromId": 5366,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 846,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "Which Nobel laureate in Chemistry (2000, conductive polymers) died on 24 August 2026?",
+      "answer": "C",
+      "correct": "Hideki Shirakawa",
+      "options": {
+        "A": "Akasaki, Amano and Nakamura",
+        "B": "Alan MacDiarmid",
+        "C": "Hideki Shirakawa",
+        "D": "Shigeru Ishiba"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Akasaki, Amano and Nakamura",
+          "fromId": 3172,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Shigeru Ishiba",
+          "fromId": 493,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 849,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Who chairs the Norwegian Nobel Committee (2026)?",
+      "answer": "D",
+      "correct": "Jørgen Watne Frydnes",
+      "options": {
+        "A": "Wanting something impossible",
+        "B": "Comedy acting",
+        "C": "Land surrounded by water on three sides",
+        "D": "Jørgen Watne Frydnes"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Wanting something impossible",
+          "fromId": 4604,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Comedy acting",
+          "fromId": 4540,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Land surrounded by water on three sides",
+          "fromId": 4453,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 851,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "The 2026 Nobel Prize in Physics winner Francis Halzen is known for?",
+      "answer": "D",
+      "correct": "Neutrino astronomy",
+      "options": {
+        "A": "Ice is less dense than water",
+        "B": "Chiral catalysts in asymmetric synthesis",
+        "C": "Calcium oxychloride",
+        "D": "Neutrino astronomy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ice is less dense than water",
+          "fromId": 2678,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Calcium oxychloride",
+          "fromId": 2518,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 854,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "The 2026 Nobel Prize in Medicine was awarded for work on?",
+      "answer": "D",
+      "correct": "Optogenetics",
+      "options": {
+        "A": "Handouts",
+        "B": "Weight",
+        "C": "Nucleolus",
+        "D": "Optogenetics"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Handouts",
+          "fromId": 4503,
+          "fromSp": "f.ii"
+        },
+        {
+          "letter": "B",
+          "text": "Weight",
+          "fromId": 4465,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Nucleolus",
+          "fromId": 4406,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 856,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Which Ballon d'Or ceremony city hosted the 70th Ballon d'Or in October 2026?",
+      "answer": "D",
+      "correct": "London",
+      "options": {
+        "A": "Al-Baqarah",
+        "B": "BIOS",
+        "C": "Ladakh",
+        "D": "London"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Al-Baqarah",
+          "fromId": 3645,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "BIOS",
+          "fromId": 3479,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Ladakh",
+          "fromId": 3416,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 857,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Who won the men's Ballon d'Or in 2026?",
+      "answer": "D",
+      "correct": "Harry Kane",
+      "options": {
+        "A": "Keiko Fujimori",
+        "B": "Lamine Yamal",
+        "C": "Paris Saint-Germain",
+        "D": "Harry Kane"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Keiko Fujimori",
+          "fromId": 480,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Lamine Yamal",
+          "fromId": 529,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Paris Saint-Germain",
+          "fromId": 307,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 858,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Who won the women's Ballon d'Or in 2026?",
+      "answer": "B",
+      "correct": "Alexia Putellas",
+      "options": {
+        "A": "Northern Ireland peace",
+        "B": "Alexia Putellas",
+        "C": "Fyodor Dostoevsky",
+        "D": "Florence Nightingale"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Northern Ireland peace",
+          "fromId": 1820,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Fyodor Dostoevsky",
+          "fromId": 1738,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Florence Nightingale",
+          "fromId": 1660,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 862,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "Which UN body recommends the Secretary-General, and who appoints?",
+      "answer": "A",
+      "correct": "The Security Council recommends; the General Assembly appoints",
+      "options": {
+        "A": "The Security Council recommends; the General Assembly appoints",
+        "B": "'Victory of Victories': the Sassanid Empire collapsed",
+        "C": "Rapid Support Forces (RSF), led by Mohamed Hamdan Dagalo",
+        "D": "Whether a machine's conversation can pass as human"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "'Victory of Victories': the Sassanid Empire collapsed",
+          "fromId": 1926,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Rapid Support Forces (RSF), led by Mohamed Hamdan Dagalo",
+          "fromId": 186,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Whether a machine's conversation can pass as human",
+          "fromId": 3497,
+          "fromSp": "f.v"
+        }
+      ]
+    },
+    {
+      "id": 863,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "What is a 'straw poll' in UN Secretary-General selection?",
+      "answer": "A",
+      "correct": "An informal, secret, non-binding Security Council vote",
+      "options": {
+        "A": "An informal, secret, non-binding Security Council vote",
+        "B": "Peace for all, dignity for all",
+        "C": "Pressure and friction melt a thin water layer",
+        "D": "Bahrain, Colombia, DR Congo, Latvia and Liberia"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Pressure and friction melt a thin water layer",
+          "fromId": 2575,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Bahrain, Colombia, DR Congo, Latvia and Liberia",
+          "fromId": 817,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 865,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "Which candidate led the first 2026 UN Secretary-General straw poll, per leaks?",
+      "answer": "C",
+      "correct": "Rebeca Grynspan",
+      "options": {
+        "A": "Sulphur hexafluoride",
+        "B": "Hydrochloric acid",
+        "C": "Rebeca Grynspan",
+        "D": "Geothermal energy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sulphur hexafluoride",
+          "fromId": 2607,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Hydrochloric acid",
+          "fromId": 2525,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Geothermal energy",
+          "fromId": 2453,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 866,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "Which Guyanese diplomat led the second straw poll (21 August 2026)?",
+      "answer": "D",
+      "correct": "Carolyn Rodrigues-Birkett",
+      "options": {
+        "A": "George Stephenson",
+        "B": "Goods whose import or export is banned",
+        "C": "Karen Armstrong",
+        "D": "Carolyn Rodrigues-Birkett"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "George Stephenson",
+          "fromId": 4851,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "B",
+          "text": "Goods whose import or export is banned",
+          "fromId": 4782,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Karen Armstrong",
+          "fromId": 4684,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 868,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "Which former Chilean president and UN human rights chief is a UNSG candidate in 2026?",
+      "answer": "D",
+      "correct": "Michelle Bachelet",
+      "options": {
+        "A": "Swat River",
+        "B": "Hasan Abdal",
+        "C": "Council of Common Interests",
+        "D": "Michelle Bachelet"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Swat River",
+          "fromId": 1378,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Hasan Abdal",
+          "fromId": 1311,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Council of Common Interests",
+          "fromId": 1233,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 870,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "Which UAE candidate was nominated for UN Secretary-General in October 2026?",
+      "answer": "D",
+      "correct": "Lana Zaki Nusseibeh",
+      "options": {
+        "A": "Lahore and Islamabad",
+        "B": "Matan Kahana",
+        "C": "Macky Sall",
+        "D": "Lana Zaki Nusseibeh"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lahore and Islamabad",
+          "fromId": 1002,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Matan Kahana",
+          "fromId": 932,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 871,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "How many straw polls had been held by 1 December 2026?",
+      "answer": "D",
+      "correct": "Ten",
+      "options": {
+        "A": "Sindh",
+        "B": "PAEC",
+        "C": "Oxygen",
+        "D": "Ten"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sindh",
+          "fromId": 3294,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "PAEC",
+          "fromId": 3107,
+          "fromSp": "c.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Oxygen",
+          "fromId": 3034,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 873,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "What has the UN never had, which many states want in 2026?",
+      "answer": "B",
+      "correct": "A woman Secretary-General",
+      "options": {
+        "A": "Shahzaib Rind",
+        "B": "A woman Secretary-General",
+        "C": "Wang Yi",
+        "D": "László Bíró"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Shahzaib Rind",
+          "fromId": 4133,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Wang Yi",
+          "fromId": 4057,
+          "fromSp": "a.iii"
+        },
+        {
+          "letter": "D",
+          "text": "László Bíró",
+          "fromId": 3958,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 883,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "Which Pacific region is monitored by the 'Niño 3.4' index?",
+      "answer": "C",
+      "correct": "Central equatorial Pacific",
+      "options": {
+        "A": "Alexander the Great",
+        "B": "Ozone layer",
+        "C": "Central equatorial Pacific",
+        "D": "Non-Aligned Movement"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Alexander the Great",
+          "fromId": 4267,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Ozone layer",
+          "fromId": 1810,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Non-Aligned Movement",
+          "fromId": 1735,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 884,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "What effect does El Niño usually have on Pakistan's monsoon?",
+      "answer": "D",
+      "correct": "It tends to weaken it and bring drought and heat risk",
+      "options": {
+        "A": "Security Council recommends; General Assembly appoints",
+        "B": "A confident but false or made-up AI output",
+        "C": "Can reproduce only inside living host cells",
+        "D": "It tends to weaken it and bring drought and heat risk"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "A confident but false or made-up AI output",
+          "fromId": 3549,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "C",
+          "text": "Can reproduce only inside living host cells",
+          "fromId": 2445,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 887,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "Which organisation publishes the annual round-up of journalists killed?",
+      "answer": "C",
+      "correct": "Reporters Without Borders",
+      "options": {
+        "A": "Caspian Sea",
+        "B": "Valentina Tereshkova",
+        "C": "Reporters Without Borders",
+        "D": "King Abdulaziz Ibn Saud"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Caspian Sea",
+          "fromId": 2112,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Valentina Tereshkova",
+          "fromId": 1957,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 888,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "Which country fined TikTok in the first enforcement of its under-16 social media ban (December 2026)?",
+      "answer": "C",
+      "correct": "Australia",
+      "options": {
+        "A": "Norway",
+        "B": "France",
+        "C": "Australia",
+        "D": "United Kingdom"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Norway",
+          "fromId": 145,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "France",
+          "fromId": 262,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "United Kingdom",
+          "fromId": 4440,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 889,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "What is the minimum age under Australia's social media ban?",
+      "answer": "A",
+      "correct": "16",
+      "options": {
+        "A": "16",
+        "B": "22",
+        "C": "19",
+        "D": "18"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "19",
+          "fromId": 933,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "18",
+          "fromId": 4960,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 891,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "Which tech company announced installing a quantum computer at MIT in December 2026?",
+      "answer": "B",
+      "correct": "Google",
+      "options": {
+        "A": "Sargodha",
+        "B": "Google",
+        "C": "Halite",
+        "D": "Majlis-e-Shoora"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sargodha",
+          "fromId": 1361,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Halite",
+          "fromId": 1210,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Majlis-e-Shoora",
+          "fromId": 1048,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 892,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "Which waterway has been at the heart of the 2026 Middle East crisis affecting oil shipping?",
+      "answer": "A",
+      "correct": "Strait of Hormuz",
+      "options": {
+        "A": "Strait of Hormuz",
+        "B": "Bab el-Mandeb Strait",
+        "C": "Suez Canal",
+        "D": "Strait of Malacca"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Suez Canal",
+          "fromId": 2122,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Strait of Malacca",
+          "fromId": 3419,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 893,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "The Strait of Hormuz lies between Iran and which country on the southern shore?",
+      "answer": "A",
+      "correct": "Oman (Musandam peninsula) and the UAE",
+      "options": {
+        "A": "Oman (Musandam peninsula) and the UAE",
+        "B": "D. Gukesh (India)",
+        "C": "Nusantara (East Kalimantan) is replacing Jakarta",
+        "D": "India and China"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "D. Gukesh (India)",
+          "fromId": 541,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Nusantara (East Kalimantan) is replacing Jakarta",
+          "fromId": 2069,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "India and China",
+          "fromId": 4333,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 894,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "Which country raised fuel prices by 9–10% on 9 December 2026, its second hike of the year?",
+      "answer": "B",
+      "correct": "Egypt",
+      "options": {
+        "A": "Lebanon",
+        "B": "Egypt",
+        "C": "Majlis",
+        "D": "Literature"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lebanon",
+          "fromId": 1822,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Majlis",
+          "fromId": 1695,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 895,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "What did the UN human rights chief Volker Türk urge on 9 December 2026?",
+      "answer": "D",
+      "correct": "Stronger human rights oversight of artificial intelligence",
+      "options": {
+        "A": "Cave Hira, first five verses of Surah Al-Alaq",
+        "B": "Higher pressure raises the boiling point of water",
+        "C": "A multilateral pledge on climate finance for developing states",
+        "D": "Stronger human rights oversight of artificial intelligence"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Cave Hira, first five verses of Surah Al-Alaq",
+          "fromId": 3584,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "Higher pressure raises the boiling point of water",
+          "fromId": 2676,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 896,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "Who is the UN High Commissioner for Human Rights (2026)?",
+      "answer": "C",
+      "correct": "Volker Türk",
+      "options": {
+        "A": "Glucose + fructose",
+        "B": "Shahbaz Ahmad",
+        "C": "Volker Türk",
+        "D": "To save money by cutting one's own needs"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Glucose + fructose",
+          "fromId": 4398,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Shahbaz Ahmad",
+          "fromId": 4326,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "To save money by cutting one's own needs",
+          "fromId": 4255,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 912,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.viii",
+      "text": "Which index ranks Pakistan near 101st in 2026, ahead of only Iraq, Syria and Afghanistan?",
+      "answer": "D",
+      "correct": "Henley Passport Index",
+      "options": {
+        "A": "Global Peace Index",
+        "B": "Global Innovation Index",
+        "C": "World Press Freedom Index",
+        "D": "Henley Passport Index"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Global Peace Index",
+          "fromId": 789,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Global Innovation Index",
+          "fromId": 906,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "World Press Freedom Index",
+          "fromId": 797,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 916,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.i",
+      "text": "Which South Asian country is best placed in the WEF Gender Gap Report 2026?",
+      "answer": "B",
+      "correct": "Bangladesh",
+      "options": {
+        "A": "India",
+        "B": "Bangladesh",
+        "C": "Sri Lanka",
+        "D": "Nepal"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "India",
+          "fromId": 119,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Sri Lanka",
+          "fromId": 223,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 920,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.i",
+      "text": "Which South Asian country has the worst GHI 2026 score?",
+      "answer": "A",
+      "correct": "Afghanistan",
+      "options": {
+        "A": "Afghanistan",
+        "B": "Bangladesh",
+        "C": "Nepal",
+        "D": "India"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Bangladesh",
+          "fromId": 2137,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "India",
+          "fromId": 119,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 924,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.i",
+      "text": "Which country has led the Global Peace Index for 19 consecutive years?",
+      "answer": "D",
+      "correct": "Iceland",
+      "options": {
+        "A": "Denmark",
+        "B": "Norway",
+        "C": "New Zealand",
+        "D": "Iceland"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Norway",
+          "fromId": 145,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "New Zealand",
+          "fromId": 1585,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 933,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.viii",
+      "text": "How many Arab-party seats were won in Israel's 2026 election?",
+      "answer": "B",
+      "correct": "19",
+      "options": {
+        "A": "10",
+        "B": "19",
+        "C": "14",
+        "D": "25"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "10",
+          "fromId": 437,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "14",
+          "fromId": 264,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "25",
+          "fromId": 3590,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 935,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.i",
+      "text": "Which city hosted follow-up Pakistan–Afghanistan talks in October–November 2025?",
+      "answer": "B",
+      "correct": "Istanbul",
+      "options": {
+        "A": "Ankara",
+        "B": "Istanbul",
+        "C": "Tashkent",
+        "D": "Riyadh"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ankara",
+          "fromId": 1603,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Riyadh",
+          "fromId": 1889,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 936,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.i",
+      "text": "Which country mediated the Pakistan–Afghanistan ceasefire of October 2025 along with Türkiye?",
+      "answer": "B",
+      "correct": "Qatar",
+      "options": {
+        "A": "Saudi Arabia",
+        "B": "Qatar",
+        "C": "Oman",
+        "D": "Iran"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Saudi Arabia",
+          "fromId": 116,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Iran",
+          "fromId": 4545,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 956,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.xi",
+      "text": "Sir Syed Ahmad Khan founded the Muhammadan Anglo-Oriental (MAO) School at Aligarh in?",
+      "answer": "C",
+      "correct": "1875",
+      "options": {
+        "A": "1869",
+        "B": "1882",
+        "C": "1875",
+        "D": "1886"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1869",
+          "fromId": 4830,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "B",
+          "text": "1882",
+          "fromId": 5940,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 973,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.xi",
+      "text": "Cripps Mission came to India in?",
+      "answer": "C",
+      "correct": "1942",
+      "options": {
+        "A": "1940",
+        "B": "1944",
+        "C": "1942",
+        "D": "1946"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "1944",
+          "fromId": 6119,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "1946",
+          "fromId": 6278,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 981,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.xi",
+      "text": "Pakistan's national flag was designed by?",
+      "answer": "B",
+      "correct": "Syed Amiruddin Kidwai",
+      "options": {
+        "A": "Mian Iftikharuddin",
+        "B": "Syed Amiruddin Kidwai",
+        "C": "Liaquat Ali Khan",
+        "D": "Chaudhry Khaliquzzaman"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Liaquat Ali Khan",
+          "fromId": 1175,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Chaudhry Khaliquzzaman",
+          "fromId": 1173,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 985,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.xi",
+      "text": "Pakistan's first President (under the 1956 Constitution)?",
+      "answer": "C",
+      "correct": "Iskander Mirza",
+      "options": {
+        "A": "Ghulam Muhammad",
+        "B": "Ayub Khan",
+        "C": "Iskander Mirza",
+        "D": "Chaudhry Muhammad Ali"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ghulam Muhammad",
+          "fromId": 1315,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Ayub Khan",
+          "fromId": 1543,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Chaudhry Muhammad Ali",
+          "fromId": 1320,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 987,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.xi",
+      "text": "Pakistan's capital moved from Karachi to?",
+      "answer": "C",
+      "correct": "Islamabad",
+      "options": {
+        "A": "Lahore",
+        "B": "Murree",
+        "C": "Islamabad",
+        "D": "Peshawar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lahore",
+          "fromId": 1282,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Peshawar",
+          "fromId": 1304,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 988,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.xi",
+      "text": "Pakistan bought Gwadar from Oman in?",
+      "answer": "B",
+      "correct": "1958",
+      "options": {
+        "A": "1947",
+        "B": "1958",
+        "C": "1962",
+        "D": "1971"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1947",
+          "fromId": 1647,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "C",
+          "text": "1962",
+          "fromId": 2842,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 1000,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.v",
+      "text": "When was CPEC formally launched?",
+      "answer": "B",
+      "correct": "2015",
+      "options": {
+        "A": "2013",
+        "B": "2015",
+        "C": "2017",
+        "D": "2019"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "2013",
+          "fromId": 791,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "2017",
+          "fromId": 515,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "2019",
+          "fromId": 4901,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.i",
+      "text": "Largest source country of remittances to Pakistan?",
+      "answer": "D",
+      "correct": "Saudi Arabia",
+      "options": {
+        "A": "United Arab Emirates",
+        "B": "United States",
+        "C": "United Kingdom",
+        "D": "Saudi Arabia"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "United Arab Emirates",
+          "fromId": 584,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "B",
+          "text": "United States",
+          "fromId": 175,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "United Kingdom",
+          "fromId": 4440,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1009,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.i",
+      "text": "Number of UNESCO World Heritage Sites in Pakistan?",
+      "answer": "B",
+      "correct": "6",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "8",
+        "D": "10"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "4",
+          "fromId": 523,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "8",
+          "fromId": 2822,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "D",
+          "text": "10",
+          "fromId": 437,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1012,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.i",
+      "text": "Rohtas Fort was built by?",
+      "answer": "D",
+      "correct": "Sher Shah Suri",
+      "options": {
+        "A": "Akbar",
+        "B": "Shah Jahan",
+        "C": "Humayun",
+        "D": "Sher Shah Suri"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Akbar",
+          "fromId": 4802,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Shah Jahan",
+          "fromId": 4789,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Humayun",
+          "fromId": 6239,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 1013,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.i",
+      "text": "Badshahi Mosque, Lahore, was built by?",
+      "answer": "A",
+      "correct": "Aurangzeb Alamgir",
+      "options": {
+        "A": "Aurangzeb Alamgir",
+        "B": "Shah Jahan",
+        "C": "Jahangir",
+        "D": "Akbar"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Shah Jahan",
+          "fromId": 4789,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Jahangir",
+          "fromId": 5382,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Akbar",
+          "fromId": 4802,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1014,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.i",
+      "text": "Faisal Mosque, Islamabad, was designed by?",
+      "answer": "A",
+      "correct": "Vedat Dalokay",
+      "options": {
+        "A": "Vedat Dalokay",
+        "B": "Nasreddin Murat-Khan",
+        "C": "Yahya Merchant",
+        "D": "Kenzo Tange"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Nasreddin Murat-Khan",
+          "fromId": 1032,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Yahya Merchant",
+          "fromId": 1033,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1016,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.i",
+      "text": "Deosai Plains, called the 'Land of Giants', are home to?",
+      "answer": "C",
+      "correct": "Himalayan brown bear",
+      "options": {
+        "A": "Markhor",
+        "B": "Marco Polo sheep",
+        "C": "Himalayan brown bear",
+        "D": "Indus river dolphin"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Markhor",
+          "fromId": 2280,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Indus river dolphin",
+          "fromId": 2294,
+          "fromSp": "c.iii"
+        }
+      ]
+    },
+    {
+      "id": 1017,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.i",
+      "text": "Gilgit-Baltistan was given its self-governance order (provisional status) in?",
+      "answer": "D",
+      "correct": "2009",
+      "options": {
+        "A": "2004",
+        "B": "2012",
+        "C": "2018",
+        "D": "2009"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "2004",
+          "fromId": 1156,
+          "fromSp": "a.vii"
+        },
+        {
+          "letter": "C",
+          "text": "2018",
+          "fromId": 2801,
+          "fromSp": "d.ii"
+        }
+      ]
+    },
+    {
+      "id": 1018,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.i",
+      "text": "Most widely spoken mother tongue in Pakistan?",
+      "answer": "C",
+      "correct": "Punjabi",
+      "options": {
+        "A": "Urdu",
+        "B": "Pashto",
+        "C": "Punjabi",
+        "D": "Sindhi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Urdu",
+          "fromId": 1453,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Sindhi",
+          "fromId": 4109,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 1019,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.i",
+      "text": "Pakistan's national anthem was officially approved in?",
+      "answer": "D",
+      "correct": "1954",
+      "options": {
+        "A": "1950",
+        "B": "1952",
+        "C": "1957",
+        "D": "1954"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "1952",
+          "fromId": 1170,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "C",
+          "text": "1957",
+          "fromId": 5000,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1025,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.xi",
+      "text": "First princely state to accede to Pakistan?",
+      "answer": "B",
+      "correct": "Bahawalpur",
+      "options": {
+        "A": "Kalat",
+        "B": "Bahawalpur",
+        "C": "Swat",
+        "D": "Hunza"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Swat",
+          "fromId": 1395,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Hunza",
+          "fromId": 1296,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1031,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.xi",
+      "text": "Pakistan's first Foreign Minister?",
+      "answer": "D",
+      "correct": "Sir Muhammad Zafarullah Khan",
+      "options": {
+        "A": "Liaquat Ali Khan",
+        "B": "Huseyn Shaheed Suhrawardy",
+        "C": "Hamidul Huq Choudhury",
+        "D": "Sir Muhammad Zafarullah Khan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Liaquat Ali Khan",
+          "fromId": 1175,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Huseyn Shaheed Suhrawardy",
+          "fromId": 1321,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 1032,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.xi",
+      "text": "Minar-e-Pakistan was designed by?",
+      "answer": "C",
+      "correct": "Nasreddin Murat-Khan",
+      "options": {
+        "A": "Vedat Dalokay",
+        "B": "Yahya Merchant",
+        "C": "Nasreddin Murat-Khan",
+        "D": "Kenzo Tange"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Vedat Dalokay",
+          "fromId": 1014,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Yahya Merchant",
+          "fromId": 1290,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1035,
+      "batchFile": "batch-007.json",
+      "subpoint": "a.xi",
+      "text": "Pakistan left the Commonwealth in 1972 and rejoined in?",
+      "answer": "C",
+      "correct": "1989",
+      "options": {
+        "A": "1985",
+        "B": "1991",
+        "C": "1989",
+        "D": "1995"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1985",
+          "fromId": 2359,
+          "fromSp": "d.ii"
+        },
+        {
+          "letter": "B",
+          "text": "1991",
+          "fromId": 4044,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 1102,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.i",
+      "text": "SECP (regulator of companies and capital markets) was set up in?",
+      "answer": "C",
+      "correct": "1999",
+      "options": {
+        "A": "1990",
+        "B": "1995",
+        "C": "1999",
+        "D": "2002"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1990",
+          "fromId": 2589,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "D",
+          "text": "2002",
+          "fromId": 1504,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1106,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.i",
+      "text": "Largest source of workers' remittances?",
+      "answer": "C",
+      "correct": "Saudi Arabia",
+      "options": {
+        "A": "United Arab Emirates",
+        "B": "United States",
+        "C": "Saudi Arabia",
+        "D": "United Kingdom"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "United Arab Emirates",
+          "fromId": 584,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "B",
+          "text": "United States",
+          "fromId": 175,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "United Kingdom",
+          "fromId": 4440,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1116,
+      "batchFile": "batch-008.json",
+      "subpoint": "k.all",
+      "text": "Zakat and Ushr Ordinance was promulgated in?",
+      "answer": "D",
+      "correct": "1980",
+      "options": {
+        "A": "1977",
+        "B": "1985",
+        "C": "1991",
+        "D": "1980"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "1985",
+          "fromId": 2359,
+          "fromSp": "d.ii"
+        },
+        {
+          "letter": "C",
+          "text": "1991",
+          "fromId": 4044,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 1123,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.xi",
+      "text": "Muslim League's first constitution was adopted at?",
+      "answer": "C",
+      "correct": "Karachi",
+      "options": {
+        "A": "Lahore",
+        "B": "Lucknow",
+        "C": "Karachi",
+        "D": "Dhaka"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Lahore",
+          "fromId": 1282,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Dhaka",
+          "fromId": 1648,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 1149,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.xi",
+      "text": "President when the 1973 Constitution came into force?",
+      "answer": "A",
+      "correct": "Fazal Ilahi Chaudhry",
+      "options": {
+        "A": "Fazal Ilahi Chaudhry",
+        "B": "Zulfikar Ali Bhutto",
+        "C": "Ghulam Ishaq Khan",
+        "D": "Zia-ul-Haq"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Zulfikar Ali Bhutto",
+          "fromId": 3925,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "Ghulam Ishaq Khan",
+          "fromId": 1330,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Zia-ul-Haq",
+          "fromId": 5817,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1151,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.ii",
+      "text": "Pakistan–China boundary agreement was signed in?",
+      "answer": "C",
+      "correct": "1963",
+      "options": {
+        "A": "1951",
+        "B": "1959",
+        "C": "1963",
+        "D": "1965"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1951",
+          "fromId": 4631,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "1959",
+          "fromId": 1817,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1153,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.v",
+      "text": "The Durand Line was drawn in?",
+      "answer": "C",
+      "correct": "1893",
+      "options": {
+        "A": "1857",
+        "B": "1919",
+        "C": "1893",
+        "D": "1947"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1857",
+          "fromId": 1617,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "1919",
+          "fromId": 5767,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "1947",
+          "fromId": 1647,
+          "fromSp": "a.vi"
+        }
+      ]
+    },
+    {
+      "id": 1156,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.vii",
+      "text": "Composite Dialogue between Pakistan and India began in?",
+      "answer": "B",
+      "correct": "2004",
+      "options": {
+        "A": "1999",
+        "B": "2004",
+        "C": "2001",
+        "D": "2008"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1999",
+          "fromId": 1102,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "2001",
+          "fromId": 6224,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1161,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.iv",
+      "text": "Pakistan joined the ASEAN Regional Forum in?",
+      "answer": "C",
+      "correct": "2004",
+      "options": {
+        "A": "1998",
+        "B": "2001",
+        "C": "2004",
+        "D": "2008"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1998",
+          "fromId": 2594,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "B",
+          "text": "2001",
+          "fromId": 6224,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1164,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.v",
+      "text": "Gwadar was transferred from Oman to Pakistan in?",
+      "answer": "B",
+      "correct": "1958",
+      "options": {
+        "A": "1948",
+        "B": "1958",
+        "C": "1962",
+        "D": "1977"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1948",
+          "fromId": 1723,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "1962",
+          "fromId": 2842,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 1170,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.vi",
+      "text": "Pakistan first won election to the UN Security Council in?",
+      "answer": "C",
+      "correct": "1952",
+      "options": {
+        "A": "1947",
+        "B": "1960",
+        "C": "1952",
+        "D": "1968"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1947",
+          "fromId": 6207,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "1960",
+          "fromId": 4051,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "1968",
+          "fromId": 1808,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1172,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.ix",
+      "text": "Who moved the Lahore Resolution (1940)?",
+      "answer": "D",
+      "correct": "A.K. Fazlul Haq",
+      "options": {
+        "A": "Liaquat Ali Khan",
+        "B": "Chaudhry Khaliquzzaman",
+        "C": "Sir Sikandar Hayat Khan",
+        "D": "A.K. Fazlul Haq"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Liaquat Ali Khan",
+          "fromId": 1317,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Chaudhry Khaliquzzaman",
+          "fromId": 1134,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Sir Sikandar Hayat Khan",
+          "fromId": 5903,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1173,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.ix",
+      "text": "Who seconded the Lahore Resolution?",
+      "answer": "B",
+      "correct": "Chaudhry Khaliquzzaman",
+      "options": {
+        "A": "Sir Sikandar Hayat Khan",
+        "B": "Chaudhry Khaliquzzaman",
+        "C": "Mohammad Ali Jinnah",
+        "D": "Allama Iqbal"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sir Sikandar Hayat Khan",
+          "fromId": 5903,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Allama Iqbal",
+          "fromId": 1762,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 1175,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.ix",
+      "text": "'Quaid-e-Millat' and 'Shaheed-e-Millat'?",
+      "answer": "C",
+      "correct": "Liaquat Ali Khan",
+      "options": {
+        "A": "Khawaja Nazimuddin",
+        "B": "Sardar Abdur Rab Nishtar",
+        "C": "Liaquat Ali Khan",
+        "D": "Chaudhry Muhammad Ali"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Khawaja Nazimuddin",
+          "fromId": 4490,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Chaudhry Muhammad Ali",
+          "fromId": 1541,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 1176,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.ix",
+      "text": "Author of 'Now or Never' (1933)?",
+      "answer": "B",
+      "correct": "Chaudhry Rahmat Ali",
+      "options": {
+        "A": "Allama Iqbal",
+        "B": "Chaudhry Rahmat Ali",
+        "C": "Maulana Muhammad Ali Jauhar",
+        "D": "Mian Abdul Haye"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Allama Iqbal",
+          "fromId": 1762,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Maulana Muhammad Ali Jauhar",
+          "fromId": 4754,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1182,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.ix",
+      "text": "Muslim League leader of NWFP and later its Chief Minister (1947)?",
+      "answer": "A",
+      "correct": "Khan Abdul Qayyum Khan",
+      "options": {
+        "A": "Khan Abdul Qayyum Khan",
+        "B": "Khan Abdul Ghaffar Khan",
+        "C": "Dr Khan Sahib",
+        "D": "Sardar Abdur Rab Nishtar"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Khan Abdul Ghaffar Khan",
+          "fromId": 6328,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Dr Khan Sahib",
+          "fromId": 5058,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1189,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.ix",
+      "text": "Journalist-poet behind 'Pakistan ka matlab kya'?",
+      "answer": "D",
+      "correct": "Asghar Sodai",
+      "options": {
+        "A": "Allama Iqbal",
+        "B": "Hafeez Jalandhari",
+        "C": "Maulana Zafar Ali Khan",
+        "D": "Asghar Sodai"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Allama Iqbal",
+          "fromId": 1762,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Hafeez Jalandhari",
+          "fromId": 3934,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "Maulana Zafar Ali Khan",
+          "fromId": 6114,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1190,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.ix",
+      "text": "Freedom fighter called 'Rais-ul-Ahrar'?",
+      "answer": "A",
+      "correct": "Maulana Muhammad Ali Jauhar",
+      "options": {
+        "A": "Maulana Muhammad Ali Jauhar",
+        "B": "Maulana Zafar Ali Khan",
+        "C": "Maulana Abul Kalam Azad",
+        "D": "Chaudhry Afzal Haq"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Maulana Zafar Ali Khan",
+          "fromId": 6114,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Maulana Abul Kalam Azad",
+          "fromId": 1135,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1199,
+      "batchFile": "batch-008.json",
+      "subpoint": "a.i",
+      "text": "Province richest in minerals (copper, gold, chromite)?",
+      "answer": "C",
+      "correct": "Balochistan",
+      "options": {
+        "A": "Punjab",
+        "B": "Sindh",
+        "C": "Balochistan",
+        "D": "Khyber Pakhtunkhwa"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Punjab",
+          "fromId": 1788,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Sindh",
+          "fromId": 3294,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Khyber Pakhtunkhwa",
+          "fromId": 943,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1201,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Gujranwala is famous for?",
+      "answer": "B",
+      "correct": "Electrical goods, fans and metal industry",
+      "options": {
+        "A": "Peace for all, dignity for all",
+        "B": "Electrical goods, fans and metal industry",
+        "C": "Majlis-e-Shoora (Parliament): President + NA + Senate",
+        "D": "A confident but false or made-up AI output"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Majlis-e-Shoora (Parliament): President + NA + Senate",
+          "fromId": 1223,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "A confident but false or made-up AI output",
+          "fromId": 3549,
+          "fromSp": "f.v"
+        }
+      ]
+    },
+    {
+      "id": 1202,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Pakistan's largest export market (single country)?",
+      "answer": "C",
+      "correct": "United States",
+      "options": {
+        "A": "Germany",
+        "B": "Saudi Arabia",
+        "C": "United States",
+        "D": "United Arab Emirates"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Germany",
+          "fromId": 137,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Saudi Arabia",
+          "fromId": 116,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "United Arab Emirates",
+          "fromId": 584,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 1205,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Pakistan's rank among world milk producers?",
+      "answer": "D",
+      "correct": "Among the top 5",
+      "options": {
+        "A": "11 June 2026",
+        "B": "12 February 2026",
+        "C": "12%",
+        "D": "Among the top 5"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "12 February 2026",
+          "fromId": 486,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "12%",
+          "fromId": 465,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 1207,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Pakistan's main wheat-growing province?",
+      "answer": "B",
+      "correct": "Punjab",
+      "options": {
+        "A": "Sindh",
+        "B": "Punjab",
+        "C": "Balochistan",
+        "D": "Gilgit-Baltistan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sindh",
+          "fromId": 3294,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Balochistan",
+          "fromId": 3350,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Gilgit-Baltistan",
+          "fromId": 4859,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 1211,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.xi",
+      "text": "Article 1 of the Constitution?",
+      "answer": "B",
+      "correct": "Name and territories: Islamic Republic of Pakistan",
+      "options": {
+        "A": "Riyadh, Saudi Arabia",
+        "B": "Name and territories: Islamic Republic of Pakistan",
+        "C": "Pakistan (Peshawar) and Afghanistan",
+        "D": "War in Afghanistan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Riyadh, Saudi Arabia",
+          "fromId": 1538,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Pakistan (Peshawar) and Afghanistan",
+          "fromId": 3410,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 1214,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.xi",
+      "text": "Articles 8–28 cover?",
+      "answer": "B",
+      "correct": "Fundamental Rights",
+      "options": {
+        "A": "Gurdaspur, Batala and Pathankot",
+        "B": "Fundamental Rights",
+        "C": "Operation Neptune Spear",
+        "D": "Rann of Kutch"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Operation Neptune Spear",
+          "fromId": 5921,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "D",
+          "text": "Rann of Kutch",
+          "fromId": 5825,
+          "fromSp": "a.vii"
+        }
+      ]
+    },
+    {
+      "id": 1222,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.xi",
+      "text": "Article 48?",
+      "answer": "B",
+      "correct": "President acts on the advice of the Cabinet/PM",
+      "options": {
+        "A": "Water delivered drop by drop near plant roots",
+        "B": "President acts on the advice of the Cabinet/PM",
+        "C": "Economic participation, educational attainment, health and survival, political empowerment",
+        "D": "National Committee for the Administration of Gaza"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Water delivered drop by drop near plant roots",
+          "fromId": 3015,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Economic participation, educational attainment, health and survival, political empowerment",
+          "fromId": 915,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "National Committee for the Administration of Gaza",
+          "fromId": 68,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 1226,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.xi",
+      "text": "Article 62–63?",
+      "answer": "D",
+      "correct": "Qualifications and disqualifications of MPs",
+      "options": {
+        "A": "Karachi",
+        "B": "Khyber Pakhtunkhwa",
+        "C": "Liaquat Ali Khan",
+        "D": "Qualifications and disqualifications of MPs"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Karachi",
+          "fromId": 1278,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Liaquat Ali Khan",
+          "fromId": 1175,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 1228,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.xi",
+      "text": "Article 89?",
+      "answer": "A",
+      "correct": "President's power to promulgate ordinances",
+      "options": {
+        "A": "President's power to promulgate ordinances",
+        "B": "President acts on the advice of the Cabinet",
+        "C": "A device converting sunlight directly to electricity",
+        "D": "Bill Gates & Paul Allen / Steve Jobs & Steve Wozniak"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "A device converting sunlight directly to electricity",
+          "fromId": 3139,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Bill Gates & Paul Allen / Steve Jobs & Steve Wozniak",
+          "fromId": 1583,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 1230,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.xi",
+      "text": "Article 140-A?",
+      "answer": "B",
+      "correct": "Local government",
+      "options": {
+        "A": "President's power to promulgate ordinances",
+        "B": "Local government",
+        "C": "Shaibah bin Rabi'ah",
+        "D": "Radiation dose"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Shaibah bin Rabi'ah",
+          "fromId": 4944,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Radiation dose",
+          "fromId": 4876,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 1235,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.xi",
+      "text": "Article 155?",
+      "answer": "B",
+      "correct": "Complaints about interference with water supplies",
+      "options": {
+        "A": "President's power to promulgate ordinances",
+        "B": "Complaints about interference with water supplies",
+        "C": "Higher speed, lower latency, more connected devices",
+        "D": "Evaporating a refrigerant that absorbs heat inside"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Higher speed, lower latency, more connected devices",
+          "fromId": 3565,
+          "fromSp": "f.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Evaporating a refrigerant that absorbs heat inside",
+          "fromId": 2472,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 1239,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.xi",
+      "text": "Article 184(3)?",
+      "answer": "C",
+      "correct": "Supreme Court's original jurisdiction in matters of public importance",
+      "options": {
+        "A": "Davos-Klosters, Switzerland; 'A Spirit of Dialogue'",
+        "B": "Devices work without manual driver installation",
+        "C": "Supreme Court's original jurisdiction in matters of public importance",
+        "D": "Light Amplification by Stimulated Emission of Radiation"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Davos-Klosters, Switzerland; 'A Spirit of Dialogue'",
+          "fromId": 823,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "B",
+          "text": "Devices work without manual driver installation",
+          "fromId": 5801,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Light Amplification by Stimulated Emission of Radiation",
+          "fromId": 3170,
+          "fromSp": "b.iii"
+        }
+      ]
+    },
+    {
+      "id": 1247,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.xi",
+      "text": "Article 245?",
+      "answer": "B",
+      "correct": "Armed forces acting in aid of civil power",
+      "options": {
+        "A": "United Kingdom",
+        "B": "Armed forces acting in aid of civil power",
+        "C": "Urdu and Bengali",
+        "D": "Zulfikar Ali Bhutto"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Urdu and Bengali",
+          "fromId": 4301,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Zulfikar Ali Bhutto",
+          "fromId": 3925,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 1248,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.xi",
+      "text": "Article 246?",
+      "answer": "D",
+      "correct": "Tribal Areas",
+      "options": {
+        "A": "Valentina Tereshkova",
+        "B": "King Abdulaziz Ibn Saud",
+        "C": "South America",
+        "D": "Tribal Areas"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Valentina Tereshkova",
+          "fromId": 3183,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "B",
+          "text": "King Abdulaziz Ibn Saud",
+          "fromId": 1866,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 1268,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.v",
+      "text": "CPEC framework was launched during Xi Jinping's visit in?",
+      "answer": "A",
+      "correct": "April 2015",
+      "options": {
+        "A": "April 2015",
+        "B": "November 2026",
+        "C": "Oxygen (≈46%), then silicon",
+        "D": "PRSS-1"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "November 2026",
+          "fromId": 281,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Oxygen (≈46%), then silicon",
+          "fromId": 2208,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "PRSS-1",
+          "fromId": 36,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 1276,
+      "batchFile": "batch-009.json",
+      "subpoint": "a.i",
+      "text": "Pakistan's six UNESCO World Heritage Sites?",
+      "answer": "C",
+      "correct": "Mohenjo-daro; Taxila; Takht-i-Bahi & Sahr-i-Bahlol; Lahore Fort & Shalimar Gardens; Makli (Thatta); Rohtas Fort",
+      "options": {
+        "A": "President acts on the advice of the Cabinet/PM",
+        "B": "A confident but false or made-up AI output",
+        "C": "Mohenjo-daro; Taxila; Takht-i-Bahi & Sahr-i-Bahlol; Lahore Fort & Shalimar Gardens; Makli (Thatta); Rohtas Fort",
+        "D": "Can reproduce only inside living host cells"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "President acts on the advice of the Cabinet/PM",
+          "fromId": 1222,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "A confident but false or made-up AI output",
+          "fromId": 3549,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "D",
+          "text": "Can reproduce only inside living host cells",
+          "fromId": 2445,
+          "fromSp": "c.iv"
+        }
+      ]
+    }
+  ]
+}

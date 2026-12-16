@@ -1,0 +1,3255 @@
+{
+  "chunk": 25,
+  "ids": [
+    4551,
+    4552,
+    4556,
+    4558,
+    4559,
+    4561,
+    4563,
+    4564,
+    4565,
+    4566,
+    4568,
+    4569,
+    4573,
+    4575,
+    4576,
+    4577,
+    4578,
+    4579,
+    4580,
+    4581,
+    4582,
+    4583,
+    4585,
+    4586,
+    4587,
+    4588,
+    4590,
+    4591,
+    4592,
+    4593,
+    4594,
+    4595,
+    4599,
+    4600,
+    4601,
+    4602,
+    4603,
+    4604,
+    4606,
+    4607,
+    4608,
+    4609,
+    4611,
+    4612,
+    4615,
+    4617,
+    4618,
+    4622,
+    4623,
+    4625,
+    4626,
+    4627,
+    4630,
+    4631,
+    4632,
+    4633,
+    4634,
+    4635,
+    4638,
+    4639,
+    4640,
+    4641,
+    4644,
+    4645,
+    4646,
+    4647,
+    4648,
+    4649,
+    4654,
+    4655,
+    4656,
+    4658,
+    4660,
+    4661,
+    4663,
+    4664,
+    4665,
+    4666,
+    4671,
+    4673,
+    4674,
+    4675,
+    4680,
+    4681,
+    4682,
+    4683,
+    4684,
+    4686,
+    4692,
+    4693,
+    4694,
+    4699,
+    4702,
+    4703,
+    4704,
+    4708,
+    4710,
+    4712,
+    4713,
+    4715
+  ],
+  "items": [
+    {
+      "id": 4551,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Blotting paper absorbs ink by?",
+      "answer": "D",
+      "correct": "Capillary action",
+      "options": {
+        "A": "Sutlej, Ravi and Chenab",
+        "B": "Daniel Noboa",
+        "C": "Keir Starmer",
+        "D": "Capillary action"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sutlej, Ravi and Chenab",
+          "fromId": 672,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Daniel Noboa",
+          "fromId": 628,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Keir Starmer",
+          "fromId": 562,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 4552,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "The 'Universal Turing Machine' idea (1936) came from?",
+      "answer": "D",
+      "correct": "Alan Turing",
+      "options": {
+        "A": "Vint Cerf",
+        "B": "Tim Berners-Lee",
+        "C": "Ada Lovelace",
+        "D": "Alan Turing"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Vint Cerf",
+          "fromId": 4657,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "B",
+          "text": "Tim Berners-Lee",
+          "fromId": 1580,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Ada Lovelace",
+          "fromId": 2960,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 4556,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Rs 2,130 for 6 days. A monthly wage of Rs 9,230 means how many days?",
+      "answer": "C",
+      "correct": "26",
+      "options": {
+        "A": "32",
+        "B": "28",
+        "C": "26",
+        "D": "29"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "32",
+          "fromId": 2620,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "B",
+          "text": "28",
+          "fromId": 4419,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "D",
+          "text": "29",
+          "fromId": 4208,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 4558,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Meaning of 'Feral'?",
+      "answer": "D",
+      "correct": "Wild",
+      "options": {
+        "A": "Cellulose",
+        "B": "Cerebrum",
+        "C": "Chromium",
+        "D": "Wild"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Cellulose",
+          "fromId": 2748,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "B",
+          "text": "Cerebrum",
+          "fromId": 2632,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Chromium",
+          "fromId": 2520,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 4559,
+      "batchFile": "batch-031.json",
+      "subpoint": "i.all",
+      "text": "Antonym of 'Sacrilegious'?",
+      "answer": "D",
+      "correct": "Pious / reverent",
+      "options": {
+        "A": "Rand",
+        "B": "Dark colours absorb more radiation",
+        "C": "Series; parallel",
+        "D": "Pious / reverent"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Rand",
+          "fromId": 1691,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Dark colours absorb more radiation",
+          "fromId": 2469,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Series; parallel",
+          "fromId": 2409,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 4561,
+      "batchFile": "batch-031.json",
+      "subpoint": "i.all",
+      "text": "Idiom 'A pipe dream' means?",
+      "answer": "A",
+      "correct": "An unrealistic hope",
+      "options": {
+        "A": "An unrealistic hope",
+        "B": "North Korea",
+        "C": "László Krasznahorkai",
+        "D": "Mail merge"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "North Korea",
+          "fromId": 5527,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "László Krasznahorkai",
+          "fromId": 92,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Mail merge",
+          "fromId": 5344,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4563,
+      "batchFile": "batch-031.json",
+      "subpoint": "k.all",
+      "text": "'Al-Farooq' (biography of Hazrat Umar) was written by?",
+      "answer": "A",
+      "correct": "Allama Shibli Nomani",
+      "options": {
+        "A": "Allama Shibli Nomani",
+        "B": "Dinar",
+        "C": "Operation Midnight Hammer",
+        "D": "Venezuela 'doublet' quakes"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Dinar",
+          "fromId": 2049,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Operation Midnight Hammer",
+          "fromId": 315,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Venezuela 'doublet' quakes",
+          "fromId": 229,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4564,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "In poetry, an allusion to a famous person, place or event is called?",
+      "answer": "A",
+      "correct": "Talmeeh",
+      "options": {
+        "A": "Talmeeh",
+        "B": "Kazakhstan",
+        "C": "China",
+        "D": "Cannibal"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Kazakhstan",
+          "fromId": 3317,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "China",
+          "fromId": 375,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Cannibal",
+          "fromId": 3847,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 4565,
+      "batchFile": "batch-031.json",
+      "subpoint": "j.all",
+      "text": "Who called the ghazal 'a semi-barbarous form of poetry'?",
+      "answer": "C",
+      "correct": "Kaleemuddin Ahmad",
+      "options": {
+        "A": "Pulmonary artery",
+        "B": "Mexico City",
+        "C": "Kaleemuddin Ahmad",
+        "D": "Paul Biya"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Pulmonary artery",
+          "fromId": 2434,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Paul Biya",
+          "fromId": 631,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 4566,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Maulana Muhammad Ali Jauhar is buried in?",
+      "answer": "A",
+      "correct": "Jerusalem",
+      "options": {
+        "A": "Jerusalem",
+        "B": "SCO",
+        "C": "Gaggle",
+        "D": "Stratosphere"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "SCO",
+          "fromId": 5173,
+          "fromSp": "f.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Stratosphere",
+          "fromId": 2283,
+          "fromSp": "d.ii"
+        }
+      ]
+    },
+    {
+      "id": 4568,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "'Musawwir-e-Gham' (painter of sorrow) is the title of?",
+      "answer": "A",
+      "correct": "Rashid-ul-Khairi",
+      "options": {
+        "A": "Rashid-ul-Khairi",
+        "B": "Practical",
+        "C": "Illegible",
+        "D": "Maliki"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Practical",
+          "fromId": 3880,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Illegible",
+          "fromId": 3833,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Maliki",
+          "fromId": 3707,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 4569,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Sir Syed's 'Tehzeeb-ul-Akhlaq' was modelled on?",
+      "answer": "B",
+      "correct": "The Spectator and Tatler",
+      "options": {
+        "A": "Begum Shaista Suhrawardy Ikramullah",
+        "B": "The Spectator and Tatler",
+        "C": "Peso",
+        "D": "Cylindrical lens"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Begum Shaista Suhrawardy Ikramullah",
+          "fromId": 4182,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Cylindrical lens",
+          "fromId": 2658,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 4573,
+      "batchFile": "batch-031.json",
+      "subpoint": "c.iii",
+      "text": "Animal that stayed with the Companions of the Cave (As'hab-e-Kahf)?",
+      "answer": "C",
+      "correct": "Dog",
+      "options": {
+        "A": "Bicameral",
+        "B": "Balloons",
+        "C": "Dog",
+        "D": "Borrowing"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bicameral",
+          "fromId": 4725,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Balloons",
+          "fromId": 4664,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Borrowing",
+          "fromId": 4610,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 4575,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Sun Yat-sen Park and Casa Garden are in?",
+      "answer": "D",
+      "correct": "Macau",
+      "options": {
+        "A": "Centre",
+        "B": "Ammonia",
+        "C": "Ctrl+;",
+        "D": "Macau"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Ammonia",
+          "fromId": 4241,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Ctrl+;",
+          "fromId": 4155,
+          "fromSp": "f.ii"
+        }
+      ]
+    },
+    {
+      "id": 4576,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "'Big Apple' is the nickname of?",
+      "answer": "A",
+      "correct": "New York City",
+      "options": {
+        "A": "New York City",
+        "B": "Domain names into IP addresses",
+        "C": "Mauna Loa",
+        "D": "Zarghun Ghar"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Domain names into IP addresses",
+          "fromId": 3484,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Mauna Loa",
+          "fromId": 3422,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Zarghun Ghar",
+          "fromId": 3336,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 4577,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.ix",
+      "text": "Pakistani who was President of the UN General Assembly (1962)?",
+      "answer": "C",
+      "correct": "Sir Muhammad Zafarullah Khan",
+      "options": {
+        "A": "Field Marshal Muhammad Ayub Khan",
+        "B": "Air Marshal Asghar Khan",
+        "C": "Sir Muhammad Zafarullah Khan",
+        "D": "The President"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Field Marshal Muhammad Ayub Khan",
+          "fromId": 1326,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Air Marshal Asghar Khan",
+          "fromId": 5181,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "The President",
+          "fromId": 1220,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4578,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Most recent member of NATO (as of 2026)?",
+      "answer": "D",
+      "correct": "Sweden",
+      "options": {
+        "A": "Rufiyaa",
+        "B": "Montreal",
+        "C": "Majlis",
+        "D": "Sweden"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Montreal",
+          "fromId": 1902,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Majlis",
+          "fromId": 1695,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 4579,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "First person to measure Earth's circumference?",
+      "answer": "B",
+      "correct": "Eratosthenes",
+      "options": {
+        "A": "Al-Razi",
+        "B": "Eratosthenes",
+        "C": "DeepSeek",
+        "D": "Cookies"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Al-Razi",
+          "fromId": 3725,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "DeepSeek",
+          "fromId": 3545,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "D",
+          "text": "Cookies",
+          "fromId": 3464,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 4580,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "The Orange River flows in?",
+      "answer": "C",
+      "correct": "Southern Africa",
+      "options": {
+        "A": "Muhammad Zeeshan Ali",
+        "B": "Michel Foucault",
+        "C": "Southern Africa",
+        "D": "Franklin D. Roosevelt"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Muhammad Zeeshan Ali",
+          "fromId": 25,
+          "fromSp": "a.vi"
+        },
+        {
+          "letter": "B",
+          "text": "Michel Foucault",
+          "fromId": 6299,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Franklin D. Roosevelt",
+          "fromId": 6219,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 4581,
+      "batchFile": "batch-031.json",
+      "subpoint": "d.i",
+      "text": "Mojave Desert is in?",
+      "answer": "B",
+      "correct": "United States",
+      "options": {
+        "A": "Peso",
+        "B": "United States",
+        "C": "Dollar",
+        "D": "IBM Deep Blue"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "IBM Deep Blue",
+          "fromId": 3556,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 4582,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Headquarters of the International Energy Agency (IEA)?",
+      "answer": "B",
+      "correct": "Paris",
+      "options": {
+        "A": "Two",
+        "B": "Paris",
+        "C": "Bronze",
+        "D": "Bulgaria"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Two",
+          "fromId": 872,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Bronze",
+          "fromId": 583,
+          "fromSp": "a.v"
+        },
+        {
+          "letter": "D",
+          "text": "Bulgaria",
+          "fromId": 214,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 4583,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "First Chairman of the Senate of Pakistan (1973)?",
+      "answer": "C",
+      "correct": "Habibullah Khan Marwat",
+      "options": {
+        "A": "Muhammad Quli Qutb Shah",
+        "B": "Maulana Zafar Ali Khan",
+        "C": "Habibullah Khan Marwat",
+        "D": "South Waziristan / D.I. Khan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Muhammad Quli Qutb Shah",
+          "fromId": 3781,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "B",
+          "text": "Maulana Zafar Ali Khan",
+          "fromId": 1178,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "South Waziristan / D.I. Khan",
+          "fromId": 3271,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 4585,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Third Battle of Panipat (1761) was fought between?",
+      "answer": "A",
+      "correct": "Ahmad Shah Abdali's Afghans and the Marathas",
+      "options": {
+        "A": "Ahmad Shah Abdali's Afghans and the Marathas",
+        "B": "Diversion of the Amu Darya and Syr Darya for irrigation",
+        "C": "Binding greenhouse-gas cuts for developed countries",
+        "D": "Moratorium on customs duties on electronic transmissions"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Diversion of the Amu Darya and Syr Darya for irrigation",
+          "fromId": 3371,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Binding greenhouse-gas cuts for developed countries",
+          "fromId": 2284,
+          "fromSp": "d.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Moratorium on customs duties on electronic transmissions",
+          "fromId": 613,
+          "fromSp": "a.vi"
+        }
+      ]
+    },
+    {
+      "id": 4586,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Leader of the Muslim delegation at the First Round Table Conference?",
+      "answer": "D",
+      "correct": "Sir Aga Khan III",
+      "options": {
+        "A": "Habibullah Khan Marwat",
+        "B": "Asim Khan",
+        "C": "United Kingdom",
+        "D": "Sir Aga Khan III"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Habibullah Khan Marwat",
+          "fromId": 1331,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Asim Khan",
+          "fromId": 360,
+          "fromSp": "a.v"
+        }
+      ]
+    },
+    {
+      "id": 4587,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Term of the National Assembly of Pakistan?",
+      "answer": "A",
+      "correct": "5 years",
+      "options": {
+        "A": "5 years",
+        "B": "4 years",
+        "C": "10 years",
+        "D": "11 years"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "4 years",
+          "fromId": 5591,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "C",
+          "text": "10 years",
+          "fromId": 3760,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 4588,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Zia Mohyeddin was renowned as?",
+      "answer": "A",
+      "correct": "Actor, broadcaster and reader",
+      "options": {
+        "A": "Actor, broadcaster and reader",
+        "B": "Acetic acid",
+        "C": "Antarctic Desert",
+        "D": "Sirimavo Bandaranaike"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Acetic acid",
+          "fromId": 2217,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "C",
+          "text": "Antarctic Desert",
+          "fromId": 2105,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 4590,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "'Bhutto ke Aakhri 323 Din' was written by?",
+      "answer": "B",
+      "correct": "Col. Rafiuddin",
+      "options": {
+        "A": "Marie and Pierre Curie",
+        "B": "Col. Rafiuddin",
+        "C": "Ratan Nath Sarshar",
+        "D": "Lose an opportunity"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Marie and Pierre Curie",
+          "fromId": 4005,
+          "fromSp": "h.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Ratan Nath Sarshar",
+          "fromId": 3931,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Lose an opportunity",
+          "fromId": 3863,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 4591,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "The Lahore Resolution was first called the 'Pakistan Resolution' by?",
+      "answer": "B",
+      "correct": "The Hindu press",
+      "options": {
+        "A": "Peso",
+        "B": "The Hindu press",
+        "C": "Build-up of soluble salts in the soil",
+        "D": "Medulla oblongata"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Build-up of soluble salts in the soil",
+          "fromId": 3012,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Medulla oblongata",
+          "fromId": 2887,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 4592,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.ix",
+      "text": "Secretary-General of SAARC (from 2023)?",
+      "answer": "D",
+      "correct": "Golam Sarwar",
+      "options": {
+        "A": "Dirham",
+        "B": "Disk Operating System",
+        "C": "Canberra",
+        "D": "Golam Sarwar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Dirham",
+          "fromId": 2051,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Disk Operating System",
+          "fromId": 4650,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Canberra",
+          "fromId": 1598,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4593,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Rakaposhi peak is in which range?",
+      "answer": "C",
+      "correct": "Karakoram",
+      "options": {
+        "A": "Thrifty",
+        "B": "Flawless",
+        "C": "Karakoram",
+        "D": "Gaza"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Thrifty",
+          "fromId": 3875,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Flawless",
+          "fromId": 3826,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Gaza",
+          "fromId": 3699,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 4594,
+      "batchFile": "batch-031.json",
+      "subpoint": "d.i",
+      "text": "Amphitheatre-shaped hollow at the head of a glacier?",
+      "answer": "B",
+      "correct": "Cirque",
+      "options": {
+        "A": "BCC",
+        "B": "Cirque",
+        "C": "Baseball",
+        "D": "Venus"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "BCC",
+          "fromId": 5231,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Baseball",
+          "fromId": 5165,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Venus",
+          "fromId": 2242,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 4595,
+      "batchFile": "batch-031.json",
+      "subpoint": "c.iii",
+      "text": "Pneumonia is commonly caused by which shape of bacteria?",
+      "answer": "C",
+      "correct": "Cocci",
+      "options": {
+        "A": "Peshawar",
+        "B": "Emphysema",
+        "C": "Cocci",
+        "D": "Demography"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Peshawar",
+          "fromId": 1304,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Emphysema",
+          "fromId": 4550,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Demography",
+          "fromId": 4499,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4599,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "3^(x+3) + 7 = 250. Find x.",
+      "answer": "D",
+      "correct": "2",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "1",
+        "D": "2"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "6",
+          "fromId": 478,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "B",
+          "text": "8",
+          "fromId": 711,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "1",
+          "fromId": 3770,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 4600,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Phrasal verb 'back out' means?",
+      "answer": "C",
+      "correct": "To withdraw from a commitment",
+      "options": {
+        "A": "Sir Garfield (Garry) Sobers",
+        "B": "South Africa, Zimbabwe and Namibia",
+        "C": "To withdraw from a commitment",
+        "D": "Qatar and Türkiye"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sir Garfield (Garry) Sobers",
+          "fromId": 198,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "South Africa, Zimbabwe and Namibia",
+          "fromId": 134,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Qatar and Türkiye",
+          "fromId": 51,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 4601,
+      "batchFile": "batch-031.json",
+      "subpoint": "i.all",
+      "text": "Idiom 'nip in the bud' means?",
+      "answer": "D",
+      "correct": "Stop something at an early stage",
+      "options": {
+        "A": "Extremely careful and precise",
+        "B": "Ringgit",
+        "C": "Tughril Beg",
+        "D": "Stop something at an early stage"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Ringgit",
+          "fromId": 1592,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Tughril Beg",
+          "fromId": 3689,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 4602,
+      "batchFile": "batch-031.json",
+      "subpoint": "i.all",
+      "text": "Analogy: Talk: Stammer::?",
+      "answer": "C",
+      "correct": "Walk: Stagger",
+      "options": {
+        "A": "Sykes–Picot Agreement",
+        "B": "Rome",
+        "C": "Walk: Stagger",
+        "D": "William Shakespeare"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sykes–Picot Agreement",
+          "fromId": 1712,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Rome",
+          "fromId": 1639,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "William Shakespeare",
+          "fromId": 1556,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 4603,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Indirect speech: Emily said, 'I may leave tomorrow.'",
+      "answer": "B",
+      "correct": "Emily said that she might leave the next day",
+      "options": {
+        "A": "'Victory of Victories': the Sassanid Empire collapsed",
+        "B": "Emily said that she might leave the next day",
+        "C": "Tommy Koh (Singapore), Runa Khan (Bangladesh), Bo Kyi",
+        "D": "Whether a machine's conversation can pass as human"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Tommy Koh (Singapore), Runa Khan (Bangladesh), Bo Kyi",
+          "fromId": 191,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Whether a machine's conversation can pass as human",
+          "fromId": 3497,
+          "fromSp": "f.v"
+        }
+      ]
+    },
+    {
+      "id": 4604,
+      "batchFile": "batch-031.json",
+      "subpoint": "i.all",
+      "text": "Idiom 'crying for the moon' means?",
+      "answer": "B",
+      "correct": "Wanting something impossible",
+      "options": {
+        "A": "Sayed al-Shuhada School",
+        "B": "Wanting something impossible",
+        "C": "Peso",
+        "D": "Philip Noel-Baker"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sayed al-Shuhada School",
+          "fromId": 4179,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Philip Noel-Baker",
+          "fromId": 4070,
+          "fromSp": "a.vii"
+        }
+      ]
+    },
+    {
+      "id": 4606,
+      "batchFile": "batch-031.json",
+      "subpoint": "j.all",
+      "text": "Delhi-school poet who avoided royal court poetry?",
+      "answer": "A",
+      "correct": "Momin Khan Momin",
+      "options": {
+        "A": "Momin Khan Momin",
+        "B": "Bulleh Shah",
+        "C": "Civilian Chief Martial Law Administrator",
+        "D": "Jansher Khan"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Bulleh Shah",
+          "fromId": 1061,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Civilian Chief Martial Law Administrator",
+          "fromId": 4912,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Jansher Khan",
+          "fromId": 503,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 4607,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Founder of comparative criticism in Urdu ('Muwazna-e-Anees-o-Dabeer')?",
+      "answer": "B",
+      "correct": "Shibli Nomani",
+      "options": {
+        "A": "Xi Jinping / Li Qiang",
+        "B": "Shibli Nomani",
+        "C": "Jean-Jacques Rousseau",
+        "D": "Addis Ababa"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Xi Jinping / Li Qiang",
+          "fromId": 1839,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Jean-Jacques Rousseau",
+          "fromId": 1747,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Addis Ababa",
+          "fromId": 1677,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 4608,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Hazara University is located in?",
+      "answer": "C",
+      "correct": "Mansehra",
+      "options": {
+        "A": "Loudness",
+        "B": "Saponification",
+        "C": "Mansehra",
+        "D": "Biomagnification"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Loudness",
+          "fromId": 2499,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Saponification",
+          "fromId": 2421,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Biomagnification",
+          "fromId": 2358,
+          "fromSp": "c.vi"
+        }
+      ]
+    },
+    {
+      "id": 4609,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xii",
+      "text": "'Anandi' (Urdu short story) was written by?",
+      "answer": "A",
+      "correct": "Ghulam Abbas",
+      "options": {
+        "A": "Ghulam Abbas",
+        "B": "SBP Monetary Policy Committee",
+        "C": "Lok Virsa",
+        "D": "Peso"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "SBP Monetary Policy Committee",
+          "fromId": 1104,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4611,
+      "batchFile": "batch-031.json",
+      "subpoint": "k.all",
+      "text": "A military expedition the Prophet ﷺ did not personally join is called?",
+      "answer": "C",
+      "correct": "Sariyya",
+      "options": {
+        "A": "Measurement",
+        "B": "Peso",
+        "C": "Sariyya",
+        "D": "USA"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Measurement",
+          "fromId": 4548,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "USA",
+          "fromId": 692,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 4612,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "'Nahj-ul-Balagha' is a collection of sermons and letters of?",
+      "answer": "A",
+      "correct": "Hazrat Ali",
+      "options": {
+        "A": "Hazrat Ali",
+        "B": "Hazrat Usman",
+        "C": "Hazrat Umar",
+        "D": "Blue Nile and White Nile"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Hazrat Usman",
+          "fromId": 3611,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Hazrat Umar",
+          "fromId": 5723,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Blue Nile and White Nile",
+          "fromId": 3306,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 4615,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "SANA is the official news agency of?",
+      "answer": "A",
+      "correct": "Syria",
+      "options": {
+        "A": "Syria",
+        "B": "Covalent",
+        "C": "Coal",
+        "D": "Damascus"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Covalent",
+          "fromId": 5386,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Damascus",
+          "fromId": 5251,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 4617,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Colosseum (amphitheatre) is in?",
+      "answer": "D",
+      "correct": "Rome",
+      "options": {
+        "A": "Herodotus",
+        "B": "Euclid",
+        "C": "Descend",
+        "D": "Rome"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Herodotus",
+          "fromId": 4059,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "B",
+          "text": "Euclid",
+          "fromId": 3976,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "C",
+          "text": "Descend",
+          "fromId": 3890,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 4618,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "C.L.I. in telephony stands for?",
+      "answer": "D",
+      "correct": "Calling (Caller) Line Identification",
+      "options": {
+        "A": "Bolivar",
+        "B": "Lahore Qalandars",
+        "C": "Brice Oligui Nguema",
+        "D": "Calling (Caller) Line Identification"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Lahore Qalandars",
+          "fromId": 691,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Brice Oligui Nguema",
+          "fromId": 632,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 4622,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Capital of Albania?",
+      "answer": "D",
+      "correct": "Tirana",
+      "options": {
+        "A": "Egypt",
+        "B": "Bal-e-Jibril",
+        "C": "Fifth",
+        "D": "Tirana"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Egypt",
+          "fromId": 894,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Bal-e-Jibril",
+          "fromId": 4675,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "Fifth",
+          "fromId": 4637,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 4623,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Spin Boldak border town lies in?",
+      "answer": "D",
+      "correct": "Afghanistan",
+      "options": {
+        "A": "Abbottabad",
+        "B": "Antineutrino",
+        "C": "Rohi",
+        "D": "Afghanistan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Abbottabad",
+          "fromId": 4174,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Antineutrino",
+          "fromId": 4137,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Rohi",
+          "fromId": 4095,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 4625,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xii",
+      "text": "'Gulliver's Travels' (1726) was written by?",
+      "answer": "D",
+      "correct": "Jonathan Swift",
+      "options": {
+        "A": "Bishkek, Kyrgyzstan",
+        "B": "Mark Carney",
+        "C": "Karachi; World Bank",
+        "D": "Jonathan Swift"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Bishkek, Kyrgyzstan",
+          "fromId": 172,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Mark Carney",
+          "fromId": 101,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Karachi; World Bank",
+          "fromId": 49,
+          "fromSp": "a.vii"
+        }
+      ]
+    },
+    {
+      "id": 4626,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.ix",
+      "text": "Saint Petersburg, Russia's former capital, was founded by?",
+      "answer": "B",
+      "correct": "Peter the Great",
+      "options": {
+        "A": "Washington, D.C.",
+        "B": "Peter the Great",
+        "C": "Kaghan Valley",
+        "D": "Robert Watson-Watt"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Kaghan Valley",
+          "fromId": 3374,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Robert Watson-Watt",
+          "fromId": 3963,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 4627,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "If the day before yesterday was Saturday, the day after tomorrow is?",
+      "answer": "C",
+      "correct": "Wednesday",
+      "options": {
+        "A": "Hydrogen",
+        "B": "Sutlej",
+        "C": "Wednesday",
+        "D": "Al-Khwarizmi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hydrogen",
+          "fromId": 2207,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Al-Khwarizmi",
+          "fromId": 2918,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 4630,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Bala Hisar fort is in?",
+      "answer": "D",
+      "correct": "Peshawar",
+      "options": {
+        "A": "Kandahar",
+        "B": "Japan",
+        "C": "Ghanche",
+        "D": "Peshawar"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Japan",
+          "fromId": 267,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Ghanche",
+          "fromId": 4213,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 4631,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.i",
+      "text": "University of Karachi was established in?",
+      "answer": "A",
+      "correct": "1951",
+      "options": {
+        "A": "1951",
+        "B": "1957",
+        "C": "1931",
+        "D": "1961"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "1957",
+          "fromId": 5000,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "1961",
+          "fromId": 1042,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4632,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.i",
+      "text": "Chauburji gateway in Lahore was built during the reign of?",
+      "answer": "A",
+      "correct": "Shah Jahan",
+      "options": {
+        "A": "Shah Jahan",
+        "B": "Rome",
+        "C": "Warsaw",
+        "D": "Vienna"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Rome",
+          "fromId": 1639,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Vienna",
+          "fromId": 1670,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 4633,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Bolan Pass connects?",
+      "answer": "D",
+      "correct": "Quetta–Sibi",
+      "options": {
+        "A": "Peso",
+        "B": "Karimabad",
+        "C": "Tagus",
+        "D": "Quetta–Sibi"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Karimabad",
+          "fromId": 3341,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Tagus",
+          "fromId": 3307,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 4634,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.i",
+      "text": "Most urbanised province of Pakistan?",
+      "answer": "C",
+      "correct": "Sindh",
+      "options": {
+        "A": "Transparent",
+        "B": "Cannibal",
+        "C": "Sindh",
+        "D": "Somnambulist"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Transparent",
+          "fromId": 3884,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Cannibal",
+          "fromId": 3847,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Somnambulist",
+          "fromId": 3831,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 4635,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Shahid Afridi's ODI century in 37 balls (1996) came against?",
+      "answer": "A",
+      "correct": "Sri Lanka",
+      "options": {
+        "A": "Sri Lanka",
+        "B": "Diammonium phosphate",
+        "C": "Salmonella typhi",
+        "D": "South Africa"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Diammonium phosphate",
+          "fromId": 3009,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Salmonella typhi",
+          "fromId": 2878,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "South Africa",
+          "fromId": 128,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 4638,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Satpara Lake is near?",
+      "answer": "B",
+      "correct": "Skardu",
+      "options": {
+        "A": "Emphysema",
+        "B": "Skardu",
+        "C": "Demography",
+        "D": "Energy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Emphysema",
+          "fromId": 4550,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Energy",
+          "fromId": 2507,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 4639,
+      "batchFile": "batch-031.json",
+      "subpoint": "d.i",
+      "text": "Longest continental mountain range?",
+      "answer": "C",
+      "correct": "Andes",
+      "options": {
+        "A": "Humiliation",
+        "B": "Fitnah",
+        "C": "Andes",
+        "D": "Covalent"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Humiliation",
+          "fromId": 5595,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Fitnah",
+          "fromId": 5504,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Covalent",
+          "fromId": 5386,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 4640,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Largest archipelagic state?",
+      "answer": "A",
+      "correct": "Indonesia",
+      "options": {
+        "A": "Indonesia",
+        "B": "Muwatta",
+        "C": "TSMC",
+        "D": "Ctrl+Shift+Esc"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Muwatta",
+          "fromId": 3694,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "TSMC",
+          "fromId": 3512,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "D",
+          "text": "Ctrl+Shift+Esc",
+          "fromId": 3435,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 4641,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Birds and mammals are?",
+      "answer": "A",
+      "correct": "Warm-blooded",
+      "options": {
+        "A": "Warm-blooded",
+        "B": "LIGO",
+        "C": "Melatonin",
+        "D": "Peso"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "LIGO",
+          "fromId": 2377,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Melatonin",
+          "fromId": 2334,
+          "fromSp": "c.viii"
+        }
+      ]
+    },
+    {
+      "id": 4644,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "First practical petrol-powered car (1885–86) was built by?",
+      "answer": "B",
+      "correct": "Karl Benz",
+      "options": {
+        "A": "CaO / Ca(OH)₂",
+        "B": "Karl Benz",
+        "C": "Seats for the 'depressed classes'",
+        "D": "Clostridium tetani"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "CaO / Ca(OH)₂",
+          "fromId": 2516,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Clostridium tetani",
+          "fromId": 2389,
+          "fromSp": "c.v"
+        }
+      ]
+    },
+    {
+      "id": 4645,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Joystick is a/an?",
+      "answer": "B",
+      "correct": "Input device",
+      "options": {
+        "A": "Nasir Kazmi",
+        "B": "Input device",
+        "C": "Diminish / lessen",
+        "D": "Extremely careful and precise"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Nasir Kazmi",
+          "fromId": 3946,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "Diminish / lessen",
+          "fromId": 3872,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Extremely careful and precise",
+          "fromId": 3820,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 4646,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Traditional medium for bulk backups?",
+      "answer": "B",
+      "correct": "Magnetic tape",
+      "options": {
+        "A": "Baht",
+        "B": "Magnetic tape",
+        "C": "Karachi and Peshawar",
+        "D": "World Economic Forum"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Karachi and Peshawar",
+          "fromId": 1001,
+          "fromSp": "a.v"
+        },
+        {
+          "letter": "D",
+          "text": "World Economic Forum",
+          "fromId": 914,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 4647,
+      "batchFile": "batch-031.json",
+      "subpoint": "a.xi",
+      "text": "Ctrl+Y in Office does?",
+      "answer": "C",
+      "correct": "Redo",
+      "options": {
+        "A": "Plotter",
+        "B": "Energetic",
+        "C": "Redo",
+        "D": "Paediatrician"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Energetic",
+          "fromId": 3893,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Paediatrician",
+          "fromId": 3842,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 4648,
+      "batchFile": "batch-031.json",
+      "subpoint": "f.i",
+      "text": "Electronic copy viewed on screen is called?",
+      "answer": "C",
+      "correct": "Soft copy",
+      "options": {
+        "A": "Generative Pre-trained Transformer",
+        "B": "Bits per second",
+        "C": "Soft copy",
+        "D": "Arabian Peninsula"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Generative Pre-trained Transformer",
+          "fromId": 3539,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "B",
+          "text": "Bits per second",
+          "fromId": 3470,
+          "fromSp": "g.ii"
+        },
+        {
+          "letter": "D",
+          "text": "Arabian Peninsula",
+          "fromId": 3383,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 4649,
+      "batchFile": "batch-031.json",
+      "subpoint": "h.ii",
+      "text": "QWERTY keyboard layout was invented by?",
+      "answer": "A",
+      "correct": "Christopher Latham Sholes",
+      "options": {
+        "A": "Christopher Latham Sholes",
+        "B": "Thomas Edison",
+        "C": "Lewis Waterman",
+        "D": "Samuel Morse"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Thomas Edison",
+          "fromId": 2939,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Lewis Waterman",
+          "fromId": 6265,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4654,
+      "batchFile": "batch-032.json",
+      "subpoint": "f.i",
+      "text": "'Add Hardware' option is found in?",
+      "answer": "C",
+      "correct": "Control Panel",
+      "options": {
+        "A": "Justice Tahira Safdar",
+        "B": "Operating system",
+        "C": "Control Panel",
+        "D": "Sehwan Sharif"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Justice Tahira Safdar",
+          "fromId": 1463,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Sehwan Sharif",
+          "fromId": 1300,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 4655,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Effects as one slide leaves and the next appears are called?",
+      "answer": "D",
+      "correct": "Slide transitions",
+      "options": {
+        "A": "Mohorovičić discontinuity",
+        "B": "Geiger counter",
+        "C": "Three Gorges Dam",
+        "D": "Slide transitions"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Mohorovičić discontinuity",
+          "fromId": 3048,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Geiger counter",
+          "fromId": 2935,
+          "fromSp": "h.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Three Gorges Dam",
+          "fromId": 2810,
+          "fromSp": "d.ii"
+        }
+      ]
+    },
+    {
+      "id": 4656,
+      "batchFile": "batch-032.json",
+      "subpoint": "f.i",
+      "text": "Fourth-generation computers are associated with?",
+      "answer": "C",
+      "correct": "Microprocessors",
+      "options": {
+        "A": "Zanjir-e-Adl",
+        "B": "Mohenjo-daro",
+        "C": "Microprocessors",
+        "D": "Mawdu'"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Zanjir-e-Adl",
+          "fromId": 5791,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Mohenjo-daro",
+          "fromId": 5743,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Mawdu'",
+          "fromId": 5720,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 4658,
+      "batchFile": "batch-032.json",
+      "subpoint": "f.ii",
+      "text": "Default proofing language of MS Word (standard install)?",
+      "answer": "A",
+      "correct": "English",
+      "options": {
+        "A": "English",
+        "B": "Argon",
+        "C": "Epicureanism",
+        "D": "Photographer"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Argon",
+          "fromId": 6104,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Epicureanism",
+          "fromId": 6008,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Photographer",
+          "fromId": 5876,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 4660,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Communication in both directions at the same time?",
+      "answer": "A",
+      "correct": "Full duplex",
+      "options": {
+        "A": "Full duplex",
+        "B": "Hideki Shirakawa",
+        "C": "Markup language",
+        "D": "International Stabilization Force"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Hideki Shirakawa",
+          "fromId": 846,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Markup language",
+          "fromId": 3437,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "International Stabilization Force",
+          "fromId": 719,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 4661,
+      "batchFile": "batch-032.json",
+      "subpoint": "f.vi",
+      "text": "Malware disguised as useful software?",
+      "answer": "A",
+      "correct": "Trojan horse",
+      "options": {
+        "A": "Trojan horse",
+        "B": "Sedimentary rocks",
+        "C": "Leo Tolstoy",
+        "D": "Justice Jawwad S. Khawaja's judgment"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Sedimentary rocks",
+          "fromId": 3042,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Leo Tolstoy",
+          "fromId": 1548,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Justice Jawwad S. Khawaja's judgment",
+          "fromId": 1455,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4663,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Windows 7 desktop widgets (clock, weather) were called?",
+      "answer": "D",
+      "correct": "Gadgets",
+      "options": {
+        "A": "Textiles",
+        "B": "Ituri",
+        "C": "Chelsea",
+        "D": "Gadgets"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Textiles",
+          "fromId": 1004,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "Ituri",
+          "fromId": 724,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Chelsea",
+          "fromId": 308,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 4664,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Comments in Word appear in the margin as?",
+      "answer": "B",
+      "correct": "Balloons",
+      "options": {
+        "A": "Naqsh-e-Faryadi",
+        "B": "Balloons",
+        "C": "Syria",
+        "D": "Gujranwala"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Naqsh-e-Faryadi",
+          "fromId": 3789,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "D",
+          "text": "Gujranwala",
+          "fromId": 1356,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 4665,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "4, 9, 16, 25, ___?",
+      "answer": "B",
+      "correct": "36",
+      "options": {
+        "A": "31",
+        "B": "36",
+        "C": "30",
+        "D": "46"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "31",
+          "fromId": 5274,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "D",
+          "text": "46",
+          "fromId": 2263,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 4666,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "3 + 3 × 3 − 3 + 3 =?",
+      "answer": "A",
+      "correct": "12",
+      "options": {
+        "A": "12",
+        "B": "8",
+        "C": "10",
+        "D": "14"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "8",
+          "fromId": 711,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "10",
+          "fromId": 2150,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "14",
+          "fromId": 264,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 4671,
+      "batchFile": "batch-032.json",
+      "subpoint": "i.all",
+      "text": "Synonym of 'Infringe'?",
+      "answer": "B",
+      "correct": "Violate",
+      "options": {
+        "A": "Rivers",
+        "B": "Violate",
+        "C": "Pyruvate",
+        "D": "Cambodia"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Rivers",
+          "fromId": 4218,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Pyruvate",
+          "fromId": 4138,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Cambodia",
+          "fromId": 553,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 4673,
+      "batchFile": "batch-032.json",
+      "subpoint": "i.all",
+      "text": "Synonym of 'Eradicate'?",
+      "answer": "A",
+      "correct": "Eliminate / root out",
+      "options": {
+        "A": "Eliminate / root out",
+        "B": "Paris",
+        "C": "Nankana Sahib",
+        "D": "Introduction and passing of bills"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Paris",
+          "fromId": 1667,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Nankana Sahib",
+          "fromId": 1312,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Introduction and passing of bills",
+          "fromId": 1227,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4674,
+      "batchFile": "batch-032.json",
+      "subpoint": "j.all",
+      "text": "'Mah-e-Tamam' (ماہ تمام) is the collected poetry of?",
+      "answer": "A",
+      "correct": "Parveen Shakir",
+      "options": {
+        "A": "Parveen Shakir",
+        "B": "Ibn Rushd",
+        "C": "Buenos Aires",
+        "D": "Peso"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Ibn Rushd",
+          "fromId": 3727,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Buenos Aires",
+          "fromId": 5795,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Peso",
+          "fromId": 2063,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4675,
+      "batchFile": "batch-032.json",
+      "subpoint": "j.all",
+      "text": "Iqbal's 'Masjid-e-Qurtuba' appears in?",
+      "answer": "B",
+      "correct": "Bal-e-Jibril",
+      "options": {
+        "A": "Argentina",
+        "B": "Bal-e-Jibril",
+        "C": "Chishtiyya",
+        "D": "Charbeta"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Argentina",
+          "fromId": 109,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Chishtiyya",
+          "fromId": 6325,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Charbeta",
+          "fromId": 6195,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4680,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Battle of Uhud was fought in?",
+      "answer": "A",
+      "correct": "3 AH",
+      "options": {
+        "A": "3 AH",
+        "B": "2 AH",
+        "C": "5 AH",
+        "D": "6 AH"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "2 AH",
+          "fromId": 3599,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "5 AH",
+          "fromId": 3667,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "6 AH",
+          "fromId": 3668,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 4681,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Jannat-ul-Baqi graveyard is in?",
+      "answer": "A",
+      "correct": "Madina",
+      "options": {
+        "A": "Madina",
+        "B": "Kidney",
+        "C": "Poliovirus",
+        "D": "Platelets"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Kidney",
+          "fromId": 2888,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Poliovirus",
+          "fromId": 2876,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Platelets",
+          "fromId": 2852,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 4682,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Hegel, philosopher of the 'dialectic', was?",
+      "answer": "A",
+      "correct": "German",
+      "options": {
+        "A": "German",
+        "B": "Cookies",
+        "C": "Ransomware",
+        "D": "ENIAC"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Cookies",
+          "fromId": 3464,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "C",
+          "text": "Ransomware",
+          "fromId": 3439,
+          "fromSp": "f.vi"
+        },
+        {
+          "letter": "D",
+          "text": "ENIAC",
+          "fromId": 3427,
+          "fromSp": "f.i"
+        }
+      ]
+    },
+    {
+      "id": 4683,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Ikebana is the Japanese art of?",
+      "answer": "A",
+      "correct": "Flower arrangement",
+      "options": {
+        "A": "Flower arrangement",
+        "B": "Tehran",
+        "C": "Khawaja Nazimuddin",
+        "D": "Baghdad"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Tehran",
+          "fromId": 1673,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Khawaja Nazimuddin",
+          "fromId": 1314,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 4684,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xii",
+      "text": "'A History of God' was written by?",
+      "answer": "D",
+      "correct": "Karen Armstrong",
+      "options": {
+        "A": "Bertrand Russell",
+        "B": "Larry Collins and Dominique Lapierre",
+        "C": "Josh Malihabadi",
+        "D": "Karen Armstrong"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Larry Collins and Dominique Lapierre",
+          "fromId": 3921,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "Josh Malihabadi",
+          "fromId": 3794,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 4686,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Airbus is headquartered in?",
+      "answer": "D",
+      "correct": "Toulouse, France",
+      "options": {
+        "A": "Riyadh, Saudi Arabia",
+        "B": "Pakistan (Peshawar) and Afghanistan",
+        "C": "Pakistan and Türkiye",
+        "D": "Toulouse, France"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Riyadh, Saudi Arabia",
+          "fromId": 1538,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Pakistan (Peshawar) and Afghanistan",
+          "fromId": 3410,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 4692,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Boko Haram militancy is based in?",
+      "answer": "B",
+      "correct": "Nigeria",
+      "options": {
+        "A": "Egypt",
+        "B": "Nigeria",
+        "C": "Aluminium",
+        "D": "Sweden"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Egypt",
+          "fromId": 894,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Aluminium",
+          "fromId": 2724,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 4693,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Majlisi Oli is the parliament of?",
+      "answer": "B",
+      "correct": "Tajikistan",
+      "options": {
+        "A": "Antarctica",
+        "B": "Tajikistan",
+        "C": "Silica",
+        "D": "Titan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Antarctica",
+          "fromId": 2793,
+          "fromSp": "d.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Silica",
+          "fromId": 2738,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Titan",
+          "fromId": 2580,
+          "fromSp": "b.i"
+        }
+      ]
+    },
+    {
+      "id": 4694,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Petronas Twin Towers are in?",
+      "answer": "A",
+      "correct": "Kuala Lumpur, Malaysia",
+      "options": {
+        "A": "Kuala Lumpur, Malaysia",
+        "B": "Asia / Australia",
+        "C": "Kylian Mbappé",
+        "D": "Viktor Orbán"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Asia / Australia",
+          "fromId": 3228,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "C",
+          "text": "Kylian Mbappé",
+          "fromId": 383,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 4699,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "US President after John F. Kennedy (1963)?",
+      "answer": "D",
+      "correct": "Lyndon B. Johnson",
+      "options": {
+        "A": "Atmospheric refraction",
+        "B": "Inert gas",
+        "C": "O negative / AB positive",
+        "D": "Lyndon B. Johnson"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Atmospheric refraction",
+          "fromId": 2649,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Inert gas",
+          "fromId": 2572,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "O negative / AB positive",
+          "fromId": 2474,
+          "fromSp": "c.iv"
+        }
+      ]
+    },
+    {
+      "id": 4702,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Roger Federer's men's singles Grand Slam total?",
+      "answer": "D",
+      "correct": "20",
+      "options": {
+        "A": "19",
+        "B": "25",
+        "C": "26",
+        "D": "20"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "19",
+          "fromId": 933,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "B",
+          "text": "25",
+          "fromId": 3590,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 4703,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xii",
+      "text": "Tennis star Martina Hingis represented?",
+      "answer": "A",
+      "correct": "Switzerland",
+      "options": {
+        "A": "Switzerland",
+        "B": "Trionda",
+        "C": "Amazon",
+        "D": "Khowar"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Amazon",
+          "fromId": 2084,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Khowar",
+          "fromId": 6202,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 4704,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "'Gift of the Nile' refers to?",
+      "answer": "A",
+      "correct": "Egypt",
+      "options": {
+        "A": "Egypt",
+        "B": "Surat",
+        "C": "Riyadh",
+        "D": "Jasmine"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Riyadh",
+          "fromId": 1889,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Jasmine",
+          "fromId": 5983,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 4708,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Conference on Dialogue of Asian Civilizations (CDAC), May 2019, was held in?",
+      "answer": "B",
+      "correct": "Beijing",
+      "options": {
+        "A": "Cryptogams",
+        "B": "Beijing",
+        "C": "Qaydar",
+        "D": "Kakul"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Qaydar",
+          "fromId": 6055,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "D",
+          "text": "Kakul",
+          "fromId": 5945,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 4710,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Argentina was colonised in the 16th century by?",
+      "answer": "A",
+      "correct": "Spain",
+      "options": {
+        "A": "Spain",
+        "B": "Likud",
+        "C": "Doha",
+        "D": "Trionda"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Likud",
+          "fromId": 807,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Trionda",
+          "fromId": 113,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 4712,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "'Intifada' means?",
+      "answer": "A",
+      "correct": "Uprising",
+      "options": {
+        "A": "Uprising",
+        "B": "Pakistan",
+        "C": "Paleozoic",
+        "D": "Beas"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Pakistan",
+          "fromId": 53,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "Beas",
+          "fromId": 4365,
+          "fromSp": "a.vii"
+        }
+      ]
+    },
+    {
+      "id": 4713,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "Labrador is a breed of?",
+      "answer": "A",
+      "correct": "Dog",
+      "options": {
+        "A": "Dog",
+        "B": "Hala",
+        "C": "Sui",
+        "D": "Asbab-e-Baghawat-e-Hind"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Hala",
+          "fromId": 1359,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Sui",
+          "fromId": 1191,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Asbab-e-Baghawat-e-Hind",
+          "fromId": 3927,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 4715,
+      "batchFile": "batch-032.json",
+      "subpoint": "a.xi",
+      "text": "First recipient of Nishan-e-Haider?",
+      "answer": "A",
+      "correct": "Captain Raja Muhammad Sarwar Shaheed",
+      "options": {
+        "A": "Captain Raja Muhammad Sarwar Shaheed",
+        "B": "The Mongols under Hulagu Khan",
+        "C": "Dr Abdul Qadeer Khan",
+        "D": "Justice Shahabuddin"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "The Mongols under Hulagu Khan",
+          "fromId": 5884,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Dr Abdul Qadeer Khan",
+          "fromId": 1568,
+          "fromSp": "a.ix"
+        }
+      ]
+    }
+  ]
+}

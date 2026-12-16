@@ -1,0 +1,3147 @@
+{
+  "chunk": 2,
+  "ids": [
+    400,
+    401,
+    410,
+    413,
+    415,
+    427,
+    428,
+    435,
+    436,
+    437,
+    438,
+    441,
+    442,
+    446,
+    457,
+    460,
+    461,
+    469,
+    470,
+    471,
+    474,
+    476,
+    477,
+    478,
+    480,
+    487,
+    499,
+    506,
+    514,
+    515,
+    519,
+    523,
+    531,
+    537,
+    541,
+    545,
+    548,
+    553,
+    554,
+    555,
+    556,
+    559,
+    568,
+    571,
+    572,
+    573,
+    579,
+    581,
+    583,
+    584,
+    586,
+    587,
+    594,
+    598,
+    599,
+    602,
+    603,
+    608,
+    609,
+    611,
+    617,
+    634,
+    636,
+    659,
+    661,
+    663,
+    669,
+    683,
+    684,
+    685,
+    686,
+    687,
+    690,
+    692,
+    711,
+    719,
+    734,
+    740,
+    745,
+    746,
+    749,
+    755,
+    761,
+    766,
+    774,
+    779,
+    780,
+    784,
+    786,
+    788,
+    791,
+    796,
+    797,
+    798,
+    800,
+    801,
+    802,
+    804,
+    807,
+    810
+  ],
+  "items": [
+    {
+      "id": 400,
+      "batchFile": "batch-003.json",
+      "subpoint": "a.xii",
+      "text": "Sakharov Prize is awarded by?",
+      "answer": "B",
+      "correct": "European Parliament",
+      "options": {
+        "A": "Beijing's imperial palace",
+        "B": "European Parliament",
+        "C": "Thirty Years' War",
+        "D": "Peace for all, dignity for all"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Beijing's imperial palace",
+          "fromId": 1790,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Thirty Years' War",
+          "fromId": 1701,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 401,
+      "batchFile": "batch-003.json",
+      "subpoint": "a.xii",
+      "text": "Time Person of the Year 2025?",
+      "answer": "A",
+      "correct": "Architects of AI",
+      "options": {
+        "A": "Architects of AI",
+        "B": "Auguste Comte",
+        "C": "A memorable, happy day",
+        "D": "Kofi Annan and the United Nations"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Auguste Comte",
+          "fromId": 5814,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "C",
+          "text": "A memorable, happy day",
+          "fromId": 5732,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "Kofi Annan and the United Nations",
+          "fromId": 5655,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 410,
+      "batchFile": "batch-003.json",
+      "subpoint": "a.i",
+      "text": "2026 Men's FIH Hockey World Cup winners?",
+      "answer": "B",
+      "correct": "Germany",
+      "options": {
+        "A": "Netherlands",
+        "B": "Germany",
+        "C": "Belgium",
+        "D": "Australia"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Netherlands",
+          "fromId": 4319,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Belgium",
+          "fromId": 1785,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Australia",
+          "fromId": 389,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 413,
+      "batchFile": "batch-003.json",
+      "subpoint": "a.i",
+      "text": "2026 Women's Hockey World Cup winners?",
+      "answer": "A",
+      "correct": "Argentina",
+      "options": {
+        "A": "Argentina",
+        "B": "Netherlands",
+        "C": "Australia",
+        "D": "England"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Netherlands",
+          "fromId": 4319,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Australia",
+          "fromId": 389,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "England",
+          "fromId": 381,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 415,
+      "batchFile": "batch-003.json",
+      "subpoint": "a.xi",
+      "text": "Record set by Artemis II on 6 April 2026?",
+      "answer": "A",
+      "correct": "Farthest humans have travelled from Earth",
+      "options": {
+        "A": "Farthest humans have travelled from Earth",
+        "B": "Persians (Sassanids), under Sa'd bin Abi Waqqas",
+        "C": "Violet, Indigo, Blue, Green, Yellow, Orange, Red",
+        "D": "Reid Wiseman, Victor Glover, Christina Koch, Jeremy Hansen"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Persians (Sassanids), under Sa'd bin Abi Waqqas",
+          "fromId": 3683,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "Violet, Indigo, Blue, Green, Yellow, Orange, Red",
+          "fromId": 2992,
+          "fromSp": "h.iii"
+        }
+      ]
+    },
+    {
+      "id": 427,
+      "batchFile": "batch-003.json",
+      "subpoint": "a.i",
+      "text": "Top nation at the 2026 Commonwealth Games?",
+      "answer": "B",
+      "correct": "Australia",
+      "options": {
+        "A": "England",
+        "B": "Australia",
+        "C": "Canada",
+        "D": "India"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "England",
+          "fromId": 381,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Canada",
+          "fromId": 1773,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "India",
+          "fromId": 119,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 428,
+      "batchFile": "batch-003.json",
+      "subpoint": "a.vi",
+      "text": "Host city of COP31 (Nov 2026)?",
+      "answer": "D",
+      "correct": "Antalya, Türkiye",
+      "options": {
+        "A": "Dubai, UAE",
+        "B": "Sharm el-Sheikh, Egypt",
+        "C": "Baku, Azerbaijan",
+        "D": "Antalya, Türkiye"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Dubai, UAE",
+          "fromId": 2178,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Sharm el-Sheikh, Egypt",
+          "fromId": 295,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 435,
+      "batchFile": "batch-003.json",
+      "subpoint": "a.xi",
+      "text": "Who took over the SCO chairmanship after Bishkek 2026?",
+      "answer": "D",
+      "correct": "Pakistan",
+      "options": {
+        "A": "India",
+        "B": "China",
+        "C": "Russia",
+        "D": "Pakistan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "India",
+          "fromId": 119,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "China",
+          "fromId": 375,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Russia",
+          "fromId": 256,
+          "fromSp": "a.v"
+        }
+      ]
+    },
+    {
+      "id": 436,
+      "batchFile": "batch-003.json",
+      "subpoint": "a.xi",
+      "text": "SCO Tourism and Cultural Capital 2026–27?",
+      "answer": "B",
+      "correct": "Lahore",
+      "options": {
+        "A": "Islamabad",
+        "B": "Lahore",
+        "C": "Karachi",
+        "D": "Urumqi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Islamabad",
+          "fromId": 1307,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Karachi",
+          "fromId": 1278,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 437,
+      "batchFile": "batch-003.json",
+      "subpoint": "a.xi",
+      "text": "Number of SCO full members (2026)?",
+      "answer": "D",
+      "correct": "10",
+      "options": {
+        "A": "16",
+        "B": "12",
+        "C": "15",
+        "D": "10"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "16",
+          "fromId": 889,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "12",
+          "fromId": 3749,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 438,
+      "batchFile": "batch-003.json",
+      "subpoint": "a.xi",
+      "text": "SCO's most recent full member?",
+      "answer": "D",
+      "correct": "Belarus",
+      "options": {
+        "A": "Iran",
+        "B": "India",
+        "C": "Pakistan",
+        "D": "Belarus"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Iran",
+          "fromId": 5420,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "B",
+          "text": "India",
+          "fromId": 119,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Pakistan",
+          "fromId": 53,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 441,
+      "batchFile": "batch-003.json",
+      "subpoint": "a.xi",
+      "text": "Host of the 19th BRICS summit (2027)?",
+      "answer": "B",
+      "correct": "China",
+      "options": {
+        "A": "India",
+        "B": "China",
+        "C": "Russia",
+        "D": "Brazil"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "India",
+          "fromId": 119,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Russia",
+          "fromId": 256,
+          "fromSp": "a.v"
+        },
+        {
+          "letter": "D",
+          "text": "Brazil",
+          "fromId": 105,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 442,
+      "batchFile": "batch-003.json",
+      "subpoint": "a.xi",
+      "text": "Number of BRICS full members (2026)?",
+      "answer": "B",
+      "correct": "11",
+      "options": {
+        "A": "17",
+        "B": "11",
+        "C": "13",
+        "D": "7"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "17",
+          "fromId": 1632,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "13",
+          "fromId": 5994,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "7",
+          "fromId": 395,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 446,
+      "batchFile": "batch-003.json",
+      "subpoint": "a.iv",
+      "text": "Theme of UNGA-81?",
+      "answer": "B",
+      "correct": "Restoring trust, managing transformation: a UN that delivers for all",
+      "options": {
+        "A": "National Conference (Sheikh Abdullah) and Muslim Conference",
+        "B": "Restoring trust, managing transformation: a UN that delivers for all",
+        "C": "Peace for all, dignity for all",
+        "D": "Qualifications and disqualifications of MPs"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "National Conference (Sheikh Abdullah) and Muslim Conference",
+          "fromId": 4448,
+          "fromSp": "a.vii"
+        },
+        {
+          "letter": "D",
+          "text": "Qualifications and disqualifications of MPs",
+          "fromId": 1226,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 457,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.viii",
+      "text": "US codename for its 2026 operation against Iran?",
+      "answer": "B",
+      "correct": "Operation Epic Fury",
+      "options": {
+        "A": "Peace for all, dignity for all",
+        "B": "Operation Epic Fury",
+        "C": "Nuclear fission",
+        "D": "Gilgit-Baltistan and Chitral"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Nuclear fission",
+          "fromId": 2694,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Gilgit-Baltistan and Chitral",
+          "fromId": 2615,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 460,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.viii",
+      "text": "Strategic waterway Iran declared closed in March 2026?",
+      "answer": "D",
+      "correct": "Strait of Hormuz",
+      "options": {
+        "A": "Strait of Malacca",
+        "B": "Bab-el-Mandeb",
+        "C": "Suez Canal",
+        "D": "Strait of Hormuz"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Strait of Malacca",
+          "fromId": 3419,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Bab-el-Mandeb",
+          "fromId": 2121,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Suez Canal",
+          "fromId": 2122,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 461,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.viii",
+      "text": "Country that brokered the two-week US–Iran ceasefire on 8 April 2026?",
+      "answer": "B",
+      "correct": "Pakistan",
+      "options": {
+        "A": "Oman",
+        "B": "Pakistan",
+        "C": "Qatar",
+        "D": "Türkiye"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Qatar",
+          "fromId": 936,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Türkiye",
+          "fromId": 4167,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 469,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.viii",
+      "text": "G20 member excluded from the 2026 US-hosted summit?",
+      "answer": "A",
+      "correct": "South Africa",
+      "options": {
+        "A": "South Africa",
+        "B": "Moti Masjid",
+        "C": "To bribe",
+        "D": "Peace for all, dignity for all"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Moti Masjid",
+          "fromId": 5131,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "To bribe",
+          "fromId": 5099,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 470,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.viii",
+      "text": "Non-member invited to the Miami G20 by the US presidency?",
+      "answer": "A",
+      "correct": "Poland",
+      "options": {
+        "A": "Poland",
+        "B": "Spain",
+        "C": "Egypt",
+        "D": "United Arab Emirates"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Spain",
+          "fromId": 108,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Egypt",
+          "fromId": 894,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 471,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.viii",
+      "text": "G20 foreign ministers met in Oct 2026 in?",
+      "answer": "D",
+      "correct": "Atlanta",
+      "options": {
+        "A": "Denar",
+        "B": "Riyadh",
+        "C": "Cuba",
+        "D": "Atlanta"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Denar",
+          "fromId": 2039,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Riyadh",
+          "fromId": 1889,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Cuba",
+          "fromId": 1770,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 474,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.ix",
+      "text": "IAEA chief nominated for UN Secretary-General by Argentina?",
+      "answer": "B",
+      "correct": "Rafael Grossi",
+      "options": {
+        "A": "Mirjana Spoljaric Egger",
+        "B": "Rafael Grossi",
+        "C": "Gianni Infantino",
+        "D": "Javier Milei"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Gianni Infantino",
+          "fromId": 118,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "Javier Milei",
+          "fromId": 558,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 476,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.ix",
+      "text": "UAE's candidate for UN Secretary-General?",
+      "answer": "B",
+      "correct": "Lana Nusseibeh",
+      "options": {
+        "A": "Ahmad Nadeem Qasmi",
+        "B": "Lana Nusseibeh",
+        "C": "Extremely difficult task",
+        "D": "is"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ahmad Nadeem Qasmi",
+          "fromId": 3942,
+          "fromSp": "j.all"
+        },
+        {
+          "letter": "C",
+          "text": "Extremely difficult task",
+          "fromId": 3870,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "D",
+          "text": "is",
+          "fromId": 3810,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 477,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.viii",
+      "text": "UNCTAD HQ?",
+      "answer": "C",
+      "correct": "Geneva",
+      "options": {
+        "A": "New York",
+        "B": "Vienna",
+        "C": "Geneva",
+        "D": "Nairobi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "New York",
+          "fromId": 1638,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Vienna",
+          "fromId": 1670,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Nairobi",
+          "fromId": 1898,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 478,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.viii",
+      "text": "Number of straw polls before Guterres's recommendation in 2016?",
+      "answer": "B",
+      "correct": "6",
+      "options": {
+        "A": "14",
+        "B": "6",
+        "C": "5",
+        "D": "3"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "14",
+          "fromId": 264,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "5",
+          "fromId": 2149,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "3",
+          "fromId": 5053,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 480,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.i",
+      "text": "Winner of Peru's 2026 presidential run-off (7 June)?",
+      "answer": "D",
+      "correct": "Keiko Fujimori",
+      "options": {
+        "A": "Rabindranath Tagore",
+        "B": "Sri Jayawardenepura Kotte",
+        "C": "Olaf Scholz",
+        "D": "Keiko Fujimori"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Rabindranath Tagore",
+          "fromId": 1755,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Sri Jayawardenepura Kotte",
+          "fromId": 1686,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 487,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.i",
+      "text": "Bangladesh's Prime Minister sworn in on 17 February 2026?",
+      "answer": "C",
+      "correct": "Tarique Rahman",
+      "options": {
+        "A": "Jiuquan Satellite Launch Center",
+        "B": "Nur-ud-din Muhammad Salim",
+        "C": "Tarique Rahman",
+        "D": "Justice Muhammad Munir"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Nur-ud-din Muhammad Salim",
+          "fromId": 6287,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Justice Muhammad Munir",
+          "fromId": 6177,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 499,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.i",
+      "text": "Hungary's PM after the 12 April 2026 election?",
+      "answer": "C",
+      "correct": "Péter Magyar",
+      "options": {
+        "A": "The Hague",
+        "B": "Peace for all, dignity for all",
+        "C": "Péter Magyar",
+        "D": "Nelson Mandela"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "The Hague",
+          "fromId": 1679,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Nelson Mandela",
+          "fromId": 1558,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 506,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.xii",
+      "text": "Hockey player with the most international goals?",
+      "answer": "C",
+      "correct": "Sohail Abbas",
+      "options": {
+        "A": "A weak point",
+        "B": "Reserved, unwilling to speak",
+        "C": "Sohail Abbas",
+        "D": "Peace for all, dignity for all"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "A weak point",
+          "fromId": 3869,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Reserved, unwilling to speak",
+          "fromId": 3816,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 514,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.xii",
+      "text": "Pakistan won the ICC World T20 in?",
+      "answer": "D",
+      "correct": "2009",
+      "options": {
+        "A": "1989",
+        "B": "2006",
+        "C": "2017",
+        "D": "2009"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "1989",
+          "fromId": 1035,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "2006",
+          "fromId": 2247,
+          "fromSp": "b.i"
+        },
+        {
+          "letter": "C",
+          "text": "2017",
+          "fromId": 1274,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 515,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.xii",
+      "text": "Pakistan won the ICC Champions Trophy in?",
+      "answer": "C",
+      "correct": "2017",
+      "options": {
+        "A": "2015",
+        "B": "2020",
+        "C": "2017",
+        "D": "2021"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "2015",
+          "fromId": 1000,
+          "fromSp": "a.v"
+        },
+        {
+          "letter": "B",
+          "text": "2020",
+          "fromId": 6140,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "2021",
+          "fromId": 1166,
+          "fromSp": "a.v"
+        }
+      ]
+    },
+    {
+      "id": 519,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.xii",
+      "text": "First Pakistani to summit Everest?",
+      "answer": "C",
+      "correct": "Nazir Sabir",
+      "options": {
+        "A": "Samina Baig",
+        "B": "Ashraf Aman",
+        "C": "Nazir Sabir",
+        "D": "Hassan Sadpara"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Samina Baig",
+          "fromId": 997,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Ashraf Aman",
+          "fromId": 4021,
+          "fromSp": "h.ii"
+        }
+      ]
+    },
+    {
+      "id": 523,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.xii",
+      "text": "Max Verstappen's consecutive F1 titles before 2025?",
+      "answer": "D",
+      "correct": "4",
+      "options": {
+        "A": "9",
+        "B": "7",
+        "C": "14",
+        "D": "4"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "9",
+          "fromId": 6014,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "B",
+          "text": "7",
+          "fromId": 2216,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "C",
+          "text": "14",
+          "fromId": 333,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 531,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.xii",
+      "text": "Laureus World Sportsman of the Year 2026?",
+      "answer": "B",
+      "correct": "Carlos Alcaraz",
+      "options": {
+        "A": "Novak Djokovic",
+        "B": "Carlos Alcaraz",
+        "C": "Lewis Hamilton",
+        "D": "Lionel Messi"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Novak Djokovic",
+          "fromId": 5855,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Lewis Hamilton",
+          "fromId": 5885,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 537,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.xii",
+      "text": "2025 ICC Women's ODI World Cup winners?",
+      "answer": "D",
+      "correct": "India",
+      "options": {
+        "A": "Australia",
+        "B": "England",
+        "C": "South Africa",
+        "D": "India"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Australia",
+          "fromId": 427,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "South Africa",
+          "fromId": 469,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 541,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.xii",
+      "text": "Youngest undisputed World Chess Champion (2024)?",
+      "answer": "C",
+      "correct": "D. Gukesh (India)",
+      "options": {
+        "A": "USA – Trump National Doral, Miami",
+        "B": "Peace for all, dignity for all",
+        "C": "D. Gukesh (India)",
+        "D": "State Bank of Pakistan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "USA – Trump National Doral, Miami",
+          "fromId": 468,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "D",
+          "text": "State Bank of Pakistan",
+          "fromId": 4281,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 545,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.xi",
+      "text": "Winner of Nepal's 5 March 2026 general election?",
+      "answer": "D",
+      "correct": "Rastriya Swatantra Party (RSP), led by Balendra 'Balen' Shah",
+      "options": {
+        "A": "Protection of systems and data from digital attacks",
+        "B": "Nepali Congress",
+        "C": "Bahrain, Colombia, DR Congo, Latvia and Liberia",
+        "D": "Rastriya Swatantra Party (RSP), led by Balendra 'Balen' Shah"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Protection of systems and data from digital attacks",
+          "fromId": 3568,
+          "fromSp": "f.vi"
+        },
+        {
+          "letter": "C",
+          "text": "Bahrain, Colombia, DR Congo, Latvia and Liberia",
+          "fromId": 817,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 548,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.i",
+      "text": "Seats in Nepal's House of Representatives?",
+      "answer": "D",
+      "correct": "275",
+      "options": {
+        "A": "300",
+        "B": "160",
+        "C": "550",
+        "D": "275"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "300",
+          "fromId": 4421,
+          "fromSp": "g.i"
+        },
+        {
+          "letter": "B",
+          "text": "160",
+          "fromId": 1080,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 553,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.i",
+      "text": "Thailand fought a border conflict in 2025 with?",
+      "answer": "B",
+      "correct": "Cambodia",
+      "options": {
+        "A": "Myanmar",
+        "B": "Cambodia",
+        "C": "Laos",
+        "D": "Vietnam"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Myanmar",
+          "fromId": 1775,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Vietnam",
+          "fromId": 247,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 554,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.xi",
+      "text": "Pakistan–Afghanistan ceasefire (19 October 2025) was signed in?",
+      "answer": "D",
+      "correct": "Doha",
+      "options": {
+        "A": "Islamabad",
+        "B": "Kabul",
+        "C": "Istanbul",
+        "D": "Doha"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Islamabad",
+          "fromId": 1307,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Istanbul",
+          "fromId": 555,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 555,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.i",
+      "text": "Follow-up Pakistan–Afghanistan talks (October–November 2025) were held in?",
+      "answer": "A",
+      "correct": "Istanbul",
+      "options": {
+        "A": "Istanbul",
+        "B": "Geneva",
+        "C": "Doha",
+        "D": "Riyadh"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Geneva",
+          "fromId": 70,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Doha",
+          "fromId": 554,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Riyadh",
+          "fromId": 1889,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 556,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.iv",
+      "text": "Afghan Taliban Defence Minister who signed the Doha ceasefire?",
+      "answer": "D",
+      "correct": "Mullah Muhammad Yaqoob",
+      "options": {
+        "A": "Hazrat Abu Ayyub Ansari",
+        "B": "Olaf Scholz",
+        "C": "insult",
+        "D": "Mullah Muhammad Yaqoob"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hazrat Abu Ayyub Ansari",
+          "fromId": 5157,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "C",
+          "text": "insult",
+          "fromId": 4985,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 559,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.i",
+      "text": "President of Mexico since October 2024 (first woman)?",
+      "answer": "C",
+      "correct": "Claudia Sheinbaum",
+      "options": {
+        "A": "New content",
+        "B": "Markup language",
+        "C": "Claudia Sheinbaum",
+        "D": "City of Flowers"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "New content",
+          "fromId": 3517,
+          "fromSp": "f.v"
+        },
+        {
+          "letter": "B",
+          "text": "Markup language",
+          "fromId": 3437,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "City of Flowers",
+          "fromId": 3348,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 568,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.v",
+      "text": "Signatories of the Makkah Joint Defence Agreement?",
+      "answer": "D",
+      "correct": "Crown Prince Mohammed bin Salman, President Erdoğan and PM Shehbaz Sharif",
+      "options": {
+        "A": "Stronger human rights oversight of artificial intelligence",
+        "B": "National Conference (Sheikh Abdullah) and Muslim Conference",
+        "C": "Energy cooperation and LNG supply",
+        "D": "Crown Prince Mohammed bin Salman, President Erdoğan and PM Shehbaz Sharif"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Stronger human rights oversight of artificial intelligence",
+          "fromId": 895,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "National Conference (Sheikh Abdullah) and Muslim Conference",
+          "fromId": 4448,
+          "fromSp": "a.vii"
+        }
+      ]
+    },
+    {
+      "id": 571,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.xi",
+      "text": "Pakistan's first carbon-market deal under Article 6.2 of the Paris Agreement (2026) was with?",
+      "answer": "B",
+      "correct": "Norway",
+      "options": {
+        "A": "Switzerland",
+        "B": "Norway",
+        "C": "Sweden",
+        "D": "Germany"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Switzerland",
+          "fromId": 779,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Germany",
+          "fromId": 137,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 572,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.xi",
+      "text": "Paris Agreement Article 6.2 deals with?",
+      "answer": "B",
+      "correct": "Bilateral cooperative approaches and carbon trading",
+      "options": {
+        "A": "Under the skin (subcutaneous) and around organs",
+        "B": "Bilateral cooperative approaches and carbon trading",
+        "C": "Hydrogen produced by electrolysis using renewable electricity",
+        "D": "Dissolves more substances than any other liquid"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Hydrogen produced by electrolysis using renewable electricity",
+          "fromId": 3145,
+          "fromSp": "b.iii"
+        },
+        {
+          "letter": "D",
+          "text": "Dissolves more substances than any other liquid",
+          "fromId": 2424,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 573,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.v",
+      "text": "Mineral that Pakistan and Türkiye (MTA) agreed to develop in Pishin (November 2026)?",
+      "answer": "B",
+      "correct": "Antimony",
+      "options": {
+        "A": "Copper",
+        "B": "Antimony",
+        "C": "Lithium",
+        "D": "Chromite"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Copper",
+          "fromId": 2415,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Lithium",
+          "fromId": 2418,
+          "fromSp": "b.iv"
+        }
+      ]
+    },
+    {
+      "id": 579,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.v",
+      "text": "Top nation at the 2026 Asian Games (Aichi–Nagoya)?",
+      "answer": "A",
+      "correct": "China",
+      "options": {
+        "A": "China",
+        "B": "Japan",
+        "C": "South Korea",
+        "D": "United States"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Japan",
+          "fromId": 267,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "United States",
+          "fromId": 175,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 581,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.v",
+      "text": "Host of the 2030 Asian Games?",
+      "answer": "D",
+      "correct": "Doha, Qatar",
+      "options": {
+        "A": "Peace for all, dignity for all",
+        "B": "DROP TABLE",
+        "C": "Mount Logan",
+        "D": "Doha, Qatar"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "DROP TABLE",
+          "fromId": 5312,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Mount Logan",
+          "fromId": 5264,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 583,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.v",
+      "text": "Pakistan's hockey result at the 2026 Asian Games?",
+      "answer": "D",
+      "correct": "Bronze",
+      "options": {
+        "A": "Gold",
+        "B": "Silver",
+        "C": "Fourth place",
+        "D": "Bronze"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Gold",
+          "fromId": 2527,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "B",
+          "text": "Silver",
+          "fromId": 2723,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 584,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.viii",
+      "text": "Gulf country that left OPEC and OPEC+ on 1 May 2026?",
+      "answer": "B",
+      "correct": "United Arab Emirates",
+      "options": {
+        "A": "Saudi Arabia",
+        "B": "United Arab Emirates",
+        "C": "Kuwait",
+        "D": "Qatar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Saudi Arabia",
+          "fromId": 116,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Kuwait",
+          "fromId": 1640,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "D",
+          "text": "Qatar",
+          "fromId": 936,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 586,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.viii",
+      "text": "UAE originally joined OPEC through which emirate (1967)?",
+      "answer": "C",
+      "correct": "Abu Dhabi",
+      "options": {
+        "A": "Join two rails",
+        "B": "Peace for all, dignity for all",
+        "C": "Abu Dhabi",
+        "D": "North Korea"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Join two rails",
+          "fromId": 5653,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "North Korea",
+          "fromId": 5527,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 587,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.i",
+      "text": "Winning bidder for 75% of PIA (23 December 2025)?",
+      "answer": "D",
+      "correct": "Arif Habib Corporation-led consortium",
+      "options": {
+        "A": "Judicial appointments",
+        "B": "Local government systems",
+        "C": "Lahore and Islamabad",
+        "D": "Arif Habib Corporation-led consortium"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Judicial appointments",
+          "fromId": 1143,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Local government systems",
+          "fromId": 1078,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 594,
+      "batchFile": "batch-004.json",
+      "subpoint": "g.i",
+      "text": "Cap on maximum tariff under Pakistan's new five-year trade policy?",
+      "answer": "B",
+      "correct": "15%",
+      "options": {
+        "A": "12%",
+        "B": "15%",
+        "C": "5%",
+        "D": "19%"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "12%",
+          "fromId": 178,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "5%",
+          "fromId": 370,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "19%",
+          "fromId": 15,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 598,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.xi",
+      "text": "Host of the 14th South Asian Games (23–31 March 2027)?",
+      "answer": "B",
+      "correct": "Pakistan",
+      "options": {
+        "A": "India",
+        "B": "Pakistan",
+        "C": "Bangladesh",
+        "D": "Sri Lanka"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "India",
+          "fromId": 119,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "C",
+          "text": "Bangladesh",
+          "fromId": 771,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Sri Lanka",
+          "fromId": 223,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 599,
+      "batchFile": "batch-004.json",
+      "subpoint": "a.xi",
+      "text": "Winner of the 2026 World Baseball Classic?",
+      "answer": "C",
+      "correct": "Venezuela",
+      "options": {
+        "A": "Japan",
+        "B": "United States",
+        "C": "Venezuela",
+        "D": "Dominican Republic"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Japan",
+          "fromId": 267,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "United States",
+          "fromId": 218,
+          "fromSp": "a.vi"
+        }
+      ]
+    },
+    {
+      "id": 602,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.vi",
+      "text": "Person who became the world's first trillionaire (June 2026)?",
+      "answer": "B",
+      "correct": "Elon Musk",
+      "options": {
+        "B": "Elon Musk",
+        "A": "Calcium sulphate hemihydrate",
+        "C": "Olaf Scholz",
+        "D": "Myocardial infarction"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Calcium sulphate hemihydrate",
+          "fromId": 2517,
+          "fromSp": "b.v"
+        },
+        {
+          "letter": "D",
+          "text": "Myocardial infarction",
+          "fromId": 2391,
+          "fromSp": "c.v"
+        }
+      ]
+    },
+    {
+      "id": 603,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.i",
+      "text": "Year Pakistan achieved financial close of the Reko Diq project?",
+      "answer": "C",
+      "correct": "2025",
+      "options": {
+        "C": "2025",
+        "A": "2024",
+        "B": "2010",
+        "D": "2021"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "2024",
+          "fromId": 2295,
+          "fromSp": "b.iv"
+        },
+        {
+          "letter": "B",
+          "text": "2010",
+          "fromId": 5910,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "2021",
+          "fromId": 1166,
+          "fromSp": "a.v"
+        }
+      ]
+    },
+    {
+      "id": 608,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.xi",
+      "text": "Host of the AI Impact Summit (18–19 February 2026)?",
+      "answer": "B",
+      "correct": "New Delhi, India",
+      "options": {
+        "B": "New Delhi, India",
+        "A": "Shanghai, China",
+        "C": "Paris, France",
+        "D": "Dubai, UAE"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Shanghai, China",
+          "fromId": 2170,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Paris, France",
+          "fromId": 1518,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Dubai, UAE",
+          "fromId": 2178,
+          "fromSp": "a.iv"
+        }
+      ]
+    },
+    {
+      "id": 609,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.xi",
+      "text": "Outcome document of the 2026 AI Impact Summit?",
+      "answer": "D",
+      "correct": "New Delhi Declaration on AI Impact",
+      "options": {
+        "D": "New Delhi Declaration on AI Impact",
+        "A": "Hazrat Umm Salamah",
+        "B": "An unexpected windfall",
+        "C": "Peace for all, dignity for all"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Hazrat Umm Salamah",
+          "fromId": 5399,
+          "fromSp": "k.all"
+        },
+        {
+          "letter": "B",
+          "text": "An unexpected windfall",
+          "fromId": 5324,
+          "fromSp": "i.all"
+        }
+      ]
+    },
+    {
+      "id": 611,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.xi",
+      "text": "Venue of the next global AI summit after New Delhi?",
+      "answer": "B",
+      "correct": "Geneva",
+      "options": {
+        "B": "Geneva",
+        "A": "Paris, France",
+        "C": "Riyadh, Saudi Arabia",
+        "D": "Seoul, South Korea"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Paris, France",
+          "fromId": 1518,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Riyadh, Saudi Arabia",
+          "fromId": 1538,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 617,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.xi",
+      "text": "Annex still pending before the Pandemic Agreement can open for signature?",
+      "answer": "B",
+      "correct": "Pathogen Access and Benefit Sharing (PABS) annex",
+      "options": {
+        "B": "Pathogen Access and Benefit Sharing (PABS) annex",
+        "A": "American Standard Code for Information Interchange",
+        "C": "Peace for all, dignity for all",
+        "D": "Moratorium on customs duties on electronic transmissions"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "American Standard Code for Information Interchange",
+          "fromId": 3532,
+          "fromSp": "f.i"
+        },
+        {
+          "letter": "D",
+          "text": "Moratorium on customs duties on electronic transmissions",
+          "fromId": 613,
+          "fromSp": "a.vi"
+        }
+      ]
+    },
+    {
+      "id": 634,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.v",
+      "text": "Russia's presidential election of March 2024 gave Putin his?",
+      "answer": "B",
+      "correct": "Fifth term",
+      "options": {
+        "B": "Fifth term",
+        "A": "Peace for all, dignity for all",
+        "C": "A woman Secretary-General",
+        "D": "Fragile States Index"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "A woman Secretary-General",
+          "fromId": 873,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "D",
+          "text": "Fragile States Index",
+          "fromId": 800,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 636,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.xi",
+      "text": "South Africa's ANC lost its majority in 2024 and formed?",
+      "answer": "A",
+      "correct": "A Government of National Unity",
+      "options": {
+        "A": "A Government of National Unity",
+        "B": "Olaf Scholz",
+        "C": "Emmanuel Macron",
+        "D": "Harini Amarasuriya"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Emmanuel Macron",
+          "fromId": 563,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Harini Amarasuriya",
+          "fromId": 649,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 659,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.i",
+      "text": "First country to formally recognise the Taliban government (July 2025)?",
+      "answer": "D",
+      "correct": "Russia",
+      "options": {
+        "D": "Russia",
+        "A": "China",
+        "B": "Pakistan",
+        "C": "Qatar"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "China",
+          "fromId": 441,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Pakistan",
+          "fromId": 53,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Qatar",
+          "fromId": 1980,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 661,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.i",
+      "text": "Malaysia's Prime Minister?",
+      "answer": "D",
+      "correct": "Anwar Ibrahim",
+      "options": {
+        "D": "Anwar Ibrahim",
+        "A": "Muhyiddin Yassin",
+        "B": "Muhammad Ali Bogra",
+        "C": "Mahathir Mohamad"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Muhammad Ali Bogra",
+          "fromId": 1319,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Mahathir Mohamad",
+          "fromId": 1868,
+          "fromSp": "a.ix"
+        }
+      ]
+    },
+    {
+      "id": 663,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.iv",
+      "text": "ASEAN's 11th member (October 2025)?",
+      "answer": "B",
+      "correct": "Timor-Leste",
+      "options": {
+        "B": "Timor-Leste",
+        "A": "Papua New Guinea",
+        "C": "Cambodia",
+        "D": "Myanmar"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Cambodia",
+          "fromId": 553,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Myanmar",
+          "fromId": 1775,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 669,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.xii",
+      "text": "Deadly high-rise fire of November 2025 (Wang Fuk Court) was in?",
+      "answer": "D",
+      "correct": "Hong Kong",
+      "options": {
+        "D": "Hong Kong",
+        "A": "Beijing, China",
+        "B": "Shanghai, China",
+        "C": "Shenzhen, China"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Beijing, China",
+          "fromId": 1531,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "B",
+          "text": "Shanghai, China",
+          "fromId": 2170,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "Shenzhen, China",
+          "fromId": 235,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 683,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.xii",
+      "text": "2024 ICC Men's T20 World Cup winner?",
+      "answer": "A",
+      "correct": "India",
+      "options": {
+        "A": "India",
+        "B": "Australia",
+        "C": "England",
+        "D": "South Africa"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Australia",
+          "fromId": 427,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "South Africa",
+          "fromId": 469,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 684,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.xii",
+      "text": "2025 ICC Champions Trophy (hosted by Pakistan) winner?",
+      "answer": "B",
+      "correct": "India",
+      "options": {
+        "B": "India",
+        "A": "Australia",
+        "C": "New Zealand",
+        "D": "England"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Australia",
+          "fromId": 427,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "New Zealand",
+          "fromId": 1585,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 685,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.xii",
+      "text": "2025 World Test Championship final winner?",
+      "answer": "B",
+      "correct": "South Africa",
+      "options": {
+        "B": "South Africa",
+        "A": "Australia",
+        "C": "India",
+        "D": "England"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Australia",
+          "fromId": 427,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "India",
+          "fromId": 844,
+          "fromSp": "a.viii"
+        }
+      ]
+    },
+    {
+      "id": 686,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.xii",
+      "text": "UEFA Euro 2024 winner?",
+      "answer": "C",
+      "correct": "Spain",
+      "options": {
+        "C": "Spain",
+        "A": "Germany",
+        "B": "France",
+        "D": "Italy"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Germany",
+          "fromId": 410,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "B",
+          "text": "France",
+          "fromId": 2133,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Italy",
+          "fromId": 4064,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 687,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.xii",
+      "text": "Copa América 2024 winner?",
+      "answer": "D",
+      "correct": "Argentina",
+      "options": {
+        "D": "Argentina",
+        "A": "Brazil",
+        "B": "Colombia",
+        "C": "Chile"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Brazil",
+          "fromId": 105,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Chile",
+          "fromId": 3321,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 690,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.xii",
+      "text": "Asia Cup 2025 (cricket) winner?",
+      "answer": "A",
+      "correct": "India",
+      "options": {
+        "A": "India",
+        "B": "Pakistan",
+        "C": "Sri Lanka",
+        "D": "Bangladesh"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Pakistan",
+          "fromId": 53,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "C",
+          "text": "Sri Lanka",
+          "fromId": 3365,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "D",
+          "text": "Bangladesh",
+          "fromId": 771,
+          "fromSp": "a.i"
+        }
+      ]
+    },
+    {
+      "id": 692,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.xii",
+      "text": "Paris 2024 Olympics topped by?",
+      "answer": "B",
+      "correct": "USA",
+      "options": {
+        "B": "USA",
+        "A": "China",
+        "C": "France",
+        "D": "Japan"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "China",
+          "fromId": 375,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "France",
+          "fromId": 2133,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Japan",
+          "fromId": 1765,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 711,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.i",
+      "text": "Income tax slabs for salaried persons after Budget FY27?",
+      "answer": "D",
+      "correct": "8",
+      "options": {
+        "D": "8",
+        "A": "4",
+        "B": "5",
+        "C": "12"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "4",
+          "fromId": 523,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "5",
+          "fromId": 2149,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "C",
+          "text": "12",
+          "fromId": 1450,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 719,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.viii",
+      "text": "Security force authorised for Gaza by Resolution 2803?",
+      "answer": "A",
+      "correct": "International Stabilization Force",
+      "options": {
+        "A": "International Stabilization Force",
+        "B": "Sri Jayawardenepura Kotte",
+        "C": "Peace for all, dignity for all",
+        "D": "Stephen Hawking"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Sri Jayawardenepura Kotte",
+          "fromId": 1686,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Stephen Hawking",
+          "fromId": 1553,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 734,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.viii",
+      "text": "Indian name for its strikes on 7 May 2025?",
+      "answer": "C",
+      "correct": "Operation Sindoor",
+      "options": {
+        "C": "Operation Sindoor",
+        "A": "Peace for all, dignity for all",
+        "B": "Secretary of State",
+        "D": "Armenia and Azerbaijan"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Secretary of State",
+          "fromId": 4217,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Armenia and Azerbaijan",
+          "fromId": 4162,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 740,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.vi",
+      "text": "Which country ranked 2nd in the Global Terrorism Index 2026?",
+      "answer": "B",
+      "correct": "Burkina Faso",
+      "options": {
+        "B": "Burkina Faso",
+        "A": "Somalia",
+        "C": "Afghanistan",
+        "D": "Syria"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Afghanistan",
+          "fromId": 920,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Syria",
+          "fromId": 4615,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 745,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.i",
+      "text": "Which country topped the Global Peace Index 2026?",
+      "answer": "A",
+      "correct": "Iceland",
+      "options": {
+        "A": "Iceland",
+        "B": "New Zealand",
+        "C": "Ireland",
+        "D": "Denmark"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "New Zealand",
+          "fromId": 1585,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Ireland",
+          "fromId": 3364,
+          "fromSp": "d.i"
+        }
+      ]
+    },
+    {
+      "id": 746,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.i",
+      "text": "Which country was ranked least peaceful in the Global Peace Index 2026?",
+      "answer": "C",
+      "correct": "Russia",
+      "options": {
+        "C": "Russia",
+        "A": "Afghanistan",
+        "B": "Ukraine",
+        "D": "Yemen"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Afghanistan",
+          "fromId": 3270,
+          "fromSp": "d.i"
+        },
+        {
+          "letter": "B",
+          "text": "Ukraine",
+          "fromId": 4462,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Yemen",
+          "fromId": 4454,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 749,
+      "batchFile": "batch-005.json",
+      "subpoint": "a.i",
+      "text": "Which South Asian country was the most peaceful in the Global Peace Index 2026?",
+      "answer": "D",
+      "correct": "Bhutan",
+      "options": {
+        "D": "Bhutan",
+        "A": "Nepal",
+        "B": "Bangladesh",
+        "C": "Sri Lanka"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Bangladesh",
+          "fromId": 2137,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Sri Lanka",
+          "fromId": 223,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 755,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.i",
+      "text": "Which country tops the HDI table in the 2026 report?",
+      "answer": "D",
+      "correct": "Iceland",
+      "options": {
+        "A": "Clear",
+        "B": "Somnambulist",
+        "C": "Al-Farabi",
+        "D": "Iceland"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Clear",
+          "fromId": 3877,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "B",
+          "text": "Somnambulist",
+          "fromId": 3831,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Al-Farabi",
+          "fromId": 3735,
+          "fromSp": "k.all"
+        }
+      ]
+    },
+    {
+      "id": 761,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "Which organisation publishes the Climate Risk Index?",
+      "answer": "D",
+      "correct": "Germanwatch",
+      "options": {
+        "A": "Atlanta",
+        "B": "Marka-e-Haq",
+        "C": "Integrity",
+        "D": "Germanwatch"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Atlanta",
+          "fromId": 471,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "B",
+          "text": "Marka-e-Haq",
+          "fromId": 292,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "C",
+          "text": "Integrity",
+          "fromId": 159,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 766,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.ix",
+      "text": "Who publishes the Global Hunger Index?",
+      "answer": "B",
+      "correct": "Welthungerhilfe, Helvetas and the Institute for International Law of Peace and Armed Conflict",
+      "options": {
+        "A": "Water delivered drop by drop near plant roots",
+        "B": "Welthungerhilfe, Helvetas and the Institute for International Law of Peace and Armed Conflict",
+        "C": "Gurdwara Darbar Sahib, Kartarpur (Narowal), resting place of Guru Nanak",
+        "D": "Security cooperation and an action plan against drug trafficking"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Water delivered drop by drop near plant roots",
+          "fromId": 3015,
+          "fromSp": "c.iii"
+        },
+        {
+          "letter": "C",
+          "text": "Gurdwara Darbar Sahib, Kartarpur (Narowal), resting place of Guru Nanak",
+          "fromId": 1482,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Security cooperation and an action plan against drug trafficking",
+          "fromId": 574,
+          "fromSp": "a.v"
+        }
+      ]
+    },
+    {
+      "id": 774,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.i",
+      "text": "Which country topped the Corruption Perceptions Index 2025?",
+      "answer": "A",
+      "correct": "Denmark",
+      "options": {
+        "A": "Denmark",
+        "B": "Assume",
+        "C": "Wahdat-ul-Shuhood",
+        "D": "Ilm-e-Bayan"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Assume",
+          "fromId": 5727,
+          "fromSp": "i.all"
+        },
+        {
+          "letter": "C",
+          "text": "Wahdat-ul-Shuhood",
+          "fromId": 5614,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Ilm-e-Bayan",
+          "fromId": 5508,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 779,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.i",
+      "text": "Which country tops the Global Innovation Index 2026?",
+      "answer": "C",
+      "correct": "Switzerland",
+      "options": {
+        "A": "Rodri",
+        "B": "Painter",
+        "C": "Switzerland",
+        "D": "Cryptogams"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Rodri",
+          "fromId": 112,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "B",
+          "text": "Painter",
+          "fromId": 6339,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Cryptogams",
+          "fromId": 6182,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 780,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.i",
+      "text": "Which Asian economy is the only middle-income one in the GII 2026 top 10?",
+      "answer": "D",
+      "correct": "China",
+      "options": {
+        "A": "Ameeran",
+        "B": "Left",
+        "C": "Chad",
+        "D": "China"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ameeran",
+          "fromId": 4253,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Left",
+          "fromId": 4153,
+          "fromSp": "f.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Chad",
+          "fromId": 4089,
+          "fromSp": "a.iii"
+        }
+      ]
+    },
+    {
+      "id": 784,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.i",
+      "text": "Which passport topped the Henley Passport Index 2026?",
+      "answer": "B",
+      "correct": "Singapore",
+      "options": {
+        "A": "Tögrög",
+        "B": "Singapore",
+        "C": "Belgium",
+        "D": "Bern"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Tögrög",
+          "fromId": 2026,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Belgium",
+          "fromId": 1785,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Bern",
+          "fromId": 1688,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 786,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.i",
+      "text": "Which organisation compiles the Henley Passport Index?",
+      "answer": "D",
+      "correct": "Henley & Partners",
+      "options": {
+        "A": "Qazi Muhammad Isa",
+        "B": "SBP Monetary Policy Committee",
+        "C": "Shah Abdul Latif Bhittai",
+        "D": "Henley & Partners"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Qazi Muhammad Isa",
+          "fromId": 1183,
+          "fromSp": "a.ix"
+        },
+        {
+          "letter": "C",
+          "text": "Shah Abdul Latif Bhittai",
+          "fromId": 1060,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 788,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.i",
+      "text": "What was the title of the Global Hunger Index 2026 theme?",
+      "answer": "B",
+      "correct": "No Security Without Food Security",
+      "options": {
+        "A": "Luiz Inácio Lula da Silva",
+        "B": "No Security Without Food Security",
+        "C": "Andy Burnham",
+        "D": "Norwegian Academy of Science and Letters"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Luiz Inácio Lula da Silva",
+          "fromId": 322,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Andy Burnham",
+          "fromId": 246,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 791,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.i",
+      "text": "Pakistan's terrorism deaths in 2025 per the GTI 2026 were the highest since which year?",
+      "answer": "A",
+      "correct": "2013",
+      "options": {
+        "A": "2013",
+        "B": "2008",
+        "C": "1993",
+        "D": "2009"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "1993",
+          "fromId": 1732,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "2009",
+          "fromId": 133,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 796,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.i",
+      "text": "Which index is published by the Economist Intelligence Unit?",
+      "answer": "C",
+      "correct": "Democracy Index",
+      "options": {
+        "A": "Émile Durkheim",
+        "B": "Oxygen and acetylene",
+        "C": "Democracy Index",
+        "D": "Waqar Younis"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Émile Durkheim",
+          "fromId": 6274,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "B",
+          "text": "Oxygen and acetylene",
+          "fromId": 6185,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Waqar Younis",
+          "fromId": 6084,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 797,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.i",
+      "text": "Which index is published by Reporters Without Borders?",
+      "answer": "C",
+      "correct": "World Press Freedom Index",
+      "options": {
+        "A": "Kharg Island",
+        "B": "John F. Kennedy",
+        "C": "World Press Freedom Index",
+        "D": "'Unfriendly' (mainly European) countries"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Kharg Island",
+          "fromId": 56,
+          "fromSp": "a.viii"
+        },
+        {
+          "letter": "B",
+          "text": "John F. Kennedy",
+          "fromId": 6341,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "'Unfriendly' (mainly European) countries",
+          "fromId": 6263,
+          "fromSp": "a.v"
+        }
+      ]
+    },
+    {
+      "id": 798,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.i",
+      "text": "Which index is published by the Institute for Management Development (IMD)?",
+      "answer": "B",
+      "correct": "World Competitiveness Ranking",
+      "options": {
+        "A": "Emmanuel Macron",
+        "B": "World Competitiveness Ranking",
+        "C": "Naseem Hameed",
+        "D": "The 'Antalya Pact'"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Naseem Hameed",
+          "fromId": 509,
+          "fromSp": "a.xii"
+        },
+        {
+          "letter": "D",
+          "text": "The 'Antalya Pact'",
+          "fromId": 429,
+          "fromSp": "a.vi"
+        }
+      ]
+    },
+    {
+      "id": 800,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.i",
+      "text": "Which index is published by the Fund for Peace?",
+      "answer": "D",
+      "correct": "Fragile States Index",
+      "options": {
+        "A": "Washington DC",
+        "B": "Swiss franc",
+        "C": "Peace for all, dignity for all",
+        "D": "Fragile States Index"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Washington DC",
+          "fromId": 1666,
+          "fromSp": "a.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Swiss franc",
+          "fromId": 1597,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 801,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.i",
+      "text": "Which index measures a passport's strength?",
+      "answer": "A",
+      "correct": "Henley Passport Index",
+      "options": {
+        "A": "Henley Passport Index",
+        "B": "Peace for all, dignity for all",
+        "C": "Abu Bakr al-Razi",
+        "D": "Pervez Musharraf"
+      },
+      "poolHits": [
+        {
+          "letter": "C",
+          "text": "Abu Bakr al-Razi",
+          "fromId": 3978,
+          "fromSp": "h.i"
+        },
+        {
+          "letter": "D",
+          "text": "Pervez Musharraf",
+          "fromId": 3924,
+          "fromSp": "j.all"
+        }
+      ]
+    },
+    {
+      "id": 802,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.i",
+      "text": "The Ease of Doing Business report was discontinued by which organisation?",
+      "answer": "A",
+      "correct": "World Bank",
+      "options": {
+        "A": "World Bank",
+        "B": "Tribal Areas",
+        "C": "Petroleum and LNG",
+        "D": "Military courts for terrorism cases"
+      },
+      "poolHits": [
+        {
+          "letter": "B",
+          "text": "Tribal Areas",
+          "fromId": 1248,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "D",
+          "text": "Military courts for terrorism cases",
+          "fromId": 1145,
+          "fromSp": "a.xi"
+        }
+      ]
+    },
+    {
+      "id": 804,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Who became Israel's Prime Minister on 10 December 2026, replacing Benjamin Netanyahu?",
+      "answer": "B",
+      "correct": "Gadi Eisenkot",
+      "options": {
+        "A": "Sanae Takaichi",
+        "B": "Gadi Eisenkot",
+        "C": "Yair Lapid",
+        "D": "Gianni Infantino"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Sanae Takaichi",
+          "fromId": 99,
+          "fromSp": "a.i"
+        },
+        {
+          "letter": "D",
+          "text": "Gianni Infantino",
+          "fromId": 118,
+          "fromSp": "a.xii"
+        }
+      ]
+    },
+    {
+      "id": 807,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Which party was the largest in Israel's 2026 election?",
+      "answer": "D",
+      "correct": "Likud",
+      "options": {
+        "A": "Genetics",
+        "B": "Gharo–Jhimpir",
+        "C": "Silica",
+        "D": "Likud"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Genetics",
+          "fromId": 2882,
+          "fromSp": "c.iv"
+        },
+        {
+          "letter": "B",
+          "text": "Gharo–Jhimpir",
+          "fromId": 2789,
+          "fromSp": "d.ii"
+        },
+        {
+          "letter": "C",
+          "text": "Silica",
+          "fromId": 2738,
+          "fromSp": "b.v"
+        }
+      ]
+    },
+    {
+      "id": 810,
+      "batchFile": "batch-006.json",
+      "subpoint": "a.viii",
+      "text": "Who gave Gadi Eisenkot the first chance to form Israel's government?",
+      "answer": "D",
+      "correct": "President Isaac Herzog",
+      "options": {
+        "A": "Ahmed Ben Bella",
+        "B": "Knesset Speaker Amir Ohana",
+        "C": "Abraham Lincoln",
+        "D": "President Isaac Herzog"
+      },
+      "poolHits": [
+        {
+          "letter": "A",
+          "text": "Ahmed Ben Bella",
+          "fromId": 5484,
+          "fromSp": "a.xi"
+        },
+        {
+          "letter": "C",
+          "text": "Abraham Lincoln",
+          "fromId": 1870,
+          "fromSp": "a.ix"
+        }
+      ]
+    }
+  ]
+}
