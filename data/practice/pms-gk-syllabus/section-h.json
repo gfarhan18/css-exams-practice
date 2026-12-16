@@ -1,20 +1,108 @@
 {
  "section": "h",
  "title": "General",
- "count": 252,
+ "count": 197,
  "questions": [
+  {
+   "id": 89,
+   "srcId": "pms-gk-0089",
+   "text": "Nobel Chemistry Prize 2026?",
+   "options": {
+    "A": "Chukar partridge",
+    "B": "Henri Kagan (France) and Kenso Soai",
+    "C": "Sayyid Badr Albusaidi",
+    "D": "UAE and Bahrain"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Henri Kagan (France) and Kenso Soai. Awarded for non-linear effects and autocatalysis in asymmetric organic synthesis. Their work explains how 'mirror-image' (chiral) molecules can lead to homochirality, which matters for medicines. Source: PMS GK PDF p.10.",
+   "section": "Current Affairs · CA-12 · Nobel Prizes 2025 & 2026",
+   "sources": [
+    "PMS GK PDF p.10"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 90,
+   "srcId": "pms-gk-0090",
+   "text": "Nobel Medicine Prize 2026?",
+   "options": {
+    "A": "Grievances of Muslims under Congress ministries",
+    "B": "Alternative A",
+    "C": "Cleaning of blood by a machine when kidneys fail",
+    "D": "Karl Deisseroth, Peter Hegemann, Georg Nagel"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Karl Deisseroth, Peter Hegemann, Georg Nagel. Awarded for light-gated ion channels and optogenetics, which means controlling brain cells with light. Source: PMS GK PDF p.10.",
+   "section": "Current Affairs · CA-12 · Nobel Prizes 2025 & 2026",
+   "sources": [
+    "PMS GK PDF p.10"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 93,
+   "srcId": "pms-gk-0093",
+   "text": "Nobel Chemistry Prize 2025 was for?",
+   "options": {
+    "A": "Arif Habib Corporation-led consortium",
+    "B": "Metal-organic frameworks",
+    "C": "CRISPR gene editing",
+    "D": "Molecular mirror images"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Metal-organic frameworks. It went to Susumu Kitagawa, Richard Robson and Omar Yaghi. Yaghi was born in Jordan to Palestinian refugee parents. MOFs can capture CO2 and harvest water from desert air. Source: PMS GK PDF p.10.",
+   "section": "Current Affairs · CA-12 · Nobel Prizes 2025 & 2026",
+   "sources": [
+    "PMS GK PDF p.10"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 95,
+   "srcId": "pms-gk-0095",
+   "text": "Nobel Medicine Prize 2025 was for?",
+   "options": {
+    "A": "Molecular mirror images",
+    "B": "Peripheral immune tolerance",
+    "C": "Gerd Faltings",
+    "D": "mRNA vaccine technology"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Peripheral immune tolerance. It went to Mary Brunkow, Fred Ramsdell and Shimon Sakaguchi. Their work explains how the immune system avoids attacking the body, which is relevant to autoimmune diseases. Source: PMS GK PDF p.10.",
+   "section": "Current Affairs · CA-12 · Nobel Prizes 2025 & 2026",
+   "sources": [
+    "PMS GK PDF p.10"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
+  },
   {
    "id": 303,
    "srcId": "pms-gk-0303",
    "text": "2025 Nobel Prize in Physics?",
    "options": {
-    "A": "First to win 3 titles, first to defend it, first to win at home",
+    "A": "Alternative A",
     "B": "A program that converses with users in natural language",
     "C": "John Clarke, Michel Devoret, John Martinis",
     "D": "Water conducts electricity and spreads burning oil"
    },
    "answer": "C",
-   "explanation": "Full key: John Clarke, Michel Devoret, John Martinis (macroscopic quantum tunnelling). Their work is the basis of superconducting qubits.\nSource: PMS GK PDF p.25.",
+   "explanation": "Correct answer: John Clarke, Michel Devoret, John Martinis. Their work is the basis of superconducting qubits. Source: PMS GK PDF p.25.",
    "section": "Current Affairs · CA-35 · World & Pakistan 2025 Recap",
    "sources": [
     "PMS GK PDF p.25"
@@ -23,7 +111,7 @@
    "alreadyCorrect": false,
    "category": "Current Affairs",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 304,
@@ -36,7 +124,7 @@
     "D": "Shahbaz Ahmad"
    },
    "answer": "B",
-   "explanation": "Full key: Kitagawa, Robson, Yaghi (metal–organic frameworks). Omar Yaghi was born in Jordan.\nSource: PMS GK PDF p.25.",
+   "explanation": "Correct answer: Kitagawa, Robson, Yaghi. Omar Yaghi was born in Jordan. Source: PMS GK PDF p.25.",
    "section": "Current Affairs · CA-35 · World & Pakistan 2025 Recap",
    "sources": [
     "PMS GK PDF p.25"
@@ -45,20 +133,20 @@
    "alreadyCorrect": false,
    "category": "Current Affairs",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
-   "id": 418,
-   "srcId": "pms-gk-0418",
-   "text": "2026 Nobel Prize in Literature?",
+   "id": 420,
+   "srcId": "pms-gk-0420",
+   "text": "2026 Nobel in Physiology or Medicine?",
    "options": {
-    "A": "Molecular mirror images",
-    "B": "Louise Glück",
-    "C": "Deisseroth, Hegemann and Nagel",
-    "D": "Anne Carson"
+    "A": "Indus, Jhelum and Chenab",
+    "B": "Deisseroth, Hegemann and Nagel",
+    "C": "H.G. Wells",
+    "D": "Lyndon B. Johnson"
    },
-   "answer": "D",
-   "explanation": "Full key: Anne Carson (Canada). Her works include 'Autobiography of Red' and 'Nox'.\nSource: PMS GK PDF p.32.",
+   "answer": "B",
+   "explanation": "Correct answer: Deisseroth, Hegemann and Nagel. Their work concerns light-gated ion channels. Source: PMS GK PDF p.32.",
    "section": "Current Affairs · CA-40 · 2026 Sports, Space & Nobel Details (verified)",
    "sources": [
     "PMS GK PDF p.32"
@@ -67,20 +155,42 @@
    "alreadyCorrect": false,
    "category": "Current Affairs",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
-   "id": 851,
-   "srcId": "pms-gk-0851",
-   "text": "The 2026 Nobel Prize in Physics winner Francis Halzen is known for?",
+   "id": 422,
+   "srcId": "pms-gk-0422",
+   "text": "2026 Nobel in Chemistry (Kagan & Soai) concerned?",
    "options": {
-    "A": "Ice is less dense than water",
-    "B": "Ten Billion Tree Tsunami",
-    "C": "Calcium oxychloride",
-    "D": "Neutrino astronomy"
+    "A": "Red light scatters least and travels farthest",
+    "B": "Health (life expectancy), education and income",
+    "C": "Under the skin (subcutaneous) and around organs",
+    "D": "Non-linear effects and autocatalysis in asymmetric synthesis"
    },
    "answer": "D",
-   "explanation": "Full key: Neutrino astronomy (IceCube at the South Pole). The prize theme was 'elusive particles from space'.\nSource: PMS GK PDF p.56.",
+   "explanation": "Correct answer: Non-linear effects and autocatalysis in asymmetric synthesis. It concerns molecular mirror images (chirality). Source: PMS GK PDF p.33.",
+   "section": "Current Affairs · CA-40 · 2026 Sports, Space & Nobel Details (verified)",
+   "sources": [
+    "PMS GK PDF p.33"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 845,
+   "srcId": "pms-gk-0845",
+   "text": "Which Nobel laureate in Chemistry (2009, ribosome) died on 31 August 2026?",
+   "options": {
+    "A": "Frances Arnold",
+    "B": "Jennifer Doudna",
+    "C": "Optogenetics",
+    "D": "Ada Yonath"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Ada Yonath. She was 87. Source: PMS GK PDF p.56.",
    "section": "Current Affairs · CA-55 · Late 2026 Updates to 12 December: Israel, UN,",
    "sources": [
     "PMS GK PDF p.56"
@@ -89,20 +199,64 @@
    "alreadyCorrect": false,
    "category": "Current Affairs",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
-   "id": 852,
-   "srcId": "pms-gk-0852",
-   "text": "The 2026 Nobel Prize in Literature went to which poet?",
+   "id": 846,
+   "srcId": "pms-gk-0846",
+   "text": "Which Nobel laureate in Chemistry (2000, conductive polymers) died on 24 August 2026?",
    "options": {
-    "A": "Iliana Iotova",
-    "B": "Louise Glück",
-    "C": "Anne Carson",
-    "D": "David Hockney"
+    "A": "Akasaki, Amano and Nakamura",
+    "B": "Alan MacDiarmid",
+    "C": "Hideki Shirakawa",
+    "D": "Shigeru Ishiba"
    },
    "answer": "C",
-   "explanation": "Full key: Anne Carson (Canada). Known for 'Autobiography of Red' and 'Nox'.\nSource: PMS GK PDF p.57.",
+   "explanation": "Correct answer: Hideki Shirakawa. He was 90 and died in Yokohama. Source: PMS GK PDF p.56.",
+   "section": "Current Affairs · CA-55 · Late 2026 Updates to 12 December: Israel, UN,",
+   "sources": [
+    "PMS GK PDF p.56"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 851,
+   "srcId": "pms-gk-0851",
+   "text": "The 2026 Nobel Prize in Physics winner Francis Halzen is known for?",
+   "options": {
+    "A": "Ice is less dense than water",
+    "B": "Alternative A",
+    "C": "Calcium oxychloride",
+    "D": "Neutrino astronomy"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Neutrino astronomy. The prize theme was 'elusive particles from space'. Source: PMS GK PDF p.56.",
+   "section": "Current Affairs · CA-55 · Late 2026 Updates to 12 December: Israel, UN,",
+   "sources": [
+    "PMS GK PDF p.56"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 853,
+   "srcId": "pms-gk-0853",
+   "text": "The 2026 Nobel Chemistry theme was?",
+   "options": {
+    "A": "Alternative A",
+    "B": "Alternative B",
+    "C": "Global Peace Index",
+    "D": "Molecular mirror images"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Molecular mirror images. It concerns molecules that exist in left- and right-handed forms. Source: PMS GK PDF p.57.",
    "section": "Current Affairs · CA-55 · Late 2026 Updates to 12 December: Israel, UN,",
    "sources": [
     "PMS GK PDF p.57"
@@ -111,7 +265,7 @@
    "alreadyCorrect": false,
    "category": "Current Affairs",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 854,
@@ -124,7 +278,7 @@
     "D": "Optogenetics"
    },
    "answer": "D",
-   "explanation": "Full key: Optogenetics (controlling neurons with light). Three scientists shared it.\nSource: PMS GK PDF p.57.",
+   "explanation": "Correct answer: Optogenetics. Three scientists shared it. Source: PMS GK PDF p.57.",
    "section": "Current Affairs · CA-55 · Late 2026 Updates to 12 December: Israel, UN,",
    "sources": [
     "PMS GK PDF p.57"
@@ -133,7 +287,7 @@
    "alreadyCorrect": false,
    "category": "Current Affairs",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 1474,
@@ -146,7 +300,7 @@
     "D": "Operation Fair Play"
    },
    "answer": "D",
-   "explanation": "The Federal Shariat Court was created in 1980, after the Hudood Ordinances (1979) and the Zakat and Ushr Ordinance (1980).\nSource: PMS GK PDF p.91.",
+   "explanation": "Correct answer: Operation Fair Play. The Federal Shariat Court was created in 1980, after the Hudood Ordinances (1979) and the Zakat and Ushr Ordinance (1980). Source: PMS GK PDF p.91.",
    "section": "Pakistan Affairs · PK-H4 · Pakistan History 1947–2019",
    "sources": [
     "PMS GK PDF p.91"
@@ -162,13 +316,13 @@
    "srcId": "pms-gk-1567",
    "text": "Dr Abdus Salam won the Nobel Prize in Physics (1979) for?",
    "options": {
-    "A": "1896",
+    "A": "Alternative A",
     "B": "Electroweak unification theory",
     "C": "World War I",
     "D": "4/5"
    },
    "answer": "B",
-   "explanation": "He shared it with Weinberg and Glashow. He was the first Pakistani Nobel laureate and founded the ICTP in Trieste, Italy.\nSource: PMS GK PDF p.97.",
+   "explanation": "Correct answer: Electroweak unification theory. He shared it with Weinberg and Glashow. He was the first Pakistani Nobel laureate and founded the ICTP in Trieste, Italy. Source: PMS GK PDF p.97.",
    "section": "World GK · C-3 · Personalities & Their Contributions",
    "sources": [
     "PMS GK PDF p.97"
@@ -177,7 +331,7 @@
    "alreadyCorrect": false,
    "category": "World GK",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 1568,
@@ -190,7 +344,7 @@
     "D": "Munir Ahmad Khan"
    },
    "answer": "B",
-   "explanation": "He set up KRL (Kahuta). Pakistan tested in Chagai on 28 May 1998, now marked as Youm-e-Takbeer.\nSource: PMS GK PDF p.98.",
+   "explanation": "Correct answer: Dr Abdul Qadeer Khan. He set up KRL (Kahuta). Pakistan tested in Chagai on 28 May 1998, now marked as Youm-e-Takbeer. Source: PMS GK PDF p.98.",
    "section": "World GK · C-3 · Personalities & Their Contributions",
    "sources": [
     "PMS GK PDF p.98"
@@ -199,7 +353,7 @@
    "alreadyCorrect": false,
    "category": "World GK",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 1573,
@@ -212,7 +366,7 @@
     "D": "Uprising"
    },
    "answer": "A",
-   "explanation": "He wrote 'Kitab al-Manazir' and helped develop the scientific method through experiment.\nSource: PMS GK PDF p.98.",
+   "explanation": "Correct answer: Optics. He wrote 'Kitab al-Manazir' and helped develop the scientific method through experiment. Source: PMS GK PDF p.98.",
    "section": "World GK · C-3 · Personalities & Their Contributions",
    "sources": [
     "PMS GK PDF p.98"
@@ -221,7 +375,7 @@
    "alreadyCorrect": false,
    "category": "World GK",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 1574,
@@ -234,7 +388,7 @@
     "D": "Altruist"
    },
    "answer": "C",
-   "explanation": "The word 'algorithm' comes from his name, and 'algebra' from his book 'al-Jabr'.\nSource: PMS GK PDF p.98.",
+   "explanation": "Correct answer: Algebra. The word 'algorithm' comes from his name, and 'algebra' from his book 'al-Jabr'. Source: PMS GK PDF p.98.",
    "section": "World GK · C-3 · Personalities & Their Contributions",
    "sources": [
     "PMS GK PDF p.98"
@@ -243,7 +397,7 @@
    "alreadyCorrect": false,
    "category": "World GK",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 1576,
@@ -256,29 +410,7 @@
     "D": "The photoelectric effect"
    },
    "answer": "D",
-   "explanation": "Full key: The photoelectric effect (not relativity). Light behaves as particles (photons), the basis of solar cells.\nSource: PMS GK PDF p.98.",
-   "section": "World GK · C-3 · Personalities & Their Contributions",
-   "sources": [
-    "PMS GK PDF p.98"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "World GK",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 1577,
-   "srcId": "pms-gk-1577",
-   "text": "Marie Curie is the only person to win Nobel Prizes in?",
-   "options": {
-    "A": "Two different sciences",
-    "B": "George Stephenson",
-    "C": "Goods whose import or export is banned",
-    "D": "Karen Armstrong"
-   },
-   "answer": "A",
-   "explanation": "Full key: Two different sciences (Physics 1903, Chemistry 1911). She discovered polonium and radium and was the first woman Nobel laureate.\nSource: PMS GK PDF p.98.",
+   "explanation": "Correct answer: The photoelectric effect. Light behaves as particles (photons), the basis of solar cells. Source: PMS GK PDF p.98.",
    "section": "World GK · C-3 · Personalities & Their Contributions",
    "sources": [
     "PMS GK PDF p.98"
@@ -300,7 +432,7 @@
     "D": "Isaac Newton"
    },
    "answer": "D",
-   "explanation": "He set them out in 'Principia' (1687) and also co-invented calculus with Leibniz.\nSource: PMS GK PDF p.98.",
+   "explanation": "Correct answer: Isaac Newton. He set them out in 'Principia' (1687) and also co-invented calculus with Leibniz. Source: PMS GK PDF p.98.",
    "section": "World GK · C-3 · Personalities & Their Contributions",
    "sources": [
     "PMS GK PDF p.98"
@@ -322,7 +454,7 @@
     "D": "Alexander Graham Bell"
    },
    "answer": "D",
-   "explanation": "Full key: Alexander Graham Bell (1876). Thomas Edison invented the phonograph and a practical light bulb, and Marconi the radio.\nSource: PMS GK PDF p.98.",
+   "explanation": "Correct answer: Alexander Graham Bell. Thomas Edison invented the phonograph and a practical light bulb, and Marconi the radio. Source: PMS GK PDF p.98.",
    "section": "World GK · C-3 · Personalities & Their Contributions",
    "sources": [
     "PMS GK PDF p.98"
@@ -344,32 +476,10 @@
     "D": "Bill Gates"
    },
    "answer": "B",
-   "explanation": "Full key: Tim Berners-Lee (1989, CERN). The internet grew from ARPANET (1969). The web is a service that runs on the internet.\nSource: PMS GK PDF p.98.",
+   "explanation": "Correct answer: Tim Berners-Lee. The internet grew from ARPANET (1969). The web is a service that runs on the internet. Source: PMS GK PDF p.98.",
    "section": "World GK · C-3 · Personalities & Their Contributions",
    "sources": [
     "PMS GK PDF p.98"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "World GK",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 1627,
-   "srcId": "pms-gk-1627",
-   "text": "Winston Churchill won which Nobel Prize?",
-   "options": {
-    "A": "Ag",
-    "B": "Literature",
-    "C": "Mole",
-    "D": "Hypermetropia"
-   },
-   "answer": "B",
-   "explanation": "Full key: Literature (1953). He won for his historical writings and speeches. He was UK Prime Minister during WWII.\nSource: PMS GK PDF p.101.",
-   "section": "World GK · C-6 · Explorers, Leaders & Thinkers",
-   "sources": [
-    "PMS GK PDF p.101"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -388,7 +498,7 @@
     "D": "12 nautical miles"
    },
    "answer": "D",
-   "explanation": "The Exclusive Economic Zone (EEZ) extends 200 nautical miles. In 2015 the UN extended Pakistan's continental shelf to 350 nautical miles.\nSource: PMS GK PDF p.102.",
+   "explanation": "Correct answer: 12 nautical miles. The Exclusive Economic Zone (EEZ) extends 200 nautical miles. In 2015 the UN extended Pakistan's continental shelf to 350 nautical miles. Source: PMS GK PDF p.102.",
    "section": "World GK · C-7 · World GK: Organisations & Treaties (more)",
    "sources": [
     "PMS GK PDF p.102"
@@ -410,7 +520,7 @@
     "D": "Adam Smith"
    },
    "answer": "D",
-   "explanation": "Full key: Adam Smith (Scotland). He wrote 'The Wealth of Nations' (1776) and coined the 'invisible hand'. J.M. Keynes founded macroeconomics.\nSource: PMS GK PDF p.102.",
+   "explanation": "Correct answer: Adam Smith. He wrote 'The Wealth of Nations' (1776) and coined the 'invisible hand'. J.M. Keynes founded macroeconomics. Source: PMS GK PDF p.102.",
    "section": "World GK · C-8 · Personalities & Their Contributions (more)",
    "sources": [
     "PMS GK PDF p.102"
@@ -419,7 +529,7 @@
    "alreadyCorrect": false,
    "category": "World GK",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 1650,
@@ -432,7 +542,7 @@
     "D": "Prime Meridian"
    },
    "answer": "C",
-   "explanation": "Full key: Sigmund Freud (Austria). He wrote 'The Interpretation of Dreams'. Carl Jung was his student and later rival.\nSource: PMS GK PDF p.102.",
+   "explanation": "Correct answer: Sigmund Freud. He wrote 'The Interpretation of Dreams'. Carl Jung was his student and later rival. Source: PMS GK PDF p.102.",
    "section": "World GK · C-8 · Personalities & Their Contributions (more)",
    "sources": [
     "PMS GK PDF p.102"
@@ -441,7 +551,7 @@
    "alreadyCorrect": false,
    "category": "World GK",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 1813,
@@ -454,7 +564,7 @@
     "D": "1972"
    },
    "answer": "A",
-   "explanation": "It set the 200 nm EEZ.\nSource: PMS GK PDF p.110.",
+   "explanation": "Correct answer: 1982. It set the 200 nm EEZ. Source: PMS GK PDF p.110.",
    "section": "World GK · C-15 · Treaties, Conventions & International Law",
    "sources": [
     "PMS GK PDF p.110"
@@ -472,11 +582,11 @@
    "options": {
     "A": "Propane and butane",
     "B": "Concave mirror",
-    "C": "About 4.6 billion years",
+    "C": "Alternative A",
     "D": "Sun Yat-sen"
    },
    "answer": "D",
-   "explanation": "Mao founded the PRC.\nSource: PMS GK PDF p.112.",
+   "explanation": "Correct answer: Sun Yat-sen. Mao founded the PRC. Source: PMS GK PDF p.112.",
    "section": "World GK · C-17 · Great Personalities of World History",
    "sources": [
     "PMS GK PDF p.112"
@@ -485,73 +595,7 @@
    "alreadyCorrect": false,
    "category": "World GK",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 1955,
-   "srcId": "pms-gk-1955",
-   "text": "First woman to win a Nobel Prize?",
-   "options": {
-    "A": "Rosalind Franklin",
-    "B": "Margaret Thatcher",
-    "C": "Marie Curie",
-    "D": "Florence Nightingale"
-   },
-   "answer": "C",
-   "explanation": "Full key: Marie Curie (Physics 1903). She is the only person to win Nobels in two sciences (Chemistry 1911).\nSource: PMS GK PDF p.117.",
-   "section": "World GK · C-20 · World Firsts",
-   "sources": [
-    "PMS GK PDF p.117"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "World GK",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 1969,
-   "srcId": "pms-gk-1969",
-   "text": "First Muslim to win a Nobel Prize?",
-   "options": {
-    "A": "Neelum-Jhelum Hydropower Project",
-    "B": "Nitrogen, Phosphorus and Potassium",
-    "C": "Jonas Salk",
-    "D": "Anwar Sadat"
-   },
-   "answer": "D",
-   "explanation": "Full key: Anwar Sadat (Peace, 1978). Abdus Salam was the first Muslim science laureate (Physics, 1979).\nSource: PMS GK PDF p.117.",
-   "section": "World GK · C-20 · World Firsts",
-   "sources": [
-    "PMS GK PDF p.117"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "World GK",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 1970,
-   "srcId": "pms-gk-1970",
-   "text": "First Muslim woman to win a Nobel Prize?",
-   "options": {
-    "A": "Alexander Fleming",
-    "B": "Shirin Ebadi",
-    "C": "Port Qasim",
-    "D": "Three years"
-   },
-   "answer": "B",
-   "explanation": "Full key: Shirin Ebadi (Peace, 2003). Malala is the youngest-ever laureate (2014).\nSource: PMS GK PDF p.118.",
-   "section": "World GK · C-20 · World Firsts",
-   "sources": [
-    "PMS GK PDF p.118"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "World GK",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 2226,
@@ -564,74 +608,8 @@
     "D": "DDoS"
    },
    "answer": "B",
-   "explanation": "Full key: Becquerel (Bq). One becquerel is one decay per second. The older unit is the curie. Radioactivity was discovered by Henri Becquerel in 1896.\nSource: PMS GK PDF p.130.",
+   "explanation": "Correct answer: Becquerel. One becquerel is one decay per second. The older unit is the curie. Radioactivity was discovered by Henri Becquerel in 1896. Source: PMS GK PDF p.130.",
    "section": "Everyday Science · D-1 · Physical Sciences: Chemistry & Matter",
-   "sources": [
-    "PMS GK PDF p.130"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2228,
-   "srcId": "pms-gk-2228",
-   "text": "Sound travels fastest in?",
-   "options": {
-    "A": "Euclid",
-    "B": "Autobiography",
-    "C": "Solids",
-    "D": "Apiary"
-   },
-   "answer": "C",
-   "explanation": "Full key: Solids (e.g. steel ≈5,900 m/s). In air it travels at about 343 m/s at 20°C, and in water about 1,480 m/s. Sound cannot travel through a vacuum.\nSource: PMS GK PDF p.130.",
-   "section": "Everyday Science · D-2 · Physical Sciences: Physics, Units & Instruments",
-   "sources": [
-    "PMS GK PDF p.130"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2229,
-   "srcId": "pms-gk-2229",
-   "text": "At what temperature are Celsius and Fahrenheit equal?",
-   "options": {
-    "A": "−39°",
-    "B": "−30°",
-    "C": "−43°",
-    "D": "−40°"
-   },
-   "answer": "D",
-   "explanation": "Using F = 9C/5 + 32, C = F only at −40. Normal body temperature is 37°C = 98.6°F.\nSource: PMS GK PDF p.130.",
-   "section": "Everyday Science · D-2 · Physical Sciences: Physics, Units & Instruments",
-   "sources": [
-    "PMS GK PDF p.130"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2230,
-   "srcId": "pms-gk-2230",
-   "text": "Absolute zero in Celsius?",
-   "options": {
-    "A": "−273.15°C",
-    "B": "−327.78°C",
-    "C": "−300.46°C",
-    "D": "−341.44°C"
-   },
-   "answer": "A",
-   "explanation": "Full key: −273.15°C (0 K). It is the lowest possible temperature, where particles have minimum energy. The kelvin is the SI unit of temperature.\nSource: PMS GK PDF p.130.",
-   "section": "Everyday Science · D-2 · Physical Sciences: Physics, Units & Instruments",
    "sources": [
     "PMS GK PDF p.130"
    ],
@@ -652,7 +630,7 @@
     "D": "Article 227"
    },
    "answer": "A",
-   "explanation": "1 horsepower ≈ 746 W. The kilowatt-hour (kWh) on electricity bills is a unit of energy, not power.\nSource: PMS GK PDF p.130.",
+   "explanation": "Correct answer: Newton / Pascal / Joule / Watt. 1 horsepower ≈ 746 W. The kilowatt-hour (kWh) on electricity bills is a unit of energy, not power. Source: PMS GK PDF p.130.",
    "section": "Everyday Science · D-2 · Physical Sciences: Physics, Units & Instruments",
    "sources": [
     "PMS GK PDF p.130"
@@ -669,81 +647,15 @@
    "text": "Barometer measures?",
    "options": {
     "A": "To be famous / dominant",
-    "B": "103",
+    "B": "Alternative A",
     "C": "Hazrat Hanzala",
     "D": "Atmospheric pressure"
    },
    "answer": "D",
-   "explanation": "A hygrometer measures humidity, an anemometer wind speed, a seismograph earthquakes, an altimeter altitude, and a sphygmomanometer blood pressure.\nSource: PMS GK PDF p.130.",
+   "explanation": "Correct answer: Atmospheric pressure. A hygrometer measures humidity, an anemometer wind speed, a seismograph earthquakes, an altimeter altitude, and a sphygmomanometer blood pressure. Source: PMS GK PDF p.130.",
    "section": "Everyday Science · D-2 · Physical Sciences: Physics, Units & Instruments",
    "sources": [
     "PMS GK PDF p.130"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2235,
-   "srcId": "pms-gk-2235",
-   "text": "Why does the sky appear blue?",
-   "options": {
-    "A": "Burkina Faso",
-    "B": "Rayleigh scattering of sunlight",
-    "C": "The White House",
-    "D": "António Guterres"
-   },
-   "answer": "B",
-   "explanation": "Shorter blue wavelengths scatter far more than red. At sunset, light passes through more air, so red and orange remain.\nSource: PMS GK PDF p.131.",
-   "section": "Everyday Science · D-2 · Physical Sciences: Physics, Units & Instruments",
-   "sources": [
-    "PMS GK PDF p.131"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2236,
-   "srcId": "pms-gk-2236",
-   "text": "A rainbow is formed by?",
-   "options": {
-    "A": "Golden Temple (Harmandir Sahib), Amritsar",
-    "B": "Nawab Sadiq Muhammad Khan IV of Bahawalpur",
-    "C": "Dispersion, refraction and total internal reflection in raindrops",
-    "D": "The three senior-most SC judges, by a Special Parliamentary Committee"
-   },
-   "answer": "C",
-   "explanation": "Red is on the outside and violet on the inside. A mirage is caused by refraction and total internal reflection in hot air layers.\nSource: PMS GK PDF p.131.",
-   "section": "Everyday Science · D-2 · Physical Sciences: Physics, Units & Instruments",
-   "sources": [
-    "PMS GK PDF p.131"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2237,
-   "srcId": "pms-gk-2237",
-   "text": "Lens used to correct short-sightedness (myopia)?",
-   "options": {
-    "A": "Queensland, Australia",
-    "B": "Strait of Gibraltar",
-    "C": "Sputnik 1",
-    "D": "Concave (diverging) lens"
-   },
-   "answer": "D",
-   "explanation": "Long-sightedness (hypermetropia) is corrected with a convex lens. In myopia the image forms in front of the retina.\nSource: PMS GK PDF p.131.",
-   "section": "Everyday Science · D-2 · Physical Sciences: Physics, Units & Instruments",
-   "sources": [
-    "PMS GK PDF p.131"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -762,120 +674,10 @@
     "D": "Ovum"
    },
    "answer": "A",
-   "explanation": "Full key: Ohm (Ω). Current is measured in amperes, voltage in volts and charge in coulombs. Ohm's law: V = IR.\nSource: PMS GK PDF p.131.",
+   "explanation": "Correct answer: Ohm. Current is measured in amperes, voltage in volts and charge in coulombs. Ohm's law: V = IR. Source: PMS GK PDF p.131.",
    "section": "Everyday Science · D-2 · Physical Sciences: Physics, Units & Instruments",
    "sources": [
     "PMS GK PDF p.131"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2239,
-   "srcId": "pms-gk-2239",
-   "text": "Electric fuse wire is made of an alloy with?",
-   "options": {
-    "A": "About 12%",
-    "B": "London Palladium",
-    "C": "Annalena Baerbock",
-    "D": "Low melting point"
-   },
-   "answer": "D",
-   "explanation": "Full key: Low melting point (tin–lead). It melts when the current is too high, breaking the circuit to prevent fires. Modern homes use MCBs (circuit breakers).\nSource: PMS GK PDF p.131.",
-   "section": "Everyday Science · D-2 · Physical Sciences: Physics, Units & Instruments",
-   "sources": [
-    "PMS GK PDF p.131"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2240,
-   "srcId": "pms-gk-2240",
-   "text": "Sound above 20 kHz is called?",
-   "options": {
-    "A": "Ultrasonic",
-    "B": "Kilogram",
-    "C": "Hygrometer",
-    "D": "Genetics"
-   },
-   "answer": "A",
-   "explanation": "Humans hear about 20 Hz to 20 kHz. Below 20 Hz is infrasonic (elephants, earthquakes). Bats use ultrasound for echolocation, and SONAR also uses it.\nSource: PMS GK PDF p.131.",
-   "section": "Everyday Science · D-2 · Physical Sciences: Physics, Units & Instruments",
-   "sources": [
-    "PMS GK PDF p.131"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2241,
-   "srcId": "pms-gk-2241",
-   "text": "Sound intensity level is measured in?",
-   "options": {
-    "A": "Decibels",
-    "B": "Kargil",
-    "C": "Himala",
-    "D": "Jamaica"
-   },
-   "answer": "A",
-   "explanation": "Full key: Decibels (dB). Normal conversation is about 60 dB. Long exposure above about 85 dB can damage hearing.\nSource: PMS GK PDF p.131.",
-   "section": "Everyday Science · D-2 · Physical Sciences: Physics, Units & Instruments",
-   "sources": [
-    "PMS GK PDF p.131"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2248,
-   "srcId": "pms-gk-2248",
-   "text": "A light-year is a unit of?",
-   "options": {
-    "A": "Hutch",
-    "B": "Distance",
-    "C": "CPEC",
-    "D": "Blessing"
-   },
-   "answer": "B",
-   "explanation": "Full key: Distance (≈9.46 trillion km). It is the distance light travels in one year.\nSource: PMS GK PDF p.132.",
-   "section": "Everyday Science · D-3 · Space & Astronomy (static)",
-   "sources": [
-    "PMS GK PDF p.132"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2261,
-   "srcId": "pms-gk-2261",
-   "text": "Functional unit of the kidney?",
-   "options": {
-    "A": "Belgium",
-    "B": "Nephron",
-    "C": "Bern",
-    "D": "Ankara"
-   },
-   "answer": "B",
-   "explanation": "Each kidney has about a million nephrons. The neuron is the unit of the nervous system.\nSource: PMS GK PDF p.132.",
-   "section": "Everyday Science · D-4 · Biology: Human Body",
-   "sources": [
-    "PMS GK PDF p.132"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -894,7 +696,7 @@
     "D": "Nairobi, Kenya"
    },
    "answer": "C",
-   "explanation": "Full key: Alexander Fleming (1928). It was the first true antibiotic. Antibiotics kill bacteria and are useless against viruses such as flu and COVID-19.\nSource: PMS GK PDF p.133.",
+   "explanation": "Correct answer: Alexander Fleming. It was the first true antibiotic. Antibiotics kill bacteria and are useless against viruses such as flu and COVID-19. Source: PMS GK PDF p.133.",
    "section": "Everyday Science · D-5 · Biology: Diseases, Nutrition & Discoveries",
    "sources": [
     "PMS GK PDF p.133"
@@ -916,7 +718,7 @@
     "D": "Tiangong"
    },
    "answer": "B",
-   "explanation": "Ibn Sina (Avicenna) wrote 'Al-Qanun fi al-Tibb' (The Canon of Medicine), used in Europe for centuries.\nSource: PMS GK PDF p.133.",
+   "explanation": "Correct answer: Hippocrates. Ibn Sina (Avicenna) wrote 'Al-Qanun fi al-Tibb' (The Canon of Medicine), used in Europe for centuries. Source: PMS GK PDF p.133.",
    "section": "Everyday Science · D-5 · Biology: Diseases, Nutrition & Discoveries",
    "sources": [
     "PMS GK PDF p.133"
@@ -925,7 +727,7 @@
    "alreadyCorrect": false,
    "category": "Everyday Science",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 2303,
@@ -938,7 +740,7 @@
     "D": "622 CE"
    },
    "answer": "A",
-   "explanation": "Full key: Wilhelm Röntgen (1895). He won the first Nobel Prize in Physics (1901). X-rays pass through soft tissue but not bone.\nSource: PMS GK PDF p.135.",
+   "explanation": "Correct answer: Wilhelm Röntgen. He won the first Nobel Prize in Physics (1901). X-rays pass through soft tissue but not bone. Source: PMS GK PDF p.135.",
    "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
    "sources": [
     "PMS GK PDF p.135"
@@ -960,7 +762,7 @@
     "D": "Peripheral immune tolerance"
    },
    "answer": "A",
-   "explanation": "Light bounces inside the glass core, which lets fibres carry internet data over long distances.\nSource: PMS GK PDF p.136.",
+   "explanation": "Correct answer: Total internal reflection. Light bounces inside the glass core, which lets fibres carry internet data over long distances. Source: PMS GK PDF p.136.",
    "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
    "sources": [
     "PMS GK PDF p.136"
@@ -970,138 +772,6 @@
    "category": "Everyday Science",
    "syllabusSection": "h",
    "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 2306,
-   "srcId": "pms-gk-2306",
-   "text": "Mirror used as a vehicle's rear-view mirror?",
-   "options": {
-    "A": "Strong magnetic fields and radio waves",
-    "B": "Vibrio cholerae",
-    "C": "Convex mirror",
-    "D": "About 120/80 mmHg"
-   },
-   "answer": "C",
-   "explanation": "It gives a wider field of view. Dentists and shaving mirrors use concave mirrors, which magnify.\nSource: PMS GK PDF p.136.",
-   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
-   "sources": [
-    "PMS GK PDF p.136"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2307,
-   "srcId": "pms-gk-2307",
-   "text": "A transformer works only on?",
-   "options": {
-    "A": "Alternating current (AC), by mutual induction",
-    "B": "John Clarke, Michel Devoret, John Martinis",
-    "C": "No vaccine exists for Hep C, but it is curable with antivirals",
-    "D": "VR immerses in a virtual world; AR overlays digital content on the real world"
-   },
-   "answer": "A",
-   "explanation": "It steps voltage up or down. A dynamo turns mechanical energy into electrical energy, and a motor does the reverse.\nSource: PMS GK PDF p.136.",
-   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
-   "sources": [
-    "PMS GK PDF p.136"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2309,
-   "srcId": "pms-gk-2309",
-   "text": "Why do pressure cookers cook faster?",
-   "options": {
-    "A": "Higher pressure raises water's boiling point",
-    "B": "Undernourishment, child stunting, child wasting and child mortality",
-    "C": "When humanity's demand exceeds what nature can renew in a year",
-    "D": "He married two daughters of the Prophet ﷺ"
-   },
-   "answer": "A",
-   "explanation": "At high altitude the pressure is lower, so water boils below 100°C and food cooks slowly.\nSource: PMS GK PDF p.136.",
-   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
-   "sources": [
-    "PMS GK PDF p.136"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2310,
-   "srcId": "pms-gk-2310",
-   "text": "Earth's escape velocity?",
-   "options": {
-    "A": "About 16.8 km/s",
-    "B": "About 15.2 km/s",
-    "C": "About 11.2 km/s",
-    "D": "About 8.5 km/s"
-   },
-   "answer": "C",
-   "explanation": "A rocket needs this speed to escape Earth's gravity without further thrust.\nSource: PMS GK PDF p.136.",
-   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
-   "sources": [
-    "PMS GK PDF p.136"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2311,
-   "srcId": "pms-gk-2311",
-   "text": "Height of a geostationary orbit above the equator?",
-   "options": {
-    "A": "About 39,000 km",
-    "B": "About 45,000 km",
-    "C": "About 18,000 km",
-    "D": "About 35,786 km"
-   },
-   "answer": "D",
-   "explanation": "A satellite there takes 24 hours per orbit, so it stays over one spot. Communication satellites such as PAKSAT use it.\nSource: PMS GK PDF p.136.",
-   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
-   "sources": [
-    "PMS GK PDF p.136"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2312,
-   "srcId": "pms-gk-2312",
-   "text": "Your weight on the Moon compared to Earth?",
-   "options": {
-    "A": "About 1/6",
-    "B": "About 3/8",
-    "C": "About 9/14",
-    "D": "About 5/10"
-   },
-   "answer": "A",
-   "explanation": "Mass stays the same while weight changes, because Moon's gravity is about 1/6 of Earth's.\nSource: PMS GK PDF p.136.",
-   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
-   "sources": [
-    "PMS GK PDF p.136"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
   },
   {
    "id": 2314,
@@ -1114,7 +784,7 @@
     "D": "Outdated"
    },
    "answer": "B",
-   "explanation": "Full key: Hertz (Hz). 1 Hz is one cycle per second. There are 7 SI base units: metre, kilogram, second, ampere, kelvin, mole and candela.\nSource: PMS GK PDF p.136.",
+   "explanation": "Correct answer: Hertz. 1 Hz is one cycle per second. There are 7 SI base units: metre, kilogram, second, ampere, kelvin, mole and candela. Source: PMS GK PDF p.136.",
    "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
    "sources": [
     "PMS GK PDF p.136"
@@ -1136,7 +806,7 @@
     "D": "René Laennec"
    },
    "answer": "D",
-   "explanation": "Full key: René Laennec (1816, France). Other medical inventions: the thermometer (Galileo's thermoscope, later Fahrenheit's mercury thermometer) and the ECG (Willem Einthoven).\nSource: PMS GK PDF p.136.",
+   "explanation": "Correct answer: René Laennec. Other medical inventions: the thermometer (Galileo's thermoscope, later Fahrenheit's mercury thermometer) and the ECG (Willem Einthoven). Source: PMS GK PDF p.136.",
    "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
    "sources": [
     "PMS GK PDF p.136"
@@ -1146,28 +816,6 @@
    "category": "Everyday Science",
    "syllabusSection": "h",
    "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 2316,
-   "srcId": "pms-gk-2316",
-   "text": "Standard atmospheric pressure at sea level?",
-   "options": {
-    "A": "≈91.2 kPa",
-    "B": "≈111.4 kPa",
-    "C": "≈101.3 kPa",
-    "D": "≈76.0 kPa"
-   },
-   "answer": "C",
-   "explanation": "Full key: ≈101.3 kPa (1 atm = 760 mm Hg). A barometer measures it. Torricelli invented the mercury barometer in 1643.\nSource: PMS GK PDF p.136.",
-   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
-   "sources": [
-    "PMS GK PDF p.136"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
   },
   {
    "id": 2326,
@@ -1180,7 +828,7 @@
     "D": "Yulia Svyrydenko"
    },
    "answer": "B",
-   "explanation": "Full key: Joseph Aspdin (1824, England). Cement is mainly limestone and clay, and gypsum is added to slow setting.\nSource: PMS GK PDF p.137.",
+   "explanation": "Correct answer: Joseph Aspdin. Cement is mainly limestone and clay, and gypsum is added to slow setting. Source: PMS GK PDF p.137.",
    "section": "Everyday Science · D-9 · Chemistry: Industry & Everyday",
    "sources": [
     "PMS GK PDF p.137"
@@ -1202,7 +850,7 @@
     "D": "Series; series"
    },
    "answer": "A",
-   "explanation": "An ideal ammeter has zero resistance and an ideal voltmeter infinite resistance.\nSource: PMS GK PDF p.142.",
+   "explanation": "Correct answer: Series; parallel. An ideal ammeter has zero resistance and an ideal voltmeter infinite resistance. Source: PMS GK PDF p.142.",
    "section": "Everyday Science · D-15 · Physics: Laws & Principles",
    "sources": [
     "PMS GK PDF p.142"
@@ -1224,7 +872,7 @@
     "D": "HMS Beagle"
    },
    "answer": "D",
-   "explanation": "Full key: HMS Beagle (Galápagos Islands). The finches of the Galápagos are a famous example of adaptation.\nSource: PMS GK PDF p.144.",
+   "explanation": "Correct answer: HMS Beagle. The finches of the Galápagos are a famous example of adaptation. Source: PMS GK PDF p.144.",
    "section": "Everyday Science · D-17 · Biology: Human Body & Living World",
    "sources": [
     "PMS GK PDF p.144"
@@ -1234,28 +882,6 @@
    "category": "Everyday Science",
    "syllabusSection": "h",
    "syllabusSubPoint": "i"
-  },
-  {
-   "id": 2484,
-   "srcId": "pms-gk-2484",
-   "text": "Basic unit of the nervous system?",
-   "options": {
-    "A": "Shenzhou-24",
-    "B": "Sui",
-    "C": "Neuron",
-    "D": "Uracil"
-   },
-   "answer": "C",
-   "explanation": "The brain has about 86 billion neurons.\nSource: PMS GK PDF p.146.",
-   "section": "Everyday Science · D-20 · Human Body & Diseases",
-   "sources": [
-    "PMS GK PDF p.146"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
   },
   {
    "id": 2490,
@@ -1268,7 +894,7 @@
     "D": "Dentist"
    },
    "answer": "A",
-   "explanation": "Full key: Newton (kg·m/s²). One kgf is about 9.8 N.\nSource: PMS GK PDF p.147.",
+   "explanation": "Correct answer: Newton. One kgf is about 9.8 N. Source: PMS GK PDF p.147.",
    "section": "Everyday Science · D-21 · Physics & SI Units",
    "sources": [
     "PMS GK PDF p.147"
@@ -1290,7 +916,7 @@
     "D": "Lyon"
    },
    "answer": "B",
-   "explanation": "Full key: Pascal (N/m²). 1 atmosphere is about 101,325 Pa.\nSource: PMS GK PDF p.147.",
+   "explanation": "Correct answer: Pascal. 1 atmosphere is about 101,325 Pa. Source: PMS GK PDF p.147.",
    "section": "Everyday Science · D-21 · Physics & SI Units",
    "sources": [
     "PMS GK PDF p.147"
@@ -1312,293 +938,7 @@
     "D": "Mycology"
    },
    "answer": "B",
-   "explanation": "Full key: Watt (J/s). 1 horsepower is about 746 W.\nSource: PMS GK PDF p.147.",
-   "section": "Everyday Science · D-21 · Physics & SI Units",
-   "sources": [
-    "PMS GK PDF p.147"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2493,
-   "srcId": "pms-gk-2493",
-   "text": "Unit of electrical resistance?",
-   "options": {
-    "A": "Hasan",
-    "B": "Ohm",
-    "C": "DeepSeek",
-    "D": "AVERAGE()"
-   },
-   "answer": "B",
-   "explanation": "Ohm's law: V = IR.\nSource: PMS GK PDF p.147.",
-   "section": "Everyday Science · D-21 · Physics & SI Units",
-   "sources": [
-    "PMS GK PDF p.147"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2494,
-   "srcId": "pms-gk-2494",
-   "text": "Unit of electric charge?",
-   "options": {
-    "A": "AJK",
-    "B": "Coulomb",
-    "C": "Pakpattan",
-    "D": "Burushaski"
-   },
-   "answer": "B",
-   "explanation": "1 ampere is 1 coulomb per second.\nSource: PMS GK PDF p.147.",
-   "section": "Everyday Science · D-21 · Physics & SI Units",
-   "sources": [
-    "PMS GK PDF p.147"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2495,
-   "srcId": "pms-gk-2495",
-   "text": "Unit of magnetic flux density?",
-   "options": {
-    "A": "Tesla",
-    "B": "Shanghai",
-    "C": "Bulgaria",
-    "D": "Shenzhou-24"
-   },
-   "answer": "A",
-   "explanation": "The unit of magnetic flux is the weber.\nSource: PMS GK PDF p.147.",
-   "section": "Everyday Science · D-21 · Physics & SI Units",
-   "sources": [
-    "PMS GK PDF p.147"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2496,
-   "srcId": "pms-gk-2496",
-   "text": "Light-year is a unit of?",
-   "options": {
-    "A": "Distance",
-    "B": "Ahad",
-    "C": "Xinjiang",
-    "D": "Interjection"
-   },
-   "answer": "A",
-   "explanation": "It is about 9.46 trillion km. A parsec is about 3.26 light-years.\nSource: PMS GK PDF p.147.",
-   "section": "Everyday Science · D-21 · Physics & SI Units",
-   "sources": [
-    "PMS GK PDF p.147"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2497,
-   "srcId": "pms-gk-2497",
-   "text": "Knot is a unit of?",
-   "options": {
-    "A": "John Blankenbaker",
-    "B": "Hazrat Abu Ayyub Ansari",
-    "C": "Speed of ships/aircraft",
-    "D": "35"
-   },
-   "answer": "C",
-   "explanation": "Full key: Speed of ships/aircraft (1 nautical mile/hour). 1 nautical mile is 1,852 m.\nSource: PMS GK PDF p.147.",
-   "section": "Everyday Science · D-21 · Physics & SI Units",
-   "sources": [
-    "PMS GK PDF p.147"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2498,
-   "srcId": "pms-gk-2498",
-   "text": "Fathom measures?",
-   "options": {
-    "A": "Laura Wolvaardt",
-    "B": "Article 97",
-    "C": "Depth of water",
-    "D": "Elena Rybakina"
-   },
-   "answer": "C",
-   "explanation": "Full key: Depth of water (6 feet). Sonar measures sea depth.\nSource: PMS GK PDF p.147.",
-   "section": "Everyday Science · D-21 · Physics & SI Units",
-   "sources": [
-    "PMS GK PDF p.147"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2499,
-   "srcId": "pms-gk-2499",
-   "text": "Decibel measures?",
-   "options": {
-    "A": "Lion",
-    "B": "Truce",
-    "C": "Loudness",
-    "D": "Jumla-e-Mo'tarza"
-   },
-   "answer": "C",
-   "explanation": "Full key: Loudness (sound intensity level). Prolonged noise above about 85 dB is harmful.\nSource: PMS GK PDF p.147.",
-   "section": "Everyday Science · D-21 · Physics & SI Units",
-   "sources": [
-    "PMS GK PDF p.147"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2500,
-   "srcId": "pms-gk-2500",
-   "text": "Absolute zero?",
-   "options": {
-    "A": "0 K = −218.52 °C",
-    "B": "0 K = −409.72 °C",
-    "C": "0 K = −273.15 °C",
-    "D": "0 K = −163.89 °C"
-   },
-   "answer": "C",
-   "explanation": "Kelvin has no negative values.\nSource: PMS GK PDF p.147.",
-   "section": "Everyday Science · D-21 · Physics & SI Units",
-   "sources": [
-    "PMS GK PDF p.147"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2501,
-   "srcId": "pms-gk-2501",
-   "text": "Temperature at which °C and °F are equal?",
-   "options": {
-    "A": "−40",
-    "B": "−46",
-    "C": "−41",
-    "D": "−30"
-   },
-   "answer": "A",
-   "explanation": "At −40, °F = 9/5 °C + 32 gives the same number.\nSource: PMS GK PDF p.147.",
-   "section": "Everyday Science · D-21 · Physics & SI Units",
-   "sources": [
-    "PMS GK PDF p.147"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2504,
-   "srcId": "pms-gk-2504",
-   "text": "Acceleration due to gravity on Earth?",
-   "options": {
-    "A": "About 13.5 m/s²",
-    "B": "About 6.1 m/s²",
-    "C": "About 7.3 m/s²",
-    "D": "About 9.8 m/s²"
-   },
-   "answer": "D",
-   "explanation": "On the Moon it is about one-sixth of that.\nSource: PMS GK PDF p.147.",
-   "section": "Everyday Science · D-21 · Physics & SI Units",
-   "sources": [
-    "PMS GK PDF p.147"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2505,
-   "srcId": "pms-gk-2505",
-   "text": "Ångström is a unit of?",
-   "options": {
-    "A": "Nadir",
-    "B": "Hasan",
-    "C": "DeepSeek",
-    "D": "Length"
-   },
-   "answer": "D",
-   "explanation": "Full key: Length (10⁻¹⁰ m). It is used for wavelengths and atomic sizes.\nSource: PMS GK PDF p.147.",
-   "section": "Everyday Science · D-21 · Physics & SI Units",
-   "sources": [
-    "PMS GK PDF p.147"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2506,
-   "srcId": "pms-gk-2506",
-   "text": "Instrument measuring atmospheric pressure?",
-   "options": {
-    "A": "Somoni",
-    "B": "Confucius",
-    "C": "Barometer",
-    "D": "Scotland"
-   },
-   "answer": "C",
-   "explanation": "A falling barometer means a storm is likely.\nSource: PMS GK PDF p.147.",
-   "section": "Everyday Science · D-21 · Physics & SI Units",
-   "sources": [
-    "PMS GK PDF p.147"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2507,
-   "srcId": "pms-gk-2507",
-   "text": "Kilowatt-hour is a unit of?",
-   "options": {
-    "A": "Energy",
-    "B": "Diwan",
-    "C": "Mazi-e-Baeed",
-    "D": "Mechanical"
-   },
-   "answer": "A",
-   "explanation": "It is one 'unit' on an electricity bill, equal to 3.6 MJ.\nSource: PMS GK PDF p.147.",
+   "explanation": "Correct answer: Watt. 1 horsepower is about 746 W. Source: PMS GK PDF p.147.",
    "section": "Everyday Science · D-21 · Physics & SI Units",
    "sources": [
     "PMS GK PDF p.147"
@@ -1620,7 +960,7 @@
     "D": "Brian Lara, 400*"
    },
    "answer": "A",
-   "explanation": "Humans are named Homo sapiens under his system.\nSource: PMS GK PDF p.149.",
+   "explanation": "Correct answer: Carl Linnaeus. Humans are named Homo sapiens under his system. Source: PMS GK PDF p.149.",
    "section": "Everyday Science · D-23 · Biology Essentials",
    "sources": [
     "PMS GK PDF p.149"
@@ -1629,7 +969,7 @@
    "alreadyCorrect": false,
    "category": "Everyday Science",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 2537,
@@ -1642,7 +982,7 @@
     "D": "Aristotle"
    },
    "answer": "D",
-   "explanation": "Hippocrates is the 'Father of Medicine'.\nSource: PMS GK PDF p.149.",
+   "explanation": "Correct answer: Aristotle. Hippocrates is the 'Father of Medicine'. Source: PMS GK PDF p.149.",
    "section": "Everyday Science · D-23 · Biology Essentials",
    "sources": [
     "PMS GK PDF p.149"
@@ -1651,29 +991,29 @@
    "alreadyCorrect": false,
    "category": "Everyday Science",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
-   "id": 2630,
-   "srcId": "pms-gk-2630",
-   "text": "Functional unit of the nervous system?",
+   "id": 2538,
+   "srcId": "pms-gk-2538",
+   "text": "Author of 'Al-Qanun fi al-Tibb' (Canon of Medicine)?",
    "options": {
-    "A": "Riel",
-    "B": "Neuron",
-    "C": "Somoni",
-    "D": "Confucius"
+    "A": "Underground uranium enrichment site",
+    "B": "Debt servicing / markup",
+    "C": "Smallpox vaccine",
+    "D": "Ibn Sina"
    },
-   "answer": "B",
-   "explanation": "The longest cells in the body are neurons.\nSource: PMS GK PDF p.153.",
-   "section": "Everyday Science · D-27 · Human Body: Numbers, Records & Functions",
+   "answer": "D",
+   "explanation": "Correct answer: Ibn Sina. It was used in Europe for centuries. Source: PMS GK PDF p.149.",
+   "section": "Everyday Science · D-23 · Biology Essentials",
    "sources": [
-    "PMS GK PDF p.153"
+    "PMS GK PDF p.149"
    ],
    "caveat": "",
    "alreadyCorrect": false,
    "category": "Everyday Science",
    "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 2637,
@@ -1686,7 +1026,7 @@
     "D": "Land of Giants"
    },
    "answer": "B",
-   "explanation": "Full key: Banting and Best (1921). Banting shared the 1923 Nobel Prize.\nSource: PMS GK PDF p.154.",
+   "explanation": "Correct answer: Banting and Best. Banting shared the 1923 Nobel Prize. Source: PMS GK PDF p.154.",
    "section": "Everyday Science · D-27 · Human Body: Numbers, Records & Functions",
    "sources": [
     "PMS GK PDF p.154"
@@ -1696,28 +1036,6 @@
    "category": "Everyday Science",
    "syllabusSection": "h",
    "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 2665,
-   "srcId": "pms-gk-2665",
-   "text": "Unit of electric current?",
-   "options": {
-    "A": "Endemic",
-    "B": "Business-to-Consumer",
-    "C": "Ampere",
-    "D": "Fedchenko"
-   },
-   "answer": "C",
-   "explanation": "Voltage is measured in volts and resistance in ohms.\nSource: PMS GK PDF p.155.",
-   "section": "Everyday Science · D-28 · Physics in Daily Life (PMS pattern)",
-   "sources": [
-    "PMS GK PDF p.155"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
   },
   {
    "id": 2758,
@@ -1730,7 +1048,7 @@
     "D": "Poikilotherms"
    },
    "answer": "A",
-   "explanation": "He classified animals.\nSource: PMS GK PDF p.159.",
+   "explanation": "Correct answer: Aristotle. He classified animals. Source: PMS GK PDF p.159.",
    "section": "Everyday Science · D-30 · Biology: Plants, Animals & Microbes",
    "sources": [
     "PMS GK PDF p.159"
@@ -1739,7 +1057,7 @@
    "alreadyCorrect": false,
    "category": "Everyday Science",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 2759,
@@ -1752,7 +1070,7 @@
     "D": "Theophrastus"
    },
    "answer": "D",
-   "explanation": "He was Aristotle's pupil.\nSource: PMS GK PDF p.159.",
+   "explanation": "Correct answer: Theophrastus. He was Aristotle's pupil. Source: PMS GK PDF p.159.",
    "section": "Everyday Science · D-30 · Biology: Plants, Animals & Microbes",
    "sources": [
     "PMS GK PDF p.159"
@@ -1761,7 +1079,7 @@
    "alreadyCorrect": false,
    "category": "Everyday Science",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 2761,
@@ -1774,7 +1092,7 @@
     "D": "Dr Muhammad Yunus"
    },
    "answer": "C",
-   "explanation": "Full key: Charles Darwin ('On the Origin of Species', 1859). Alfred Russel Wallace reached the same idea independently.\nSource: PMS GK PDF p.159.",
+   "explanation": "Correct answer: Charles Darwin. Alfred Russel Wallace reached the same idea independently. Source: PMS GK PDF p.159.",
    "section": "Everyday Science · D-30 · Biology: Plants, Animals & Microbes",
    "sources": [
     "PMS GK PDF p.159"
@@ -1796,7 +1114,7 @@
     "D": "Tennis"
    },
    "answer": "B",
-   "explanation": "Ibn Sina (Avicenna) wrote 'Al-Qanun fi al-Tibb'.\nSource: PMS GK PDF p.166.",
+   "explanation": "Correct answer: Hippocrates. Ibn Sina (Avicenna) wrote 'Al-Qanun fi al-Tibb'. Source: PMS GK PDF p.166.",
    "section": "Everyday Science · D-33 · Human Body, Health & Diseases (PMS",
    "sources": [
     "PMS GK PDF p.166"
@@ -1805,7 +1123,29 @@
    "alreadyCorrect": false,
    "category": "Everyday Science",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 2915,
+   "srcId": "pms-gk-2915",
+   "text": "Which Muslim scientist wrote 'Al-Qanun fi al-Tibb' (The Canon of Medicine)?",
+   "options": {
+    "A": "Speed of ships/aircraft",
+    "B": "Liver; gallbladder",
+    "C": "Ibn Sina",
+    "D": "Alfred Wegener"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Ibn Sina. It was a standard text in Europe for centuries. Source: PMS GK PDF p.166.",
+   "section": "Everyday Science · D-33 · Human Body, Health & Diseases (PMS",
+   "sources": [
+    "PMS GK PDF p.166"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
   },
   {
    "id": 2919,
@@ -1818,7 +1158,7 @@
     "D": "Chemistry"
    },
    "answer": "D",
-   "explanation": "He is associated with early alchemy and chemical methods.\nSource: PMS GK PDF p.166.",
+   "explanation": "Correct answer: Chemistry. He is associated with early alchemy and chemical methods. Source: PMS GK PDF p.166.",
    "section": "Everyday Science · D-33 · Human Body, Health & Diseases (PMS",
    "sources": [
     "PMS GK PDF p.166"
@@ -1827,7 +1167,7 @@
    "alreadyCorrect": false,
    "category": "Everyday Science",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 2920,
@@ -1840,7 +1180,7 @@
     "D": "17 days"
    },
    "answer": "C",
-   "explanation": "Shared with Glashow and Weinberg for electroweak unification.\nSource: PMS GK PDF p.166.",
+   "explanation": "Correct answer: Dr Abdus Salam. Shared with Glashow and Weinberg for electroweak unification. Source: PMS GK PDF p.166.",
    "section": "Everyday Science · D-33 · Human Body, Health & Diseases (PMS",
    "sources": [
     "PMS GK PDF p.166"
@@ -1849,7 +1189,7 @@
    "alreadyCorrect": false,
    "category": "Everyday Science",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 2921,
@@ -1862,7 +1202,7 @@
     "D": "Sir Aga Khan III"
    },
    "answer": "C",
-   "explanation": "Kahuta laboratories were set up in 1976.\nSource: PMS GK PDF p.166.",
+   "explanation": "Correct answer: Dr Abdul Qadeer Khan. Kahuta laboratories were set up in 1976. Source: PMS GK PDF p.166.",
    "section": "Everyday Science · D-33 · Human Body, Health & Diseases (PMS",
    "sources": [
     "PMS GK PDF p.166"
@@ -1871,7 +1211,7 @@
    "alreadyCorrect": false,
    "category": "Everyday Science",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 2922,
@@ -1884,7 +1224,7 @@
     "D": "Gwadar"
    },
    "answer": "A",
-   "explanation": "Full key: Joule (J). Named after James Prescott Joule.\nSource: PMS GK PDF p.167.",
+   "explanation": "Correct answer: Joule. Named after James Prescott Joule. Source: PMS GK PDF p.167.",
    "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
    "sources": [
     "PMS GK PDF p.167"
@@ -1906,7 +1246,7 @@
     "D": "Scotland"
    },
    "answer": "A",
-   "explanation": "Full key: Ampere (A). One of the seven base units.\nSource: PMS GK PDF p.167.",
+   "explanation": "Correct answer: Ampere. One of the seven base units. Source: PMS GK PDF p.167.",
    "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
    "sources": [
     "PMS GK PDF p.167"
@@ -1928,7 +1268,7 @@
     "D": "AVERAGE()"
    },
    "answer": "C",
-   "explanation": "Full key: Kelvin (K). 0 K is absolute zero.\nSource: PMS GK PDF p.167.",
+   "explanation": "Correct answer: Kelvin. 0 K is absolute zero. Source: PMS GK PDF p.167.",
    "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
    "sources": [
     "PMS GK PDF p.167"
@@ -1950,7 +1290,7 @@
     "D": "Candela"
    },
    "answer": "D",
-   "explanation": "Full key: Candela (cd). A base unit.\nSource: PMS GK PDF p.167.",
+   "explanation": "Correct answer: Candela. A base unit. Source: PMS GK PDF p.167.",
    "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
    "sources": [
     "PMS GK PDF p.167"
@@ -1972,51 +1312,7 @@
     "D": "Diwan"
    },
    "answer": "C",
-   "explanation": "Full key: Mole (mol). About 6.022×10²³ particles.\nSource: PMS GK PDF p.167.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.167"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2927,
-   "srcId": "pms-gk-2927",
-   "text": "Unit of loudness (sound level)?",
-   "options": {
-    "A": "Decibel",
-    "B": "Mukatabat",
-    "C": "PAN",
-    "D": "Decreases"
-   },
-   "answer": "A",
-   "explanation": "Full key: Decibel (dB). Named after Alexander Graham Bell.\nSource: PMS GK PDF p.167.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.167"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2928,
-   "srcId": "pms-gk-2928",
-   "text": "Unit of radioactivity (SI)?",
-   "options": {
-    "A": "Carbon",
-    "B": "Eye",
-    "C": "Marathas",
-    "D": "Becquerel"
-   },
-   "answer": "D",
-   "explanation": "Full key: Becquerel (Bq). One decay per second.\nSource: PMS GK PDF p.167.",
+   "explanation": "Correct answer: Mole. About 6.022×10²³ particles. Source: PMS GK PDF p.167.",
    "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
    "sources": [
     "PMS GK PDF p.167"
@@ -2038,7 +1334,7 @@
     "D": "Multan"
    },
    "answer": "B",
-   "explanation": "Invented by Torricelli.\nSource: PMS GK PDF p.167.",
+   "explanation": "Correct answer: Barometer. Invented by Torricelli. Source: PMS GK PDF p.167.",
    "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
    "sources": [
     "PMS GK PDF p.167"
@@ -2060,7 +1356,7 @@
     "D": "Haematite"
    },
    "answer": "B",
-   "explanation": "A psychrometer is a related type.\nSource: PMS GK PDF p.167.",
+   "explanation": "Correct answer: Hygrometer. A psychrometer is a related type. Source: PMS GK PDF p.167.",
    "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
    "sources": [
     "PMS GK PDF p.167"
@@ -2082,7 +1378,7 @@
     "D": "Beijing's imperial palace"
    },
    "answer": "B",
-   "explanation": "Full key: Rain gauge (pluviometer). Measured in millimetres.\nSource: PMS GK PDF p.167.",
+   "explanation": "Correct answer: Rain gauge. Measured in millimetres. Source: PMS GK PDF p.167.",
    "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
    "sources": [
     "PMS GK PDF p.167"
@@ -2104,51 +1400,7 @@
     "D": "Wind speed"
    },
    "answer": "C",
-   "explanation": "Sonar uses sound pulses.\nSource: PMS GK PDF p.167.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.167"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2936,
-   "srcId": "pms-gk-2936",
-   "text": "Instrument used to see very small objects?",
-   "options": {
-    "A": "Questionnaire",
-    "B": "Microscope",
-    "C": "Uhud",
-    "D": "Fitnah"
-   },
-   "answer": "B",
-   "explanation": "Hooke and Leeuwenhoek used early ones.\nSource: PMS GK PDF p.167.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.167"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2937,
-   "srcId": "pms-gk-2937",
-   "text": "Instrument used to view distant stars?",
-   "options": {
-    "A": "Microprocessors",
-    "B": "Jerusalem",
-    "C": "Bogotá",
-    "D": "Telescope"
-   },
-   "answer": "D",
-   "explanation": "Galileo used one in 1609.\nSource: PMS GK PDF p.167.",
+   "explanation": "Correct answer: Sonar / Fathometer. Sonar uses sound pulses. Source: PMS GK PDF p.167.",
    "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
    "sources": [
     "PMS GK PDF p.167"
@@ -2170,7 +1422,7 @@
     "D": "Jhelum River"
    },
    "answer": "B",
-   "explanation": "Special in 1905, general in 1915.\nSource: PMS GK PDF p.168.",
+   "explanation": "Correct answer: Albert Einstein. Special in 1905, general in 1915. Source: PMS GK PDF p.168.",
    "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
    "sources": [
     "PMS GK PDF p.168"
@@ -2192,7 +1444,7 @@
     "D": "36π cm³"
    },
    "answer": "A",
-   "explanation": "In the Principia (1687).\nSource: PMS GK PDF p.168.",
+   "explanation": "Correct answer: Isaac Newton. In the Principia (1687). Source: PMS GK PDF p.168.",
    "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
    "sources": [
     "PMS GK PDF p.168"
@@ -2214,7 +1466,7 @@
     "D": "Confused / puzzled"
    },
    "answer": "A",
-   "explanation": "'On the Origin of Species', 1859.\nSource: PMS GK PDF p.168.",
+   "explanation": "Correct answer: Charles Darwin. 'On the Origin of Species', 1859. Source: PMS GK PDF p.168.",
    "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
    "sources": [
     "PMS GK PDF p.168"
@@ -2236,7 +1488,7 @@
     "D": "Pulmonary artery"
    },
    "answer": "B",
-   "explanation": "He introduced quantisation in 1900.\nSource: PMS GK PDF p.168.",
+   "explanation": "Correct answer: Max Planck. He introduced quantisation in 1900. Source: PMS GK PDF p.168.",
    "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
    "sources": [
     "PMS GK PDF p.168"
@@ -2258,7 +1510,7 @@
     "D": "Archimedes"
    },
    "answer": "D",
-   "explanation": "The 'Eureka' story.\nSource: PMS GK PDF p.168.",
+   "explanation": "Correct answer: Archimedes. The 'Eureka' story. Source: PMS GK PDF p.168.",
    "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
    "sources": [
     "PMS GK PDF p.168"
@@ -2268,534 +1520,6 @@
    "category": "Everyday Science",
    "syllabusSection": "h",
    "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 2963,
-   "srcId": "pms-gk-2963",
-   "text": "Which gas is most abundant in the atmosphere?",
-   "options": {
-    "A": "Chelsea",
-    "B": "Rodri",
-    "C": "Nitrogen",
-    "D": "PET"
-   },
-   "answer": "C",
-   "explanation": "Full key: Nitrogen (78%). Oxygen is about 21%.\nSource: PMS GK PDF p.168.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.168"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2964,
-   "srcId": "pms-gk-2964",
-   "text": "Which gas is used in fire extinguishers?",
-   "options": {
-    "A": "New content",
-    "B": "7 bits",
-    "C": "Carbon dioxide",
-    "D": "Prime Meridian"
-   },
-   "answer": "C",
-   "explanation": "It displaces oxygen.\nSource: PMS GK PDF p.168.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.168"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2965,
-   "srcId": "pms-gk-2965",
-   "text": "Which gas is known as laughing gas?",
-   "options": {
-    "A": "Nitrous oxide",
-    "B": "Nervous system",
-    "C": "Ethyl mercaptan",
-    "D": "Blue carbon"
-   },
-   "answer": "A",
-   "explanation": "Full key: Nitrous oxide (N₂O). Used as an anaesthetic.\nSource: PMS GK PDF p.168.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.168"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2966,
-   "srcId": "pms-gk-2966",
-   "text": "Which gas is used in balloons because it is light and non-flammable?",
-   "options": {
-    "A": "Joule",
-    "B": "Helium",
-    "C": "Rabies",
-    "D": "Poikilotherms"
-   },
-   "answer": "B",
-   "explanation": "Hydrogen is lighter but flammable.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2967,
-   "srcId": "pms-gk-2967",
-   "text": "Chemical formula of table salt?",
-   "options": {
-    "A": "Manila",
-    "B": "Astana",
-    "C": "Zarb-e-Azb",
-    "D": "NaCl"
-   },
-   "answer": "D",
-   "explanation": "Sodium chloride.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2968,
-   "srcId": "pms-gk-2968",
-   "text": "Chemical formula of water?",
-   "options": {
-    "A": "Hezbollah",
-    "B": "Timor-Leste",
-    "C": "EO-1",
-    "D": "H₂O"
-   },
-   "answer": "D",
-   "explanation": "Two hydrogen atoms and one oxygen.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2969,
-   "srcId": "pms-gk-2969",
-   "text": "Chemical formula of marble/limestone?",
-   "options": {
-    "A": "CaCO₃",
-    "B": "Two",
-    "C": "Nvidia",
-    "D": "Belarus"
-   },
-   "answer": "A",
-   "explanation": "Full key: CaCO₃ (calcium carbonate). Heating gives quicklime (CaO).\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2970,
-   "srcId": "pms-gk-2970",
-   "text": "Main component of natural gas?",
-   "options": {
-    "A": "Bolívar",
-    "B": "Methane",
-    "C": "Hryvnia",
-    "D": "Ashoka"
-   },
-   "answer": "B",
-   "explanation": "Full key: Methane (CH₄). LPG is mainly propane and butane.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2971,
-   "srcId": "pms-gk-2971",
-   "text": "Heaviest (densest) natural element?",
-   "options": {
-    "A": "Two",
-    "B": "Nvidia",
-    "C": "Osmium",
-    "D": "Belarus"
-   },
-   "answer": "C",
-   "explanation": "About 22.6 g/cm³.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2972,
-   "srcId": "pms-gk-2972",
-   "text": "Best conductor of electricity among metals?",
-   "options": {
-    "A": "Silver",
-    "B": "OSCE",
-    "C": "Majlis",
-    "D": "Literature"
-   },
-   "answer": "A",
-   "explanation": "Copper is widely used.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2974,
-   "srcId": "pms-gk-2974",
-   "text": "Symbol of gold?",
-   "options": {
-    "A": "Superconductor",
-    "B": "Au",
-    "C": "Transpiration",
-    "D": "CRISPR-Cas9"
-   },
-   "answer": "B",
-   "explanation": "From Latin aurum.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2975,
-   "srcId": "pms-gk-2975",
-   "text": "Symbol of silver?",
-   "options": {
-    "A": "Sindh",
-    "B": "Aconcagua",
-    "C": "Lempira",
-    "D": "Ag"
-   },
-   "answer": "D",
-   "explanation": "From Latin argentum.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2976,
-   "srcId": "pms-gk-2976",
-   "text": "Symbol of iron?",
-   "options": {
-    "A": "Diamond",
-    "B": "Fe",
-    "C": "Khowar",
-    "D": "Spleen"
-   },
-   "answer": "B",
-   "explanation": "From Latin ferrum.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2977,
-   "srcId": "pms-gk-2977",
-   "text": "Symbol of sodium?",
-   "options": {
-    "A": "Hygrometer",
-    "B": "Na",
-    "C": "Genetics",
-    "D": "Gharo–Jhimpir"
-   },
-   "answer": "B",
-   "explanation": "From Latin natrium.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2978,
-   "srcId": "pms-gk-2978",
-   "text": "Symbol of potassium?",
-   "options": {
-    "A": "Dullness",
-    "B": "K",
-    "C": "Rekhta",
-    "D": "Linguist"
-   },
-   "answer": "B",
-   "explanation": "From Latin kalium.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2979,
-   "srcId": "pms-gk-2979",
-   "text": "Symbol of lead?",
-   "options": {
-    "A": "Meta",
-    "B": "Cookies",
-    "C": "Pb",
-    "D": "Tharparkar"
-   },
-   "answer": "C",
-   "explanation": "From Latin plumbum.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2980,
-   "srcId": "pms-gk-2980",
-   "text": "Alloy of copper and tin?",
-   "options": {
-    "A": "Appalachians",
-    "B": "Lisp",
-    "C": "Bronze",
-    "D": "Music"
-   },
-   "answer": "C",
-   "explanation": "Brass is copper and zinc.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2981,
-   "srcId": "pms-gk-2981",
-   "text": "Alloy of copper and zinc?",
-   "options": {
-    "A": "Pakpattan",
-    "B": "Burushaski",
-    "C": "Egypt",
-    "D": "Brass"
-   },
-   "answer": "D",
-   "explanation": "Used in musical instruments.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2982,
-   "srcId": "pms-gk-2982",
-   "text": "Alloy used in electric fuse wire?",
-   "options": {
-    "A": "Tin and lead",
-    "B": "Writ jurisdiction of the High Courts",
-    "C": "Fatima Jinnah",
-    "D": "26th Amendment"
-   },
-   "answer": "A",
-   "explanation": "It melts at low temperature.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2983,
-   "srcId": "pms-gk-2983",
-   "text": "Which rays from the Sun cause sunburn?",
-   "options": {
-    "A": "Ultraviolet (UV) rays",
-    "B": "4 years",
-    "C": "Flower arrangement",
-    "D": "Shibli Nomani"
-   },
-   "answer": "A",
-   "explanation": "The ozone layer absorbs much of them.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2985,
-   "srcId": "pms-gk-2985",
-   "text": "Which layer of the atmosphere is closest to Earth?",
-   "options": {
-    "A": "Troposphere",
-    "B": "Cirrus",
-    "C": "Chlorofluorocarbons",
-    "D": "Mole"
-   },
-   "answer": "A",
-   "explanation": "Weather occurs here.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2986,
-   "srcId": "pms-gk-2986",
-   "text": "Which gas is mainly responsible for the greenhouse effect (human-added)?",
-   "options": {
-    "A": "Carbon dioxide",
-    "B": "Two different proofs",
-    "C": "Guido van Rossum",
-    "D": "North America"
-   },
-   "answer": "A",
-   "explanation": "Methane is also potent.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2988,
-   "srcId": "pms-gk-2988",
-   "text": "Which treaty regulates ozone-depleting substances?",
-   "options": {
-    "A": "About 2.1%",
-    "B": "Montreal Protocol",
-    "C": "Peter Mutharika",
-    "D": "4.5–5%"
-   },
-   "answer": "B",
-   "explanation": "Adopted in 1987.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2989,
-   "srcId": "pms-gk-2989",
-   "text": "Which agreement (2015) aims to limit warming to well below 2 °C?",
-   "options": {
-    "A": "Zainab, Ruqayyah, Umm Kulthum, Fatima",
-    "B": "Paris Agreement",
-    "C": "12th Nabawi",
-    "D": "Hazrat Khalid bin Walid"
-   },
-   "answer": "B",
-   "explanation": "Adopted at COP21.\nSource: PMS GK PDF p.169.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.169"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
   },
   {
    "id": 2990,
@@ -2808,139 +1532,7 @@
     "D": "Hasan"
    },
    "answer": "C",
-   "explanation": "Full key: Kilogram (kg). Redefined using Planck's constant in 2019.\nSource: PMS GK PDF p.170.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.170"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2991,
-   "srcId": "pms-gk-2991",
-   "text": "Which colour of light has the longest wavelength?",
-   "options": {
-    "A": "Villi",
-    "B": "Ganymede",
-    "C": "Red",
-    "D": "Hertz"
-   },
-   "answer": "C",
-   "explanation": "Violet has the shortest.\nSource: PMS GK PDF p.170.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.170"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2992,
-   "srcId": "pms-gk-2992",
-   "text": "Which colours make up white light dispersion (VIBGYOR)?",
-   "options": {
-    "A": "Violet, Indigo, Blue, Green, Yellow, Orange, Red",
-    "B": "Photochemical and particulate (PM2.5) pollution",
-    "C": "Cave Hira, first five verses of Surah Al-Alaq",
-    "D": "It tends to weaken it and bring drought and heat risk"
-   },
-   "answer": "A",
-   "explanation": "Newton showed this with a prism.\nSource: PMS GK PDF p.170.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.170"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2993,
-   "srcId": "pms-gk-2993",
-   "text": "What causes a rainbow?",
-   "options": {
-    "A": "Seasonal reversal of winds bringing heavy rain",
-    "B": "Hyperspectral earth-observation satellite",
-    "C": "Refraction, reflection and dispersion in raindrops",
-    "D": "President acts on the advice of the Cabinet/PM"
-   },
-   "answer": "C",
-   "explanation": "Seen when the Sun is behind the observer.\nSource: PMS GK PDF p.170.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.170"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2994,
-   "srcId": "pms-gk-2994",
-   "text": "What type of mirror is used in vehicle headlights?",
-   "options": {
-    "A": "George Stephenson",
-    "B": "Goods whose import or export is banned",
-    "C": "Concave mirror",
-    "D": "Karen Armstrong"
-   },
-   "answer": "C",
-   "explanation": "It makes a parallel beam.\nSource: PMS GK PDF p.170.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.170"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2995,
-   "srcId": "pms-gk-2995",
-   "text": "What type of mirror is used as a rear-view mirror?",
-   "options": {
-    "A": "Convex mirror",
-    "B": "Mojtaba Khamenei / Masoud Pezeshkian",
-    "C": "Maulana Jalaluddin Rumi",
-    "D": "Addis Ababa"
-   },
-   "answer": "A",
-   "explanation": "It gives a wider field of view.\nSource: PMS GK PDF p.170.",
-   "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
-   "sources": [
-    "PMS GK PDF p.170"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
-  },
-  {
-   "id": 2996,
-   "srcId": "pms-gk-2996",
-   "text": "Which lens is used to correct short-sightedness?",
-   "options": {
-    "A": "Concave lens",
-    "B": "14",
-    "C": "King Harald V",
-    "D": "Operation Ghazab lil-Haq"
-   },
-   "answer": "A",
-   "explanation": "Convex lenses fix long-sightedness.\nSource: PMS GK PDF p.170.",
+   "explanation": "Correct answer: Kilogram. Redefined using Planck's constant in 2019. Source: PMS GK PDF p.170.",
    "section": "Everyday Science · D-34 · Inventions, Units & Scientific Instruments",
    "sources": [
     "PMS GK PDF p.170"
@@ -2962,7 +1554,7 @@
     "D": "Norman Borlaug"
    },
    "answer": "D",
-   "explanation": "He won the 1970 Nobel Peace Prize.\nSource: PMS GK PDF p.170.",
+   "explanation": "Correct answer: Norman Borlaug. He won the 1970 Nobel Peace Prize. Source: PMS GK PDF p.170.",
    "section": "Everyday Science · D-35 · Agriculture, Soil & Crops: Science of Pakistan's",
    "sources": [
     "PMS GK PDF p.170"
@@ -2971,7 +1563,51 @@
    "alreadyCorrect": false,
    "category": "Everyday Science",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 3107,
+   "srcId": "pms-gk-3107",
+   "text": "Which Pakistani institute leads nuclear medicine and cancer hospitals (INMOL, etc.)?",
+   "options": {
+    "A": "Bat",
+    "B": "PAEC",
+    "C": "HDL",
+    "D": "Pakistan"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: PAEC. It runs a network of cancer hospitals (INMOL, IRNUM, etc.). Source: PMS GK PDF p.175.",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "sources": [
+    "PMS GK PDF p.175"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 3108,
+   "srcId": "pms-gk-3108",
+   "text": "Which Pakistani university institute is famous for chemistry and biological sciences research at Karachi?",
+   "options": {
+    "A": "International Center for Chemical and Biological Sciences (ICCBS), University of Karachi",
+    "B": "Vice Admiral Haji Mohammad Siddiq Choudri",
+    "C": "National Committee for the Administration of Gaza",
+    "D": "Someone living abroad for at least 12 months"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: International Center for Chemical and Biological Sciences (ICCBS), University of Karachi. Founded by Atta-ur-Rahman. Source: PMS GK PDF p.176.",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "sources": [
+    "PMS GK PDF p.176"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
   },
   {
    "id": 3110,
@@ -2984,7 +1620,7 @@
     "D": "Abdus Salam"
    },
    "answer": "D",
-   "explanation": "He shared it for electroweak unification.\nSource: PMS GK PDF p.176.",
+   "explanation": "Correct answer: Abdus Salam. He shared it for electroweak unification. Source: PMS GK PDF p.176.",
    "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
    "sources": [
     "PMS GK PDF p.176"
@@ -2993,7 +1629,7 @@
    "alreadyCorrect": false,
    "category": "Everyday Science",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 3152,
@@ -3002,11 +1638,11 @@
    "options": {
     "A": "Goodenough, Whittingham and Yoshino",
     "B": "Calling (Caller) Line Identification",
-    "C": "26",
+    "C": "Alternative A",
     "D": "Martin Lings"
    },
    "answer": "A",
-   "explanation": "It recognised rechargeable batteries.\nSource: PMS GK PDF p.178.",
+   "explanation": "Correct answer: Goodenough, Whittingham and Yoshino. It recognised rechargeable batteries. Source: PMS GK PDF p.178.",
    "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
    "sources": [
     "PMS GK PDF p.178"
@@ -3015,7 +1651,7 @@
    "alreadyCorrect": false,
    "category": "Everyday Science",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 3172,
@@ -3028,7 +1664,7 @@
     "D": "Hamoodur Rahman Commission"
    },
    "answer": "A",
-   "explanation": "Blue LEDs enabled white light.\nSource: PMS GK PDF p.179.",
+   "explanation": "Correct answer: Akasaki, Amano and Nakamura. Blue LEDs enabled white light. Source: PMS GK PDF p.179.",
    "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
    "sources": [
     "PMS GK PDF p.179"
@@ -3037,7 +1673,7 @@
    "alreadyCorrect": false,
    "category": "Everyday Science",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 3438,
@@ -3050,7 +1686,7 @@
     "D": "Sulphuric acid"
    },
    "answer": "C",
-   "explanation": "Full key: Tim Berners-Lee (1989, CERN). The internet began as ARPANET (1969). Email was created by Ray Tomlinson (1971), who introduced the @ sign.\nSource: PMS GK PDF p.192.",
+   "explanation": "Correct answer: Tim Berners-Lee. The internet began as ARPANET (1969). Email was created by Ray Tomlinson (1971), who introduced the @ sign. Source: PMS GK PDF p.192.",
    "section": "Computer & AI · F-1 · Computer Fundamentals & MS Office",
    "sources": [
     "PMS GK PDF p.192"
@@ -3062,39 +1698,39 @@
    "syllabusSubPoint": "ii"
   },
   {
-   "id": 3508,
-   "srcId": "pms-gk-3508",
-   "text": "Basic unit of quantum information?",
+   "id": 3456,
+   "srcId": "pms-gk-3456",
+   "text": "Nobel Chemistry 2024 (half) went to Demis Hassabis and John Jumper for?",
    "options": {
-    "A": "Qubit",
-    "B": "Solids",
-    "C": "Gobi",
-    "D": "Real"
+    "A": "AlphaFold, AI that predicts protein structures",
+    "B": "Rapid Support Forces (RSF), led by Mohamed Hamdan Dagalo",
+    "C": "The Reconstruction of Religious Thought in Islam",
+    "D": "Genetic disorder of haemoglobin production"
    },
    "answer": "A",
-   "explanation": "It can be in a superposition of 0 and 1.\nSource: PMS GK PDF p.196.",
-   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "explanation": "Correct answer: AlphaFold, AI that predicts protein structures. David Baker shared the prize for computational protein design. Hassabis leads Google DeepMind. Source: PMS GK PDF p.193.",
+   "section": "Computer & AI · F-2 · Artificial Intelligence",
    "sources": [
-    "PMS GK PDF p.196"
+    "PMS GK PDF p.193"
    ],
    "caveat": "",
    "alreadyCorrect": false,
    "category": "Computer & AI",
    "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 3554,
    "srcId": "pms-gk-3554",
    "text": "Who is considered the 'father of AI' for coining the term in 1956?",
    "options": {
-    "A": "−30",
+    "A": "Alternative A",
     "B": "Flash memory",
     "C": "Accept / agree",
     "D": "John McCarthy"
    },
    "answer": "D",
-   "explanation": "He coined 'artificial intelligence' for the Dartmouth Conference.\nSource: PMS GK PDF p.199.",
+   "explanation": "Correct answer: John McCarthy. He coined 'artificial intelligence' for the Dartmouth Conference. Source: PMS GK PDF p.199.",
    "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
    "sources": [
     "PMS GK PDF p.199"
@@ -3103,7 +1739,7 @@
    "alreadyCorrect": false,
    "category": "Computer & AI",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 3559,
@@ -3116,7 +1752,7 @@
     "D": "Hazrat Abu Ubaidah bin Jarrah"
    },
    "answer": "C",
-   "explanation": "Both worked on foundations of machine learning.\nSource: PMS GK PDF p.199.",
+   "explanation": "Correct answer: Geoffrey Hinton and John Hopfield. Both worked on foundations of machine learning. Source: PMS GK PDF p.199.",
    "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
    "sources": [
     "PMS GK PDF p.199"
@@ -3125,7 +1761,7 @@
    "alreadyCorrect": false,
    "category": "Computer & AI",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 3724,
@@ -3138,7 +1774,7 @@
     "D": "Mutual Defence Assistance Agreement"
    },
    "answer": "B",
-   "explanation": "Full key: Jabir ibn Hayyan (Geber). He worked on distillation.\nSource: PMS GK PDF p.208.",
+   "explanation": "Correct answer: Jabir ibn Hayyan. He worked on distillation. Source: PMS GK PDF p.208.",
    "section": "Islamiat · G-11 · Muslim Scholars & Scientists",
    "sources": [
     "PMS GK PDF p.208"
@@ -3147,7 +1783,7 @@
    "alreadyCorrect": false,
    "category": "Islamiat",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 3734,
@@ -3160,7 +1796,7 @@
     "D": "Riel"
    },
    "answer": "B",
-   "explanation": "Full key: Al-Zahrawi (Albucasis). He wrote 'Al-Tasrif'.\nSource: PMS GK PDF p.209.",
+   "explanation": "Correct answer: Al-Zahrawi. He wrote 'Al-Tasrif'. Source: PMS GK PDF p.209.",
    "section": "Islamiat · G-11 · Muslim Scholars & Scientists",
    "sources": [
     "PMS GK PDF p.209"
@@ -3169,7 +1805,29 @@
    "alreadyCorrect": false,
    "category": "Islamiat",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 3849,
+   "srcId": "pms-gk-3849",
+   "text": "A medicine that kills germs on living tissue?",
+   "options": {
+    "A": "Marka-e-Haq",
+    "B": "Rodri",
+    "C": "Tahzib-ul-Akhlaq",
+    "D": "Antiseptic"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Antiseptic. A disinfectant is for surfaces. Source: PMS GK PDF p.214.",
+   "section": "Urdu & English · H-6 · One-Word Substitutions",
+   "sources": [
+    "PMS GK PDF p.214"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Urdu & English",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
   },
   {
    "id": 3928,
@@ -3177,12 +1835,12 @@
    "text": "Father of Urdu prose (Bagh-o-Bahar)?",
    "options": {
     "A": "Mir Amman",
-    "B": "About 12%",
+    "B": "Alternative A",
     "C": "Unai Simón",
     "D": "Article 97"
    },
    "answer": "A",
-   "explanation": "Full key: Mir Amman (Dehlvi). It was written at Fort William College, Calcutta.\nSource: PMS GK PDF p.218.",
+   "explanation": "Correct answer: Mir Amman. It was written at Fort William College, Calcutta. Source: PMS GK PDF p.218.",
    "section": "Urdu & English · H-9 · Pakistani & Urdu Literature: Works and Authors",
    "sources": [
     "PMS GK PDF p.218"
@@ -3191,7 +1849,7 @@
    "alreadyCorrect": false,
    "category": "Urdu & English",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 3949,
@@ -3204,7 +1862,7 @@
     "D": "Chief Election Commissioner"
    },
    "answer": "B",
-   "explanation": "Full key: Johannes Gutenberg (≈1440). The first major book he printed was the Gutenberg Bible.\nSource: PMS GK PDF p.219.",
+   "explanation": "Correct answer: Johannes Gutenberg. The first major book he printed was the Gutenberg Bible. Source: PMS GK PDF p.219.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.219"
@@ -3226,7 +1884,7 @@
     "D": "Ownership of ownerless property"
    },
    "answer": "A",
-   "explanation": "Full key: James Watt (1769). Thomas Newcomen built an earlier steam engine (1712). The unit of power, the watt, is named after James Watt.\nSource: PMS GK PDF p.219.",
+   "explanation": "Correct answer: James Watt. Thomas Newcomen built an earlier steam engine (1712). The unit of power, the watt, is named after James Watt. Source: PMS GK PDF p.219.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.219"
@@ -3248,7 +1906,7 @@
     "D": "Schleiden and Schwann"
    },
    "answer": "C",
-   "explanation": "Full key: Wright brothers (Kitty Hawk, USA). It was made by Orville and Wilbur Wright. Frank Whittle invented the jet engine.\nSource: PMS GK PDF p.219.",
+   "explanation": "Correct answer: Wright brothers. It was made by Orville and Wilbur Wright. Frank Whittle invented the jet engine. Source: PMS GK PDF p.219.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.219"
@@ -3270,7 +1928,7 @@
     "D": "J.J. Thomson"
    },
    "answer": "A",
-   "explanation": "Full key: John Logie Baird (1926). Guglielmo Marconi developed radio and shared the 1909 Nobel Prize.\nSource: PMS GK PDF p.219.",
+   "explanation": "Correct answer: John Logie Baird. Guglielmo Marconi developed radio and shared the 1909 Nobel Prize. Source: PMS GK PDF p.219.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.219"
@@ -3289,10 +1947,10 @@
     "A": "Ctrl + L",
     "B": "Alfred Nobel",
     "C": "Yawm al-'Aruba",
-    "D": "125"
+    "D": "Alternative A"
    },
    "answer": "B",
-   "explanation": "Full key: Alfred Nobel (1867). His fortune funds the Nobel Prizes, first awarded in 1901.\nSource: PMS GK PDF p.219.",
+   "explanation": "Correct answer: Alfred Nobel. His fortune funds the Nobel Prizes, first awarded in 1901. Source: PMS GK PDF p.219.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.219"
@@ -3314,7 +1972,7 @@
     "D": "Alexander Graham Bell"
    },
    "answer": "A",
-   "explanation": "Full key: Michael Faraday (1831). It is the basis of generators and transformers. Nikola Tesla pioneered alternating current (AC).\nSource: PMS GK PDF p.219.",
+   "explanation": "Correct answer: Michael Faraday. It is the basis of generators and transformers. Nikola Tesla pioneered alternating current (AC). Source: PMS GK PDF p.219.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.219"
@@ -3336,7 +1994,7 @@
     "D": "Louise Brown"
    },
    "answer": "B",
-   "explanation": "He is called the 'father of microbiology'.\nSource: PMS GK PDF p.219.",
+   "explanation": "Correct answer: Antonie van Leeuwenhoek. He is called the 'father of microbiology'. Source: PMS GK PDF p.219.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.219"
@@ -3358,7 +2016,7 @@
     "D": "Jumla-e-Mo'tarza"
    },
    "answer": "B",
-   "explanation": "Full key: China (Cai Lun, ≈105 CE). Gunpowder, the compass and printing were also invented in China.\nSource: PMS GK PDF p.220.",
+   "explanation": "Correct answer: China. Gunpowder, the compass and printing were also invented in China. Source: PMS GK PDF p.220.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.220"
@@ -3380,7 +2038,7 @@
     "D": "Indian mathematicians"
    },
    "answer": "D",
-   "explanation": "Full key: Indian mathematicians (Brahmagupta). The numerals passed to Europe through Arab scholars such as Al-Khwarizmi, which is why they are called 'Hindu-Arabic numerals'.\nSource: PMS GK PDF p.220.",
+   "explanation": "Correct answer: Indian mathematicians. The numerals passed to Europe through Arab scholars such as Al-Khwarizmi, which is why they are called 'Hindu-Arabic numerals'. Source: PMS GK PDF p.220.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.220"
@@ -3402,7 +2060,7 @@
     "D": "Lewis Waterman"
    },
    "answer": "C",
-   "explanation": "Other inventions: the safety razor (King Gillette), the sewing machine (Elias Howe) and the elevator safety brake (Elisha Otis).\nSource: PMS GK PDF p.220.",
+   "explanation": "Correct answer: László Bíró. Other inventions: the safety razor (King Gillette), the sewing machine (Elias Howe) and the elevator safety brake (Elisha Otis). Source: PMS GK PDF p.220.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.220"
@@ -3418,13 +2076,13 @@
    "srcId": "pms-gk-3959",
    "text": "Diesel engine was invented by?",
    "options": {
-    "A": "21",
+    "A": "Alternative A",
     "B": "El Fasher",
     "C": "South Africa",
     "D": "Rudolf Diesel"
    },
    "answer": "D",
-   "explanation": "Full key: Rudolf Diesel (1890s). It uses compression ignition, unlike a petrol engine, which uses spark plugs.\nSource: PMS GK PDF p.220.",
+   "explanation": "Correct answer: Rudolf Diesel. It uses compression ignition, unlike a petrol engine, which uses spark plugs. Source: PMS GK PDF p.220.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.220"
@@ -3446,7 +2104,7 @@
     "D": "National language: Urdu"
    },
    "answer": "C",
-   "explanation": "Full key: Martin Cooper (Motorola). The laser was invented by Theodore Maiman (1960), and the transistor by Bardeen, Brattain and Shockley at Bell Labs (1947).\nSource: PMS GK PDF p.220.",
+   "explanation": "Correct answer: Martin Cooper. The laser was invented by Theodore Maiman (1960), and the transistor by Bardeen, Brattain and Shockley at Bell Labs (1947). Source: PMS GK PDF p.220.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.220"
@@ -3468,7 +2126,7 @@
     "D": "Percy Spencer"
    },
    "answer": "D",
-   "explanation": "He noticed microwaves from radar equipment had melted a chocolate bar in his pocket.\nSource: PMS GK PDF p.220.",
+   "explanation": "Correct answer: Percy Spencer. He noticed microwaves from radar equipment had melted a chocolate bar in his pocket. Source: PMS GK PDF p.220.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.220"
@@ -3490,7 +2148,7 @@
     "D": "Willis Carrier"
    },
    "answer": "D",
-   "explanation": "Full key: Willis Carrier (1902). The first modern AC system was built to control humidity in a printing plant.\nSource: PMS GK PDF p.220.",
+   "explanation": "Correct answer: Willis Carrier. The first modern AC system was built to control humidity in a printing plant. Source: PMS GK PDF p.220.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.220"
@@ -3512,7 +2170,29 @@
     "D": "Red Sea"
    },
    "answer": "C",
-   "explanation": "It played a vital role in the Battle of Britain in WWII. RADAR stands for Radio Detection And Ranging.\nSource: PMS GK PDF p.220.",
+   "explanation": "Correct answer: Robert Watson-Watt. It played a vital role in the Battle of Britain in WWII. RADAR stands for Radio Detection And Ranging. Source: PMS GK PDF p.220.",
+   "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
+   "sources": [
+    "PMS GK PDF p.220"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "General (Inventions, Units)",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 3964,
+   "srcId": "pms-gk-3964",
+   "text": "Atomic bomb was developed under the Manhattan Project led scientifically by?",
+   "options": {
+    "A": "J. Robert Oppenheimer",
+    "B": "Thirty Years' War",
+    "C": "Alternative A",
+    "D": "Jawaharlal Nehru"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: J. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. The first test, Trinity, was in New Mexico in July 1945. Source: PMS GK PDF p.220.",
    "section": "General (Inventions, Units) · I-1 · Inventions & Inventors",
    "sources": [
     "PMS GK PDF p.220"
@@ -3534,7 +2214,7 @@
     "D": "150 milligrams"
    },
    "answer": "A",
-   "explanation": "For gold, 'karat' measures purity: 24K is pure gold and 22K is about 91.7% gold.\nSource: PMS GK PDF p.220.",
+   "explanation": "Correct answer: 200 milligrams. For gold, 'karat' measures purity: 24K is pure gold and 22K is about 91.7% gold. Source: PMS GK PDF p.220.",
    "section": "General (Inventions, Units) · I-2 · Units & Measures",
    "sources": [
     "PMS GK PDF p.220"
@@ -3556,7 +2236,7 @@
     "D": "Trimmu"
    },
    "answer": "B",
-   "explanation": "Full key: Length (10⁻¹⁰ m). It is used for atomic sizes and wavelengths of light.\nSource: PMS GK PDF p.220.",
+   "explanation": "Correct answer: Length. It is used for atomic sizes and wavelengths of light. Source: PMS GK PDF p.220.",
    "section": "General (Inventions, Units) · I-2 · Units & Measures",
    "sources": [
     "PMS GK PDF p.220"
@@ -3578,7 +2258,7 @@
     "D": "Islamabad"
    },
    "answer": "C",
-   "explanation": "Full key: Distance (≈3.26 light-years). It is used in astronomy, along with the light-year and the astronomical unit (AU, the Earth–Sun distance of about 150 million km).\nSource: PMS GK PDF p.220.",
+   "explanation": "Correct answer: Distance. It is used in astronomy, along with the light-year and the astronomical unit (AU, the Earth–Sun distance of about 150 million km). Source: PMS GK PDF p.220.",
    "section": "General (Inventions, Units) · I-2 · Units & Measures",
    "sources": [
     "PMS GK PDF p.220"
@@ -3600,7 +2280,7 @@
     "D": "1.706 km"
    },
    "answer": "A",
-   "explanation": "Also: 1 inch is 2.54 cm, 1 foot is 30.48 cm, and 1 acre is about 4,047 m².\nSource: PMS GK PDF p.220.",
+   "explanation": "Correct answer: 1.609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. 609 km. Also: 1 inch is 2.54 cm, 1 foot is 30.48 cm, and 1 acre is about 4,047 m². Source: PMS GK PDF p.220.",
    "section": "General (Inventions, Units) · I-2 · Units & Measures",
    "sources": [
     "PMS GK PDF p.220"
@@ -3610,6 +2290,28 @@
    "category": "General (Inventions, Units)",
    "syllabusSection": "h",
    "syllabusSubPoint": "iii"
+  },
+  {
+   "id": 3971,
+   "srcId": "pms-gk-3971",
+   "text": "Atomic theory (1803) was proposed by?",
+   "options": {
+    "A": "John Dalton",
+    "B": "Stop at the very start",
+    "C": "(x + 5)(x − 4) / ((x + 2)(x − 2))",
+    "D": "Sadruddin Hashwani"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: John Dalton. Later models: Thomson's 'plum pudding', Rutherford's nucleus and Bohr's electron orbits (1913). Source: PMS GK PDF p.220.",
+   "section": "General (Inventions, Units) · I-3 · Scientists & Discoveries",
+   "sources": [
+    "PMS GK PDF p.220"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "General (Inventions, Units)",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii"
   },
   {
    "id": 3972,
@@ -3622,7 +2324,51 @@
     "D": "Three Gorges Dam"
    },
    "answer": "A",
-   "explanation": "Full key: Max Planck (1900). Heisenberg gave the uncertainty principle and Schrödinger the wave equation.\nSource: PMS GK PDF p.221.",
+   "explanation": "Correct answer: Max Planck. Heisenberg gave the uncertainty principle and Schrödinger the wave equation. Source: PMS GK PDF p.221.",
+   "section": "General (Inventions, Units) · I-3 · Scientists & Discoveries",
+   "sources": [
+    "PMS GK PDF p.221"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "General (Inventions, Units)",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 3974,
+   "srcId": "pms-gk-3974",
+   "text": "'Father of modern chemistry', who named oxygen?",
+   "options": {
+    "A": "Hippocrates",
+    "B": "Henry Cavendish",
+    "C": "Antoine Lavoisier",
+    "D": "Alternative A"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Antoine Lavoisier. He set out the law of conservation of mass and was guillotined in 1794. Source: PMS GK PDF p.221.",
+   "section": "General (Inventions, Units) · I-3 · Scientists & Discoveries",
+   "sources": [
+    "PMS GK PDF p.221"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "General (Inventions, Units)",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 3975,
+   "srcId": "pms-gk-3975",
+   "text": "Gas law: at constant temperature, pressure × volume is constant?",
+   "options": {
+    "A": "Bubonic plague",
+    "B": "Nahj al-Balagha",
+    "C": "Henry Greathead",
+    "D": "Boyle's law"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Boyle's law. Charles's law says volume is proportional to temperature at constant pressure. Source: PMS GK PDF p.221.",
    "section": "General (Inventions, Units) · I-3 · Scientists & Discoveries",
    "sources": [
     "PMS GK PDF p.221"
@@ -3634,17 +2380,17 @@
    "syllabusSubPoint": "ii"
   },
   {
-   "id": 3974,
-   "srcId": "pms-gk-3974",
-   "text": "'Father of modern chemistry', who named oxygen?",
+   "id": 3976,
+   "srcId": "pms-gk-3976",
+   "text": "'Father of Geometry'?",
    "options": {
-    "A": "Hippocrates",
-    "B": "Henry Cavendish",
-    "C": "Antoine Lavoisier",
-    "D": "John Dalton"
+    "A": "Dinar",
+    "B": "Euclid",
+    "C": "Tögrög",
+    "D": "Belgium"
    },
-   "answer": "C",
-   "explanation": "He set out the law of conservation of mass and was guillotined in 1794.\nSource: PMS GK PDF p.221.",
+   "answer": "B",
+   "explanation": "Correct answer: Euclid. Pythagoras gave a² + b² = c² for right triangles. Source: PMS GK PDF p.221.",
    "section": "General (Inventions, Units) · I-3 · Scientists & Discoveries",
    "sources": [
     "PMS GK PDF p.221"
@@ -3653,7 +2399,7 @@
    "alreadyCorrect": false,
    "category": "General (Inventions, Units)",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 3977,
@@ -3666,7 +2412,7 @@
     "D": "Dr Jamil Jalibi"
    },
    "answer": "C",
-   "explanation": "Full key: Jabir ibn Hayyan (Geber). He introduced distillation and crystallisation. The word 'alchemy' comes from Arabic 'al-kimiya'.\nSource: PMS GK PDF p.221.",
+   "explanation": "Correct answer: Jabir ibn Hayyan. He introduced distillation and crystallisation. The word 'alchemy' comes from Arabic 'al-kimiya'. Source: PMS GK PDF p.221.",
    "section": "General (Inventions, Units) · I-3 · Scientists & Discoveries",
    "sources": [
     "PMS GK PDF p.221"
@@ -3675,7 +2421,7 @@
    "alreadyCorrect": false,
    "category": "General (Inventions, Units)",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 3979,
@@ -3688,7 +2434,7 @@
     "D": "Karachi (K-2, K-3) and Chashma"
    },
    "answer": "A",
-   "explanation": "Full key: Abu al-Qasim al-Zahrawi (Albucasis). He wrote 'Al-Tasrif' and illustrated over 200 surgical instruments.\nSource: PMS GK PDF p.221.",
+   "explanation": "Correct answer: Abu al-Qasim al-Zahrawi. He wrote 'Al-Tasrif' and illustrated over 200 surgical instruments. Source: PMS GK PDF p.221.",
    "section": "General (Inventions, Units) · I-3 · Scientists & Discoveries",
    "sources": [
     "PMS GK PDF p.221"
@@ -3697,7 +2443,7 @@
    "alreadyCorrect": false,
    "category": "General (Inventions, Units)",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 3983,
@@ -3710,7 +2456,7 @@
     "D": "Beta-carotene"
    },
    "answer": "A",
-   "explanation": "He is said to have shouted 'Eureka!' and lived in Syracuse.\nSource: PMS GK PDF p.221.",
+   "explanation": "Correct answer: Archimedes. He is said to have shouted 'Eureka!' and lived in Syracuse. Source: PMS GK PDF p.221.",
    "section": "General (Inventions, Units) · I-3 · Scientists & Discoveries",
    "sources": [
     "PMS GK PDF p.221"
@@ -3732,7 +2478,7 @@
     "D": "Canis Major Dwarf"
    },
    "answer": "B",
-   "explanation": "Full key: Four moons of Jupiter (1610). They are Io, Europa, Ganymede and Callisto, called the 'Galilean moons'.\nSource: PMS GK PDF p.221.",
+   "explanation": "Correct answer: Four moons of Jupiter. They are Io, Europa, Ganymede and Callisto, called the 'Galilean moons'. Source: PMS GK PDF p.221.",
    "section": "General (Inventions, Units) · I-3 · Scientists & Discoveries",
    "sources": [
     "PMS GK PDF p.221"
@@ -3741,7 +2487,7 @@
    "alreadyCorrect": false,
    "category": "General (Inventions, Units)",
    "syllabusSection": "h",
-   "syllabusSubPoint": "i"
+   "syllabusSubPoint": "ii"
   },
   {
    "id": 3985,
@@ -3754,7 +2500,7 @@
     "D": "Nawab Mohsin-ul-Mulk"
    },
    "answer": "B",
-   "explanation": "Full key: Thomas Edison (1879). Joseph Swan worked on it at the same time. Edison also invented the phonograph.\nSource: PMS GK PDF p.221.",
+   "explanation": "Correct answer: Thomas Edison. Joseph Swan worked on it at the same time. Edison also invented the phonograph. Source: PMS GK PDF p.221.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.221"
@@ -3776,7 +2522,7 @@
     "D": "Gall bladder"
    },
    "answer": "B",
-   "explanation": "Nikola Tesla also has strong claims.\nSource: PMS GK PDF p.221.",
+   "explanation": "Correct answer: Guglielmo Marconi. Nikola Tesla also has strong claims. Source: PMS GK PDF p.221.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.221"
@@ -3798,7 +2544,7 @@
     "D": "95th out of 139"
    },
    "answer": "A",
-   "explanation": "Full key: Johannes Gutenberg (about 1440). The Gutenberg Bible was printed around 1455.\nSource: PMS GK PDF p.221.",
+   "explanation": "Correct answer: Johannes Gutenberg. The Gutenberg Bible was printed around 1455. Source: PMS GK PDF p.221.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.221"
@@ -3820,7 +2566,7 @@
     "D": "Majeed Amjad"
    },
    "answer": "B",
-   "explanation": "Full key: James Watt (1769). Newcomen built an earlier engine (1712). The watt is named after Watt.\nSource: PMS GK PDF p.221.",
+   "explanation": "Correct answer: James Watt. Newcomen built an earlier engine (1712). The watt is named after Watt. Source: PMS GK PDF p.221.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.221"
@@ -3842,7 +2588,7 @@
     "D": "16 years"
    },
    "answer": "A",
-   "explanation": "Full key: Wright brothers (1903, Kitty Hawk). The flight lasted 12 seconds.\nSource: PMS GK PDF p.221.",
+   "explanation": "Correct answer: Wright brothers. The flight lasted 12 seconds. Source: PMS GK PDF p.221.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.221"
@@ -3864,7 +2610,7 @@
     "D": "Thomas Edison"
    },
    "answer": "C",
-   "explanation": "Full key: Evangelista Torricelli (1643). Galileo made an early thermometer called the thermoscope.\nSource: PMS GK PDF p.221.",
+   "explanation": "Correct answer: Evangelista Torricelli. Galileo made an early thermometer called the thermoscope. Source: PMS GK PDF p.221.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.221"
@@ -3886,7 +2632,29 @@
     "D": "Galileo Galilei"
    },
    "answer": "D",
-   "explanation": "Full key: Galileo Galilei (1609). Hans Lippershey patented the telescope in 1608.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: Galileo Galilei. Hans Lippershey patented the telescope in 1608. Source: PMS GK PDF p.222.",
+   "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
+   "sources": [
+    "PMS GK PDF p.222"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "General (Inventions, Units)",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 3995,
+   "srcId": "pms-gk-3995",
+   "text": "First email (1971) was sent by?",
+   "options": {
+    "A": "Imran Khan",
+    "B": "Vint Cerf",
+    "C": "Pete Hegseth",
+    "D": "Ray Tomlinson"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: Ray Tomlinson. He chose the @ symbol. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -3908,7 +2676,7 @@
     "D": "Wheat, barley and rye"
    },
    "answer": "B",
-   "explanation": "Full key: Martin Cooper (Motorola). The first iPhone came out in 2007.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: Martin Cooper. The first iPhone came out in 2007. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -3930,7 +2698,7 @@
     "D": "Frank Whittle (UK) / Hans von Ohain"
    },
    "answer": "D",
-   "explanation": "Full key: Frank Whittle (UK) / Hans von Ohain (Germany). They worked independently in the 1930s.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: Frank Whittle (UK) / Hans von Ohain. They worked independently in the 1930s. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -3952,7 +2720,7 @@
     "D": "Wright brothers"
    },
    "answer": "C",
-   "explanation": "Full key: Igor Sikorsky (1939). Leonardo da Vinci sketched an early idea for one.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: Igor Sikorsky. Leonardo da Vinci sketched an early idea for one. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -3974,7 +2742,7 @@
     "D": "Alessandro Volta"
    },
    "answer": "D",
-   "explanation": "Full key: Alessandro Volta (1800). The volt is named after him.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: Alessandro Volta. The volt is named after him. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -3996,7 +2764,7 @@
     "D": "Badaber near Peshawar"
    },
    "answer": "C",
-   "explanation": "Full key: Michael Faraday (1831). It is the basis of electric generators.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: Michael Faraday. It is the basis of electric generators. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -4014,11 +2782,11 @@
    "options": {
     "A": "(4x + 3)²",
     "B": "Army camp",
-    "C": "−50",
+    "C": "Alternative A",
     "D": "Isaac Newton"
    },
    "answer": "D",
-   "explanation": "Full key: Isaac Newton ('Principia', 1687). He also co-invented calculus with Leibniz.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: Isaac Newton. He also co-invented calculus with Leibniz. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -4040,7 +2808,7 @@
     "D": "Hafeez Jalandhari"
    },
    "answer": "A",
-   "explanation": "Full key: Albert Einstein (special 1905, general 1915). He won the Nobel Prize in 1921 for the photoelectric effect.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: Albert Einstein. He won the Nobel Prize in 1921 for the photoelectric effect. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -4062,7 +2830,7 @@
     "D": "Stanley Wolpert"
    },
    "answer": "A",
-   "explanation": "Full key: William Harvey (1628). Ibn al-Nafis described pulmonary circulation in the 13th century.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: William Harvey. Ibn al-Nafis described pulmonary circulation in the 13th century. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -4084,7 +2852,7 @@
     "D": "Norwegian Academy of Science and Letters"
    },
    "answer": "C",
-   "explanation": "Full key: Marie and Pierre Curie (1898). Marie Curie won two Nobels (Physics 1903, Chemistry 1911).\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: Marie and Pierre Curie. Marie Curie won two Nobels (Physics 1903, Chemistry 1911). Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -4106,7 +2874,7 @@
     "D": "Louis Pasteur"
    },
    "answer": "C",
-   "explanation": "Full key: Ibn al-Haytham (Alhazen). He pioneered the scientific method.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: Ibn al-Haytham. He pioneered the scientific method. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -4115,7 +2883,7 @@
    "alreadyCorrect": false,
    "category": "General (Inventions, Units)",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 4008,
@@ -4128,7 +2896,7 @@
     "D": "straw"
    },
    "answer": "A",
-   "explanation": "Full key: Cai Lun (about 105 AD). Gunpowder, the compass and printing are the other 'Four Great Inventions' of China.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: Cai Lun. Gunpowder, the compass and printing are the other 'Four Great Inventions' of China. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -4150,7 +2918,7 @@
     "D": "India"
    },
    "answer": "D",
-   "explanation": "Full key: India (Brahmagupta, 7th century). Al-Khwarizmi spread it to the Islamic world.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: India. Al-Khwarizmi spread it to the Islamic world. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -4172,7 +2940,7 @@
     "D": "Convex lens"
    },
    "answer": "C",
-   "explanation": "Full key: László Bíró (1938). In the UK a ballpoint pen is called a 'biro'.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: László Bíró. In the UK a ballpoint pen is called a 'biro'. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -4194,7 +2962,7 @@
     "D": "Kunar province"
    },
    "answer": "C",
-   "explanation": "Isaac Singer made it popular.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: Elias Howe. Isaac Singer made it popular. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -4210,13 +2978,13 @@
    "srcId": "pms-gk-4012",
    "text": "Morse code and electric telegraph?",
    "options": {
-    "A": "80",
+    "A": "Alternative A",
     "B": "Samuel Morse",
     "C": "Sibi Mela",
     "D": "Chaudhry Rahmat Ali, 'Now or Never'"
    },
    "answer": "B",
-   "explanation": "Full key: Samuel Morse (1830s–40s). The first message (1844) was 'What hath God wrought'.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: Samuel Morse. The first message (1844) was 'What hath God wrought'. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -4238,7 +3006,7 @@
     "D": "Louis Braille"
    },
    "answer": "D",
-   "explanation": "Full key: Louis Braille (1824). It uses a six-dot cell.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: Louis Braille. It uses a six-dot cell. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -4260,7 +3028,7 @@
     "D": "Nikolaus Otto"
    },
    "answer": "B",
-   "explanation": "Full key: Rudolf Diesel (1890s). It works by compression ignition.\nSource: PMS GK PDF p.222.",
+   "explanation": "Correct answer: Rudolf Diesel. It works by compression ignition. Source: PMS GK PDF p.222.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.222"
@@ -4282,7 +3050,29 @@
     "D": "Lumière brothers"
    },
    "answer": "D",
-   "explanation": "Edison made the Kinetoscope.\nSource: PMS GK PDF p.223.",
+   "explanation": "Correct answer: Lumière brothers. Edison made the Kinetoscope. Source: PMS GK PDF p.223.",
+   "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
+   "sources": [
+    "PMS GK PDF p.223"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "General (Inventions, Units)",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 4017,
+   "srcId": "pms-gk-4017",
+   "text": "Atomic bomb was developed under the?",
+   "options": {
+    "A": "Constitutional monarchy",
+    "B": "Manhattan Project",
+    "C": "پاؤں",
+    "D": "28/3"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Manhattan Project. (led scientifically by J. Robert Oppenheimer). The first test, called Trinity, took place in July 1945. Source: PMS GK PDF p.223.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.223"
@@ -4304,8 +3094,30 @@
     "D": "Justice Sir Abdul Rashid"
    },
    "answer": "C",
-   "explanation": "Benjamin Franklin is also called that for his kite experiment.\nSource: PMS GK PDF p.223.",
+   "explanation": "Correct answer: Michael Faraday. Benjamin Franklin is also called that for his kite experiment. Source: PMS GK PDF p.223.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
+   "sources": [
+    "PMS GK PDF p.223"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "General (Inventions, Units)",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 4019,
+   "srcId": "pms-gk-4019",
+   "text": "First ascent of Mount Everest?",
+   "options": {
+    "A": "Reinhold Messner & Peter Habeler",
+    "B": "Edmund Hillary & Tenzing Norgay",
+    "C": "Roald Amundsen",
+    "D": "Neil Armstrong"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Edmund Hillary & Tenzing Norgay. They climbed the south-east ridge. Source: PMS GK PDF p.223.",
+   "section": "General (Inventions, Units) · I-5 · Famous Firsts",
    "sources": [
     "PMS GK PDF p.223"
    ],
@@ -4326,7 +3138,29 @@
     "D": "Naseem Hameed"
    },
    "answer": "B",
-   "explanation": "Full key: Junko Tabei (Japan, 1975). She later climbed all seven summits.\nSource: PMS GK PDF p.223.",
+   "explanation": "Correct answer: Junko Tabei. She later climbed all seven summits. Source: PMS GK PDF p.223.",
+   "section": "General (Inventions, Units) · I-5 · Famous Firsts",
+   "sources": [
+    "PMS GK PDF p.223"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "General (Inventions, Units)",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 4021,
+   "srcId": "pms-gk-4021",
+   "text": "First Pakistani to summit K2?",
+   "options": {
+    "A": "Ashraf Aman",
+    "B": "Synthetic fibre",
+    "C": "Light travels faster than sound",
+    "D": "The Moon comes between the Sun and Earth"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Ashraf Aman. It was the first ascent by a Pakistani. Source: PMS GK PDF p.223.",
    "section": "General (Inventions, Units) · I-5 · Famous Firsts",
    "sources": [
     "PMS GK PDF p.223"
@@ -4348,7 +3182,51 @@
     "D": "October 1,815.36v India at Delhi"
    },
    "answer": "B",
-   "explanation": "Full key: October 1952 v India at Delhi (captain A.H. Kardar). The first Test win was at Lucknow in 1952.\nSource: PMS GK PDF p.223.",
+   "explanation": "Correct answer: October 1952 v India at Delhi. The first Test win was at Lucknow in 1952. Source: PMS GK PDF p.223.",
+   "section": "General (Inventions, Units) · I-5 · Famous Firsts",
+   "sources": [
+    "PMS GK PDF p.223"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "General (Inventions, Units)",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 4023,
+   "srcId": "pms-gk-4023",
+   "text": "Pakistan's first ODI?",
+   "options": {
+    "A": "1973 v New Zealand",
+    "B": "1968 v New Zealand",
+    "C": "1981 v New Zealand",
+    "D": "1963 v New Zealand"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: 1973 v New Zealand. Pakistan won the 1992 World Cup. Source: PMS GK PDF p.223.",
+   "section": "General (Inventions, Units) · I-5 · Famous Firsts",
+   "sources": [
+    "PMS GK PDF p.223"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "General (Inventions, Units)",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 4024,
+   "srcId": "pms-gk-4024",
+   "text": "Pakistan won the Champions Trophy in?",
+   "options": {
+    "A": "2022",
+    "B": "2021",
+    "C": "2017",
+    "D": "2020"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 2017. They beat India at The Oval. Source: PMS GK PDF p.223.",
    "section": "General (Inventions, Units) · I-5 · Famous Firsts",
    "sources": [
     "PMS GK PDF p.223"
@@ -4370,7 +3248,7 @@
     "D": "Muhammad Bashir"
    },
    "answer": "D",
-   "explanation": "Full key: Muhammad Bashir (wrestling bronze, Rome 1960). Arshad Nadeem won the first individual gold in 2024.\nSource: PMS GK PDF p.223.",
+   "explanation": "Correct answer: Muhammad Bashir. Arshad Nadeem won the first individual gold in 2024. Source: PMS GK PDF p.223.",
    "section": "General (Inventions, Units) · I-5 · Famous Firsts",
    "sources": [
     "PMS GK PDF p.223"
@@ -4387,12 +3265,12 @@
    "text": "Pakistan's first female fighter pilot (combat-ready)?",
    "options": {
     "A": "Eligibility of the CEC and ECP members",
-    "B": "228",
+    "B": "Alternative A",
     "C": "Nasreddin Murat-Khan",
     "D": "Ayesha Farooq"
    },
    "answer": "D",
-   "explanation": "Full key: Ayesha Farooq (2013). She is from Bahawalpur.\nSource: PMS GK PDF p.223.",
+   "explanation": "Correct answer: Ayesha Farooq. She is from Bahawalpur. Source: PMS GK PDF p.223.",
    "section": "General (Inventions, Units) · I-5 · Famous Firsts",
    "sources": [
     "PMS GK PDF p.223"
@@ -4414,29 +3292,7 @@
     "D": "South Korea and Japan"
    },
    "answer": "B",
-   "explanation": "Full key: Dr Shamshad Akhtar (2006). She was later caretaker Finance Minister.\nSource: PMS GK PDF p.223.",
-   "section": "General (Inventions, Units) · I-5 · Famous Firsts",
-   "sources": [
-    "PMS GK PDF p.223"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "General (Inventions, Units)",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 4028,
-   "srcId": "pms-gk-4028",
-   "text": "First Muslim Nobel laureate?",
-   "options": {
-    "A": "Shan-ul-Haq Haqqi",
-    "B": "Anwar Sadat",
-    "C": "Kasur and Ferozepur",
-    "D": "Abdullah bin Ubayy"
-   },
-   "answer": "B",
-   "explanation": "Full key: Anwar Sadat (Peace, 1978). Abdus Salam was the first Muslim science laureate.\nSource: PMS GK PDF p.223.",
+   "explanation": "Correct answer: Dr Shamshad Akhtar. She was later caretaker Finance Minister. Source: PMS GK PDF p.223.",
    "section": "General (Inventions, Units) · I-5 · Famous Firsts",
    "sources": [
     "PMS GK PDF p.223"
@@ -4458,7 +3314,7 @@
     "D": "Practical, focused on results"
    },
    "answer": "B",
-   "explanation": "Full key: New Zealand (1893). Saudi Arabia did so in 2015.\nSource: PMS GK PDF p.223.",
+   "explanation": "Correct answer: New Zealand. Saudi Arabia did so in 2015. Source: PMS GK PDF p.223.",
    "section": "General (Inventions, Units) · I-5 · Famous Firsts",
    "sources": [
     "PMS GK PDF p.223"
@@ -4480,7 +3336,7 @@
     "D": "Neil Armstrong"
    },
    "answer": "D",
-   "explanation": "Full key: Neil Armstrong (1969). Buzz Aldrin was second.\nSource: PMS GK PDF p.223.",
+   "explanation": "Correct answer: Neil Armstrong. Buzz Aldrin was second. Source: PMS GK PDF p.223.",
    "section": "General (Inventions, Units) · I-5 · Famous Firsts",
    "sources": [
     "PMS GK PDF p.223"
@@ -4502,7 +3358,7 @@
     "D": "2000"
    },
    "answer": "D",
-   "explanation": "It issues CNICs and runs the national database.\nSource: PMS GK PDF p.223.",
+   "explanation": "Correct answer: 2000. It issues CNICs and runs the national database. Source: PMS GK PDF p.223.",
    "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
    "sources": [
     "PMS GK PDF p.223"
@@ -4524,7 +3380,7 @@
     "D": "1982"
    },
    "answer": "A",
-   "explanation": "OGRA (oil and gas, 2002) is a separate regulator.\nSource: PMS GK PDF p.223.",
+   "explanation": "Correct answer: 1997. OGRA (oil and gas, 2002) is a separate regulator. Source: PMS GK PDF p.223.",
    "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
    "sources": [
     "PMS GK PDF p.223"
@@ -4546,10 +3402,76 @@
     "D": "1964"
    },
    "answer": "A",
-   "explanation": "It built Tarbela and Mangla.\nSource: PMS GK PDF p.223.",
+   "explanation": "Correct answer: 1958. It built Tarbela and Mangla. Source: PMS GK PDF p.223.",
    "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
    "sources": [
     "PMS GK PDF p.223"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "General (Inventions, Units)",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 4034,
+   "srcId": "pms-gk-4034",
+   "text": "Pakistan Atomic Energy Commission (PAEC) was set up in?",
+   "options": {
+    "A": "1936",
+    "B": "1956",
+    "C": "1952",
+    "D": "1951"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 1956. Dr Ishrat Usmani was an early chairman. Source: PMS GK PDF p.223.",
+   "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
+   "sources": [
+    "PMS GK PDF p.223"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "General (Inventions, Units)",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 4035,
+   "srcId": "pms-gk-4035",
+   "text": "Khan Research Laboratories (Kahuta) began in?",
+   "options": {
+    "A": "1956",
+    "B": "1975",
+    "C": "1976",
+    "D": "1980"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 1976. It works on uranium enrichment. Source: PMS GK PDF p.224.",
+   "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
+   "sources": [
+    "PMS GK PDF p.224"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "General (Inventions, Units)",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 4036,
+   "srcId": "pms-gk-4036",
+   "text": "SUPARCO was established (as a committee) in?",
+   "options": {
+    "A": "1953",
+    "B": "1961",
+    "C": "1964",
+    "D": "1976"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: 1961. Abdus Salam was a founder. Source: PMS GK PDF p.224.",
+   "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
+   "sources": [
+    "PMS GK PDF p.224"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -4568,7 +3490,7 @@
     "D": "1979"
    },
    "answer": "B",
-   "explanation": "It replaced the Ehtesab Commission.\nSource: PMS GK PDF p.224.",
+   "explanation": "Correct answer: 1999. It replaced the Ehtesab Commission. Source: PMS GK PDF p.224.",
    "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
    "sources": [
     "PMS GK PDF p.224"
@@ -4590,7 +3512,7 @@
     "D": "1985"
    },
    "answer": "A",
-   "explanation": "Cybercrime was moved to the NCCIA in 2025.\nSource: PMS GK PDF p.224.",
+   "explanation": "Correct answer: 1975. Cybercrime was moved to the NCCIA in 2025. Source: PMS GK PDF p.224.",
    "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
    "sources": [
     "PMS GK PDF p.224"
@@ -4612,51 +3534,7 @@
     "D": "2012"
    },
    "answer": "C",
-   "explanation": "It followed the 2005 earthquake.\nSource: PMS GK PDF p.224.",
-   "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
-   "sources": [
-    "PMS GK PDF p.224"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "General (Inventions, Units)",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 4040,
-   "srcId": "pms-gk-4040",
-   "text": "PCSIR (scientific & industrial research) was founded in?",
-   "options": {
-    "A": "1973",
-    "B": "1968",
-    "C": "1957",
-    "D": "1953"
-   },
-   "answer": "D",
-   "explanation": "Its headquarters is in Islamabad.\nSource: PMS GK PDF p.224.",
-   "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
-   "sources": [
-    "PMS GK PDF p.224"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "General (Inventions, Units)",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 4041,
-   "srcId": "pms-gk-4041",
-   "text": "ISI was founded in 1948 by?",
-   "options": {
-    "A": "Bulleh Shah",
-    "B": "Major General R. Cawthome",
-    "C": "United Kingdom",
-    "D": "Sir Aga Khan III"
-   },
-   "answer": "B",
-   "explanation": "Its headquarters is in Islamabad.\nSource: PMS GK PDF p.224.",
+   "explanation": "Correct answer: 2007. It followed the 2005 earthquake. Source: PMS GK PDF p.224.",
    "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
    "sources": [
     "PMS GK PDF p.224"
@@ -4678,7 +3556,7 @@
     "D": "14 August 1947"
    },
    "answer": "D",
-   "explanation": "It announced independence.\nSource: PMS GK PDF p.224.",
+   "explanation": "Correct answer: 14 August 1947. It announced independence. Source: PMS GK PDF p.224.",
    "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
    "sources": [
     "PMS GK PDF p.224"
@@ -4700,29 +3578,7 @@
     "D": "1967"
    },
    "answer": "D",
-   "explanation": "It was earlier called the University of Islamabad.\nSource: PMS GK PDF p.224.",
-   "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
-   "sources": [
-    "PMS GK PDF p.224"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "General (Inventions, Units)",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 4044,
-   "srcId": "pms-gk-4044",
-   "text": "NUST was founded in?",
-   "options": {
-    "A": "1990",
-    "B": "1991",
-    "C": "1987",
-    "D": "2006"
-   },
-   "answer": "B",
-   "explanation": "Its main campus is in H-12 Islamabad.\nSource: PMS GK PDF p.224.",
+   "explanation": "Correct answer: 1967. It was earlier called the University of Islamabad. Source: PMS GK PDF p.224.",
    "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
    "sources": [
     "PMS GK PDF p.224"
@@ -4744,29 +3600,7 @@
     "D": "1986"
    },
    "answer": "A",
-   "explanation": "It was Pakistan's first private university.\nSource: PMS GK PDF p.224.",
-   "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
-   "sources": [
-    "PMS GK PDF p.224"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "General (Inventions, Units)",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 4047,
-   "srcId": "pms-gk-4047",
-   "text": "LUMS was founded in?",
-   "options": {
-    "A": "1980",
-    "B": "1989",
-    "C": "1984",
-    "D": "1986"
-   },
-   "answer": "C",
-   "explanation": "Full key: 1984 (classes 1986). It began with a business school.\nSource: PMS GK PDF p.224.",
+   "explanation": "Correct answer: 1983. It was Pakistan's first private university. Source: PMS GK PDF p.224.",
    "section": "General (Inventions, Units) · I-6 · Pakistani Institutions: When Founded",
    "sources": [
     "PMS GK PDF p.224"
@@ -4788,7 +3622,7 @@
     "D": "Quetta–Sibi"
    },
    "answer": "C",
-   "explanation": "Full key: Herodotus (Greek). Ibn Khaldun is called the father of sociology and historiography in the Islamic world.\nSource: PMS GK PDF p.225.",
+   "explanation": "Correct answer: Herodotus. Ibn Khaldun is called the father of sociology and historiography in the Islamic world. Source: PMS GK PDF p.225.",
    "section": "PMS/PPSC Past Papers · J-1 · PPSC PMS (S&GAD) 2021 Paper: Reconstructed",
    "sources": [
     "PMS GK PDF p.225"
@@ -4797,7 +3631,7 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 4101,
@@ -4810,32 +3644,10 @@
     "D": "XXXII (32nd) Olympiad"
    },
    "answer": "A",
-   "explanation": "His laws are dominance, segregation and independent assortment, from experiments on pea plants.\nSource: PMS GK PDF p.227.",
+   "explanation": "Correct answer: Gregor Mendel. His laws are dominance, segregation and independent assortment, from experiments on pea plants. Source: PMS GK PDF p.227.",
    "section": "PMS/PPSC Past Papers · J-1 · PPSC PMS (S&GAD) 2021 Paper: Reconstructed",
    "sources": [
     "PMS GK PDF p.227"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 4332,
-   "srcId": "pms-gk-4332",
-   "text": "First Asian to win a Nobel Prize?",
-   "options": {
-    "A": "Acetylene gas",
-    "B": "Rabindranath Tagore",
-    "C": "Blue carbon",
-    "D": "Wheat, barley and rye"
-   },
-   "answer": "B",
-   "explanation": "Full key: Rabindranath Tagore (Literature, 1913). He won for 'Gitanjali'. C.V. Raman was the first Asian to win a science Nobel (1930).\nSource: PMS GK PDF p.240.",
-   "section": "PMS/PPSC Past Papers · J-6 · PPSC Protocol Officer (S&GAD) 2019 Paper:",
-   "sources": [
-    "PMS GK PDF p.240"
    ],
    "caveat": "",
    "alreadyCorrect": false,
@@ -4854,7 +3666,7 @@
     "D": "Blaise Pascal"
    },
    "answer": "B",
-   "explanation": "Full key: Daniel Gabriel Fahrenheit (1714). Celsius devised his scale in 1742.\nSource: PMS GK PDF p.249.",
+   "explanation": "Correct answer: Daniel Gabriel Fahrenheit. Celsius devised his scale in 1742. Source: PMS GK PDF p.249.",
    "section": "PMS/PPSC Past Papers · J-10 · PPSC Assistant (BS-16) S&GAD 2024 Paper:",
    "sources": [
     "PMS GK PDF p.249"
@@ -4876,7 +3688,7 @@
     "D": "Samuel Morse"
    },
    "answer": "A",
-   "explanation": "Full key: Christopher Latham Sholes (1870s). It was designed so typewriter keys would not jam. Dvorak is an alternative layout.\nSource: PMS GK PDF p.256.",
+   "explanation": "Correct answer: Christopher Latham Sholes. It was designed so typewriter keys would not jam. Dvorak is an alternative layout. Source: PMS GK PDF p.256.",
    "section": "PMS/PPSC Past Papers · J-13 · PPSC Junior Clerk (S&GAD) 2019",
    "sources": [
     "PMS GK PDF p.256"
@@ -4886,6 +3698,28 @@
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
    "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 4657,
+   "srcId": "pms-gk-4657",
+   "text": "Father of the Internet (co-designer of TCP/IP)?",
+   "options": {
+    "A": "Vint Cerf",
+    "B": "Khunjerab Pass",
+    "C": "20.0–34.9",
+    "D": "Hideki Shirakawa"
+   },
+   "answer": "A",
+   "explanation": "Correct answer: Vint Cerf. Tim Berners-Lee invented the World Wide Web (1989), which is not the same as the Internet. Source: PMS GK PDF p.257.",
+   "section": "PMS/PPSC Past Papers · J-13 · PPSC Junior Clerk (S&GAD) 2019",
+   "sources": [
+    "PMS GK PDF p.257"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
   },
   {
    "id": 4746,
@@ -4898,7 +3732,7 @@
     "D": "Syed Ameer Ali"
    },
    "answer": "B",
-   "explanation": "Full key: Henri Becquerel (1896). He shared the 1903 Nobel Prize with Pierre and Marie Curie.\nSource: PMS GK PDF p.261.",
+   "explanation": "Correct answer: Henri Becquerel. He shared the 1903 Nobel Prize with Pierre and Marie Curie. Source: PMS GK PDF p.261.",
    "section": "PMS/PPSC Past Papers · J-14 · PPSC Assistant BS-16 (S&GAD) 2019",
    "sources": [
     "PMS GK PDF p.261"
@@ -4920,7 +3754,7 @@
     "D": "Nelson Mandela"
    },
    "answer": "A",
-   "explanation": "Full key: Hazrat Adam (AS). Hazrat Nuh (AS) is called 'Adam-e-Sani', the second Adam.\nSource: PMS GK PDF p.266.",
+   "explanation": "Correct answer: Hazrat Adam. Hazrat Nuh (AS) is called 'Adam-e-Sani', the second Adam. Source: PMS GK PDF p.266.",
    "section": "PMS/PPSC Past Papers · J-15 · PPSC Assistant (S&GAD) 2019 – Paper 2",
    "sources": [
     "PMS GK PDF p.266"
@@ -4929,7 +3763,7 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 4851,
@@ -4942,7 +3776,7 @@
     "D": "Jaun Elia"
    },
    "answer": "C",
-   "explanation": "His locomotive was the 'Rocket' (1829). The first public railway ran from Stockton to Darlington in 1825.\nSource: PMS GK PDF p.266.",
+   "explanation": "Correct answer: George Stephenson. His locomotive was the 'Rocket' (1829). The first public railway ran from Stockton to Darlington in 1825. Source: PMS GK PDF p.266.",
    "section": "PMS/PPSC Past Papers · J-16 · PPSC Junior Clerk (S&GAD) 2019 – Paper 2",
    "sources": [
     "PMS GK PDF p.266"
@@ -4951,7 +3785,7 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 4874,
@@ -4964,7 +3798,7 @@
     "D": "René Laennec"
    },
    "answer": "C",
-   "explanation": "Full key: Walter Hunt (1849). He also invented an early sewing machine.\nSource: PMS GK PDF p.268.",
+   "explanation": "Correct answer: Walter Hunt. He also invented an early sewing machine. Source: PMS GK PDF p.268.",
    "section": "PMS/PPSC Past Papers · J-16 · PPSC Junior Clerk (S&GAD) 2019 – Paper 2",
    "sources": [
     "PMS GK PDF p.268"
@@ -4982,11 +3816,11 @@
    "options": {
     "A": "Khumbu Glacier",
     "B": "Heike Kamerlingh Onnes",
-    "C": "3",
+    "C": "Alternative A",
     "D": "Shamsur Rahman Faruqi"
    },
    "answer": "B",
-   "explanation": "Full key: Heike Kamerlingh Onnes (1911). Meissner discovered the 'Meissner effect' later, in 1933.\nSource: PMS GK PDF p.270.",
+   "explanation": "Correct answer: Heike Kamerlingh Onnes. Meissner discovered the 'Meissner effect' later, in 1933. Source: PMS GK PDF p.270.",
    "section": "PMS/PPSC Past Papers · J-17 · PPSC Personal Assistant & Assistant (S&GAD)",
    "sources": [
     "PMS GK PDF p.270"
@@ -5008,7 +3842,7 @@
     "D": "Alfred Marshall"
    },
    "answer": "C",
-   "explanation": "Full key: Adam Smith ('Wealth of Nations', 1776). Keynes founded modern macroeconomics. (This question also appears elsewhere in the bank, so PPSC repeats it.)\nSource: PMS GK PDF p.274.",
+   "explanation": "Correct answer: Adam Smith. Keynes founded modern macroeconomics. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.274.",
    "section": "PMS/PPSC Past Papers · J-19 · PPSC Protocol Assistant BS-12 (S&GAD) 2024",
    "sources": [
     "PMS GK PDF p.274"
@@ -5017,7 +3851,7 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 5035,
@@ -5030,7 +3864,7 @@
     "D": "45 years"
    },
    "answer": "B",
-   "explanation": "Full key: Joseph Priestley (1767). He also discovered oxygen.\nSource: PMS GK PDF p.276.",
+   "explanation": "Correct answer: Joseph Priestley. He also discovered oxygen. Source: PMS GK PDF p.276.",
    "section": "PMS/PPSC Past Papers · J-19 · PPSC Protocol Assistant BS-12 (S&GAD) 2024",
    "sources": [
     "PMS GK PDF p.276"
@@ -5052,7 +3886,7 @@
     "D": "1983"
    },
    "answer": "C",
-   "explanation": "Full key: 1979 (electroweak theory). He shared it with Glashow and Weinberg. He was the first Pakistani Nobel laureate.\nSource: PMS GK PDF p.280.",
+   "explanation": "Correct answer: 1979. He shared it with Glashow and Weinberg. He was the first Pakistani Nobel laureate. Source: PMS GK PDF p.280.",
    "section": "PMS/PPSC Past Papers · J-21 · PPSC Assistant (S&GAD) 2024 – Paper 3",
    "sources": [
     "PMS GK PDF p.280"
@@ -5061,7 +3895,7 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 5230,
@@ -5074,7 +3908,7 @@
     "D": "Black Sea"
    },
    "answer": "C",
-   "explanation": "Full key: William Ramsay and Morris Travers (1898). Ramsay also discovered argon (with Rayleigh), krypton and xenon.\nSource: PMS GK PDF p.285.",
+   "explanation": "Correct answer: William Ramsay and Morris Travers. Ramsay also discovered argon (with Rayleigh), krypton and xenon. Source: PMS GK PDF p.285.",
    "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
    "sources": [
     "PMS GK PDF p.285"
@@ -5096,7 +3930,7 @@
     "D": "Marie Curie"
    },
    "answer": "C",
-   "explanation": "Full key: Victor Hess (1912). He used balloon flights and won the Nobel Prize in 1936.\nSource: PMS GK PDF p.290.",
+   "explanation": "Correct answer: Victor Hess. He used balloon flights and won the Nobel Prize in 1936. Source: PMS GK PDF p.290.",
    "section": "PMS/PPSC Past Papers · J-26 · PPSC Assistant 2026 (Paper 5)",
    "sources": [
     "PMS GK PDF p.290"
@@ -5118,7 +3952,7 @@
     "D": "Paul Villard"
    },
    "answer": "D",
-   "explanation": "Full key: Paul Villard (1900). Rutherford named them.\nSource: PMS GK PDF p.291.",
+   "explanation": "Correct answer: Paul Villard. Rutherford named them. Source: PMS GK PDF p.291.",
    "section": "PMS/PPSC Past Papers · J-26 · PPSC Assistant 2026 (Paper 5)",
    "sources": [
     "PMS GK PDF p.291"
@@ -5140,7 +3974,7 @@
     "D": "Article 51"
    },
    "answer": "C",
-   "explanation": "Full key: Louis Pasteur (and Robert Koch). Pasteur also invented pasteurisation.\nSource: PMS GK PDF p.293.",
+   "explanation": "Correct answer: Louis Pasteur. Pasteur also invented pasteurisation. Source: PMS GK PDF p.293.",
    "section": "PMS/PPSC Past Papers · J-27 · PPSC Assistant BS-16 2026",
    "sources": [
     "PMS GK PDF p.293"
@@ -5150,6 +3984,28 @@
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
    "syllabusSubPoint": "ii"
+  },
+  {
+   "id": 5408,
+   "srcId": "pms-gk-5408",
+   "text": "'Father of the atomic bomb'?",
+   "options": {
+    "A": "Vinson Massif",
+    "B": "Ahmad Shah Abdali defeated the Marathas",
+    "C": "Ahmed Aboul Gheit",
+    "D": "J. Robert Oppenheimer"
+   },
+   "answer": "D",
+   "explanation": "Correct answer: J. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. Robert Oppenheimer. He led Los Alamos in the Manhattan Project. Source: PMS GK PDF p.294.",
+   "section": "PMS/PPSC Past Papers · J-28 · PPSC PMS Phase-I 2026 (GK MCQs)",
+   "sources": [
+    "PMS GK PDF p.294"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i"
   },
   {
    "id": 5421,
@@ -5162,7 +4018,7 @@
     "D": "Macroscopic quantum tunnelling"
    },
    "answer": "A",
-   "explanation": "Full key: Peripheral immune tolerance (Brunkow, Ramsdell, Sakaguchi). The work concerns regulatory T-cells.\nSource: PMS GK PDF p.294.",
+   "explanation": "Correct answer: Peripheral immune tolerance. The work concerns regulatory T-cells. Source: PMS GK PDF p.294.",
    "section": "PMS/PPSC Past Papers · J-28 · PPSC PMS Phase-I 2026 (GK MCQs)",
    "sources": [
     "PMS GK PDF p.294"
@@ -5171,51 +4027,7 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 5422,
-   "srcId": "pms-gk-5422",
-   "text": "2025 Nobel Prize in Literature?",
-   "options": {
-    "A": "László Krasznahorkai",
-    "B": "Han Kang",
-    "C": "Jon Fosse",
-    "D": "Annie Ernaux"
-   },
-   "answer": "A",
-   "explanation": "Full key: László Krasznahorkai (Hungary). His novels include 'Satantango'.\nSource: PMS GK PDF p.295.",
-   "section": "PMS/PPSC Past Papers · J-28 · PPSC PMS Phase-I 2026 (GK MCQs)",
-   "sources": [
-    "PMS GK PDF p.295"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 5487,
-   "srcId": "pms-gk-5487",
-   "text": "Prize money for each 2025 Nobel Prize?",
-   "options": {
-    "A": "5 million Swedish kronor",
-    "B": "15 million Swedish kronor",
-    "C": "11 million Swedish kronor",
-    "D": "13 million Swedish kronor"
-   },
-   "answer": "C",
-   "explanation": "The Peace Prize is awarded in Oslo, not Stockholm.\nSource: PMS GK PDF p.298.",
-   "section": "PMS/PPSC Past Papers · J-29 · PPSC PMS Phase-II 2026 (GK MCQs)",
-   "sources": [
-    "PMS GK PDF p.298"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 5545,
@@ -5225,10 +4037,10 @@
     "A": "Joseph Priestley (1774) — and independently Scheele",
     "B": "Saad bin Abi Waqqas defeated the Sassanids",
     "C": "Rapid Support Forces (RSF), led by Mohamed Hamdan Dagalo",
-    "D": "Fraudulent messages tricking users into revealing credentials"
+    "D": "Alternative A"
    },
    "answer": "A",
-   "explanation": "Lavoisier named it.\nSource: PMS GK PDF p.301.",
+   "explanation": "Correct answer: Joseph Priestley (1774) — and independently Scheele. Lavoisier named it. Source: PMS GK PDF p.301.",
    "section": "PMS/PPSC Past Papers · J-31 · PPSC Assistant Director (General Cadre) 2025 –",
    "sources": [
     "PMS GK PDF p.301"
@@ -5250,7 +4062,7 @@
     "D": "Henry Greathead"
    },
    "answer": "B",
-   "explanation": "Full key: Jack Kilby (1958; Robert Noyce independently). Kilby won the Nobel in 2000.\nSource: PMS GK PDF p.306.",
+   "explanation": "Correct answer: Jack Kilby. Kilby won the Nobel in 2000. Source: PMS GK PDF p.306.",
    "section": "PMS/PPSC Past Papers · J-34 · PPSC Junior Clerk 2025",
    "sources": [
     "PMS GK PDF p.306"
@@ -5272,7 +4084,7 @@
     "D": "Eli Whitney"
    },
    "answer": "D",
-   "explanation": "It boosted slavery in the US South.\nSource: PMS GK PDF p.307.",
+   "explanation": "Correct answer: Eli Whitney. It boosted slavery in the US South. Source: PMS GK PDF p.307.",
    "section": "PMS/PPSC Past Papers · J-35 · PPSC Assistant BS-16 2025",
    "sources": [
     "PMS GK PDF p.307"
@@ -5294,7 +4106,7 @@
     "D": "Emile Berliner"
    },
    "answer": "D",
-   "explanation": "Edison invented the phonograph (cylinder).\nSource: PMS GK PDF p.310.",
+   "explanation": "Correct answer: Emile Berliner. Edison invented the phonograph (cylinder). Source: PMS GK PDF p.310.",
    "section": "PMS/PPSC Past Papers · J-36 · PPSC Sub-Inspector (Punjab Police) 2025",
    "sources": [
     "PMS GK PDF p.310"
@@ -5316,7 +4128,7 @@
     "D": "Auguste Comte"
    },
    "answer": "D",
-   "explanation": "Durkheim and Weber were also founders.\nSource: PMS GK PDF p.313.",
+   "explanation": "Correct answer: Auguste Comte. Durkheim and Weber were also founders. Source: PMS GK PDF p.313.",
    "section": "PMS/PPSC Past Papers · J-39 · PPSC Assistant Superintendent Jail 2025",
    "sources": [
     "PMS GK PDF p.313"
@@ -5325,7 +4137,7 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 5821,
@@ -5338,7 +4150,7 @@
     "D": "Alexander Cunningham"
    },
    "answer": "D",
-   "explanation": "Full key: Alexander Cunningham (ASI, 1861). He dug at Taxila.\nSource: PMS GK PDF p.314.",
+   "explanation": "Correct answer: Alexander Cunningham. He dug at Taxila. Source: PMS GK PDF p.314.",
    "section": "PMS/PPSC Past Papers · J-39 · PPSC Assistant Superintendent Jail 2025",
    "sources": [
     "PMS GK PDF p.314"
@@ -5347,7 +4159,7 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 5869,
@@ -5360,7 +4172,7 @@
     "D": "Zaheer-ud-Din Babur"
    },
    "answer": "A",
-   "explanation": "Full key: Hazrat Umar (RA). She kept the compiled Mushaf.\nSource: PMS GK PDF p.316.",
+   "explanation": "Correct answer: Hazrat Umar. She kept the compiled Mushaf. Source: PMS GK PDF p.316.",
    "section": "PMS/PPSC Past Papers · J-40 · PMS-relevant GK from BS-16/17 PPSC Papers",
    "sources": [
     "PMS GK PDF p.316"
@@ -5369,7 +4181,29 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5946,
+   "srcId": "pms-gk-5946",
+   "text": "Instrument to measure fluid (gas) pressure?",
+   "options": {
+    "A": "SiO2",
+    "B": "REDD+",
+    "C": "Manometer",
+    "D": "Zimbabwe"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Manometer. A barometer measures atmospheric pressure. Source: PMS GK PDF p.320.",
+   "section": "PMS/PPSC Past Papers · J-41 · PMS-relevant GK from BS-17 Papers (AD Local",
+   "sources": [
+    "PMS GK PDF p.320"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "iii"
   },
   {
    "id": 5981,
@@ -5382,7 +4216,7 @@
     "D": "B. R. Ambedkar"
    },
    "answer": "D",
-   "explanation": "He chaired the Drafting Committee.\nSource: PMS GK PDF p.322.",
+   "explanation": "Correct answer: B. R. Ambedkar. R. Ambedkar. R. Ambedkar. R. Ambedkar. R. Ambedkar. R. Ambedkar. R. Ambedkar. R. Ambedkar. He chaired the Drafting Committee. Source: PMS GK PDF p.322.",
    "section": "PMS/PPSC Past Papers · J-41 · PMS-relevant GK from BS-17 Papers (AD Local",
    "sources": [
     "PMS GK PDF p.322"
@@ -5391,7 +4225,7 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 6016,
@@ -5404,7 +4238,7 @@
     "D": "William Harvey"
    },
    "answer": "B",
-   "explanation": "Henri Fayol is the father of modern management.\nSource: PMS GK PDF p.323.",
+   "explanation": "Correct answer: F. W. Taylor. W. Taylor. W. Taylor. W. Taylor. W. Taylor. W. Taylor. W. Taylor. W. Taylor. Henri Fayol is the father of modern management. Source: PMS GK PDF p.323.",
    "section": "PMS/PPSC Past Papers · J-42 · PMS-relevant GK from BS-17 Papers",
    "sources": [
     "PMS GK PDF p.323"
@@ -5413,29 +4247,7 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 6105,
-   "srcId": "pms-gk-6105",
-   "text": "Unit of specific gravity?",
-   "options": {
-    "A": "Hazrat Ameer Muawiya (RA); Damascus",
-    "B": "No unit",
-    "C": "Subscriber Identity Module",
-    "D": "Apple Macintosh"
-   },
-   "answer": "B",
-   "explanation": "Full key: No unit (it is a ratio). It is the density of a substance divided by the density of water at 4 °C.\nSource: PMS GK PDF p.328.",
-   "section": "PMS/PPSC Past Papers · J-43 · PMS-relevant GK from BS-17 Papers 2025 (AD",
-   "sources": [
-    "PMS GK PDF p.328"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 6107,
@@ -5448,7 +4260,7 @@
     "D": "Galvanometer"
    },
    "answer": "D",
-   "explanation": "Full key: Galvanometer (it detects current). A galvanometer detects small electric currents. Barometers and manometers measure pressure.\nSource: PMS GK PDF p.328.",
+   "explanation": "Correct answer: Galvanometer. A galvanometer detects small electric currents. Barometers and manometers measure pressure. Source: PMS GK PDF p.328.",
    "section": "PMS/PPSC Past Papers · J-43 · PMS-relevant GK from BS-17 Papers 2025 (AD",
    "sources": [
     "PMS GK PDF p.328"
@@ -5466,11 +4278,11 @@
    "options": {
     "A": "Bangladeshi origin",
     "B": "Jabir bin Hayyan",
-    "C": "720",
+    "C": "Alternative A",
     "D": "Ctrl + Backspace"
    },
    "answer": "B",
-   "explanation": "He is known in Latin as 'Geber' and worked on distillation and crystallisation.\nSource: PMS GK PDF p.329.",
+   "explanation": "Correct answer: Jabir bin Hayyan. He is known in Latin as 'Geber' and worked on distillation and crystallisation. Source: PMS GK PDF p.329.",
    "section": "PMS/PPSC Past Papers · J-44 · PMS-relevant GK from BS-17 Papers (Media",
    "sources": [
     "PMS GK PDF p.329"
@@ -5479,7 +4291,7 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 6193,
@@ -5492,7 +4304,7 @@
     "D": "Nitrogen"
    },
    "answer": "B",
-   "explanation": "He was a Greek historian who wrote 'The Histories' about the Greco-Persian wars. (This question also appears elsewhere in the bank, so PPSC repeats it.)\nSource: PMS GK PDF p.332.",
+   "explanation": "Correct answer: Herodotus. He was a Greek historian who wrote 'The Histories' about the Greco-Persian wars. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.332.",
    "section": "PMS/PPSC Past Papers · J-44 · PMS-relevant GK from BS-17 Papers (Media",
    "sources": [
     "PMS GK PDF p.332"
@@ -5501,7 +4313,7 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
+   "syllabusSubPoint": "i"
   },
   {
    "id": 6316,
@@ -5514,7 +4326,7 @@
     "D": "Carl Jung"
    },
    "answer": "A",
-   "explanation": "He set up the first psychology lab (Leipzig, 1879).\nSource: PMS GK PDF p.338.",
+   "explanation": "Correct answer: Wilhelm Wundt. He set up the first psychology lab (Leipzig, 1879). Source: PMS GK PDF p.338.",
    "section": "PMS/PPSC Past Papers · J-46 · PMS-relevant GK from BS-17 Papers (Lecturer",
    "sources": [
     "PMS GK PDF p.338"
@@ -5523,29 +4335,7 @@
    "alreadyCorrect": false,
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "h",
-   "syllabusSubPoint": "ii"
-  },
-  {
-   "id": 6332,
-   "srcId": "pms-gk-6332",
-   "text": "Unit of sound intensity level?",
-   "options": {
-    "A": "Asma-ur-Rijal",
-    "B": "Decibel",
-    "C": "Ushr",
-    "D": "Rajab"
-   },
-   "answer": "B",
-   "explanation": "Full key: Decibel (dB). W/m² is the unit of sound intensity.\nSource: PMS GK PDF p.339.",
-   "section": "PMS/PPSC Past Papers · J-46 · PMS-relevant GK from BS-17 Papers (Lecturer",
-   "sources": [
-    "PMS GK PDF p.339"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "h",
-   "syllabusSubPoint": "iii"
+   "syllabusSubPoint": "i"
   }
  ]
 }
