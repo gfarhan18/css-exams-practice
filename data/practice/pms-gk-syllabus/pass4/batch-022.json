@@ -347,10 +347,10 @@
       "id": 3185,
       "subpoint": "b.i",
       "options": {
-        "A": "About 200 km above Earth",
+        "A": "Low Earth orbit near 550 km; one revolution each 92 min",
         "B": "About 400 km above Earth",
-        "C": "About 280 km above Earth",
-        "D": "About 440 km above Earth"
+        "C": "Geostationary orbit at 36,000 km; once per solar day",
+        "D": "Sun-synchronous orbit about 700 km; roughly 100 minutes"
       }
     },
     {
@@ -847,10 +847,10 @@
       "id": 3235,
       "subpoint": "d.i",
       "options": {
-        "A": "Red Sea and Arabian Sea",
-        "B": "Black Sea and Mediterranean Sea",
+        "A": "None of the above",
+        "B": "Not publicly confirmed",
         "C": "Mediterranean Sea and Red Sea",
-        "D": "Persian Gulf and Mediterranean Sea"
+        "D": "Under international review"
       }
     },
     {
@@ -1477,8 +1477,8 @@
       "id": 3298,
       "subpoint": "d.i",
       "options": {
-        "A": "Vienna, Prague, Budapest, Belgrade",
-        "B": "Berlin, Bratislava, Budapest, Belgrade",
+        "A": "Sheikhupura",
+        "B": "Seoul",
         "C": "Vienna, Bratislava, Budapest, Belgrade",
         "D": "Vienna, Bratislava, Bucharest, Zagreb"
       }

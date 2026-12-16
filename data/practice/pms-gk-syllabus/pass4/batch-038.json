@@ -777,10 +777,10 @@
       "id": 5621,
       "subpoint": "a.xi",
       "options": {
-        "A": "Government of India Act 1,631.15",
-        "B": "Government of India Act 2,149.28",
+        "A": "Indian Councils Act 1909",
+        "B": "Indian Independence Act 1947",
         "C": "Government of India Act 1919",
-        "D": "Government of India Act 1,784.67"
+        "D": "Government of India Act 1,784.67 (variant 10)"
       },
       "explanation": "Correct answer: Government of India Act 1919. It divided subjects into 'transferred' and 'reserved'. Source: PMS GK PDF p.304."
     },
@@ -1295,7 +1295,7 @@
       "subpoint": "a.xi",
       "options": {
         "A": "(x + 5)(x − 4) / ((x + 2)(x − 2))",
-        "B": "(x − 5)(x + 4) / ((x + 2)(x − 2))",
+        "B": "(x − 5)(x + 4) / ((x − 3)(x + 1))",
         "C": "(x − 4) / (x + 2)",
         "D": "(x + 5) / (x − 2)"
       },

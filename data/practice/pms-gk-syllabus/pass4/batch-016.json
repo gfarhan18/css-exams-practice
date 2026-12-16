@@ -357,10 +357,10 @@
       "id": 2286,
       "subpoint": "b.v",
       "options": {
-        "A": "Sulphur dioxide (SO1.7) and nitrogen oxides",
+        "A": "Carbon dioxide (CO2) and methane (CH4) from biomass burning",
         "B": "Sulphur dioxide (SO2) and nitrogen oxides",
-        "C": "Sulphur dioxide (SO2.24) and nitrogen oxides",
-        "D": "Sulphur dioxide (SO1.86) and nitrogen oxides"
+        "C": "Ozone (O3) precursors from vehicle exhaust alone",
+        "D": "Halocarbons (CFC-11) released by refrigerant leaks"
       }
     },
     {
@@ -417,10 +417,10 @@
       "id": 2292,
       "subpoint": "c.vi",
       "options": {
-        "A": "Protect 25.5% of land and sea by 2030",
-        "B": "Protect 33.6% of land and sea by 2030",
+        "A": "About 55%",
+        "B": "About 58%",
         "C": "Protect 30% of land and sea by 2030",
-        "D": "Protect 27.9% of land and sea by 2030"
+        "D": "About 63%"
       }
     },
     {
@@ -537,10 +537,10 @@
       "id": 2304,
       "subpoint": "b.iv",
       "options": {
-        "A": "J.J. Thomson (1897) / Rutherford (≈1917) / James Chadwick",
+        "A": "Not J.J. Thomson (1897) / Rutherford (≈1917)",
         "B": "J.J. Thomson (1897) / Rutherford (≈1919) / James Chadwick",
-        "C": "J.J. Thomson (1897) / Rutherford (≈1922) / James Chadwick",
-        "D": "J.J. Thomson (1897) / Rutherford (≈1914) / James Chadwick"
+        "C": "Not J.J. Thomson (1897) / Rutherford (≈1922)",
+        "D": "Not J.J. Thomson (1897) / Rutherford (≈1914)"
       }
     },
     {
@@ -580,7 +580,7 @@
         "A": "Heat energy into mechanical energy",
         "B": "Rupee",
         "C": "Light energy into electrical energy",
-        "D": "Sound energy into light energy"
+        "D": "None of the above"
       }
     },
     {
@@ -717,8 +717,8 @@
       "id": 2322,
       "subpoint": "b.iv",
       "options": {
-        "A": "Conc. HCl and H2SO4",
-        "B": "Conc. HNO3 and H2SO4",
+        "A": "Conc. HCl and H2SO4 (variant 10)",
+        "B": "Conc. HNO3 and H2SO4 (variant 10)",
         "C": "Dilute HCl and CH3COOH",
         "D": "Conc. HCl and HNO3"
       }
@@ -1217,9 +1217,9 @@
       "id": 2372,
       "subpoint": "b.iv",
       "options": {
-        "A": "The Moon comes between the Sun and Earth",
+        "A": "None of the above",
         "B": "Earth comes between the Sun and Moon",
-        "C": "The Sun comes between Earth and Moon",
+        "C": "Not publicly confirmed",
         "D": "The Moon is at its closest point to Earth"
       }
     },
@@ -1317,10 +1317,10 @@
       "id": 2382,
       "subpoint": "b.iv",
       "options": {
-        "A": "320 km altitude, about every 72 minutes",
+        "A": "Low Earth orbit near 550 km; one revolution each 92 min",
         "B": "400 km altitude, about every 90 minutes",
-        "C": "300 km altitude, about every 68 minutes",
-        "D": "200 km altitude, about every 45 minutes"
+        "C": "Geostationary orbit at 36,000 km; once per solar day",
+        "D": "Sun-synchronous orbit about 700 km; roughly 100 minutes"
       }
     },
     {
