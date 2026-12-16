@@ -1,27 +1,26 @@
 {
-  "moved_from_prev_classification": 4017,
-  "explanations_rewritten": 180,
-  "distractor_sets_fixed": 64,
-  "a_xi_count": 665,
+  "moved_from_prev_classification": 6346,
+  "explanations_rewritten": 0,
+  "distractor_sets_fixed": 0,
+  "a_xi_count": 2037,
   "counts": {
-    "a.i": 391,
-    "a.xi": 665,
-    "a.xif": 1799,
-    "a.vii": 26,
+    "a.i": 382,
+    "a.xi": 2037,
+    "a.vii": 28,
     "a.ii": 10,
     "a.iv": 166,
-    "a.viii": 160,
-    "a.ix": 309,
-    "a.vi": 103,
-    "a.xii": 263,
+    "a.viii": 167,
+    "a.ix": 417,
+    "a.vi": 416,
+    "b.iv": 225,
+    "a.xii": 271,
     "a.v": 51,
-    "k.all": 322,
+    "k.all": 320,
     "h.i": 34,
-    "b.v": 123,
+    "b.v": 124,
     "b.i": 110,
     "c.iv": 171,
     "c.v": 32,
-    "b.iv": 226,
     "h.ii": 91,
     "c.ii": 17,
     "c.viii": 69,
@@ -34,10 +33,11 @@
     "h.iii": 94,
     "b.vi": 5,
     "e.i": 2,
-    "g.i": 40,
+    "g.i": 39,
     "d.iv": 1,
-    "d.i": 275,
-    "b.iii": 59,
+    "c.i": 1,
+    "d.i": 276,
+    "b.iii": 58,
     "f.i": 106,
     "f.ii": 35,
     "f.vi": 7,
@@ -53,65 +53,65 @@
   },
   "sample_reclassifications": [
     {
-      "id": 16,
-      "text": "Which consortium won the bid for 75% of PIA in December 2025?",
-      "from": "g.i",
+      "id": 1,
+      "text": "Total outlay of Pakistan's federal budget FY2026-27?",
+      "from": "?",
       "to": "a.i"
     },
     {
-      "id": 21,
-      "text": "Which train was hijacked by the BLA in March 2025?",
-      "from": "g.ii",
+      "id": 2,
+      "text": "Largest single expenditure head in the FY27 federal budget?",
+      "from": "?",
       "to": "a.i"
     },
     {
-      "id": 22,
-      "text": "The deadliest attack in Pakistan in the first half of 2026, a train bombing, hap",
-      "from": "g.ii",
+      "id": 3,
+      "text": "GDP growth target set in the FY2026-27 budget?",
+      "from": "?",
       "to": "a.i"
     },
     {
-      "id": 25,
-      "text": "Who is Pakistan's first astronaut?",
-      "from": "a.iv",
-      "to": "a.xi"
-    },
-    {
-      "id": 26,
-      "text": "Spacecraft that carried Pakistan's first astronaut?",
-      "from": "a.i",
-      "to": "a.xi"
-    },
-    {
-      "id": 27,
-      "text": "Pakistan's backup astronaut candidate trained in China?",
-      "from": "a.i",
-      "to": "a.xi"
-    },
-    {
-      "id": 29,
-      "text": "Which other 'first' flew on Shenzhou-24 along with Pakistan's astronaut?",
-      "from": "a.i",
-      "to": "a.xi"
-    },
-    {
-      "id": 30,
-      "text": "Pakistan\u2013China agreement for a Pakistani astronaut was signed between SUPARCO an",
-      "from": "a.i",
-      "to": "a.xif"
-    },
-    {
-      "id": 39,
-      "text": "GLOF stands for?",
-      "from": "f.i",
+      "id": 4,
+      "text": "Defence allocation in the FY2026-27 federal budget?",
+      "from": "?",
       "to": "a.i"
     },
     {
-      "id": 42,
-      "text": "Which constitutional amendment created the Federal Constitutional Court?",
-      "from": "a.i",
-      "to": "a.xi"
+      "id": 5,
+      "text": "FBR tax collection target for FY2026-27?",
+      "from": "?",
+      "to": "a.i"
+    },
+    {
+      "id": 6,
+      "text": "Size of the National Development Outlay approved by the NEC for FY27?",
+      "from": "?",
+      "to": "a.i"
+    },
+    {
+      "id": 7,
+      "text": "Punjab's budget outlay for FY2026-27?",
+      "from": "?",
+      "to": "a.i"
+    },
+    {
+      "id": 8,
+      "text": "Pakistan's fiscal year runs from?",
+      "from": "?",
+      "to": "a.i"
+    },
+    {
+      "id": 9,
+      "text": "Size and length of Pakistan's current IMF Extended Fund Facility (EFF)?",
+      "from": "?",
+      "to": "a.i"
+    },
+    {
+      "id": 10,
+      "text": "Which IMF review of the EFF did the Executive Board complete on 8 May 2026?",
+      "from": "?",
+      "to": "a.i"
     }
   ],
-  "moved_vs_production_main": 4017
+  "moved_vs_production_main": 6346
 }

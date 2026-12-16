@@ -1,8 +1,30 @@
 {
  "section": "b",
  "title": "Physical Sciences",
- "count": 525,
+ "count": 524,
  "questions": [
+  {
+   "id": 93,
+   "srcId": "pms-gk-0093",
+   "text": "Nobel Chemistry Prize 2025 was for?",
+   "options": {
+    "A": "Lithium-ion batteries",
+    "B": "Metal-organic frameworks",
+    "C": "CRISPR gene editing",
+    "D": "Molecular mirror images"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Metal-organic frameworks. It went to Susumu Kitagawa, Richard Robson and Omar Yaghi. Yaghi was born in Jordan to Palestinian refugee parents. MOFs can capture CO2 and harvest water from desert air. Source: PMS GK PDF p.10.",
+   "section": "Current Affairs · CA-12 · Nobel Prizes 2025 & 2026",
+   "sources": [
+    "PMS GK PDF p.10"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv"
+  },
   {
    "id": 2206,
    "srcId": "pms-gk-2206",
@@ -206,10 +228,10 @@
    "srcId": "pms-gk-2215",
    "text": "Chemical formula of baking soda?",
    "options": {
-    "A": "Najashi",
+    "A": "Na2CO3",
     "B": "NaHCO3",
-    "C": "Al-Kawthar",
-    "D": "LAN"
+    "C": "Na2SO4",
+    "D": "Na2O2"
    },
    "answer": "B",
    "explanation": "Correct answer: NaHCO3. Washing soda is Na2CO3·10H2O, common salt is NaCl, quicklime is CaO and Plaster of Paris is CaSO4·½H2O. Source: PMS GK PDF p.129.",
@@ -272,9 +294,9 @@
    "srcId": "pms-gk-2218",
    "text": "Brass is an alloy of?",
    "options": {
-    "A": "9th",
-    "B": "Antalya, Türkiye",
-    "C": "Foreign Terrorist Organisation",
+    "A": "Copper and tin",
+    "B": "Copper and nickel",
+    "C": "Iron and carbon",
     "D": "Copper and zinc"
    },
    "answer": "D",
@@ -338,10 +360,10 @@
    "srcId": "pms-gk-2221",
    "text": "Gas commonly used in fire extinguishers?",
    "options": {
-    "A": "Thatta, Sindh",
-    "B": "General Assembly",
+    "A": "Nitrogen",
+    "B": "Oxygen",
     "C": "Carbon dioxide",
-    "D": "Hazrat Adam"
+    "D": "Argon"
    },
    "answer": "C",
    "explanation": "Correct answer: Carbon dioxide. CO2 puts out fire by displacing oxygen. It is safe on electrical fires, unlike water. Source: PMS GK PDF p.130.",
@@ -559,9 +581,9 @@
    "text": "SI unit of force / pressure / energy / power?",
    "options": {
     "A": "Newton / Pascal / Joule / Watt",
-    "B": "Khalid Bin Sayeed",
-    "C": "Justice Tahira Safdar",
-    "D": "Article 227"
+    "B": "Pascal / Newton / Watt / Joule",
+    "C": "Joule / Newton / Pascal / Watt",
+    "D": "Watt / Pascal / Newton / Joule"
    },
    "answer": "A",
    "explanation": "Correct answer: Newton / Pascal / Joule / Watt. 1 horsepower ≈ 746 W. The kilowatt-hour (kWh) on electricity bills is a unit of energy, not power. Source: PMS GK PDF p.130.",
@@ -580,9 +602,9 @@
    "srcId": "pms-gk-2232",
    "text": "Barometer measures?",
    "options": {
-    "A": "To be famous / dominant",
-    "B": "Lira",
-    "C": "Hazrat Hanzala",
+    "A": "Temperature",
+    "B": "Humidity",
+    "C": "Wind speed",
     "D": "Atmospheric pressure"
    },
    "answer": "D",
@@ -603,9 +625,9 @@
    "text": "Earthquake magnitude is measured on the?",
    "options": {
     "A": "Richter scale",
-    "B": "Third review",
-    "C": "Wild poliovirus type 1",
-    "D": "Nitrogen, Phosphorus and Potassium"
+    "B": "Beaufort scale",
+    "C": "Mohs scale",
+    "D": "Mercalli scale"
    },
    "answer": "A",
    "explanation": "Correct answer: Richter scale. Each whole number up means 10× the ground motion and about 32× the energy. Intensity (damage) is measured on the Mercalli scale. Source: PMS GK PDF p.131.",
@@ -690,9 +712,9 @@
    "srcId": "pms-gk-2237",
    "text": "Lens used to correct short-sightedness (myopia)?",
    "options": {
-    "A": "Queensland, Australia",
-    "B": "Strait of Gibraltar",
-    "C": "Sputnik 1",
+    "A": "Convex (converging) lens",
+    "B": "Cylindrical lens",
+    "C": "Bifocal lens",
     "D": "Concave (diverging) lens"
    },
    "answer": "D",
@@ -822,9 +844,9 @@
    "srcId": "pms-gk-2243",
    "text": "Largest planet in the Solar System?",
    "options": {
-    "A": "LIGO",
-    "B": "Rhizobium",
-    "C": "PM2.5",
+    "A": "Saturn",
+    "B": "Neptune",
+    "C": "Uranus",
     "D": "Jupiter"
    },
    "answer": "D",
@@ -998,10 +1020,10 @@
    "srcId": "pms-gk-2251",
    "text": "First human in space?",
    "options": {
-    "A": "Jannik Sinner / Linda Nosková",
+    "A": "Alan Shepard",
     "B": "Yuri Gagarin",
-    "C": "Rebeca Grynspan",
-    "D": "75th"
+    "C": "Neil Armstrong",
+    "D": "John Glenn"
    },
    "answer": "B",
    "explanation": "Correct answer: Yuri Gagarin. Valentina Tereshkova was the first woman in space (1963). Neil Armstrong was the first person on the Moon (Apollo 11, July 1969). Source: PMS GK PDF p.132.",
@@ -1042,9 +1064,9 @@
    "srcId": "pms-gk-2269",
    "text": "Vitamin made by the skin in sunlight?",
    "options": {
-    "A": "Rayleigh scattering of short wavelengths",
-    "B": "Iron oxide (rust) dust",
-    "C": "Speed of ships/aircraft",
+    "A": "Vitamin A",
+    "B": "Vitamin C",
+    "C": "Vitamin K",
     "D": "Vitamin D"
    },
    "answer": "D",
@@ -1086,10 +1108,10 @@
    "srcId": "pms-gk-2272",
    "text": "Countries where wild polio is still endemic?",
    "options": {
-    "A": "Hazrat Musa",
+    "A": "Nigeria and Somalia",
     "B": "Pakistan and Afghanistan",
-    "C": "Taka",
-    "D": "Washington DC, USA"
+    "C": "India and Bangladesh",
+    "D": "DR Congo and Angola"
    },
    "answer": "B",
    "explanation": "Correct answer: Pakistan and Afghanistan. Polio is caused by a virus and prevented by oral (OPV) and injectable (IPV) vaccines. Jonas Salk made the first polio vaccine (1955). Source: PMS GK PDF p.133.",
@@ -1130,10 +1152,10 @@
    "srcId": "pms-gk-2285",
    "text": "Ramsar Convention (1971) is about?",
    "options": {
-    "A": "K2",
-    "B": "Guaraní",
+    "A": "Desertification",
+    "B": "Biodiversity",
     "C": "Wetlands",
-    "D": "Złoty"
+    "D": "Ozone depletion"
    },
    "answer": "C",
    "explanation": "Correct answer: Wetlands. It was signed in Ramsar, Iran. Pakistan has 19 Ramsar sites, including Haleji Lake and the Indus Delta. Source: PMS GK PDF p.134.",
@@ -1152,10 +1174,10 @@
    "srcId": "pms-gk-2286",
    "text": "Acid rain is mainly caused by?",
    "options": {
-    "A": "A confident but false or made-up AI output",
+    "A": "Carbon dioxide (CO2) and methane (CH4)",
     "B": "Sulphur dioxide (SO2) and nitrogen oxides",
-    "C": "Peso",
-    "D": "Violet, Indigo, Blue, Green, Yellow, Orange, Red"
+    "C": "Chlorofluorocarbons (CFC-12) and ozone (O3)",
+    "D": "Ammonia (NH3) and carbon monoxide"
    },
    "answer": "B",
    "explanation": "Correct answer: Sulphur dioxide (SO2) and nitrogen oxides. They come from burning coal and from vehicles, and form sulphuric and nitric acids. Acid rain damages forests, lakes and monuments such as the Taj Mahal. Source: PMS GK PDF p.134.",
@@ -1218,10 +1240,10 @@
    "srcId": "pms-gk-2291",
    "text": "1992 Earth Summit was held in?",
    "options": {
-    "A": "SMTP / POP3",
-    "B": "Namibia, Angola and South Africa",
+    "A": "Kyoto, Japan",
+    "B": "Stockholm, Sweden",
     "C": "Rio de Janeiro, Brazil",
-    "D": "Justice Sir Abdul Rashid"
+    "D": "Johannesburg, South Africa"
    },
    "answer": "C",
    "explanation": "Correct answer: Rio de Janeiro, Brazil. It produced the UNFCCC, the Convention on Biological Diversity (CBD) and Agenda 21. Source: PMS GK PDF p.135.",
@@ -1306,10 +1328,10 @@
    "srcId": "pms-gk-2299",
    "text": "Yeast fermentation produces?",
    "options": {
-    "A": "SBP Monetary Policy Committee",
+    "A": "Lactic acid and water",
     "B": "Ethanol and carbon dioxide",
-    "C": "8 to 28",
-    "D": "Aurangzeb Alamgir"
+    "C": "Methanol and oxygen",
+    "D": "Acetic acid and hydrogen"
    },
    "answer": "B",
    "explanation": "Correct answer: Ethanol and carbon dioxide. The CO2 makes bread dough rise. Lactic-acid bacteria turn milk into yoghurt. Source: PMS GK PDF p.135.",
@@ -1350,10 +1372,10 @@
    "srcId": "pms-gk-2301",
    "text": "Aflatoxins in stored grains and nuts are produced by?",
    "options": {
-    "A": "HMS Beagle",
+    "A": "Rhizopus fungi",
     "B": "Aspergillus fungi",
-    "C": "Voyager 1",
-    "D": "Sulphuric acid"
+    "C": "Penicillium fungi",
+    "D": "Fusarium fungi"
    },
    "answer": "B",
    "explanation": "Correct answer: Aspergillus fungi. Aflatoxins cause liver cancer, and humid storage encourages them. They are a major food-safety concern for maize and groundnuts. Source: PMS GK PDF p.135.",
@@ -1394,10 +1416,10 @@
    "srcId": "pms-gk-2306",
    "text": "Mirror used as a vehicle's rear-view mirror?",
    "options": {
-    "A": "Strong magnetic fields and radio waves",
-    "B": "Vibrio cholerae",
+    "A": "Plane mirror",
+    "B": "Concave mirror",
     "C": "Convex mirror",
-    "D": "About 120/80 mmHg"
+    "D": "Parabolic mirror"
    },
    "answer": "C",
    "explanation": "Correct answer: Convex mirror. It gives a wider field of view. Dentists and shaving mirrors use concave mirrors, which magnify. Source: PMS GK PDF p.136.",
@@ -1548,10 +1570,10 @@
    "srcId": "pms-gk-2317",
    "text": "Periodic table was developed by?",
    "options": {
-    "A": "14 / 5",
+    "A": "Antoine Lavoisier",
     "B": "Dmitri Mendeleev",
-    "C": "One of the largest man-made forests",
-    "D": "Thar coalfield, Sindh"
+    "C": "John Dalton",
+    "D": "Niels Bohr"
    },
    "answer": "B",
    "explanation": "Correct answer: Dmitri Mendeleev. He arranged elements by atomic mass. The modern table is arranged by atomic number and has 118 elements. Source: PMS GK PDF p.136.",
@@ -1592,10 +1614,10 @@
    "srcId": "pms-gk-2319",
    "text": "Carbon dating uses which isotope?",
    "options": {
-    "A": "Multan",
-    "B": "Egypt",
+    "A": "Carbon-12",
+    "B": "Uranium-238",
     "C": "Carbon-14",
-    "D": "Bangladesh"
+    "D": "Potassium-40"
    },
    "answer": "C",
    "explanation": "Correct answer: Carbon-14. It is used to date organic remains up to about 50,000 years old. Isotopes have the same number of protons but different numbers of neutrons. Source: PMS GK PDF p.136.",
@@ -1658,9 +1680,9 @@
    "srcId": "pms-gk-2322",
    "text": "Aqua regia, which can dissolve gold, is a mixture of?",
    "options": {
-    "A": "Indus Valley Civilisation",
-    "B": "Boyle's law",
-    "C": "B. R. Ambedkar",
+    "A": "Conc. HCl and H2SO4",
+    "B": "Conc. HNO3 and H2SO4",
+    "C": "Dilute HCl and CH3COOH",
     "D": "Conc. HCl and HNO3"
    },
    "answer": "D",
@@ -1724,9 +1746,9 @@
    "srcId": "pms-gk-2325",
    "text": "Chemical formula of bleaching powder?",
    "options": {
-    "A": "Urf",
-    "B": "Obscure",
-    "C": "Sofia",
+    "A": "CaCO3",
+    "B": "Ca(OH)2",
+    "C": "CaSO4",
     "D": "CaOCl2"
    },
    "answer": "D",
@@ -1813,9 +1835,9 @@
    "text": "Food that naturally almost never spoils?",
    "options": {
     "A": "Honey",
-    "B": "London",
-    "C": "DeepSeek-R1",
-    "D": "Lira"
+    "B": "Milk",
+    "C": "Sugar syrup",
+    "D": "Butter"
    },
    "answer": "A",
    "explanation": "Correct answer: Honey. Its low water content, acidity and hydrogen peroxide stop microbes from growing. Source: PMS GK PDF p.138.",
@@ -1922,9 +1944,9 @@
    "srcId": "pms-gk-2352",
    "text": "CITES (1973) regulates?",
    "options": {
-    "A": "Galileo Galilei",
-    "B": "Leonard D. White, 'Introduction to the Study of Public Administration'",
-    "C": "Tricking people into giving sensitive information via fake messages",
+    "A": "Cross-border movement of hazardous wastes",
+    "B": "Whaling in the Antarctic",
+    "C": "Trade in ozone-depleting substances",
     "D": "International trade in endangered species of wild fauna and flora"
    },
    "answer": "D",
@@ -1944,10 +1966,10 @@
    "srcId": "pms-gk-2353",
    "text": "Minamata Convention (2013) aims to control?",
    "options": {
-    "A": "Ahmed Ben Bella",
+    "A": "Ozone depletion",
     "B": "Mercury pollution",
-    "C": "About 50.27 cm²",
-    "D": "washes"
+    "C": "Plastic waste in oceans",
+    "D": "Persistent organic pollutants"
    },
    "answer": "B",
    "explanation": "Correct answer: Mercury pollution. It is named after Minamata, Japan, where mercury poisoning from industrial waste caused a disease in the 1950s. Source: PMS GK PDF p.139.",
@@ -2010,10 +2032,10 @@
    "srcId": "pms-gk-2356",
    "text": "Bonn Convention (CMS, 1979) protects?",
    "options": {
-    "A": "About 120/80 mmHg",
-    "B": "Blaise Pascal",
+    "A": "Wetlands of international importance",
+    "B": "Endangered plant species trade",
     "C": "Migratory species of wild animals",
-    "D": "Rabat, Morocco"
+    "D": "World cultural and natural heritage"
    },
    "answer": "C",
    "explanation": "Correct answer: Migratory species of wild animals. Pakistan is on the Indus Flyway, used by Siberian cranes and houbara bustards. Source: PMS GK PDF p.139.",
@@ -2164,10 +2186,10 @@
    "srcId": "pms-gk-2370",
    "text": "Granite and basalt are examples of?",
    "options": {
-    "A": "7th NFC Award",
+    "A": "Sedimentary rocks",
     "B": "Igneous rocks",
-    "C": "Maryam Nawaz",
-    "D": "The US and the Afghan Taliban"
+    "C": "Metamorphic rocks",
+    "D": "Fossiliferous rocks"
    },
    "answer": "B",
    "explanation": "Correct answer: Igneous rocks. form from cooled magma. Slate (from shale) and marble (from limestone) are metamorphic. Source: PMS GK PDF p.140.",
@@ -2208,10 +2230,10 @@
    "srcId": "pms-gk-2372",
    "text": "A lunar eclipse occurs when?",
    "options": {
-    "A": "About 700",
+    "A": "The Moon comes between the Sun and Earth",
     "B": "Earth comes between the Sun and Moon",
-    "C": "mare",
-    "D": "Shamsur Rahman Faruqi"
+    "C": "The Sun comes between Earth and Moon",
+    "D": "The Moon is at its closest point to Earth"
    },
    "answer": "B",
    "explanation": "Correct answer: Earth comes between the Sun and Moon. In a solar eclipse the Moon comes between the Sun and Earth, at new moon. Source: PMS GK PDF p.140.",
@@ -2230,10 +2252,10 @@
    "srcId": "pms-gk-2373",
    "text": "Spring tides occur at?",
    "options": {
-    "A": "Tariq ibn Ziyad",
+    "A": "First and third quarter moons",
     "B": "New moon and full moon",
-    "C": "6 hours 37 minutes",
-    "D": "Marie and Pierre Curie"
+    "C": "Lunar perigee only",
+    "D": "Summer and winter solstices"
    },
    "answer": "B",
    "explanation": "Correct answer: New moon and full moon. At those times the Sun and Moon pull in a line. Neap tides happen at the quarter moons. Source: PMS GK PDF p.140.",
@@ -2252,10 +2274,10 @@
    "srcId": "pms-gk-2374",
    "text": "Asteroid belt lies between?",
    "options": {
-    "A": "Celeste Saulo",
+    "A": "Earth and Mars",
     "B": "Mars and Jupiter",
-    "C": "Gadi Eisenkot",
-    "D": "26 places"
+    "C": "Jupiter and Saturn",
+    "D": "Saturn and Uranus"
    },
    "answer": "B",
    "explanation": "Correct answer: Mars and Jupiter. Ceres, the largest object in the belt, is a dwarf planet. Source: PMS GK PDF p.140.",
@@ -2297,9 +2319,9 @@
    "text": "The first-ever image of a black hole (2019) was of?",
    "options": {
     "A": "M87*",
-    "B": "Asbab-e-Baghawat-e-Hind",
-    "C": "Bhutan",
-    "D": "Doha"
+    "B": "Cygnus X-1",
+    "C": "M31 (Andromeda) core",
+    "D": "NGC 4258"
    },
    "answer": "A",
    "explanation": "Correct answer: M87*. It was taken by the Event Horizon Telescope. Our galaxy's black hole, Sagittarius A*, was imaged in 2022. Source: PMS GK PDF p.140.",
@@ -2362,9 +2384,9 @@
    "srcId": "pms-gk-2379",
    "text": "Farthest human-made object from Earth?",
    "options": {
-    "A": "Abul Fazl",
-    "B": "Robert Watson-Watt",
-    "C": "Mohammed Hanif",
+    "A": "Voyager 2",
+    "B": "Pioneer 10",
+    "C": "Pioneer 11",
     "D": "Voyager 1"
    },
    "answer": "D",
@@ -2406,9 +2428,9 @@
    "srcId": "pms-gk-2381",
    "text": "Mission that returned the first samples from the Moon's far side (2024)?",
    "options": {
-    "A": "Pakistan Telecommunication Authority",
-    "B": "Saudi Arabia, Türkiye and Pakistan",
-    "C": "Slave (Mamluk) dynasty",
+    "A": "Russia's Luna-25",
+    "B": "India's Chandrayaan-3",
+    "C": "America's Apollo 17",
     "D": "China's Chang'e-6"
    },
    "answer": "D",
@@ -2450,9 +2472,9 @@
    "srcId": "pms-gk-2383",
    "text": "India's first solar observation mission (2023)?",
    "options": {
-    "A": "PRSS-1",
-    "B": "Uracil",
-    "C": "Loam",
+    "A": "Chandrayaan-3",
+    "B": "Astrosat-1",
+    "C": "Gaganyaan-1",
     "D": "Aditya-L1"
    },
    "answer": "D",
@@ -2561,9 +2583,9 @@
    "text": "Lift on an aeroplane wing is explained by?",
    "options": {
     "A": "Bernoulli's principle",
-    "B": "Article 142",
-    "C": "Kan Mehtarzai",
-    "D": "Hasan Abdal"
+    "B": "Pascal's law",
+    "C": "Archimedes' principle",
+    "D": "Boyle's law"
    },
    "answer": "A",
    "explanation": "Correct answer: Bernoulli's principle. Faster airflow over the curved top means lower pressure there. Source: PMS GK PDF p.142.",
@@ -2648,10 +2670,10 @@
    "srcId": "pms-gk-2408",
    "text": "Why does a diamond sparkle?",
    "options": {
-    "A": "Franc",
-    "B": "98th (up from 103rd), with visa-free access to 31 destinations",
+    "A": "Low refractive index (≈1.33) causing diffraction",
+    "B": "Absorption of visible light above 700 nm",
     "C": "High refractive index (≈2.42) causing total internal reflection",
-    "D": "Peso"
+    "D": "High density (≈3.5 g/cm3) causing diffraction"
    },
    "answer": "C",
    "explanation": "Correct answer: High refractive index (≈2.42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. 42) causing total internal reflection. Water's refractive index is 1.33 and glass's about 1.5. Source: PMS GK PDF p.142.",
@@ -2670,9 +2692,9 @@
    "srcId": "pms-gk-2410",
    "text": "Primary colours of light?",
    "options": {
-    "A": "Operation Fair Play",
-    "B": "Article 160",
-    "C": "Dr Fehmida Mirza",
+    "A": "Red, yellow, blue",
+    "B": "Cyan, magenta, yellow",
+    "C": "Red, green, yellow",
     "D": "Red, green, blue"
    },
    "answer": "D",
@@ -2846,10 +2868,10 @@
    "srcId": "pms-gk-2419",
    "text": "Gas used in weather balloons / neon signs / light bulbs?",
    "options": {
-    "A": "Very small",
-    "B": "Climax community",
+    "A": "Hydrogen / helium / nitrogen",
+    "B": "Neon / argon / krypton",
     "C": "Helium / neon / argon",
-    "D": "16 years"
+    "D": "Argon / xenon / oxygen"
    },
    "answer": "C",
    "explanation": "Correct answer: Helium / neon / argon. These noble gases are unreactive. Helium is the second lightest element. Source: PMS GK PDF p.143.",
@@ -2868,9 +2890,9 @@
    "srcId": "pms-gk-2420",
    "text": "Isotopes of hydrogen?",
    "options": {
-    "A": "Hazrat Umar bin Abdul Aziz",
-    "B": "AI that interprets images and video",
-    "C": "Virtual Private Network",
+    "A": "Helium, neon, and argon",
+    "B": "Lithium, sodium, and potassium",
+    "C": "Fluorine, chlorine, and bromine",
     "D": "Protium, deuterium, tritium"
    },
    "answer": "D",
@@ -2978,10 +3000,10 @@
    "srcId": "pms-gk-2425",
    "text": "Smell added to LPG/natural gas to detect leaks?",
    "options": {
-    "A": "King Faisal",
-    "B": "XXXII (32nd) Olympiad",
+    "A": "Methyl alcohol",
+    "B": "Ethyl acetate",
     "C": "Ethyl mercaptan",
-    "D": "An unrealistic hope"
+    "D": "Dimethyl sulphide"
    },
    "answer": "C",
    "explanation": "Correct answer: Ethyl mercaptan. Natural gas itself has no smell. Source: PMS GK PDF p.143.",
@@ -3022,9 +3044,9 @@
    "srcId": "pms-gk-2427",
    "text": "Calcium carbide (used illegally to ripen fruit) releases?",
    "options": {
-    "A": "Platypus and echidna",
-    "B": "Evaporation absorbs heat",
-    "C": "Article 6",
+    "A": "Ethylene gas",
+    "B": "Methane gas",
+    "C": "Propane gas",
     "D": "Acetylene gas"
    },
    "answer": "D",
@@ -3066,9 +3088,9 @@
    "srcId": "pms-gk-2429",
    "text": "Ordinary glass is made from?",
    "options": {
-    "A": "Second class",
-    "B": "of",
-    "C": "Mahatma Gandhi",
+    "A": "Iron ore and coke",
+    "B": "Portland cement and gravel",
+    "C": "Clay, feldspar, and water only",
     "D": "Silica sand + soda ash + limestone"
    },
    "answer": "D",
@@ -3132,10 +3154,10 @@
    "srcId": "pms-gk-2451",
    "text": "Plastic particles smaller than 5 mm are called?",
    "options": {
-    "A": "N-10",
+    "A": "Nanoplastics",
     "B": "Microplastics",
-    "C": "Jhelum",
-    "D": "Basketball"
+    "C": "Macroplastics",
+    "D": "Polymers"
    },
    "answer": "B",
    "explanation": "Correct answer: Microplastics. They have been found in the oceans, food, and even human blood. Source: PMS GK PDF p.144.",
@@ -3176,10 +3198,10 @@
    "srcId": "pms-gk-2453",
    "text": "Energy from the Earth's internal heat?",
    "options": {
-    "A": "Baht",
+    "A": "Solar energy",
     "B": "Geothermal energy",
-    "C": "Vitamin K",
-    "D": "Heat, fuel and oxygen"
+    "C": "Tidal energy",
+    "D": "Wind energy"
    },
    "answer": "B",
    "explanation": "Correct answer: Geothermal energy. Iceland leads in geothermal power. Source: PMS GK PDF p.144.",
@@ -3286,10 +3308,10 @@
    "srcId": "pms-gk-2461",
    "text": "Antacids neutralise excess stomach acid using?",
    "options": {
-    "A": "The LDP won 315 seats, a two-thirds supermajority",
+    "A": "Acids such as hydrochloric acid or acetic acid",
     "B": "Bases such as magnesium hydroxide or calcium carbonate",
-    "C": "Total internal reflection / refraction in hot air",
-    "D": "Mikhail Gorbachev"
+    "C": "Salts such as sodium chloride or potassium nitrate",
+    "D": "Enzymes such as pepsin or amylase"
    },
    "answer": "B",
    "explanation": "Correct answer: Bases such as magnesium hydroxide or calcium carbonate. Stomach acid is hydrochloric acid. Source: PMS GK PDF p.145.",
@@ -3331,9 +3353,9 @@
    "text": "The 'fire triangle' consists of?",
    "options": {
     "A": "Heat, fuel and oxygen",
-    "B": "1/3",
-    "C": "An intricate problem",
-    "D": "Slide transitions"
+    "B": "Heat, water and nitrogen",
+    "C": "Fuel, carbon dioxide and spark",
+    "D": "Oxygen, water and spark"
    },
    "answer": "A",
    "explanation": "Correct answer: Heat, fuel and oxygen. Removing any one of them puts the fire out. Source: PMS GK PDF p.145.",
@@ -3484,9 +3506,9 @@
    "srcId": "pms-gk-2470",
    "text": "A microwave oven heats food mainly by?",
    "options": {
-    "A": "Syed Amiruddin Kidwai",
-    "B": "100th",
-    "C": "Charles de Gaulle",
+    "A": "Conducting heat through the container",
+    "B": "Burning microwaves with gas",
+    "C": "Making iron atoms vibrate",
     "D": "Making water molecules vibrate"
    },
    "answer": "D",
@@ -3617,9 +3639,9 @@
    "text": "Unit of magnetic flux density?",
    "options": {
     "A": "Tesla",
-    "B": "Shanghai",
-    "C": "Bulgaria",
-    "D": "Shenzhou-24"
+    "B": "Weber",
+    "C": "Gauss",
+    "D": "Henry"
    },
    "answer": "A",
    "explanation": "Correct answer: Tesla. The unit of magnetic flux is the weber. Source: PMS GK PDF p.147.",
@@ -3660,10 +3682,10 @@
    "srcId": "pms-gk-2497",
    "text": "Knot is a unit of?",
    "options": {
-    "A": "John Blankenbaker",
-    "B": "Hazrat Abu Ayyub Ansari",
+    "A": "Metres per second",
+    "B": "Miles per hour",
     "C": "Speed of ships/aircraft",
-    "D": "Pound"
+    "D": "Kilometres per hour"
    },
    "answer": "C",
    "explanation": "Correct answer: Speed of ships/aircraft. 1 nautical mile is 1,852 m. Source: PMS GK PDF p.147.",
@@ -3682,10 +3704,10 @@
    "srcId": "pms-gk-2498",
    "text": "Fathom measures?",
    "options": {
-    "A": "Laura Wolvaardt",
-    "B": "Article 97",
+    "A": "Height of mountains",
+    "B": "Speed of ships",
     "C": "Depth of water",
-    "D": "Elena Rybakina"
+    "D": "Length of cables on land"
    },
    "answer": "C",
    "explanation": "Correct answer: Depth of water. Sonar measures sea depth. Source: PMS GK PDF p.147.",
@@ -3968,10 +3990,10 @@
    "srcId": "pms-gk-2513",
    "text": "Dry ice is?",
    "options": {
-    "A": "Iron oxide (rust) dust",
-    "B": "Nelson Mandela",
+    "A": "Frozen water vapour",
+    "B": "Solid nitrogen",
     "C": "Solid carbon dioxide",
-    "D": "6; 8"
+    "D": "Solid carbon monoxide"
    },
    "answer": "C",
    "explanation": "Correct answer: Solid carbon dioxide. It sublimes at −78.5 °C. Source: PMS GK PDF p.148.",
@@ -4078,10 +4100,10 @@
    "srcId": "pms-gk-2518",
    "text": "Bleaching powder?",
    "options": {
-    "A": "South America",
-    "B": "Dollar",
+    "A": "Calcium carbonate",
+    "B": "Calcium hydroxide",
     "C": "Calcium oxychloride",
-    "D": "12 nautical miles"
+    "D": "Calcium sulphate"
    },
    "answer": "C",
    "explanation": "Correct answer: Calcium oxychloride. It is used to disinfect water. Source: PMS GK PDF p.148.",
@@ -4144,10 +4166,10 @@
    "srcId": "pms-gk-2521",
    "text": "Chemical name of rust?",
    "options": {
-    "A": "Hazrat Hud",
-    "B": "17 Ramadan, 2 AH",
+    "A": "Iron(II) sulphate",
+    "B": "Iron(III) chloride",
     "C": "Hydrated iron(III) oxide",
-    "D": "Basic Input/Output System"
+    "D": "Anhydrous iron(II) oxide"
    },
    "answer": "C",
    "explanation": "Correct answer: Hydrated iron(III) oxide. Rusting needs both water and oxygen. Source: PMS GK PDF p.148.",
@@ -4210,9 +4232,9 @@
    "srcId": "pms-gk-2524",
    "text": "Acid in vinegar?",
    "options": {
-    "A": "95th out of 139",
-    "B": "Board of Peace",
-    "C": "Labour (Keir Starmer), a landslide",
+    "A": "Citric acid",
+    "B": "Formic acid",
+    "C": "Lactic acid",
     "D": "Acetic acid"
    },
    "answer": "D",
@@ -4448,36 +4470,14 @@
    "syllabusSubPoint": "v"
   },
   {
-   "id": 2539,
-   "srcId": "pms-gk-2539",
-   "text": "Cells were first described (cork, 1665) by?",
-   "options": {
-    "A": "High Pressure Processing",
-    "B": "Ray Tomlinson",
-    "C": "Robert Hooke",
-    "D": "Agra (1797) / Delhi"
-   },
-   "answer": "C",
-   "explanation": "Correct answer: Robert Hooke. Leeuwenhoek first saw bacteria. Source: PMS GK PDF p.149.",
-   "section": "Everyday Science · D-23 · Biology Essentials",
-   "sources": [
-    "PMS GK PDF p.149"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "b",
-   "syllabusSubPoint": "iv"
-  },
-  {
    "id": 2541,
    "srcId": "pms-gk-2541",
    "text": "Tissue carrying water in plants / food?",
    "options": {
-    "A": "Formic (methanoic) acid",
+    "A": "Phloem / Xylem",
     "B": "Xylem / Phloem",
-    "C": "Vitamin B1",
-    "D": "Inert gas"
+    "C": "Cambium / Xylem",
+    "D": "Xylem / Cambium"
    },
    "answer": "B",
    "explanation": "Correct answer: Xylem / Phloem. Stomata allow gas exchange. Source: PMS GK PDF p.149.",
@@ -4716,10 +4716,10 @@
    "srcId": "pms-gk-2557",
    "text": "A rainbow forms by?",
    "options": {
-    "A": "Magellan's expedition (1519–22), completed by Elcano",
-    "B": "Deng Xiaoping",
+    "A": "Diffraction and polarisation in droplets",
+    "B": "Scattering only by dust particles in air",
     "C": "Dispersion, refraction and internal reflection in droplets",
-    "D": "Diphtheria, tetanus, pertussis, hepatitis B and Hib"
+    "D": "Absorption and re-emission by water vapour"
    },
    "answer": "C",
    "explanation": "Correct answer: Dispersion, refraction and internal reflection in droplets. The colours run VIBGYOR. Source: PMS GK PDF p.150.",
@@ -4915,9 +4915,9 @@
    "text": "Water boils below 100 °C on mountains because?",
    "options": {
     "A": "Air pressure is lower",
-    "B": "Raise the stakes",
-    "C": "Tunku Abdul Rahman",
-    "D": "16th"
+    "B": "Water has higher density",
+    "C": "Gravity is stronger",
+    "D": "Temperature is lower"
    },
    "answer": "A",
    "explanation": "Correct answer: Air pressure is lower. On Everest it boils at about 70 °C. Source: PMS GK PDF p.150.",
@@ -4959,9 +4959,9 @@
    "text": "Transformers work only with?",
    "options": {
     "A": "Alternating current",
-    "B": "58(2)(b)",
-    "C": "Waste effort on a lost cause",
-    "D": "A memorable, happy day"
+    "B": "Direct current",
+    "C": "Pulsating direct current",
+    "D": "Static electricity"
    },
    "answer": "A",
    "explanation": "Correct answer: Alternating current. They step voltage up or down. Source: PMS GK PDF p.150.",
@@ -5003,9 +5003,9 @@
    "text": "Astronauts in orbit feel weightless because?",
    "options": {
     "A": "They are in continuous free fall",
-    "B": "Hazrat Umm Salamah",
-    "C": "m^(1/5) · n^(−6/5)",
-    "D": "Kazakhstan and Uzbekistan"
+    "B": "Gravity is absent in space",
+    "C": "The spacecraft is lighter at that height",
+    "D": "Atmospheric pressure is zero"
    },
    "answer": "A",
    "explanation": "Correct answer: They are in continuous free fall. Gravity is still acting on them. Source: PMS GK PDF p.150.",
@@ -5046,10 +5046,10 @@
    "srcId": "pms-gk-2572",
    "text": "Ordinary bulbs are filled with?",
    "options": {
-    "A": "Copper and gold",
+    "A": "Hydrogen gas",
     "B": "Inert gas",
-    "C": "About 1,000–1,050 km",
-    "D": "Antarctic Desert"
+    "C": "Oxygen gas",
+    "D": "Carbon dioxide gas"
    },
    "answer": "B",
    "explanation": "Correct answer: Inert gas. It stops the filament burning. Source: PMS GK PDF p.150.",
@@ -5311,9 +5311,9 @@
    "text": "Main asteroid belt lies between?",
    "options": {
     "A": "Mars and Jupiter",
-    "B": "Optical Character Recognition",
-    "C": "7 bits",
-    "D": "North Sea"
+    "B": "Earth and Mars",
+    "C": "Jupiter and Saturn",
+    "D": "Venus and Earth"
    },
    "answer": "A",
    "explanation": "Correct answer: Mars and Jupiter. Ceres is the largest body in it. Source: PMS GK PDF p.151.",
@@ -5442,9 +5442,9 @@
    "srcId": "pms-gk-2590",
    "text": "First spacecraft to reach interstellar space?",
    "options": {
-    "A": "Sir Michael O'Dwyer",
-    "B": "Shaibah bin Rabi'ah",
-    "C": "Fruits, vegetables and flowers",
+    "A": "Voyager 2",
+    "B": "Pioneer 11",
+    "C": "Pioneer 10",
     "D": "Voyager 1"
    },
    "answer": "D",
@@ -5487,9 +5487,9 @@
    "text": "First mission to return samples from the Moon's far side?",
    "options": {
     "A": "China's Chang'e-6",
-    "B": "A major US–UK military base",
-    "C": "Paris, France",
-    "D": "Lt Gen Sir Francis Tuker"
+    "B": "Russia's Luna-25",
+    "C": "India's Chandrayaan-3",
+    "D": "America's Apollo 17"
    },
    "answer": "A",
    "explanation": "Correct answer: China's Chang'e-6. Chang'e-4 made the first far-side landing in 2019. Source: PMS GK PDF p.151.",
@@ -5509,9 +5509,9 @@
    "text": "First-ever image of a black hole (2019) showed?",
    "options": {
     "A": "M87*",
-    "B": "Lysosomes",
-    "C": "Iron",
-    "D": "Aristotle"
+    "B": "Cygnus X-1",
+    "C": "NGC 1277",
+    "D": "M104 core"
    },
    "answer": "A",
    "explanation": "Correct answer: M87*. Sagittarius A* was imaged in 2022. Source: PMS GK PDF p.151.",
@@ -5552,10 +5552,10 @@
    "srcId": "pms-gk-2595",
    "text": "A solar eclipse occurs when?",
    "options": {
-    "A": "29th",
+    "A": "Earth comes between the Sun and the Moon",
     "B": "The Moon comes between the Sun and Earth",
-    "C": "Ousmane Dembélé",
-    "D": "Field Marshal Asim Munir"
+    "C": "The Moon is at its farthest point from Earth",
+    "D": "Venus comes between the Sun and Earth"
    },
    "answer": "B",
    "explanation": "Correct answer: The Moon comes between the Sun and Earth. A lunar eclipse is when Earth's shadow falls on the Moon. Source: PMS GK PDF p.151.",
@@ -5596,10 +5596,10 @@
    "srcId": "pms-gk-2598",
    "text": "'Loss and Damage' fund was agreed at?",
    "options": {
-    "A": "An unexpected windfall",
-    "B": "Bolivar",
+    "A": "COP26, Glasgow",
+    "B": "COP28, Dubai",
     "C": "COP27, Sharm el-Sheikh",
-    "D": "Euro"
+    "D": "COP21, Paris"
    },
    "answer": "C",
    "explanation": "Correct answer: COP27, Sharm el-Sheikh. It became operational at COP28 in Dubai. Source: PMS GK PDF p.152.",
@@ -5684,9 +5684,9 @@
    "srcId": "pms-gk-2603",
    "text": "UN 'World Restoration Flagship' (2022) for Pakistan's river basin?",
    "options": {
-    "A": "Electroweak unification theory",
-    "B": "The Hague, Netherlands",
-    "C": "Article 1(2)",
+    "A": "Green Pakistan Initiative",
+    "B": "Indus Basin Restoration Program",
+    "C": "Clean Green Pakistan Movement",
     "D": "Living Indus Initiative"
    },
    "answer": "D",
@@ -5706,35 +5706,13 @@
    "srcId": "pms-gk-2604",
    "text": "Pakistan's flagship afforestation drive?",
    "options": {
-    "A": "Rs10.5 trillion",
-    "B": "Rs14.2 trillion",
+    "A": "Green Pakistan Programme",
+    "B": "Billion Tree Tsunami (KP)",
     "C": "Ten Billion Tree Tsunami",
-    "D": "Rs19.8 trillion"
+    "D": "Clean Green Pakistan Index"
    },
    "answer": "C",
    "explanation": "Correct answer: Ten Billion Tree Tsunami. It followed the Billion Tree Tsunami in KP. Source: PMS GK PDF p.152.",
-   "section": "Everyday Science · D-26 · Climate Change & Environment (PMS focus)",
-   "sources": [
-    "PMS GK PDF p.152"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "Everyday Science",
-   "syllabusSection": "b",
-   "syllabusSubPoint": "iv"
-  },
-  {
-   "id": 2605,
-   "srcId": "pms-gk-2605",
-   "text": "'Recharge Pakistan' project aims to?",
-   "options": {
-    "A": "Arif Habib, Fatima Fertiliser, Fauji Fertiliser, Lake City, The City School, AKD Group",
-    "B": "Use ecosystem-based measures to recharge groundwater and reduce floods",
-    "C": "Won",
-    "D": "Riyal"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: Use ecosystem-based measures to recharge groundwater and reduce floods. It is supported by the Green Climate Fund. Source: PMS GK PDF p.152.",
    "section": "Everyday Science · D-26 · Climate Change & Environment (PMS focus)",
    "sources": [
     "PMS GK PDF p.152"
@@ -5860,10 +5838,10 @@
    "srcId": "pms-gk-2613",
    "text": "Ocean acidification is caused by absorption of?",
    "options": {
-    "A": "Al-Baqarah 2:282",
-    "B": "Kaleemuddin Ahmad",
+    "A": "Nitrogen",
+    "B": "Oxygen",
     "C": "Carbon dioxide",
-    "D": "Speckle: Spots"
+    "D": "Methane"
    },
    "answer": "C",
    "explanation": "Correct answer: Carbon dioxide. It harms shellfish. Source: PMS GK PDF p.152.",
@@ -5970,9 +5948,9 @@
    "srcId": "pms-gk-2650",
    "text": "Why is the sky blue?",
    "options": {
-    "A": "Hazrat Abu Ubaidah bin al-Jarrah",
-    "B": "Winston Churchill",
-    "C": "One left alone and helpless",
+    "A": "Refraction in raindrops",
+    "B": "Absorption by dust particles",
+    "C": "Emission from ozone layer",
     "D": "Rayleigh scattering of short wavelengths"
    },
    "answer": "D",
@@ -5992,10 +5970,10 @@
    "srcId": "pms-gk-2651",
    "text": "Rainbow is formed due to?",
    "options": {
-    "A": "Nelson Mandela",
+    "A": "Dispersion and diffraction in raindrops",
     "B": "Dispersion, refraction and total internal reflection in raindrops",
-    "C": "Rand",
-    "D": "Taka"
+    "C": "Reflection only in raindrops",
+    "D": "Polarisation and scattering in the atmosphere"
    },
    "answer": "B",
    "explanation": "Correct answer: Dispersion, refraction and total internal reflection in raindrops. Red appears on the outer edge and violet on the inner edge. Source: PMS GK PDF p.154.",
@@ -6014,9 +5992,9 @@
    "srcId": "pms-gk-2652",
    "text": "Mirage in deserts is caused by?",
    "options": {
-    "A": "Israel recognised it as a state",
-    "B": "Islamic history",
-    "C": "8:45",
+    "A": "Diffraction of light",
+    "B": "Dispersion of light",
+    "C": "Scattering of sunlight by dust",
     "D": "Total internal reflection"
    },
    "answer": "D",
@@ -6102,10 +6080,10 @@
    "srcId": "pms-gk-2656",
    "text": "Lens used to correct myopia (short-sightedness)?",
    "options": {
-    "A": "Attention Is All You Need",
+    "A": "Convex (converging) lens",
     "B": "Concave (diverging) lens",
-    "C": "443 / 80",
-    "D": "Prime Meridian"
+    "C": "Cylindrical lens",
+    "D": "Bifocal lens"
    },
    "answer": "B",
    "explanation": "Correct answer: Concave (diverging) lens. Hypermetropia is corrected with a convex lens. Source: PMS GK PDF p.155.",
@@ -6146,10 +6124,10 @@
    "srcId": "pms-gk-2658",
    "text": "Astigmatism is corrected with?",
    "options": {
-    "A": "World Bank",
-    "B": "127th",
+    "A": "Concave lens",
+    "B": "Convex lens",
     "C": "Cylindrical lens",
-    "D": "Sutlej, Ravi and Chenab"
+    "D": "Prism lens"
    },
    "answer": "C",
    "explanation": "Correct answer: Cylindrical lens. It happens when the cornea is unevenly curved. Source: PMS GK PDF p.155.",
@@ -6256,10 +6234,10 @@
    "srcId": "pms-gk-2663",
    "text": "SONAR is used to?",
    "options": {
-    "A": "Northern Ireland peace",
-    "B": "732 AD",
+    "A": "Detect radio signals from space",
+    "B": "Measure atmospheric pressure",
     "C": "Locate objects under water using sound",
-    "D": "Fidel Castro"
+    "D": "Locate aeroplanes using radio waves"
    },
    "answer": "C",
    "explanation": "Correct answer: Locate objects under water using sound. RADAR uses radio waves. Source: PMS GK PDF p.155.",
@@ -6564,10 +6542,10 @@
    "srcId": "pms-gk-2677",
    "text": "Water boils at a lower temperature on mountains because?",
    "options": {
-    "A": "Surah An-Naml",
+    "A": "Gravity is lower",
     "B": "Air pressure is lower",
-    "C": "Aziz Ahmad",
-    "D": "About 909 km"
+    "C": "Water is purer",
+    "D": "Temperature of the air is higher"
    },
    "answer": "B",
    "explanation": "Correct answer: Air pressure is lower. Food takes longer to cook at high altitude. Source: PMS GK PDF p.155.",
@@ -6608,10 +6586,10 @@
    "srcId": "pms-gk-2679",
    "text": "Why does sweating cool the body?",
    "options": {
-    "A": "Riyal / Dirham",
-    "B": "Jakarta, Indonesia",
+    "A": "Heat is trapped by sweat",
+    "B": "Sweat freezes on skin",
     "C": "Evaporation absorbs heat",
-    "D": "280 Articles and 12 Schedules"
+    "D": "Condensation releases cold"
    },
    "answer": "C",
    "explanation": "Correct answer: Evaporation absorbs heat. Humid air slows evaporation, so it feels hotter. Source: PMS GK PDF p.156.",
@@ -6872,10 +6850,10 @@
    "srcId": "pms-gk-2691",
    "text": "Aeroplane wings get lift due to?",
    "options": {
-    "A": "Article 213",
-    "B": "Hamoodur Rahman Commission",
+    "A": "Archimedes' principle",
+    "B": "Pascal's law",
     "C": "Bernoulli's principle",
-    "D": "45 years"
+    "D": "Newton's third law only"
    },
    "answer": "C",
    "explanation": "Correct answer: Bernoulli's principle. Faster air above the wing means lower pressure. Source: PMS GK PDF p.156.",
@@ -7180,10 +7158,10 @@
    "srcId": "pms-gk-2705",
    "text": "Acid in lemon / citrus fruits?",
    "options": {
-    "A": "443 / 80",
+    "A": "Tartaric acid",
     "B": "Citric acid",
-    "C": "Prime Meridian",
-    "D": "Gamal Abdel Nasser"
+    "C": "Acetic acid",
+    "D": "Lactic acid"
    },
    "answer": "B",
    "explanation": "Correct answer: Citric acid. Vitamin C is ascorbic acid. Source: PMS GK PDF p.157.",
@@ -7224,9 +7202,9 @@
    "srcId": "pms-gk-2707",
    "text": "Acid in ant sting?",
    "options": {
-    "A": "Shah Abdul Aziz Dehlvi",
-    "B": "Mahatma Gandhi",
-    "C": "About 7,500 ft",
+    "A": "Acetic acid",
+    "B": "Citric acid",
+    "C": "Oxalic acid",
     "D": "Formic (methanoic) acid"
    },
    "answer": "D",
@@ -7268,10 +7246,10 @@
    "srcId": "pms-gk-2709",
    "text": "Acid in grapes / tamarind?",
    "options": {
-    "A": "Article 89",
+    "A": "Citric acid",
     "B": "Tartaric acid",
-    "C": "Operation Gibraltar",
-    "D": "National language"
+    "C": "Malic acid",
+    "D": "Lactic acid"
    },
    "answer": "B",
    "explanation": "Correct answer: Tartaric acid. It is used in baking powder. Source: PMS GK PDF p.157.",
@@ -7400,9 +7378,9 @@
    "srcId": "pms-gk-2715",
    "text": "Gas called 'marsh gas'?",
    "options": {
-    "A": "Tesla",
-    "B": "Villi",
-    "C": "M87*",
+    "A": "Ethane",
+    "B": "Propane",
+    "C": "Carbon monoxide",
     "D": "Methane"
    },
    "answer": "D",
@@ -7510,10 +7488,10 @@
    "srcId": "pms-gk-2720",
    "text": "LPG mainly consists of?",
    "options": {
-    "A": "6.022 × 10²³",
+    "A": "Methane and ethane",
     "B": "Propane and butane",
-    "C": "O negative",
-    "D": "George VI"
+    "C": "Hydrogen and methane",
+    "D": "Butane and pentane"
    },
    "answer": "B",
    "explanation": "Correct answer: Propane and butane. Ethyl mercaptan is added to give it a smell. Source: PMS GK PDF p.157.",
@@ -7708,10 +7686,10 @@
    "srcId": "pms-gk-2729",
    "text": "Solder is an alloy of?",
    "options": {
-    "A": "Article 142",
+    "A": "Copper and zinc",
     "B": "Tin and lead",
-    "C": "Kan Mehtarzai",
-    "D": "Hasan Abdal"
+    "C": "Copper and tin",
+    "D": "Iron and carbon"
    },
    "answer": "B",
    "explanation": "Correct answer: Tin and lead. It has a low melting point. Source: PMS GK PDF p.158.",
@@ -7796,10 +7774,10 @@
    "srcId": "pms-gk-2733",
    "text": "Water is purified in cities mainly using?",
    "options": {
-    "A": "Wild",
+    "A": "Distillation",
     "B": "Chlorination",
-    "C": "Skardu",
-    "D": "SiO2"
+    "C": "Filtration through sand only",
+    "D": "Boiling"
    },
    "answer": "B",
    "explanation": "Correct answer: Chlorination. Alum helps settle suspended particles. Source: PMS GK PDF p.158.",
@@ -7885,9 +7863,9 @@
    "text": "Nylon was the first fully?",
    "options": {
     "A": "Synthetic fibre",
-    "B": "A cure for all problems",
-    "C": "Galileo Galilei",
-    "D": "Hazrat Sumayyah"
+    "B": "Natural silk fibre",
+    "C": "Cotton fibre",
+    "D": "Wool fibre"
    },
    "answer": "A",
    "explanation": "Correct answer: Synthetic fibre. It was invented by Wallace Carothers. Source: PMS GK PDF p.158.",
@@ -7907,9 +7885,9 @@
    "text": "Main component of glass?",
    "options": {
     "A": "Silica",
-    "B": "PRSS-1",
-    "C": "Uracil",
-    "D": "Loam"
+    "B": "Limestone",
+    "C": "Gypsum",
+    "D": "Alumina"
    },
    "answer": "A",
    "explanation": "Correct answer: Silica. Ordinary glass is soda-lime glass. Source: PMS GK PDF p.158.",
@@ -7929,9 +7907,9 @@
    "text": "Cement is mainly made from?",
    "options": {
     "A": "Limestone and clay",
-    "B": "Cotton, sugarcane, rice",
-    "C": "Fiscal deficit",
-    "D": "8 to 28"
+    "B": "Silica and alumina",
+    "C": "Gypsum and sandstone",
+    "D": "Granite and basalt"
    },
    "answer": "A",
    "explanation": "Correct answer: Limestone and clay. Portland cement was patented in 1824. Source: PMS GK PDF p.158.",
@@ -7972,10 +7950,10 @@
    "srcId": "pms-gk-2814",
    "text": "Smallest planet?",
    "options": {
-    "A": "Wild",
+    "A": "Mars",
     "B": "Mercury",
-    "C": "Skardu",
-    "D": "SiO2"
+    "C": "Venus",
+    "D": "Neptune"
    },
    "answer": "B",
    "explanation": "Correct answer: Mercury. It is also closest to the Sun. Source: PMS GK PDF p.162.",
@@ -8170,10 +8148,10 @@
    "srcId": "pms-gk-2823",
    "text": "Nearest star to Earth?",
    "options": {
-    "A": "Hazrat Khadijah (RA) and Abu Talib",
-    "B": "Imam Ja'far al-Sadiq",
+    "A": "Sirius; after it, Barnard's Star",
+    "B": "Alpha Centauri A; after it, Sirius",
     "C": "The Sun; after it, Proxima Centauri",
-    "D": "5 AH"
+    "D": "Betelgeuse; after it, Proxima Centauri"
    },
    "answer": "C",
    "explanation": "Correct answer: The Sun; after it, Proxima Centauri. Proxima belongs to the Alpha Centauri system. Source: PMS GK PDF p.162.",
@@ -8193,9 +8171,9 @@
    "text": "Pole Star?",
    "options": {
     "A": "Polaris",
-    "B": "Shenzhou-23",
-    "C": "Lahore",
-    "D": "Defence"
+    "B": "Sirius",
+    "C": "Vega",
+    "D": "Canopus"
    },
    "answer": "A",
    "explanation": "Correct answer: Polaris. It is in Ursa Minor and shows north. Source: PMS GK PDF p.162.",
@@ -8258,10 +8236,10 @@
    "srcId": "pms-gk-2827",
    "text": "Astronomical Unit (AU) is?",
    "options": {
-    "A": "Exasperation / anger",
+    "A": "Average Earth–Moon distance",
     "B": "Average Earth–Sun distance",
-    "C": "Hazrat Zainab bint Khuzaimah",
-    "D": "Albert Einstein"
+    "C": "Distance to the nearest star",
+    "D": "Radius of Earth's orbit"
    },
    "answer": "B",
    "explanation": "Correct answer: Average Earth–Sun distance. Neptune is about 30 AU from the Sun. Source: PMS GK PDF p.162.",
@@ -8324,10 +8302,10 @@
    "srcId": "pms-gk-2830",
    "text": "Tides are caused mainly by?",
    "options": {
-    "A": "Developing countries",
-    "B": "S. M. Ikram",
+    "A": "The Sun's gravitational pull alone",
+    "B": "Winds blowing over the oceans",
     "C": "The Moon's gravitational pull",
-    "D": "About 100 mm per hour"
+    "D": "Earth's magnetic field"
    },
    "answer": "C",
    "explanation": "Correct answer: The Moon's gravitational pull. Spring tides happen at new and full moon. Source: PMS GK PDF p.162.",
@@ -8346,10 +8324,10 @@
    "srcId": "pms-gk-2831",
    "text": "Same side of the Moon always faces Earth because?",
    "options": {
-    "A": "Hazrat Ubayy bin Ka'b",
+    "A": "The Moon does not rotate at all",
     "B": "Tidal locking",
-    "C": "Sir Arthur Conan Doyle",
-    "D": "Hazrat Ali Hujwiri"
+    "C": "Equal gravitational mass of Moon and Earth",
+    "D": "Solar wind pushes the same face toward Earth"
    },
    "answer": "B",
    "explanation": "Correct answer: Tidal locking. About 59% of the surface is visible over time because of libration. Source: PMS GK PDF p.162.",
@@ -8368,9 +8346,9 @@
    "srcId": "pms-gk-2832",
    "text": "Black hole first photographed by the Event Horizon Telescope (2019)?",
    "options": {
-    "A": "Pacemaker",
-    "B": "Whitefly",
-    "C": "Au",
+    "A": "Cygnus X-1",
+    "B": "NGC 4258",
+    "C": "M31 core",
     "D": "M87*"
    },
    "answer": "D",
@@ -8456,10 +8434,10 @@
    "srcId": "pms-gk-2836",
    "text": "Space telescope launched in December 2021?",
    "options": {
-    "A": "Sahir Ludhianvi",
+    "A": "Hubble Space Telescope",
     "B": "James Webb Space Telescope",
-    "C": "10th",
-    "D": "Freeze Panes"
+    "C": "Chandra X-ray Observatory",
+    "D": "Kepler Space Telescope"
    },
    "answer": "B",
    "explanation": "Correct answer: James Webb Space Telescope. It observes in infrared from the L2 point. Source: PMS GK PDF p.163.",
@@ -8500,10 +8478,10 @@
    "srcId": "pms-gk-2838",
    "text": "First samples from the Moon's far side were returned by?",
    "options": {
-    "A": "Biomass",
+    "A": "Chang'e-5",
     "B": "Chang'e-6",
-    "C": "Kandahar",
-    "D": "MS-DOS"
+    "C": "Luna-25",
+    "D": "Chandrayaan-3"
    },
    "answer": "B",
    "explanation": "Correct answer: Chang'e-6. Pakistan's ICUBE-Q cubesat flew on it. Source: PMS GK PDF p.163.",
@@ -8545,9 +8523,9 @@
    "text": "Pakistan's communication satellite launched in May 2024?",
    "options": {
     "A": "PakSat-MM1",
-    "B": "Euro",
-    "C": "Hezbollah",
-    "D": "Timor-Leste"
+    "B": "PakSat-1R",
+    "C": "PRSS-1",
+    "D": "PakTES-1A"
    },
    "answer": "A",
    "explanation": "Correct answer: PakSat-MM1. It provides broadband and TV. Source: PMS GK PDF p.163.",
@@ -8611,9 +8589,9 @@
    "text": "International Space Station is a joint project of?",
    "options": {
     "A": "NASA, Roscosmos, ESA, JAXA, CSA",
-    "B": "head",
-    "C": "7 h 10 min",
-    "D": "7 years"
+    "B": "NASA, Roscosmos, ISRO, CNSA, CSA",
+    "C": "NASA, ESA, CNSA, JAXA, UKSA",
+    "D": "NASA, Roscosmos, ESA, ISRO, KARI"
    },
    "answer": "A",
    "explanation": "Correct answer: NASA, Roscosmos, ESA, JAXA, CSA. It has been continuously crewed since 2000. Source: PMS GK PDF p.163.",
@@ -8655,9 +8633,9 @@
    "text": "First human-made object to enter interstellar space?",
    "options": {
     "A": "Voyager 1",
-    "B": "Edward Jenner",
-    "C": "James Watson and Francis Crick",
-    "D": "Arnold Raphel"
+    "B": "Voyager 2",
+    "C": "Pioneer 10",
+    "D": "Pioneer 11"
    },
    "answer": "A",
    "explanation": "Correct answer: Voyager 1. It was launched in 1977. Source: PMS GK PDF p.163.",
@@ -8720,10 +8698,10 @@
    "srcId": "pms-gk-3129",
    "text": "Which dam is being built on the Indus near Chilas, Gilgit-Baltistan?",
    "options": {
-    "A": "About 17 m away",
-    "B": "Mercury and Venus",
+    "A": "Dasu Dam",
+    "B": "Mohmand Dam",
     "C": "Diamer-Bhasha Dam",
-    "D": "About 3 × 10⁸ m/s"
+    "D": "Akhori Dam"
    },
    "answer": "C",
    "explanation": "Correct answer: Diamer-Bhasha Dam. It will have about 4,500 MW capacity and 8.1 MAF storage. Source: PMS GK PDF p.177.",
@@ -8764,9 +8742,9 @@
    "srcId": "pms-gk-3131",
    "text": "Which Pakistani nuclear power plant is at Chashma (Mianwali)?",
    "options": {
-    "A": "Article 95",
-    "B": "Multan and Mirpur Khas",
-    "C": "His pet antelope 'Mansraj'",
+    "A": "C-1 to C-3",
+    "B": "K-1 to K-5",
+    "C": "P-1 to P-5",
     "D": "C-1 to C-5"
    },
    "answer": "D",
@@ -8808,10 +8786,10 @@
    "srcId": "pms-gk-3133",
    "text": "Which Chinese reactor design is used for K-2 and K-3 at Karachi?",
    "options": {
-    "A": "Nicolaus Copernicus",
-    "B": "About 174,000 points",
+    "A": "CANDU Classic",
+    "B": "Westinghouse Passive",
     "C": "Hualong One",
-    "D": "'B-' (affirmed), stable outlook"
+    "D": "EPR Evolutionary"
    },
    "answer": "C",
    "explanation": "Correct answer: Hualong One. They are 1,100 MW each. Source: PMS GK PDF p.177.",
@@ -8984,10 +8962,10 @@
    "srcId": "pms-gk-3141",
    "text": "Which Pakistani solar park is in Bahawalpur?",
    "options": {
-    "A": "Vitamin A",
+    "A": "Jhimpir Solar Park",
     "B": "Quaid-e-Azam Solar Park",
-    "C": "9 kcal",
-    "D": "Mikhail Gorbachev"
+    "C": "Nooriabad Solar Park",
+    "D": "Thar Solar Park"
    },
    "answer": "B",
    "explanation": "Correct answer: Quaid-e-Azam Solar Park. Opened in 2015. Source: PMS GK PDF p.177.",
@@ -9050,10 +9028,10 @@
    "srcId": "pms-gk-3144",
    "text": "What is 'biogas' mainly made of?",
    "options": {
-    "A": "Wheat, barley and rye",
-    "B": "Rayleigh scattering of sunlight",
+    "A": "Propane from refined petroleum",
+    "B": "Hydrogen from water electrolysis",
     "C": "Methane from decomposed organic waste",
-    "D": "George VI"
+    "D": "Carbon monoxide from burning charcoal"
    },
    "answer": "C",
    "explanation": "Correct answer: Methane from decomposed organic waste. Produced in digesters. Source: PMS GK PDF p.178.",
@@ -9072,9 +9050,9 @@
    "srcId": "pms-gk-3145",
    "text": "What is 'green hydrogen'?",
    "options": {
-    "A": "Nelson Mandela",
-    "B": "The Security Council recommends; the General Assembly appoints",
-    "C": "Rand",
+    "A": "Hydrogen produced from natural gas by steam reforming",
+    "B": "Hydrogen produced from coal gasification",
+    "C": "Hydrogen produced from methane with carbon capture",
     "D": "Hydrogen produced by electrolysis using renewable electricity"
    },
    "answer": "D",
@@ -9139,9 +9117,9 @@
    "text": "Which isotope is the main fuel in most nuclear reactors?",
    "options": {
     "A": "Uranium-235",
-    "B": "Missouri",
-    "C": "Dirham",
-    "D": "Somoni"
+    "B": "Thorium-232",
+    "C": "Plutonium-238",
+    "D": "Radium-226"
    },
    "answer": "A",
    "explanation": "Correct answer: Uranium-235. Natural uranium is only 0.7% U-235. Source: PMS GK PDF p.178.",
@@ -9160,10 +9138,10 @@
    "srcId": "pms-gk-3149",
    "text": "What is 'heavy water' (D₂O) used for?",
    "options": {
-    "A": "Pure gold",
-    "B": "About 17 m away",
+    "A": "A fuel in boiling-water reactors",
+    "B": "A control-rod material in fast reactors",
     "C": "A moderator in CANDU reactors",
-    "D": "Mercury and Venus"
+    "D": "A shielding layer in gas-cooled reactors"
    },
    "answer": "C",
    "explanation": "Correct answer: A moderator in CANDU reactors. KANUPP used it. Source: PMS GK PDF p.178.",
@@ -9468,10 +9446,10 @@
    "srcId": "pms-gk-3163",
    "text": "What is 'rayon'?",
    "options": {
-    "A": "is",
+    "A": "Fully synthetic fibre made from petroleum",
     "B": "Semi-synthetic fibre made from cellulose",
-    "C": "12 Rabi-ul-Awwal 11 AH (632 AD), aged 63",
-    "D": "Hazrat Ali"
+    "C": "Natural fibre from silkworm cocoons",
+    "D": "Natural fibre from cotton bolls"
    },
    "answer": "B",
    "explanation": "Correct answer: Semi-synthetic fibre made from cellulose. Called artificial silk. Source: PMS GK PDF p.178.",
@@ -9578,9 +9556,9 @@
    "srcId": "pms-gk-3168",
    "text": "Which is the best conductor of electricity among metals?",
    "options": {
-    "A": "Chlorination",
-    "B": "Titan",
-    "C": "D₂O",
+    "A": "Copper",
+    "B": "Gold",
+    "C": "Aluminium",
     "D": "Silver"
    },
    "answer": "D",
@@ -9593,7 +9571,7 @@
    "alreadyCorrect": false,
    "category": "Everyday Science",
    "syllabusSection": "b",
-   "syllabusSubPoint": "iii"
+   "syllabusSubPoint": "v"
   },
   {
    "id": 3169,
@@ -9667,9 +9645,9 @@
    "text": "Who won the Nobel Prize in Physics in 2014 for blue LEDs?",
    "options": {
     "A": "Akasaki, Amano and Nakamura",
-    "B": "Peace Pipeline",
-    "C": "Article 213",
-    "D": "Hamoodur Rahman Commission"
+    "B": "Shuji Nakamura and Herbert Kroemer",
+    "C": "Takaaki Kajita and Arthur McDonald",
+    "D": "Konstantin Novoselov and Andre Geim"
    },
    "answer": "A",
    "explanation": "Correct answer: Akasaki, Amano and Nakamura. Blue LEDs enabled white light. Source: PMS GK PDF p.179.",
@@ -9710,10 +9688,10 @@
    "srcId": "pms-gk-3174",
    "text": "Pakistan's first satellite, launched in 1990, was?",
    "options": {
-    "A": "PEMRA",
-    "B": "Gadgets",
+    "A": "PakSat-1R",
+    "B": "PRSS-1",
     "C": "Badr-1",
-    "D": "Borrowing"
+    "D": "PakTES-1A"
    },
    "answer": "C",
    "explanation": "Correct answer: Badr-1. It was launched from China (Long March). Source: PMS GK PDF p.179.",
@@ -9732,9 +9710,9 @@
    "srcId": "pms-gk-3175",
    "text": "Which Pakistani remote-sensing satellite was launched in July 2018 from China?",
    "options": {
-    "A": "Helium",
-    "B": "Sphygmomanometer",
-    "C": "Copper",
+    "A": "PakSat-1R",
+    "B": "PakTES-1A",
+    "C": "Badr-1",
     "D": "PRSS-1"
    },
    "answer": "D",
@@ -9821,9 +9799,9 @@
    "text": "Which telescope was launched in December 2021 and observes in infrared?",
    "options": {
     "A": "James Webb Space Telescope",
-    "B": "Justice Tahira Safdar",
-    "C": "Article 227",
-    "D": "Farooq Leghari"
+    "B": "Hubble Space Telescope",
+    "C": "Kepler Space Telescope",
+    "D": "Chandra X-ray Observatory"
    },
    "answer": "A",
    "explanation": "Correct answer: James Webb Space Telescope. It orbits the Sun–Earth L2 point. Source: PMS GK PDF p.179.",
@@ -9842,10 +9820,10 @@
    "srcId": "pms-gk-3180",
    "text": "Which space telescope was launched in 1990?",
    "options": {
-    "A": "Operation Sherdil",
+    "A": "James Webb Space Telescope",
     "B": "Hubble Space Telescope",
-    "C": "Hazrat Suhayb ar-Rumi",
-    "D": "Roshaneh Zafar"
+    "C": "Spitzer Space Telescope",
+    "D": "Kepler Space Telescope"
    },
    "answer": "B",
    "explanation": "Correct answer: Hubble Space Telescope. It orbits Earth. Source: PMS GK PDF p.179.",
@@ -9864,10 +9842,10 @@
    "srcId": "pms-gk-3181",
    "text": "Which spacecraft is the farthest human-made object from Earth?",
    "options": {
-    "A": "O negative / AB positive",
-    "B": "Helium / neon / argon",
+    "A": "Voyager 2",
+    "B": "Pioneer 10",
     "C": "Voyager 1",
-    "D": "A harmful secondary pollutant"
+    "D": "Pioneer 11"
    },
    "answer": "C",
    "explanation": "Correct answer: Voyager 1. It entered interstellar space in 2012. Source: PMS GK PDF p.179.",
@@ -9886,10 +9864,10 @@
    "srcId": "pms-gk-3182",
    "text": "Who was the first human in space (1961)?",
    "options": {
-    "A": "19th century",
+    "A": "Alan Shepard",
     "B": "Yuri Gagarin",
-    "C": "Solar wind",
-    "D": "Jinping-I Dam"
+    "C": "Neil Armstrong",
+    "D": "Valentina Tereshkova"
    },
    "answer": "B",
    "explanation": "Correct answer: Yuri Gagarin. He orbited Earth once. Source: PMS GK PDF p.179.",
@@ -9931,9 +9909,9 @@
    "text": "Which mission first landed humans on the Moon?",
    "options": {
     "A": "Apollo 11",
-    "B": "Dmitri Mendeleev",
-    "C": "Mahatma Gandhi",
-    "D": "1556 to 1605"
+    "B": "Apollo 8",
+    "C": "Apollo 10",
+    "D": "Apollo 13"
    },
    "answer": "A",
    "explanation": "Correct answer: Apollo 11. Armstrong and Aldrin landed; Collins orbited. Source: PMS GK PDF p.180.",
@@ -9996,10 +9974,10 @@
    "srcId": "pms-gk-3187",
    "text": "Which Indian mission studies the Sun from L1?",
    "options": {
-    "A": "Kwashiorkor",
+    "A": "Chandrayaan-2",
     "B": "Aditya-L1",
-    "C": "Ohm",
-    "D": "Al-Tabari"
+    "C": "Astrosat-1",
+    "D": "Gaganyaan-1"
    },
    "answer": "B",
    "explanation": "Correct answer: Aditya-L1. It is India's first solar mission. Source: PMS GK PDF p.180.",
@@ -10106,9 +10084,9 @@
    "srcId": "pms-gk-3192",
    "text": "What is the 'Great Red Spot'?",
    "options": {
-    "A": "Hazrat Zaid bin Harithah",
-    "B": "Hazrat Israfil",
-    "C": "Compact Disc Read-Only Memory",
+    "A": "A volcano on Mars",
+    "B": "Saturn's hexagonal polar storm",
+    "C": "The rings of Uranus",
     "D": "A giant storm on Jupiter"
    },
    "answer": "D",
@@ -10173,9 +10151,9 @@
    "text": "What is a 'black hole'?",
    "options": {
     "A": "A region of space with gravity so strong that not even light escapes",
-    "B": "Peso",
-    "C": "Isaac Newton",
-    "D": "Margaret Thatcher"
+    "B": "A dead star that is cooling and fading slowly",
+    "C": "A cloud of gas where new stars are formed",
+    "D": "A neutron star spinning very rapidly"
    },
    "answer": "A",
    "explanation": "Correct answer: A region of space with gravity so strong that not even light escapes. The first image (M87*) was in 2019. Source: PMS GK PDF p.180.",
@@ -10326,9 +10304,9 @@
    "srcId": "pms-gk-3202",
    "text": "Which Pakistani council funds science policy (PCST)?",
    "options": {
-    "A": "Milwaukee Brewers",
-    "B": "Eastern Ukraine",
-    "C": "Mamluk (Slave) dynasty, 1206",
+    "A": "Pakistan Council of Scientific and Industrial Research",
+    "B": "Higher Education Commission",
+    "C": "Pakistan Atomic Energy Commission",
     "D": "Pakistan Council for Science and Technology"
    },
    "answer": "D",
@@ -10348,10 +10326,10 @@
    "srcId": "pms-gk-3203",
    "text": "What is 'Ignite' in Pakistan?",
    "options": {
-    "A": "International Year of Quantum Science and Technology",
+    "A": "A Pakistan Science Foundation scholarship scheme",
     "B": "National Technology Fund under the Ministry of IT",
-    "C": "American Standard Code for Information Interchange",
-    "D": "1st (score 8.574), the first time at the top"
+    "C": "A venture capital fund of the State Bank",
+    "D": "A national incubation scheme under the HEC"
    },
    "answer": "B",
    "explanation": "Correct answer: National Technology Fund under the Ministry of IT. It funds start-ups and R&D. Source: PMS GK PDF p.181.",
@@ -10417,7 +10395,7 @@
     "A": "Operation Searchlight",
     "B": "Edwin Hubble",
     "C": "To make false promises",
-    "D": "Shift + F3"
+    "D": "Euro"
    },
    "answer": "B",
    "explanation": "Correct answer: Edwin Hubble. The Hubble Space Telescope is named after him. Source: PMS GK PDF p.221.",
@@ -10464,7 +10442,7 @@
     "D": "Chilam Joshi"
    },
    "answer": "C",
-   "explanation": "Correct answer: J.J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. . Rutherford discovered the nucleus and proton, and Chadwick the neutron (1932). Source: PMS GK PDF p.221.",
+   "explanation": "Correct answer: J.J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. J. Thomson. . Rutherford discovered the nucleus and proton, and Chadwick the neutron (1932). Source: PMS GK PDF p.221.",
    "section": "General (Inventions, Units) · I-4 · Inventions & Discoveries",
    "sources": [
     "PMS GK PDF p.221"
@@ -10593,7 +10571,7 @@
     "A": "Muhammad Asif",
     "B": "Rumesh Pathirage",
     "C": "Nearest the Sun",
-    "D": "10 Tbps"
+    "D": "New Delhi"
    },
    "answer": "C",
    "explanation": "Correct answer: Nearest the Sun. This follows Kepler's second law. Halley's Comet returns about every 76 years and is next due in 2061. Source: PMS GK PDF p.230.",
@@ -10656,7 +10634,7 @@
    "srcId": "pms-gk-4400",
    "text": "Purest (highest-carbon) form of coal?",
    "options": {
-    "A": "K2",
+    "A": "Peso",
     "B": "Beta-carotene",
     "C": "Anthracite",
     "D": "Urea"
@@ -10678,7 +10656,7 @@
    "srcId": "pms-gk-4408",
    "text": "Bond between hydrogen and oxygen in a water molecule?",
    "options": {
-    "A": "Article 6",
+    "A": "Dollar",
     "B": "Covalent bond",
     "C": "Philip Noel-Baker",
     "D": "Percy Spencer"
@@ -10767,9 +10745,9 @@
    "text": "Acid used in lead-acid car batteries?",
    "options": {
     "A": "Sulphuric acid",
-    "B": "20.0–34.9",
+    "B": "Naypyidaw",
     "C": "Hideki Shirakawa",
-    "D": "121st in inputs, 72nd in outputs"
+    "D": "Ankara"
    },
    "answer": "A",
    "explanation": "Correct answer: Sulphuric acid. Lithium-ion batteries power phones and electric vehicles. Source: PMS GK PDF p.251.",
@@ -10810,10 +10788,10 @@
    "srcId": "pms-gk-4616",
    "text": "India's Kishanganga hydropower project is on which river?",
    "options": {
-    "A": "Sir Fazl-i-Husain",
-    "B": "Iran and Chad",
+    "A": "Jhelum, called the Vitasta in ancient texts",
+    "B": "Chenab, called the Chandrabhaga in Sanskrit",
     "C": "Kishanganga, called the Neelum in Pakistan",
-    "D": "Frankfurt, Germany"
+    "D": "Indus, called the Sindhu in classical sources"
    },
    "answer": "C",
    "explanation": "Correct answer: Kishanganga, called the Neelum in Pakistan. Pakistan objected under the Indus Waters Treaty. A 2013 Court of Arbitration ruling let India divert water but required a minimum flow to be kept. Source: PMS GK PDF p.255.",
@@ -10920,9 +10898,9 @@
    "srcId": "pms-gk-4905",
    "text": "Three Gorges Dam, the largest hydropower station, is on the?",
    "options": {
-    "A": "Ahmedabad, India",
-    "B": "Abbasids defeated Tang China",
-    "C": "Indian mathematicians",
+    "A": "Atlantic Ocean",
+    "B": "Thames",
+    "C": "Rhine",
     "D": "Yangtze River, China"
    },
    "answer": "D",
@@ -10942,10 +10920,10 @@
    "srcId": "pms-gk-4975",
    "text": "Energy stored in coal?",
    "options": {
-    "A": "Assam, Kerala, Tamil Nadu, West Bengal",
+    "A": "Brachial artery",
     "B": "Chemical energy",
-    "C": "Nicolás Maduro",
-    "D": "Taiyuan Satellite Launch Centre (Shanxi)"
+    "C": "US naval victory over Japan",
+    "D": "Flower arrangement"
    },
    "answer": "B",
    "explanation": "Correct answer: Chemical energy. Burning coal releases it as heat. Source: PMS GK PDF p.273.",
@@ -10964,9 +10942,9 @@
    "srcId": "pms-gk-4976",
    "text": "Pascal programming language was created by?",
    "options": {
-    "A": "Dennis Ritchie",
-    "B": "James Gosling",
-    "C": "Hazrat Idris",
+    "A": "Martin Cooper",
+    "B": "Sir Sahibzada Abdul Qayyum Khan",
+    "C": "Dr Shamshad Akhtar",
     "D": "Niklaus Wirth"
    },
    "answer": "D",
@@ -10986,9 +10964,9 @@
    "srcId": "pms-gk-5036",
    "text": "Mineral needed for bones, teeth and blood clotting?",
    "options": {
-    "A": "Tigris",
-    "B": "Riyal",
-    "C": "Tenge",
+    "A": "Khaur",
+    "B": "Mirpur",
+    "C": "Kamra",
     "D": "Calcium"
    },
    "answer": "D",
@@ -11008,10 +10986,10 @@
    "srcId": "pms-gk-5080",
    "text": "Brightest planet seen from Earth?",
    "options": {
-    "A": "Metternich",
-    "B": "Brasília",
+    "A": "Jamrud",
+    "B": "Netherlands",
     "C": "Venus",
-    "D": "Attock"
+    "D": "Centre"
    },
    "answer": "C",
    "explanation": "Correct answer: Venus. is also the hottest planet. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.278.",
@@ -11030,9 +11008,9 @@
    "srcId": "pms-gk-5138",
    "text": "Hardest, highest-carbon coal?",
    "options": {
-    "A": "Apathy",
-    "B": "Silicon",
-    "C": "Truce",
+    "A": "Epicureanism",
+    "B": "Jasmine",
+    "C": "Kakul",
     "D": "Anthracite"
    },
    "answer": "D",
@@ -11053,9 +11031,9 @@
    "text": "Lightest of electron, proton and neutron?",
    "options": {
     "A": "Electron",
-    "B": "Brazil",
-    "C": "Knots",
-    "D": "Nephrologist"
+    "B": "Thatta",
+    "C": "Tarbela",
+    "D": "Stagflation"
    },
    "answer": "A",
    "explanation": "Correct answer: Electron. Its mass is about 1/1836 of a proton's. Source: PMS GK PDF p.284.",
@@ -11075,9 +11053,9 @@
    "text": "Galaxy expected to merge with Andromeda?",
    "options": {
     "A": "Milky Way",
-    "B": "72 cm",
-    "C": "Argentina",
-    "D": "An unexpected windfall"
+    "B": "Chaudhry Rahmat Ali",
+    "C": "Buzz Aldrin",
+    "D": "Justice Muhammad Munir"
    },
    "answer": "A",
    "explanation": "Correct answer: Milky Way. Andromeda is the nearest large galaxy. Source: PMS GK PDF p.284.",
@@ -11096,10 +11074,10 @@
    "srcId": "pms-gk-5266",
    "text": "Smallest planet?",
    "options": {
-    "A": "Basra",
+    "A": "Gadgets",
     "B": "Mercury",
-    "C": "VLOOKUP",
-    "D": "Bent"
+    "C": "Aluminium",
+    "D": "Quetta–Sibi"
    },
    "answer": "B",
    "explanation": "Correct answer: Mercury. is also closest to the Sun. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.287.",
@@ -11118,9 +11096,9 @@
    "srcId": "pms-gk-5270",
    "text": "Ethanol content of rectified spirit?",
    "options": {
-    "A": "About 97%",
-    "B": "About 90%",
-    "C": "About 85%",
+    "A": "Under judicial consideration",
+    "B": "732 AD",
+    "C": "Elimination of strife/discord",
     "D": "About 95%"
    },
    "answer": "D",
@@ -11140,10 +11118,10 @@
    "srcId": "pms-gk-5300",
    "text": "Iron ore deposits discovered in Punjab are at?",
    "options": {
-    "A": "Diwan-e-Hali",
+    "A": "Helium",
     "B": "Chiniot",
-    "C": "N-10",
-    "D": "Shanghai"
+    "C": "D₂O",
+    "D": "Tesla"
    },
    "answer": "B",
    "explanation": "Correct answer: Chiniot. Copper and gold were also found there. Source: PMS GK PDF p.289.",
@@ -11162,10 +11140,10 @@
    "srcId": "pms-gk-5386",
    "text": "Bonding in aluminium chloride (AlCl₃)?",
    "options": {
-    "A": "Qiyas",
-    "B": "Anthropic",
+    "A": "NaCl",
+    "B": "Seismograph",
     "C": "Covalent",
-    "D": "SaaS"
+    "D": "Joule"
    },
    "answer": "C",
    "explanation": "Correct answer: Covalent. This is an exception to the rule that metal compounds are ionic. Source: PMS GK PDF p.293.",
@@ -11184,10 +11162,10 @@
    "srcId": "pms-gk-5426",
    "text": "Dul Hasti hydropower plant is on the?",
    "options": {
-    "A": "Evaporation",
-    "B": "Cataract",
+    "A": "Satyagraha",
+    "B": "Plato",
     "C": "Chenab",
-    "D": "Teflon"
+    "D": "Zarb-e-Azb"
    },
    "answer": "C",
    "explanation": "Correct answer: Chenab. Pakistan objects under the Indus Waters Treaty. Source: PMS GK PDF p.295.",
@@ -11206,9 +11184,9 @@
    "srcId": "pms-gk-5436",
    "text": "A comet moves fastest?",
    "options": {
-    "A": "Careful / precise",
-    "B": "Place side by side for comparison",
-    "C": "12 Rabi-ul-Awwal 11 AH (632 AD), aged 63",
+    "A": "Umayyah bin Khalaf",
+    "B": "Krona / krone",
+    "C": "Prior / previous",
     "D": "Near the Sun"
    },
    "answer": "D",
@@ -11229,9 +11207,9 @@
    "text": "Densest planet?",
    "options": {
     "A": "Earth",
-    "B": "Sol",
-    "C": "Denar",
-    "D": "Jeddah"
+    "B": "At-Tawbah",
+    "C": "Misaq-e-Madinah",
+    "D": "Anthropic"
    },
    "answer": "A",
    "explanation": "Correct answer: Earth. Saturn is the least dense. Source: PMS GK PDF p.296.",
@@ -11250,9 +11228,9 @@
    "srcId": "pms-gk-5584",
    "text": "Coal gas is mainly?",
    "options": {
-    "A": "Paris Agreement",
-    "B": "Carbon monoxide and nitrogen",
-    "C": "Methane and hydrogen",
+    "A": "About 200 Boeing aircraft",
+    "B": "Mirat-ul-Uroos by Deputy Nazir Ahmad",
+    "C": "Jannik Sinner / Linda Nosková",
     "D": "Oxygen and nitrogen"
    },
    "answer": "D",
@@ -11273,9 +11251,9 @@
    "text": "Nearest galaxy to the Milky Way?",
    "options": {
     "A": "Canis Major Dwarf",
-    "B": "To be famous / dominant",
-    "C": "(32/3)πr³",
-    "D": "Join two rails"
+    "B": "Jaun Elia",
+    "C": "Sir Sikandar Hayat Khan",
+    "D": "Feroz Khan Noon"
    },
    "answer": "A",
    "explanation": "Correct answer: Canis Major Dwarf. The Magellanic Clouds are also very close. Source: PMS GK PDF p.305.",
@@ -11294,10 +11272,10 @@
    "srcId": "pms-gk-5703",
    "text": "Shape of the SO₂ molecule?",
    "options": {
-    "A": "CaCO₃",
-    "B": "Cochlea",
+    "A": "Hertz",
+    "B": "Markhor",
     "C": "Bent",
-    "D": "Chang'e-6"
+    "D": "Goitre"
    },
    "answer": "C",
    "explanation": "Correct answer: Bent. CO₂ is linear. Source: PMS GK PDF p.308.",
@@ -11316,9 +11294,9 @@
    "srcId": "pms-gk-5796",
    "text": "Mineral used in cement production?",
    "options": {
-    "A": "Poliovirus",
-    "B": "Chameleon",
-    "C": "CFCs",
+    "A": "Mercedes",
+    "B": "France",
+    "C": "Bulgaria",
     "D": "Limestone"
    },
    "answer": "D",
@@ -11338,9 +11316,9 @@
    "srcId": "pms-gk-5864",
    "text": "Radioactive isotope of hydrogen?",
    "options": {
-    "A": "Naira",
-    "B": "Rabies",
-    "C": "Macau",
+    "A": "Clifton",
+    "B": "Diwan-e-Hali",
+    "C": "Rasul",
     "D": "Tritium"
    },
    "answer": "D",
@@ -11360,9 +11338,9 @@
    "srcId": "pms-gk-5868",
    "text": "Largest iron-ore deposit area in Pakistan per PPSC key?",
    "options": {
-    "A": "Modem",
-    "B": "Gilgit",
-    "C": "Chomolungma",
+    "A": "Bhutan",
+    "B": "Tabuk",
+    "C": "F5",
     "D": "Kalabagh"
    },
    "answer": "D",
@@ -11382,10 +11360,10 @@
    "srcId": "pms-gk-5909",
    "text": "Author of 'The Protestant Ethic and the Spirit of Capitalism'?",
    "options": {
-    "A": "New Delhi Declaration on AI Impact",
-    "B": "José Antonio Kast",
+    "A": "Allama Muhammad Iqbal",
+    "B": "Begum Shaista Suhrawardy Ikramullah",
     "C": "Max Weber",
-    "D": "Feridun Sinirlioğlu"
+    "D": "Mustafa Kemal Atatürk"
    },
    "answer": "C",
    "explanation": "Correct answer: Max Weber. Comte coined the word 'sociology'. Source: PMS GK PDF p.318.",
@@ -11426,9 +11404,9 @@
    "srcId": "pms-gk-6125",
    "text": "Acid secreted in the stomach?",
    "options": {
-    "A": "Silica sand + soda ash + limestone",
-    "B": "Sulphurous smog",
-    "C": "Wilhelm Röntgen",
+    "A": "in",
+    "B": "Rhesus monkeys",
+    "C": "High to low pressure",
     "D": "Hydrochloric acid"
    },
    "answer": "D",
@@ -11470,9 +11448,9 @@
    "srcId": "pms-gk-6148",
    "text": "Acid used in car (lead–acid) batteries?",
    "options": {
-    "A": "Thomas Edison",
-    "B": "Trading of emission reductions",
-    "C": "Lactic acid",
+    "A": "Criteria / Phenomena",
+    "B": "The 'Antalya Pact'",
+    "C": "Two different proofs",
     "D": "Sulphuric acid"
    },
    "answer": "D",
@@ -11493,9 +11471,9 @@
    "text": "Diego Garcia hosts a US base on territory of?",
    "options": {
     "A": "British Indian Ocean Territory (UK)",
-    "B": "Riyadh, Saudi Arabia",
-    "C": "War in Afghanistan",
-    "D": "Pakistan and Afghanistan"
+    "B": "Abd al-Aziz bin Musa bin Nusair",
+    "C": "France and Italy",
+    "D": "Aichi–Nagoya, Japan"
    },
    "answer": "A",
    "explanation": "Correct answer: British Indian Ocean Territory (UK). ; sovereignty to pass to Mauritius under a 2025 deal. The base stays under a long lease. Source: PMS GK PDF p.330.",
@@ -11515,9 +11493,9 @@
    "text": "Optical fibre works on?",
    "options": {
     "A": "Total internal reflection",
-    "B": "175 years",
-    "C": "Horse-trading of legislators",
-    "D": "Arif Habib-led consortium"
+    "B": "About 5–6 litres",
+    "C": "B.R. Ambedkar and Tej Bahadur Sapru",
+    "D": "Elimination of atomic weapons"
    },
    "answer": "A",
    "explanation": "Correct answer: Total internal reflection. Light stays inside the glass core because the cladding has a lower refractive index. Source: PMS GK PDF p.332.",
@@ -11536,10 +11514,10 @@
    "srcId": "pms-gk-6232",
    "text": "Quetta earthquake that killed about 30,000 people?",
    "options": {
-    "A": "31 September 1935",
+    "A": "19 September – 4 October 2026",
     "B": "31 May 1935",
-    "C": "27 April 1935",
-    "D": "31 June 1935"
+    "C": "23 March",
+    "D": "27 October"
    },
    "answer": "B",
    "explanation": "Correct answer: 31 May 1935. Quetta was rebuilt with earthquake-resistant planning. Source: PMS GK PDF p.334.",

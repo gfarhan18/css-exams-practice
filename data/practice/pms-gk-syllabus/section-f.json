@@ -52,10 +52,10 @@
    "srcId": "pms-gk-3428",
    "text": "Which memory loses its data when power is off?",
    "options": {
-    "A": "Sirius",
+    "A": "Firewall",
     "B": "RAM",
-    "C": "Energy",
-    "D": "Bat"
+    "C": "Binary",
+    "D": "ASCII"
    },
    "answer": "B",
    "explanation": "Correct answer: RAM. ROM is non-volatile and holds firmware such as BIOS. Cache is the fastest memory, closest to the CPU. Source: PMS GK PDF p.192.",
@@ -96,9 +96,9 @@
    "srcId": "pms-gk-3430",
    "text": "Number system used by computers internally?",
    "options": {
-    "A": "Carbon-14",
-    "B": "Skin",
-    "C": "Tungsten",
+    "A": "PaaS",
+    "B": "SaaS",
+    "C": "Firewall",
     "D": "Binary"
    },
    "answer": "D",
@@ -119,9 +119,9 @@
    "text": "Brain of the computer?",
    "options": {
     "A": "CPU",
-    "B": "Pahalgam",
-    "C": "Cambodia",
-    "D": "Defence"
+    "B": "HTML",
+    "C": "PDF",
+    "D": "Wi-Fi"
    },
    "answer": "A",
    "explanation": "Correct answer: CPU. It has the ALU (arithmetic and logic), the Control Unit and registers. Clock speed is measured in GHz. Source: PMS GK PDF p.192.",
@@ -162,10 +162,10 @@
    "srcId": "pms-gk-3433",
    "text": "Key to start a PowerPoint slideshow from the beginning?",
    "options": {
-    "A": "Nairobi",
+    "A": "F1",
     "B": "F5",
-    "C": "Canada",
-    "D": "Beijing"
+    "C": "F7",
+    "D": "F11"
    },
    "answer": "B",
    "explanation": "Correct answer: F5. Shift+F5 starts from the current slide. F7 runs the spell check in Word and F12 opens 'Save As'. Source: PMS GK PDF p.192.",
@@ -251,7 +251,7 @@
    "text": "HTML is a?",
    "options": {
     "A": "Second Anglo-Afghan War",
-    "B": "10th",
+    "B": "MAN",
     "C": "Markup language",
     "D": "Aisam-ul-Haq Qureshi"
    },
@@ -316,9 +316,9 @@
    "srcId": "pms-gk-3441",
    "text": "Linux was created by?",
    "options": {
-    "A": "Liver; gallbladder",
-    "B": "Alfred Wegener",
-    "C": "About 1/6",
+    "A": "Tim Berners-Lee",
+    "B": "Ada Lovelace",
+    "C": "Charles Babbage",
     "D": "Linus Torvalds"
    },
    "answer": "D",
@@ -339,9 +339,9 @@
    "text": "Python was created by?",
    "options": {
     "A": "Hingol National Park",
-    "B": "6 years",
+    "B": "Naypyidaw",
     "C": "Guido van Rossum",
-    "D": "Jhelum River"
+    "D": "Ankara"
    },
    "answer": "C",
    "explanation": "Correct answer: Guido van Rossum. C was created by Dennis Ritchie (Bell Labs, 1972) and Java by James Gosling (Sun Microsystems, 1995). Source: PMS GK PDF p.192.",
@@ -361,7 +361,7 @@
    "text": "Bitcoin was introduced (2008–09) by?",
    "options": {
     "A": "Satoshi Nakamoto",
-    "B": "32-bit / 128-bit",
+    "B": "Seoul",
     "C": "Blaise Pascal",
     "D": "Rabat, Morocco"
    },
@@ -449,7 +449,7 @@
    "text": "Full form of URL?",
    "options": {
     "A": "Uniform Resource Locator",
-    "B": "175 years",
+    "B": "Colombo",
     "C": "Deliberate / systematic",
     "D": "Comedian / actor"
    },
@@ -472,7 +472,7 @@
    "options": {
     "A": "Basra",
     "B": "Modem",
-    "C": "Hutch",
+    "C": "Kathmandu",
     "D": "CPEC"
    },
    "answer": "B",
@@ -493,7 +493,7 @@
    "text": "The term 'Artificial Intelligence' was coined by?",
    "options": {
     "A": "Schleiden and Schwann",
-    "B": "Alan Turing",
+    "B": "Ottawa",
     "C": "John McCarthy",
     "D": "Johannes Kepler"
    },
@@ -514,9 +514,9 @@
    "srcId": "pms-gk-3451",
    "text": "The 'Turing Test' (1950) was proposed by?",
    "options": {
-    "A": "Muhammad Ghori",
+    "A": "Linus Torvalds",
     "B": "Syed Ameer Ali",
-    "C": "The Gambia",
+    "C": "Vint Cerf",
     "D": "Alan Turing"
    },
    "answer": "D",
@@ -558,10 +558,10 @@
    "srcId": "pms-gk-3453",
    "text": "The 'Transformer' architecture behind modern LLMs was introduced in 2017 by?",
    "options": {
-    "A": "(4x + 3)²",
+    "A": "Berlin",
     "B": "Army camp",
     "C": "Google researchers",
-    "D": "Chao Phraya"
+    "D": "Paris"
    },
    "answer": "C",
    "explanation": "Correct answer: Google researchers. Transformers use 'attention' to process text and power GPT, Gemini and Claude. Source: PMS GK PDF p.193.",
@@ -625,7 +625,7 @@
    "text": "Machine learning in which a model learns from labelled data?",
    "options": {
     "A": "Dadu, Sindh",
-    "B": "About 740 km",
+    "B": "NIC",
     "C": "Supervised learning",
     "D": "Novelist / short-story writer"
    },
@@ -646,8 +646,8 @@
    "srcId": "pms-gk-3458",
    "text": "AI that creates new text, images or audio is called?",
    "options": {
-    "A": "3x − 2",
-    "B": "About 700",
+    "A": "PDF",
+    "B": "Operating system",
     "C": "mare",
     "D": "Generative AI"
    },
@@ -714,7 +714,7 @@
    "options": {
     "A": "To tempt with false promises",
     "B": "Primary data",
-    "C": "Hazrat Mus'ab bin Umair",
+    "C": "Ankara",
     "D": "Network hardware (NIC), permanently"
    },
    "answer": "D",
@@ -734,10 +734,10 @@
    "srcId": "pms-gk-3462",
    "text": "Cloud service model where you use ready-made software online, such as Gmail?",
    "options": {
-    "A": "Tin",
+    "A": "HTTP",
     "B": "SaaS",
-    "C": "Nishan-e-Pakistan",
-    "D": "Greek"
+    "C": "DNS",
+    "D": "NIC"
    },
    "answer": "B",
    "explanation": "Correct answer: SaaS. PaaS provides a platform and IaaS provides infrastructure such as servers and storage. Source: PMS GK PDF p.194.",
@@ -756,10 +756,10 @@
    "srcId": "pms-gk-3463",
    "text": "Network covering a city is called?",
    "options": {
-    "A": "PEMRA",
+    "A": "LAN",
     "B": "MAN",
-    "C": "Quetta–Sibi",
-    "D": "Measurement"
+    "C": "WAN",
+    "D": "IaaS"
    },
    "answer": "B",
    "explanation": "Correct answer: MAN. A LAN covers a building and a WAN a country or the world. The internet is the largest WAN. Source: PMS GK PDF p.194.",
@@ -822,13 +822,13 @@
    "srcId": "pms-gk-3466",
    "text": "Two-factor authentication (2FA) means?",
    "options": {
-    "A": "Hazrat Muawiya (RA), in the Mediterranean",
-    "B": "A swarming grasshopper that damages crops",
-    "C": "Bill Gates & Paul Allen / Steve Jobs & Steve Wozniak",
+    "A": "Logging in with a password and a fingerprint scan",
+    "B": "Using the same password on two different websites",
+    "C": "Resetting a password through an email recovery link",
     "D": "Logging in with two different proofs, e.g. password + OTP"
    },
    "answer": "D",
-   "explanation": "Correct answer: Logging in with two different proofs, e.g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. It sharply reduces account hacking. Source: PMS GK PDF p.194.",
+   "explanation": "Correct answer: Logging in with two different proofs, e.g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. g. password + OTP. It sharply reduces account hacking. Source: PMS GK PDF p.194.",
    "section": "Computer & AI · F-3 · Computer Concepts",
    "sources": [
     "PMS GK PDF p.194"
@@ -869,7 +869,7 @@
     "A": "Has no moving parts and is much faster",
     "B": "Right to a fair trial",
     "C": "Military courts for terrorism cases",
-    "D": "Article 184(3)"
+    "D": "Bolivar"
    },
    "answer": "A",
    "explanation": "Correct answer: Has no moving parts and is much faster. Both are non-volatile secondary storage. Source: PMS GK PDF p.194.",
@@ -888,7 +888,7 @@
    "srcId": "pms-gk-3469",
    "text": "A step-by-step procedure to solve a problem?",
    "options": {
-    "A": "PakSat-MM1",
+    "A": "RAM",
     "B": "Xerophytes",
     "C": "Algorithm",
     "D": "Rectifier"
@@ -954,9 +954,9 @@
    "srcId": "pms-gk-3473",
    "text": "Difference between a web browser and a search engine?",
    "options": {
-    "A": "An unspecialised cell that can develop into other cell types",
-    "B": "Supreme Court's original jurisdiction in matters of public importance",
-    "C": "Article 58(2)(b) — presidential power to dissolve the National Assembly",
+    "A": "A spreadsheet program for tables and charts",
+    "B": "An email client for sending attachments",
+    "C": "A video player for streaming online media",
     "D": "A browser (Chrome) opens websites; a search engine (Google) finds them"
    },
    "answer": "D",
@@ -1153,9 +1153,9 @@
    "text": "Network covering a building or campus?",
    "options": {
     "A": "LAN",
-    "B": "OpenAI",
-    "C": "Modem",
-    "D": "Burma"
+    "B": "CPU",
+    "C": "ROM",
+    "D": "RAM"
    },
    "answer": "A",
    "explanation": "Correct answer: LAN. Sizes from small to large: PAN, LAN, MAN, WAN. The Internet is the largest WAN. Source: PMS GK PDF p.195.",
@@ -1199,7 +1199,7 @@
     "A": "Geneva, Switzerland",
     "B": "Domain names into IP addresses",
     "C": "Constitutional benches",
-    "D": "Article 25A"
+    "D": "Cairo"
    },
    "answer": "B",
    "explanation": "Correct answer: Domain names into IP addresses. It is often called the 'phonebook of the Internet'. Source: PMS GK PDF p.195.",
@@ -1262,10 +1262,10 @@
    "srcId": "pms-gk-3487",
    "text": "MAC address is?",
    "options": {
-    "A": "Binds haemoglobin far more strongly than oxygen",
-    "B": "Functions and rules of procedure of the CCI",
+    "A": "A 32-bit IPv4 address assigned on the network layer",
+    "B": "A 64-bit IPv6 address on the internet layer",
     "C": "A 48-bit hardware address of a network card",
-    "D": "Newton's third law / conservation of momentum"
+    "D": "A 16-bit port number on a transport-layer connection"
    },
    "answer": "C",
    "explanation": "Correct answer: A 48-bit hardware address of a network card. An IP address is logical, while a MAC address is physical. Source: PMS GK PDF p.195.",
@@ -1328,9 +1328,9 @@
    "srcId": "pms-gk-3490",
    "text": "Phishing is?",
    "options": {
-    "A": "Encrypting sensitive files at rest using AES-256 on a corporate file server",
-    "B": "Scanning network ports with automated tools to map vulnerable services on a LAN",
-    "C": "Creating offline backups of critical data on encrypted removable storage media",
+    "A": "Malware disguised as legitimate software from a trusted source",
+    "B": "Guessing passwords using automated login attempts at scale",
+    "C": "Intercepting data packets on an unsecured public Wi-Fi network",
     "D": "Fraudulent messages tricking users into revealing credentials"
    },
    "answer": "D",
@@ -1462,7 +1462,7 @@
    "options": {
     "A": "Johannes Kepler",
     "B": "Carl Linnaeus",
-    "C": "Alan Turing",
+    "C": "Taka",
     "D": "John McCarthy"
    },
    "answer": "D",
@@ -1485,7 +1485,7 @@
     "A": "Delivers instructions to cells to make a viral protein",
     "B": "Socrates → Plato → Aristotle → Alexander the Great",
     "C": "Whether a machine's conversation can pass as human",
-    "D": "Sufiyan Muqeem (Peshawar Zalmi), 22 wickets"
+    "D": "Bolivar"
    },
    "answer": "C",
    "explanation": "Correct answer: Whether a machine's conversation can pass as human. It comes from Turing's 1950 paper 'Computing Machinery and Intelligence'. Source: PMS GK PDF p.196.",
@@ -1527,7 +1527,7 @@
    "text": "Subset of AI where systems learn patterns from data?",
    "options": {
     "A": "Bubonic plague",
-    "B": "7th NFC Award",
+    "B": "Rome",
     "C": "Machine learning",
     "D": "Sir Abdul Rashid"
    },
@@ -1548,10 +1548,10 @@
    "srcId": "pms-gk-3500",
    "text": "2024 Nobel Prize in Physics for foundations of machine learning (neural networks)?",
    "options": {
-    "A": "Calcium oxalate",
-    "B": "X-linked recessive disorders",
+    "A": "David Thouless, Duncan Haldane and Michael Kosterlitz",
+    "B": "Alain Aspect, John Clauser and Anton Zeilinger",
     "C": "John Hopfield and Geoffrey Hinton",
-    "D": "About 120/80 mmHg"
+    "D": "Saul Perlmutter, Brian Schmidt and Adam Riess"
    },
    "answer": "C",
    "explanation": "Correct answer: John Hopfield and Geoffrey Hinton. Hinton is called the 'Godfather of AI'. Source: PMS GK PDF p.196.",
@@ -1573,7 +1573,7 @@
     "A": "Deep Blue",
     "B": "Persistent, holding firmly",
     "C": "Mir Amman Dehlvi",
-    "D": "Imam al-Ghazali"
+    "D": "Euro"
    },
    "answer": "A",
    "explanation": "Correct answer: Deep Blue. AlphaGo beat Lee Sedol at Go in 2016. Source: PMS GK PDF p.196.",
@@ -1620,7 +1620,7 @@
     "D": "Karel Čapek's play R.U.R"
    },
    "answer": "D",
-   "explanation": "Correct answer: Karel Čapek's play R.U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. . Isaac Asimov wrote the 'Three Laws of Robotics'. Source: PMS GK PDF p.196.",
+   "explanation": "Correct answer: Karel Čapek's play R.U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. . Isaac Asimov wrote the 'Three Laws of Robotics'. Source: PMS GK PDF p.196.",
    "section": "Computer & AI · F-6 · AI & Emerging Technology",
    "sources": [
     "PMS GK PDF p.196"
@@ -1702,7 +1702,7 @@
    "srcId": "pms-gk-3509",
    "text": "Network of everyday physical objects connected to the Internet?",
    "options": {
-    "A": "About 70–100 mg/dL",
+    "A": "Manila",
     "B": "Internet of Things",
     "C": "Blue whale",
     "D": "Baghdad Pact"
@@ -1748,7 +1748,7 @@
    "options": {
     "A": "Higher speed, lower latency, more connected devices",
     "B": "Collapse of the Novi Sad railway station canopy",
-    "C": "Free and compulsory education for children aged 5–16",
+    "C": "Oslo",
     "D": "Transistors on a chip roughly double every two years"
    },
    "answer": "D",
@@ -1812,7 +1812,7 @@
    "srcId": "pms-gk-3514",
    "text": "Delivering computing services over the Internet on demand?",
    "options": {
-    "A": "168th",
+    "A": "Dinar",
     "B": "Lahore Qalandars",
     "C": "Lai Ching-te",
     "D": "Cloud computing"
@@ -1900,10 +1900,10 @@
    "srcId": "pms-gk-3518",
    "text": "Processor type that powers most AI training?",
    "options": {
-    "A": "Thyroid",
-    "B": "Gold",
+    "A": "MAN",
+    "B": "IaaS",
     "C": "GPU",
-    "D": "Evaporation"
+    "D": "PaaS"
    },
    "answer": "C",
    "explanation": "Correct answer: GPU. Google designs its own AI chips called TPUs. Source: PMS GK PDF p.197.",
@@ -1947,7 +1947,7 @@
     "A": "Arithmetic Logic Unit",
     "B": "Nadir / abyss",
     "C": "Shah Abdul Aziz Dehlvi",
-    "D": "√32 = 4√2"
+    "D": "Franc"
    },
    "answer": "A",
    "explanation": "Correct answer: Arithmetic Logic Unit. It is part of the CPU. Source: PMS GK PDF p.197.",
@@ -1967,7 +1967,7 @@
    "text": "BIOS stands for?",
    "options": {
     "A": "Basic Input/Output System",
-    "B": "Hazrat Bilal",
+    "B": "Kabul",
     "C": "Ural Mountains",
     "D": "Copper and gold"
    },
@@ -1991,7 +1991,7 @@
     "A": "Formic (methanoic) acid",
     "B": "Lightning rod",
     "C": "Uniform Resource Locator",
-    "D": "About 2 years"
+    "D": "Tehran"
    },
    "answer": "C",
    "explanation": "Correct answer: Uniform Resource Locator. It is a web address. Source: PMS GK PDF p.197.",
@@ -2032,7 +2032,7 @@
    "srcId": "pms-gk-3524",
    "text": "ISP stands for?",
    "options": {
-    "A": "About 695,081 miles",
+    "A": "Baghdad",
     "B": "Auto Outline",
     "C": "French Alps",
     "D": "Internet Service Provider"
@@ -2056,7 +2056,7 @@
    "options": {
     "A": "Justice Ayesha Malik",
     "B": "Portable Document Format",
-    "C": "Leonardo da Vinci",
+    "C": "Rand",
     "D": "Michelle Bachelet"
    },
    "answer": "B",
@@ -2165,8 +2165,8 @@
    "text": "UPS stands for?",
    "options": {
     "A": "Uninterruptible Power Supply",
-    "B": "Gamal Abdel Nasser",
-    "C": "Isaac Newton",
+    "B": "Canberra",
+    "C": "Ottawa",
     "D": "Manila, Philippines"
    },
    "answer": "A",
@@ -2254,7 +2254,7 @@
    "options": {
     "A": "Quick Response",
     "B": "Governor-General Ghulam Muhammad",
-    "C": "Article 260(3)",
+    "C": "Dhaka",
     "D": "Shehbaz Sharif"
    },
    "answer": "A",
@@ -2318,7 +2318,7 @@
    "srcId": "pms-gk-3537",
    "text": "HTTP stands for?",
    "options": {
-    "A": "Newton / Pascal / Joule / Watt",
+    "A": "Ringgit",
     "B": "HyperText Transfer Protocol",
     "C": "Strait of Gibraltar",
     "D": "Laika the dog"
@@ -2340,9 +2340,9 @@
    "srcId": "pms-gk-3538",
    "text": "What does 'LLM' stand for in AI?",
    "options": {
-    "A": "9th Amendment",
+    "A": "Dollar",
     "B": "Large Language Model",
-    "C": "About 2,640 km",
+    "C": "Euro",
     "D": "Dead Sea shore"
    },
    "answer": "B",
@@ -2472,7 +2472,7 @@
    "srcId": "pms-gk-3544",
    "text": "Which company created the Llama models?",
    "options": {
-    "A": "Ravi",
+    "A": "Lira",
     "B": "PET",
     "C": "Cumulonimbus",
     "D": "Meta"
@@ -2516,10 +2516,10 @@
    "srcId": "pms-gk-3546",
    "text": "What does 'machine learning' mean?",
    "options": {
-    "A": "It is among the top 10 countries with acute food insecurity",
+    "A": "Hand-coding every business rule into an expert system",
     "B": "Systems learning patterns from data without explicit rules",
-    "C": "Hazrat Muawiya (RA), in the Mediterranean",
-    "D": "A swarming grasshopper that damages crops"
+    "C": "Running programs only after a human compiles source code",
+    "D": "Storing records in rows and columns on magnetic tape"
    },
    "answer": "B",
    "explanation": "Correct answer: Systems learning patterns from data without explicit rules. It is a subset of AI. Source: PMS GK PDF p.198.",
@@ -2538,9 +2538,9 @@
    "srcId": "pms-gk-3547",
    "text": "What is 'deep learning'?",
    "options": {
-    "A": "10 (2 silver, 8 bronze), 29th on the table",
+    "A": "Yen",
     "B": "Machine learning using multi-layer neural networks",
-    "C": "Hazrat Umar (RA), commander Amr bin al-As",
+    "C": "Dinar",
     "D": "Seasonal reversal of winds bringing heavy rain"
    },
    "answer": "B",
@@ -2606,7 +2606,7 @@
    "options": {
     "A": "Complaints about interference with water supplies",
     "B": "Karl Marx (and Engels), The Communist Manifesto",
-    "C": "Photochemical and particulate (PM2.5) pollution",
+    "C": "Peso",
     "D": "Crafting inputs to guide an AI model's output"
    },
    "answer": "D",
@@ -2626,10 +2626,10 @@
    "srcId": "pms-gk-3551",
    "text": "What is 'NLP'?",
    "options": {
-    "A": "Saadat Hasan Manto",
+    "A": "Naypyidaw",
     "B": "Ibn al-Nafis",
     "C": "Natural Language Processing",
-    "D": "711 AD"
+    "D": "Ankara"
    },
    "answer": "C",
    "explanation": "Correct answer: Natural Language Processing. It deals with human language. Source: PMS GK PDF p.198.",
@@ -2692,9 +2692,9 @@
    "srcId": "pms-gk-3555",
    "text": "The 'Turing Test' was proposed by?",
    "options": {
-    "A": "Tughril Beg",
+    "A": "Demis Hassabis",
     "B": "Hazrat Lut",
-    "C": "2 AH",
+    "C": "Geoffrey Hinton",
     "D": "Alan Turing"
    },
    "answer": "D",
@@ -2715,7 +2715,7 @@
    "text": "Which computer defeated world chess champion Garry Kasparov in 1997?",
    "options": {
     "A": "IBM Deep Blue",
-    "B": "5G",
+    "B": "Ankara",
     "C": "John McCarthy",
     "D": "Cyrus the Great"
    },
@@ -2783,7 +2783,7 @@
     "A": "Pothohar Plateau",
     "B": "Internet of Things",
     "C": "Jammu & Kashmir",
-    "D": "R.H. Whittaker"
+    "D": "Peso"
    },
    "answer": "B",
    "explanation": "Correct answer: Internet of Things. Everyday devices connected to the internet. Source: PMS GK PDF p.199.",
@@ -2802,8 +2802,8 @@
    "srcId": "pms-gk-3562",
    "text": "What is 'blockchain'?",
    "options": {
-    "A": "Computing using qubits that can be in superposition",
-    "B": "Newton's third law / conservation of momentum",
+    "A": "Rand",
+    "B": "Krona",
     "C": "A distributed, tamper-resistant ledger of linked blocks",
     "D": "Refraction, reflection and dispersion in raindrops"
    },
@@ -2846,10 +2846,10 @@
    "srcId": "pms-gk-3564",
    "text": "What is 'cloud computing'?",
    "options": {
-    "A": "Dissolves more substances than any other liquid",
-    "B": "Institute for Economics and Peace (IEP), Sydney",
+    "A": "On-demand computing services delivered over a network",
+    "B": "Storing files only on a local hard drive",
     "C": "Delivering computing services over the internet",
-    "D": "Lahore Fort (with Shalimar) and Rohtas Fort"
+    "D": "A type of desktop operating system kernel"
    },
    "answer": "C",
    "explanation": "Correct answer: Delivering computing services over the internet. Examples: AWS, Azure, Google Cloud. Source: PMS GK PDF p.199.",
@@ -3003,7 +3003,7 @@
     "A": "A security system that filters network traffic",
     "B": "Persians (Sassanids), under Sa'd bin Abi Waqqas",
     "C": "Central and eastern tropical Pacific Ocean",
-    "D": "The LDP won 315 seats, a two-thirds supermajority"
+    "D": "Peso"
    },
    "answer": "A",
    "explanation": "Correct answer: A security system that filters network traffic. It can be hardware or software. Source: PMS GK PDF p.199.",
@@ -3045,7 +3045,7 @@
    "text": "What does 'VPN' stand for?",
    "options": {
     "A": "Siachen Glacier",
-    "B": "Article 58",
+    "B": "Stockholm",
     "C": "Thar, Lakhra, Sonda, Jhimpir",
     "D": "Virtual Private Network"
    },
@@ -3110,9 +3110,9 @@
    "srcId": "pms-gk-3576",
    "text": "Pakistan's first satellite launched into space (1990)?",
    "options": {
-    "A": "SpaceX",
-    "B": "Zarb-e-Azb",
-    "C": "Khewra",
+    "A": "PRSS-1",
+    "B": "ICUBE-1",
+    "C": "PakSat-1R",
     "D": "Badr-1"
    },
    "answer": "D",
@@ -3132,9 +3132,9 @@
    "srcId": "pms-gk-3577",
    "text": "Pakistan's first remote-sensing satellite launched in 2018?",
    "options": {
-    "A": "Pascal",
-    "B": "Saponification",
-    "C": "Mantle",
+    "A": "Badr-1",
+    "B": "ICUBE-1",
+    "C": "PakSat-1R",
     "D": "PRSS-1"
    },
    "answer": "D",
@@ -3177,7 +3177,7 @@
    "text": "Which Pakistani organisation oversees space activities?",
    "options": {
     "A": "SUPARCO",
-    "B": "M-3",
+    "B": "Peso",
     "C": "WikiLeaks",
     "D": "Community"
    },
@@ -3243,7 +3243,7 @@
    "text": "Pakistan's digital identity system (NADRA) issues which ID?",
    "options": {
     "A": "K. B. Hedgewar",
-    "B": "Surah An-Naml",
+    "B": "Nairobi",
     "C": "Aziz Ahmad",
     "D": "Computerised National Identity Card"
    },
@@ -3264,10 +3264,10 @@
    "srcId": "pms-gk-3994",
    "text": "Analytical engine, 'father of the computer'?",
    "options": {
-    "A": "Nicușor Dan",
-    "B": "Rumen Radev",
+    "A": "Demis Hassabis",
+    "B": "Geoffrey Hinton",
     "C": "Charles Babbage",
-    "D": "Aryna Sabalenka"
+    "D": "Linus Torvalds"
    },
    "answer": "C",
    "explanation": "Correct answer: Charles Babbage. Ada Lovelace is called the first programmer. Source: PMS GK PDF p.222.",
@@ -3420,7 +3420,7 @@
    "options": {
     "A": "Directs and coordinates all operations",
     "B": "Anura Kumara Dissanayake",
-    "C": "Hanif Mohammad, 337",
+    "C": "Yen",
     "D": "Anne Carson"
    },
    "answer": "A",
@@ -3487,7 +3487,7 @@
     "A": "Norwegian Academy of Science and Letters",
     "B": "Slide Sorter view",
     "C": "Sanju Samson",
-    "D": "8th term as a non-permanent member"
+    "D": "Dollar"
    },
    "answer": "B",
    "explanation": "Correct answer: Slide Sorter view. Others: Normal view for editing, Reading view, and Slide Show (F5). Source: PMS GK PDF p.241.",
@@ -3594,7 +3594,7 @@
    "srcId": "pms-gk-4504",
    "text": "Default PowerPoint view with slide thumbnails on the left?",
    "options": {
-    "A": "3 (no gold, 1 silver, 2 bronze), 31st",
+    "A": "Lisbon",
     "B": "South Sudan and Somalia",
     "C": "Normal view",
     "D": "PM's Apna Ghar scheme"
@@ -3618,7 +3618,7 @@
    "options": {
     "A": "Max Weber",
     "B": "Carbon copy",
-    "C": "About 909 km",
+    "C": "Peso",
     "D": "Tunku Abdul Rahman"
    },
    "answer": "B",
@@ -3683,8 +3683,8 @@
    "text": "DOS stands for?",
    "options": {
     "A": "Disk Operating System",
-    "B": "Hazrat Lut",
-    "C": "Hazrat Abu Bakr (RA), by Zaid bin Thabit",
+    "B": "MAN",
+    "C": "Microprocessors",
     "D": "Cloud computing"
    },
    "answer": "A",
@@ -3705,9 +3705,9 @@
    "text": "Shortcut to left-align text in MS Word?",
    "options": {
     "A": "Ctrl + L",
-    "B": "At the last moment",
-    "C": "Optimistic, hopeful",
-    "D": "Abu Jahl"
+    "B": "Ctrl + B",
+    "C": "Ctrl + S",
+    "D": "Ctrl + I"
    },
    "answer": "A",
    "explanation": "Correct answer: Ctrl + L. Ctrl+E centres, Ctrl+R right-aligns and Ctrl+J justifies. Source: PMS GK PDF p.256.",
@@ -3727,7 +3727,7 @@
    "text": "'Add Hardware' option is found in?",
    "options": {
     "A": "Justice Tahira Safdar",
-    "B": "Article 19A",
+    "B": "Operating system",
     "C": "Control Panel",
     "D": "Sehwan Sharif"
    },
@@ -3836,8 +3836,8 @@
    "srcId": "pms-gk-4662",
    "text": "Not a What-If Analysis tool in Excel?",
    "options": {
-    "A": "7 years",
-    "B": "Imam Malik",
+    "A": "Colombo",
+    "B": "Kabul",
     "C": "Auto Outline",
     "D": "Peace Prize"
    },
@@ -3859,9 +3859,9 @@
    "text": "Excel shortcut that makes a chart on a new sheet?",
    "options": {
     "A": "F11",
-    "B": "Silicon",
-    "C": "Truce",
-    "D": "Acrophobia"
+    "B": "F9",
+    "C": "F3",
+    "D": "Alt + F4"
    },
    "answer": "A",
    "explanation": "Correct answer: F11. Alt+F1 makes an embedded chart. Source: PMS GK PDF p.261.",
@@ -3924,10 +3924,10 @@
    "srcId": "pms-gk-4738",
    "text": "Key to start a PowerPoint slideshow from the beginning?",
    "options": {
-    "A": "Al-Khwarizmi",
+    "A": "F8",
     "B": "F5",
-    "C": "PARCO",
-    "D": "Qamus"
+    "C": "F1",
+    "D": "F9"
    },
    "answer": "B",
    "explanation": "Correct answer: F5. Shift+F5 starts from the current slide. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.261.",
@@ -3948,7 +3948,7 @@
    "options": {
     "A": "Larkana, Sindh",
     "B": "South Africa",
-    "C": "45 years",
+    "C": "Athens",
     "D": "He served as IDF Chief of Staff"
    },
    "answer": "B",
@@ -3968,10 +3968,10 @@
    "srcId": "pms-gk-4820",
    "text": "Shortcut to move to the next worksheet in Excel?",
    "options": {
-    "A": "Ten Companions promised Paradise",
-    "B": "622 AD",
+    "A": "Ctrl + Z",
+    "B": "Ctrl + L",
     "C": "Ctrl + Page Down",
-    "D": "5 / 7"
+    "D": "Ctrl + I"
    },
    "answer": "C",
    "explanation": "Correct answer: Ctrl + Page Down. Ctrl + Page Up goes to the previous one. Source: PMS GK PDF p.265.",
@@ -3990,9 +3990,9 @@
    "srcId": "pms-gk-4821",
    "text": "Shortcut to open the Font dialog in MS Word?",
    "options": {
-    "A": "Vitamin C",
-    "B": "Protium, deuterium, tritium",
-    "C": "Raymond Lindeman",
+    "A": "Ctrl + P",
+    "B": "Ctrl + V",
+    "C": "Ctrl + B",
     "D": "Ctrl + D"
    },
    "answer": "D",
@@ -4037,7 +4037,7 @@
     "A": "Canis Major Dwarf",
     "B": "Roosevelt Hotel",
     "C": "Nuclear Suppliers Group",
-    "D": "LCM 144, HCF 18"
+    "D": "Tehran"
    },
    "answer": "C",
    "explanation": "Correct answer: Nuclear Suppliers Group. It was formed in 1974 after India's nuclear test. Pakistan and India have both applied to join. Source: PMS GK PDF p.266.",
@@ -4122,10 +4122,10 @@
    "srcId": "pms-gk-5084",
    "text": "Excel function returning current date and time?",
    "options": {
-    "A": "=DATE",
+    "A": "8 cm",
     "B": "=NOW",
-    "C": "=TODAY",
-    "D": "=TIME"
+    "C": "20.0–34.9",
+    "D": "Kind and generous"
    },
    "answer": "B",
    "explanation": "Correct answer: =NOW. =TODAY() returns only the date. Source: PMS GK PDF p.278.",
@@ -4145,9 +4145,9 @@
    "text": "CENTO stands for?",
    "options": {
     "A": "Central Treaty Organization",
-    "B": "Light travels faster than sound",
-    "C": "76 years",
-    "D": "Depth of water"
+    "B": "21st Amendment",
+    "C": "Indian Councils Act 1909",
+    "D": "Government of India Act 1919"
    },
    "answer": "A",
    "explanation": "Correct answer: Central Treaty Organization. It was the Baghdad Pact (1955) until 1959 and was dissolved in 1979. Source: PMS GK PDF p.280.",
@@ -4166,10 +4166,10 @@
    "srcId": "pms-gk-5141",
    "text": "Word shortcut for superscript?",
    "options": {
-    "A": "Joint Photographic Experts Group",
-    "B": "Network hardware (NIC), permanently",
+    "A": "18.1",
+    "B": "Ibn al-Nafis",
     "C": "Ctrl + Shift + =",
-    "D": "Mount Kosciuszko"
+    "D": "About 6.1%"
    },
    "answer": "C",
    "explanation": "Correct answer: Ctrl + Shift + =. Ctrl + = gives subscript. Source: PMS GK PDF p.281.",
@@ -4188,10 +4188,10 @@
    "srcId": "pms-gk-5173",
    "text": "Telecom operator serving Gilgit-Baltistan and AJK?",
    "options": {
-    "A": "Naypyidaw",
-    "B": "Mirpur",
+    "A": "Son",
+    "B": "Bang-e-Dra",
     "C": "SCO",
-    "D": "Hunza"
+    "D": "Jamrud"
    },
    "answer": "C",
    "explanation": "Correct answer: SCO. It is run by the Pakistan Army. Source: PMS GK PDF p.282.",
@@ -4210,10 +4210,10 @@
    "srcId": "pms-gk-5185",
    "text": "PEEDA stands for?",
    "options": {
-    "A": "98th (up from 103rd), with visa-free access to 31 destinations",
-    "B": "A presidential system with indirect election via Basic Democrats",
+    "A": "Government of India Act 1935",
+    "B": "Treaty of Hudaybiyyah",
     "C": "Punjab Employees Efficiency, Discipline and Accountability Act",
-    "D": "The Security Council recommends; the General Assembly appoints"
+    "D": "Prevention of Electronic Crimes Act (PECA) 2016"
    },
    "answer": "C",
    "explanation": "Correct answer: Punjab Employees Efficiency, Discipline and Accountability Act. It governs disciplinary action against civil servants. Source: PMS GK PDF p.283.",
@@ -4232,10 +4232,10 @@
    "srcId": "pms-gk-5232",
    "text": "Ransomware makes files?",
    "options": {
-    "A": "Abbottabad",
-    "B": "Boxing",
+    "A": "Doha",
+    "B": "Mercedes",
     "C": "Encrypted",
-    "D": "Euclid"
+    "D": "France"
    },
    "answer": "C",
    "explanation": "Correct answer: Encrypted. Keeping offline backups is the best defence. Source: PMS GK PDF p.285.",
@@ -4254,9 +4254,9 @@
    "srcId": "pms-gk-5234",
    "text": "Credited with the first personal computer (Kenbak-1, 1971)?",
    "options": {
-    "A": "Steve Wozniak",
-    "B": "Ed Roberts",
-    "C": "Jack Kilby",
+    "A": "UN Partition Plan",
+    "B": "Karachi; World Bank",
+    "C": "Rio Grande",
     "D": "John Blankenbaker"
    },
    "answer": "D",
@@ -4277,9 +4277,9 @@
    "text": "Device connecting computers within a LAN?",
    "options": {
     "A": "Switch",
-    "B": "Manometer",
-    "C": "Maldives",
-    "D": "Fortnightly"
+    "B": "Riel",
+    "C": "Leu",
+    "D": "Lari"
    },
    "answer": "A",
    "explanation": "Correct answer: Switch. A hub broadcasts to all ports, while a switch is smarter. Source: PMS GK PDF p.289.",
@@ -4299,9 +4299,9 @@
    "text": "Faster type of RAM, used for cache?",
    "options": {
     "A": "SRAM",
-    "B": "Thymine",
-    "C": "Troposphere",
-    "D": "Joule"
+    "B": "Ruby",
+    "C": "Delay",
+    "D": "Zero"
    },
    "answer": "A",
    "explanation": "Correct answer: SRAM. DRAM is used for main memory. Source: PMS GK PDF p.291.",
@@ -4321,9 +4321,9 @@
    "text": "Virtual memory uses ___ to extend RAM?",
    "options": {
     "A": "Disk space",
-    "B": "CPU cache",
-    "C": "Network bandwidth",
-    "D": "Processor registers"
+    "B": "Internet of Things",
+    "C": "Total internal reflection",
+    "D": "Sonar / Fathometer"
    },
    "answer": "A",
    "explanation": "Correct answer: Disk space. Too much paging slows the computer ('thrashing'). Source: PMS GK PDF p.291.",
@@ -4343,9 +4343,9 @@
    "text": "MS Word's original name (1983)?",
    "options": {
     "A": "Multi-Tool Word",
-    "B": "اکھاڑنا",
-    "C": "Mirza Muhammad Hasan Qateel",
-    "D": "Ankara, Türkiye"
+    "B": "Jack Kilby",
+    "C": "Lok Virsa",
+    "D": "Teri Yaad"
    },
    "answer": "A",
    "explanation": "Correct answer: Multi-Tool Word. It started on Xenix and MS-DOS. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.295.",
@@ -4364,10 +4364,10 @@
    "srcId": "pms-gk-5431",
    "text": "Excel shortcut to insert today's date?",
    "options": {
-    "A": "Ousmane Dembélé / Aitana Bonmatí",
+    "A": "Ahmad Shah Abdali defeated the Marathas",
     "B": "Ctrl +;",
-    "C": "Anthony Albanese",
-    "D": "Bangladesh Nationalist Party"
+    "C": "2 years",
+    "D": "Three years"
    },
    "answer": "B",
    "explanation": "Correct answer: Ctrl +;. Ctrl + Shift +; inserts the time. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.295.",
@@ -4387,9 +4387,9 @@
    "text": "ARP stands for?",
    "options": {
     "A": "Address Resolution Protocol",
-    "B": "The Spectator and Tatler",
-    "C": "Chor ki darhi mein tinka",
-    "D": "Exports exceed imports"
+    "B": "Port Qasim",
+    "C": "Barack Obama",
+    "D": "Glacial Lake Outburst Flood"
    },
    "answer": "A",
    "explanation": "Correct answer: Address Resolution Protocol. It maps IP addresses to MAC addresses. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.296.",
@@ -4408,9 +4408,9 @@
    "srcId": "pms-gk-5448",
    "text": "Software permanently stored in hardware?",
    "options": {
-    "A": "Hunza",
-    "B": "Dentist",
-    "C": "Singapore",
+    "A": "Pyruvate",
+    "B": "Myanmar",
+    "C": "Sindhi",
     "D": "Firmware"
    },
    "answer": "D",
@@ -4430,10 +4430,10 @@
    "srcId": "pms-gk-5585",
    "text": "New line inside an Excel cell?",
    "options": {
-    "A": "42 days",
+    "A": "Peter the Great",
     "B": "Alt + Enter",
-    "C": "Khawaja Nazimuddin",
-    "D": "50p² + 72q²"
+    "C": "About 61%",
+    "D": "Well-drained hill slopes with heavy rainfall"
    },
    "answer": "B",
    "explanation": "Correct answer: Alt + Enter. Ctrl + Enter fills all selected cells. Source: PMS GK PDF p.303.",
@@ -4452,10 +4452,10 @@
    "srcId": "pms-gk-5586",
    "text": "Default Excel workbook extension (2007+)?",
    "options": {
-    "A": "Salivary amylase",
-    "B": "African Union",
+    "A": "Treaty of Hudaybiyyah",
+    "B": "National language — Urdu",
     "C": ".xlsx",
-    "D": "Krona / krone"
+    "D": "Wright brothers"
    },
    "answer": "C",
    "explanation": "Correct answer: .xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. xlsx. Macro-enabled workbooks use.xlsm. Source: PMS GK PDF p.303.",
@@ -4475,9 +4475,9 @@
    "text": "Excel function that searches a column and returns a value?",
    "options": {
     "A": "VLOOKUP",
-    "B": "BIOS",
-    "C": "Kilimanjaro",
-    "D": "Tagus"
+    "B": "Fortnightly",
+    "C": "Mohenjo-daro",
+    "D": "Replenish"
    },
    "answer": "A",
    "explanation": "Correct answer: VLOOKUP. XLOOKUP is newer. Source: PMS GK PDF p.310.",
@@ -4496,10 +4496,10 @@
    "srcId": "pms-gk-5749",
    "text": "Excel feature that keeps header rows visible while scrolling?",
    "options": {
-    "A": "Global Terrorism Index",
-    "B": "Third review",
+    "A": "The Quran",
+    "B": "Transparency International",
     "C": "Freeze Panes",
-    "D": "Economic Participation and Opportunity"
+    "D": "Ratan Nath Sarshar"
    },
    "answer": "C",
    "explanation": "Correct answer: Freeze Panes. It is on the View tab. Source: PMS GK PDF p.310.",
@@ -4519,9 +4519,9 @@
    "text": "PowerPoint feature for a common header/footer/design on all slides?",
    "options": {
     "A": "Slide Master",
-    "B": "Principles of Policy",
-    "C": "Recognition of Bangladesh",
-    "D": "Article 19"
+    "B": "The Gambia",
+    "C": "Kristalina Georgieva",
+    "D": "Tansu Çiller"
    },
    "answer": "A",
    "explanation": "Correct answer: Slide Master. It is on the View tab. Source: PMS GK PDF p.310.",
@@ -4540,9 +4540,9 @@
    "srcId": "pms-gk-5751",
    "text": "SSL stands for?",
    "options": {
-    "A": "Supple / agile",
-    "B": "60th",
-    "C": "About 700",
+    "A": "Liberation Day",
+    "B": "Jonas Salk",
+    "C": "Ghulam Ishaq Khan",
     "D": "Secure Sockets Layer"
    },
    "answer": "D",
@@ -4562,10 +4562,10 @@
    "srcId": "pms-gk-5772",
    "text": "Word shortcut to change text case?",
    "options": {
-    "A": "to",
-    "B": "Munir Niazi",
+    "A": "Smallpox vaccine",
+    "B": "Strategic Mutual Defence Agreement",
     "C": "Shift + F3",
-    "D": "Zhu Rongji"
+    "D": "Nuclear fission"
    },
    "answer": "C",
    "explanation": "Correct answer: Shift + F3. It cycles between lower, UPPER and Title case. Source: PMS GK PDF p.311.",
@@ -4585,9 +4585,9 @@
    "text": "Default chart type in Excel?",
    "options": {
     "A": "Clustered column",
-    "B": "20 Hz to 20,000 Hz",
-    "C": "Olympus Mons",
-    "D": "Red bone marrow"
+    "B": "About 4.6 billion years",
+    "C": "سب",
+    "D": "Mercury pollution"
    },
    "answer": "A",
    "explanation": "Correct answer: Clustered column. F11 creates one. Source: PMS GK PDF p.313.",
@@ -4606,10 +4606,10 @@
    "srcId": "pms-gk-5976",
    "text": "Minimum satellites in the GPS constellation design?",
    "options": {
-    "A": "23",
-    "B": "26",
+    "A": "19",
+    "B": "29",
     "C": "24",
-    "D": "16"
+    "D": "14"
    },
    "answer": "C",
    "explanation": "Correct answer: 24. More than 30 are in orbit. Source: PMS GK PDF p.321.",

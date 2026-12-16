@@ -1,20 +1,20 @@
 {
  "section": "k",
  "title": "Islamic Studies",
- "count": 322,
+ "count": 320,
  "questions": [
   {
    "id": 1116,
    "srcId": "pms-gk-1116",
    "text": "Zakat and Ushr Ordinance was promulgated in?",
    "options": {
-    "A": "1965",
-    "B": "1995",
-    "C": "1986",
+    "A": "1982",
+    "B": "1977",
+    "C": "1979",
     "D": "1980"
    },
    "answer": "D",
-   "explanation": "Correct answer: 1980. Zakat is deducted from bank accounts at the start of Ramadan. Source: PMS GK PDF p.73.",
+   "explanation": "Correct answer: 1980",
    "section": "Pakistan Affairs · PK-E3 · Pakistan Economy: Basics & Terms",
    "sources": [
     "PMS GK PDF p.73"
@@ -52,10 +52,10 @@
    "srcId": "pms-gk-3584",
    "text": "First revelation came in?",
    "options": {
-    "A": "Atmospheric refraction of point-like starlight",
-    "B": "It is among the top 10 countries with acute food insecurity",
+    "A": "Cave Thawr during the Hijrah journey to Madinah",
+    "B": "Masjid al-Haram, opening verses of Surah Al-Fatiha",
     "C": "Cave Hira, first five verses of Surah Al-Alaq",
-    "D": "International Non-Governmental Organisation"
+    "D": "Mount Sinai when the Tawrat was revealed to Musa (AS)"
    },
    "answer": "C",
    "explanation": "Correct answer: Cave Hira, first five verses of Surah Al-Alaq. The Prophet ﷺ was 40, and it was revealed on Laylat al-Qadr in Ramadan, brought by Jibrail (AS). Source: PMS GK PDF p.200.",
@@ -74,9 +74,9 @@
    "srcId": "pms-gk-3585",
    "text": "Longest / shortest Surah?",
    "options": {
-    "A": "High Pressure Processing",
-    "B": "Ray Tomlinson",
-    "C": "Agra (1797) / Delhi",
+    "A": "Al-Ma'idah (120 verses) / Al-'Asr",
+    "B": "Ar-Rahman (78 verses) / Al-Ikhlas",
+    "C": "An-Nas (6 verses) / Al-Fatiha (7 verses)",
     "D": "Al-Baqarah (286 verses) / Al-Kawthar"
    },
    "answer": "D",
@@ -97,9 +97,9 @@
    "text": "Surah that does not begin with Bismillah?",
    "options": {
     "A": "Surah At-Tawbah",
-    "B": "Lok Virsa",
-    "C": "Lord Wavell",
-    "D": "Zohran Mamdani"
+    "B": "Surah Al-Fatiha",
+    "C": "Surah Al-Baqarah",
+    "D": "Surah Yaseen"
    },
    "answer": "A",
    "explanation": "Correct answer: Surah At-Tawbah. Surah An-Naml contains Bismillah twice, once at the start and once inside (verse 30). Source: PMS GK PDF p.200.",
@@ -118,9 +118,9 @@
    "srcId": "pms-gk-3587",
    "text": "Surah called the 'Heart of the Quran'?",
    "options": {
-    "A": "IBM Deep Blue",
-    "B": "Star topology",
-    "C": "8 bits",
+    "A": "Surah Ar-Rahman",
+    "B": "Surah Al-Mulk",
+    "C": "Surah Al-Waqi'ah",
     "D": "Surah Yaseen"
    },
    "answer": "D",
@@ -140,10 +140,10 @@
    "srcId": "pms-gk-3588",
    "text": "Only woman mentioned by name in the Quran?",
    "options": {
-    "A": "Johannes Gutenberg",
+    "A": "Abu Jahl",
     "B": "Hazrat Maryam",
-    "C": "About 8 minutes 20 seconds",
-    "D": "Propane and butane"
+    "C": "Hazrat Bilal",
+    "D": "Imam Malik"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Maryam. A whole Surah is named after her (Surah 19). Source: PMS GK PDF p.200.",
@@ -162,10 +162,10 @@
    "srcId": "pms-gk-3589",
    "text": "The Quran was compiled into a single book during the caliphate of?",
    "options": {
-    "A": "Place side by side for comparison",
+    "A": "Imam Abu Hanifa",
     "B": "Hazrat Abu Bakr (RA), by Zaid bin Thabit",
     "C": "Altaf Hussain Hali",
-    "D": "File Transfer Protocol"
+    "D": "Hazrat Mus'ab bin Umair"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Abu Bakr (RA), by Zaid bin Thabit. Hazrat Usman (RA) later standardised copies in one dialect and sent them to the provinces, earning the title 'Jami-ul-Quran'. Source: PMS GK PDF p.200.",
@@ -404,10 +404,10 @@
    "srcId": "pms-gk-3600",
    "text": "First muezzin of Islam?",
    "options": {
-    "A": "Greenwich, London",
+    "A": "Wahshi",
     "B": "Hazrat Bilal",
-    "C": "Athens, 1896",
-    "D": "Ottomans defeated by Jan III Sobieski"
+    "C": "Imam Malik",
+    "D": "Imam Abu Hanifa"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Bilal. Other firsts: Hazrat Sumayyah (RA) was the first martyr, Khadija (RA) the first believer, Abu Bakr (RA) the first adult man and Ali (RA) the first child. Source: PMS GK PDF p.201.",
@@ -448,9 +448,9 @@
    "srcId": "pms-gk-3602",
    "text": "The four Rightly Guided Caliphs in order?",
    "options": {
-    "A": "Syed Sharifuddin Pirzada",
-    "B": "Pressler Amendment",
-    "C": "Fossils and ancient life",
+    "A": "Hazrat Abu Bakr",
+    "B": "Hazrat Usman",
+    "C": "Hazrat Hamza",
     "D": "Abu Bakr, Umar, Usman, Ali"
    },
    "answer": "D",
@@ -470,7 +470,7 @@
    "srcId": "pms-gk-3603",
    "text": "Prayer (Salah) became obligatory at?",
    "options": {
-    "A": "UTC+5",
+    "A": "Berlin",
     "B": "Mi'raj",
     "C": "Pacemaker",
     "D": "Mango"
@@ -498,7 +498,7 @@
     "D": "2.9%"
    },
    "answer": "C",
-   "explanation": "Correct answer: 2.5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. . The Nisab is 7.5 tola of gold or 52.5 tola of silver. Ushr on crops is 10% for rain-fed land and 5% for irrigated land. Source: PMS GK PDF p.202.",
+   "explanation": "Correct answer: 2.5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. 5%. . The Nisab is 7.5 tola of gold or 52.5 tola of silver. Ushr on crops is 10% for rain-fed land and 5% for irrigated land. Source: PMS GK PDF p.202.",
    "section": "Islamiat · G-3 · Fiqh, Hadith & Pillars",
    "sources": [
     "PMS GK PDF p.202"
@@ -538,7 +538,7 @@
    "options": {
     "A": "England and France",
     "B": "Muhammad ibn Musa al-Khwarizmi",
-    "C": "Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa'i, Ibn Majah",
+    "C": "Dollar",
     "D": "Sahih al-Bukhari"
    },
    "answer": "D",
@@ -559,9 +559,9 @@
    "text": "Founder of the Hanafi school of fiqh?",
    "options": {
     "A": "Imam Abu Hanifa",
-    "B": "Calcium sulphate hemihydrate",
+    "B": "Hazrat Israfil",
     "C": "Abu Sufyan",
-    "D": "Myocardial infarction"
+    "D": "Hazrat Mus'ab bin Umair"
    },
    "answer": "A",
    "explanation": "Correct answer: Imam Abu Hanifa. The other three schools: Maliki (Imam Malik, who wrote Al-Muwatta), Shafi'i and Hanbali (Ahmad ibn Hanbal). Source: PMS GK PDF p.202.",
@@ -580,10 +580,10 @@
    "srcId": "pms-gk-3608",
    "text": "Angel responsible for blowing the trumpet on the Last Day?",
    "options": {
-    "A": "Salt Range",
+    "A": "Hazrat Umar",
     "B": "Hazrat Nuh",
     "C": "Hazrat Israfil",
-    "D": "The Thirty Years' War"
+    "D": "Hazrat Abu Bakr"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Israfil. Jibrail brings revelation, Mikail provision and rain, and Izrail takes souls at death. Source: PMS GK PDF p.202.",
@@ -627,7 +627,7 @@
     "A": "Transistors on a chip roughly double every two years",
     "B": "Diphtheria, tetanus, pertussis, hepatitis B and Hib",
     "C": "Ten Companions given glad tidings of Paradise",
-    "D": "Aam-ul-Feel (Year of the Elephant), about 570–571 AD"
+    "D": "Baht"
    },
    "answer": "C",
    "explanation": "Correct answer: Ten Companions given glad tidings of Paradise. They include the four Caliphs, Talha, Zubair, Abdur Rahman bin Auf, Saad bin Abi Waqqas, Saeed bin Zaid and Abu Ubaidah bin Jarrah. Source: PMS GK PDF p.202.",
@@ -646,10 +646,10 @@
    "srcId": "pms-gk-3611",
    "text": "Title 'Zun-Nurain' (possessor of two lights) belongs to?",
    "options": {
-    "A": "x² + 4x + 3 = 0",
+    "A": "Hazrat Bilal",
     "B": "Hazrat Usman",
-    "C": "Mount Logan",
-    "D": "Z.A. Bhutto"
+    "C": "Hazrat Khalid bin Walid",
+    "D": "Abu Jahl"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Usman. He married two daughters of the Prophet ﷺ, Ruqayyah and Umm Kulthum. Abu Bakr was called Siddiq and Umar Farooq. Source: PMS GK PDF p.202.",
@@ -668,10 +668,10 @@
    "srcId": "pms-gk-3612",
    "text": "'Saifullah' (Sword of Allah) is the title of?",
    "options": {
-    "A": "Tashkent Declaration",
+    "A": "Imam Malik",
     "B": "Hazrat Khalid bin Walid",
-    "C": "Mount Elbrus",
-    "D": "Ahmad Shah Abdali defeated the Marathas"
+    "C": "Imam Abu Hanifa",
+    "D": "Hazrat Bilal"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Khalid bin Walid. He won the Battle of Yarmouk (636) against the Byzantines. Source: PMS GK PDF p.202.",
@@ -690,9 +690,9 @@
    "srcId": "pms-gk-3613",
    "text": "'Ameen-ul-Ummat' (Trustee of the Ummah) was?",
    "options": {
-    "A": "Salt Range",
+    "A": "Hazrat Mus'ab bin Umair",
     "B": "Hazrat Nuh",
-    "C": "The Thirty Years' War",
+    "C": "Wahshi",
     "D": "Hazrat Abu Ubaidah bin Jarrah"
    },
    "answer": "D",
@@ -712,9 +712,9 @@
    "srcId": "pms-gk-3614",
    "text": "Battle of Qadisiyyah (636), which opened Persia, was led by?",
    "options": {
-    "A": "Salman Rushdie",
-    "B": "Governor-General Ghulam Muhammad",
-    "C": "Article 228",
+    "A": "Hazrat Khadijah",
+    "B": "Hazrat Thuwaybah",
+    "C": "Hazrat Hassan bin Thabit",
     "D": "Hazrat Saad bin Abi Waqqas"
    },
    "answer": "D",
@@ -734,10 +734,10 @@
    "srcId": "pms-gk-3615",
    "text": "Jerusalem (Bait-ul-Muqaddas) surrendered to the Muslims under?",
    "options": {
-    "A": "Hong Kong's first astronaut",
+    "A": "Hazrat Abu Bakr (RA), 632–634 CE",
     "B": "Hazrat Umar (RA), 637–638 CE",
-    "C": "3 AH",
-    "D": "Hazrat Maymunah"
+    "C": "Hazrat Khalid bin Walid, 636 CE",
+    "D": "Hazrat Usman (RA), 644–645 CE"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Umar (RA), 637–638 CE. He came in person and signed the 'Umari Covenant' guaranteeing Christians' safety. Source: PMS GK PDF p.202.",
@@ -778,10 +778,10 @@
    "srcId": "pms-gk-3617",
    "text": "Founder of the Umayyad dynasty and its capital?",
    "options": {
-    "A": "Average Earth–Sun distance",
-    "B": "About 1.5–3.5",
+    "A": "Hazrat Hasan bin Ali (RA); Kufa",
+    "B": "Hazrat Ali (RA); Kufa",
     "C": "Hazrat Ameer Muawiya (RA); Damascus",
-    "D": "Rayleigh scattering of short wavelengths"
+    "D": "Hazrat Yazid bin Muawiya (RA); Damascus"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Ameer Muawiya (RA); Damascus. The Abbasids took over in 750 CE and founded Baghdad in 762. Source: PMS GK PDF p.202.",
@@ -803,7 +803,7 @@
     "A": "Al-Mamun",
     "B": "Somnambulist",
     "C": "OpenAI",
-    "D": "SaaS"
+    "D": "Dhaka"
    },
    "answer": "A",
    "explanation": "Correct answer: Al-Mamun. It translated Greek works and helped start the Islamic Golden Age. Source: PMS GK PDF p.202.",
@@ -823,9 +823,9 @@
    "text": "Umayyad caliph often called the 'fifth Rightly Guided Caliph'?",
    "options": {
     "A": "Hazrat Umar bin Abdul Aziz",
-    "B": "Nasir Kazmi",
+    "B": "Hazrat Israfil",
     "C": "Bapsi Sidhwa",
-    "D": "Very easy"
+    "D": "Hazrat Abu Ubaidah bin Jarrah"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Umar bin Abdul Aziz. He was famous for justice and reforms, and Zakat collectors reportedly found no one needy. Source: PMS GK PDF p.202.",
@@ -844,9 +844,9 @@
    "srcId": "pms-gk-3620",
    "text": "Foster mother of the Prophet ﷺ?",
    "options": {
-    "A": "61 of 120",
-    "B": "168th",
-    "C": "Sunita Williams and Butch Wilmore",
+    "A": "Hazrat Umar",
+    "B": "Hazrat Ali",
+    "C": "Abu Jahl",
     "D": "Hazrat Halima Sa'diyah"
    },
    "answer": "D",
@@ -888,9 +888,9 @@
    "srcId": "pms-gk-3622",
    "text": "Chief scribe of revelation (Katib-e-Wahi)?",
    "options": {
-    "A": "West Indies",
-    "B": "Operation Absolute Resolve",
-    "C": "Foreign Terrorist Organisation",
+    "A": "Hazrat Bilal",
+    "B": "Imam Malik",
+    "C": "Wahshi",
     "D": "Hazrat Zaid bin Thabit"
    },
    "answer": "D",
@@ -910,9 +910,9 @@
    "srcId": "pms-gk-3623",
    "text": "Surah called 'Ahsan-ul-Qasas' (the best of stories)?",
    "options": {
-    "A": "Hazrat Zainab bint Khuzaimah",
-    "B": "Civil Disobedience Movement",
-    "C": "Bernard Baruch",
+    "A": "Surah Al-Baqarah",
+    "B": "Surah Al-Fatiha",
+    "C": "Surah Al-Ikhlas",
     "D": "Surah Yusuf"
    },
    "answer": "D",
@@ -1000,7 +1000,7 @@
    "options": {
     "A": "Nusantara (East Kalimantan) is replacing Jakarta",
     "B": "A thousand months",
-    "C": "Hazrat Musa (AS) — the Bani Israel",
+    "C": "New Delhi",
     "D": "India and Sri Lanka"
    },
    "answer": "B",
@@ -1043,9 +1043,9 @@
    "text": "Battle of Siffin (657 CE) was fought between?",
    "options": {
     "A": "Hazrat Ali (RA) and Hazrat Muawiya",
-    "B": "Syed Amiruddin Kedwai",
-    "C": "Separate electorates",
-    "D": "Intention / resolve to visit"
+    "B": "Hazrat Dawood",
+    "C": "Hazrat Ayyub",
+    "D": "Hazrat Abu Bakr"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Ali (RA) and Hazrat Muawiya. It ended in arbitration. The earlier Battle of Jamal (656) also involved Hazrat Ali. Source: PMS GK PDF p.203.",
@@ -1067,7 +1067,7 @@
     "A": "Canada, France, Germany, Italy, Japan, UK and USA",
     "B": "Giza, Egypt",
     "C": "Nuh, Ibrahim, Musa, Isa and Muhammad ﷺ",
-    "D": "Jiuquan Satellite Launch Centre, China"
+    "D": "London"
    },
    "answer": "C",
    "explanation": "Correct answer: Nuh, Ibrahim, Musa, Isa and Muhammad ﷺ. Surah Al-Ahqaf (46:35) mentions them. Source: PMS GK PDF p.203.",
@@ -1088,7 +1088,7 @@
    "options": {
     "A": "Directions to provinces in certain cases",
     "B": "Mutual Defence Assistance Agreement",
-    "C": "Articles 62 and 63",
+    "C": "Peso",
     "D": "Mount Judi"
    },
    "answer": "D",
@@ -1110,8 +1110,8 @@
    "options": {
     "A": "Hazrat Ibrahim with Hazrat Ismail",
     "B": "Hazrat Zainab bint Khuzaimah",
-    "C": "Jack Kilby",
-    "D": "12th Amendment"
+    "C": "Abu Jahl",
+    "D": "Hazrat Bilal"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Ibrahim with Hazrat Ismail. Maqam-e-Ibrahim, the stone he stood on, is near the Kaaba. Zamzam sprang for baby Ismail and his mother Hajra. Source: PMS GK PDF p.203.",
@@ -1130,9 +1130,9 @@
    "srcId": "pms-gk-3633",
    "text": "Prophet to whom iron was made soft?",
    "options": {
-    "A": "Heat, fuel and oxygen",
-    "B": "Doppler effect",
-    "C": "Partial hydrogenation of vegetable oils",
+    "A": "Abu Jahl",
+    "B": "Hazrat Bilal",
+    "C": "Imam Malik",
     "D": "Hazrat Dawud"
    },
    "answer": "D",
@@ -1152,10 +1152,10 @@
    "srcId": "pms-gk-3634",
    "text": "Prophet who controlled the wind and jinn and understood animals?",
    "options": {
-    "A": "Daniel Noboa",
+    "A": "Hazrat Hassan bin Thabit",
     "B": "Hazrat Sulaiman",
-    "C": "Recep Tayyip Erdoğan",
-    "D": "Muhammad Bashir"
+    "C": "Aswad Ansi",
+    "D": "Hazrat Umar"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Sulaiman. His story with the hoopoe and Queen Bilqis is in Surah An-Naml. Source: PMS GK PDF p.203.",
@@ -1174,10 +1174,10 @@
    "srcId": "pms-gk-3635",
    "text": "Prophet swallowed by a fish, called 'Zun-Nun'?",
    "options": {
-    "A": "Mullah Muhammad Yaqoob",
+    "A": "Imam Malik",
     "B": "Hazrat Yunus",
-    "C": "Ahsan Iqbal",
-    "D": "Anne Carson"
+    "C": "Wahshi",
+    "D": "Hazrat Israfil"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Yunus. He was sent to Nineveh (Iraq). His supplication, 'La ilaha illa anta subhanaka…', is famous. Source: PMS GK PDF p.203.",
@@ -1196,10 +1196,10 @@
    "srcId": "pms-gk-3636",
    "text": "Prophet famous for patience in illness?",
    "options": {
-    "A": "Shahdara, Lahore",
-    "B": "Free and compulsory education",
+    "A": "Hazrat Umar",
+    "B": "Hazrat Abu Bakr",
     "C": "Hazrat Ayyub",
-    "D": "Anti-defection clause"
+    "D": "Aswad Ansi"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Ayyub. 'Sabr-e-Ayyub' (the patience of Job) became proverbial. Source: PMS GK PDF p.203.",
@@ -1218,9 +1218,9 @@
    "srcId": "pms-gk-3637",
    "text": "Prophet sent to the people of 'Aad'?",
    "options": {
-    "A": "Khyber Pakhtunkhwa",
-    "B": "Shahbaz Ahmad",
-    "C": "53 of 120",
+    "A": "Hazrat Hassan bin Thabit",
+    "B": "Aswad Ansi",
+    "C": "Hazrat Umar",
     "D": "Hazrat Hud"
    },
    "answer": "D",
@@ -1240,10 +1240,10 @@
    "srcId": "pms-gk-3638",
    "text": "Prophet sent to the Thamud, with the miracle of the she-camel?",
    "options": {
-    "A": "Equal representation of the five units",
-    "B": "Stroke volume",
+    "A": "Hazrat Mus'ab bin Umair",
+    "B": "Hazrat Khadijah",
     "C": "Hazrat Salih",
-    "D": "Radcliffe Commission"
+    "D": "Hazrat Thuwaybah"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Salih. Their rock-cut homes are at Al-Hijr (Mada'in Salih), Saudi Arabia. Source: PMS GK PDF p.204.",
@@ -1262,10 +1262,10 @@
    "srcId": "pms-gk-3639",
    "text": "Prophet sent to Madyan, known for honest weights and measures?",
    "options": {
-    "A": "Abdul Qadir",
-    "B": "Amir Khusro",
+    "A": "Hazrat Usman",
+    "B": "Hazrat Hamza",
     "C": "Hazrat Shuaib",
-    "D": "Article 239"
+    "D": "Hazrat Khalid bin Walid"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Shuaib. Hazrat Musa married his daughter. He is called 'Khatib-ul-Anbiya' (orator of the prophets). Source: PMS GK PDF p.204.",
@@ -1284,9 +1284,9 @@
    "srcId": "pms-gk-3640",
    "text": "Prophet whose people (Sodom) were destroyed for immorality?",
    "options": {
-    "A": "European Parliament",
-    "B": "New START",
-    "C": "Lando Norris",
+    "A": "Aswad Ansi",
+    "B": "Hazrat Umar",
+    "C": "Hazrat Ali",
     "D": "Hazrat Lut"
    },
    "answer": "D",
@@ -1306,9 +1306,9 @@
    "srcId": "pms-gk-3641",
    "text": "Prophet traditionally said to be the first to write with a pen?",
    "options": {
-    "A": "About 19 of the past 30 years",
-    "B": "152nd out of 181",
-    "C": "Milan and Cortina d'Ampezzo, Italy",
+    "A": "Hazrat Bilal",
+    "B": "Imam Malik",
+    "C": "Wahshi",
     "D": "Hazrat Idris"
    },
    "answer": "D",
@@ -1351,9 +1351,9 @@
    "text": "Prophet who received revelation at Mount Tur (Sinai)?",
    "options": {
     "A": "Hazrat Musa",
-    "B": "Muhammad ibn Musa al-Khwarizmi",
-    "C": "Name and territories: Islamic Republic of Pakistan",
-    "D": "Kyrgyzstan, Tajikistan, Afghanistan, Pakistan"
+    "B": "Hazrat Mus'ab bin Umair",
+    "C": "Hazrat Khadijah",
+    "D": "Hazrat Thuwaybah"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Musa. His title is 'Kalimullah'. His brother Haroon (AS) was also a prophet. Source: PMS GK PDF p.204.",
@@ -1397,7 +1397,7 @@
     "A": "Al-Baqarah",
     "B": "Skin",
     "C": "Tungsten",
-    "D": "Danube"
+    "D": "Peso"
    },
    "answer": "A",
    "explanation": "Correct answer: Al-Baqarah. It contains Ayat-ul-Kursi (2:255), the longest verse, about debt (2:282). Source: PMS GK PDF p.204.",
@@ -1483,9 +1483,9 @@
    "text": "Only Companion named in the Quran?",
    "options": {
     "A": "Hazrat Zaid bin Harithah",
-    "B": "North Sea and Baltic Sea",
-    "C": "Ain Jalut",
-    "D": "Sigmund Freud"
+    "B": "Hazrat Hamza",
+    "C": "Hazrat Khalid bin Walid",
+    "D": "Imam Abu Hanifa"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Zaid bin Harithah. He is named in Surah Al-Ahzab (33:37). Source: PMS GK PDF p.204.",
@@ -1504,9 +1504,9 @@
    "srcId": "pms-gk-3650",
    "text": "Prophet whose name appears most in the Quran?",
    "options": {
-    "A": "Türkiye, Egypt, Pakistan and Saudi Arabia",
-    "B": "Mukhtar Masood",
-    "C": "Saiful Muluk Lake",
+    "A": "Hazrat Dawood",
+    "B": "Hazrat Ayyub",
+    "C": "Hazrat Abu Bakr",
     "D": "Hazrat Musa"
    },
    "answer": "D",
@@ -1571,9 +1571,9 @@
    "text": "First compilation of the Quran into one volume was under?",
    "options": {
     "A": "Hazrat Abu Bakr (RA), led by Zaid bin Thabit",
-    "B": "Replacing a failed organ with a donor organ",
-    "C": "A distributed, tamper-resistant ledger of linked blocks",
-    "D": "It is the anniversary of Alfred Nobel's death"
+    "B": "Hazrat Israfil",
+    "C": "Hazrat Abu Ubaidah bin Jarrah",
+    "D": "Hazrat Dawood"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Abu Bakr (RA), led by Zaid bin Thabit. Hazrat Usman (RA) later standardised it in one dialect and is called 'Jami-ul-Quran'. Source: PMS GK PDF p.204.",
@@ -1658,10 +1658,10 @@
    "srcId": "pms-gk-3657",
    "text": "The Prophet ﷺ was born in?",
    "options": {
-    "A": "Hyperspectral earth-observation satellite",
+    "A": "Aam-ul-Feel (Year of the Elephant), about 568–569 AD",
     "B": "Aam-ul-Feel (Year of the Elephant), about 570–571 AD",
-    "C": "A confident but false or made-up AI output",
-    "D": "Can reproduce only inside living host cells"
+    "C": "Aam-ul-Huzn (Year of Grief), about 619–620 AD",
+    "D": "Aam-ul-Wufud (Year of Delegations), about 631–632 AD"
    },
    "answer": "B",
    "explanation": "Correct answer: Aam-ul-Feel (Year of the Elephant), about 570–571 AD. His birth is commonly dated 12 Rabi-ul-Awwal, though some sources give 9 Rabi-ul-Awwal. Source: PMS GK PDF p.205.",
@@ -1834,7 +1834,7 @@
    "srcId": "pms-gk-3665",
    "text": "First mosque built by the Prophet ﷺ?",
    "options": {
-    "A": "Hazrat Abu Ayyub Ansari",
+    "A": "Peso",
     "B": "Masjid Quba",
     "C": "To die",
     "D": "insult"
@@ -1944,9 +1944,9 @@
    "srcId": "pms-gk-3670",
    "text": "Conquest of Makkah?",
    "options": {
-    "A": "Emmanuel Macron",
-    "B": "Naseem Hameed",
-    "C": "Rumesh Pathirage",
+    "A": "6 AH",
+    "B": "7 AH",
+    "C": "9 AH",
     "D": "8 AH"
    },
    "answer": "D",
@@ -2032,10 +2032,10 @@
    "srcId": "pms-gk-3674",
    "text": "Founder of the Umayyad dynasty?",
    "options": {
-    "A": "Zhu Rongji",
-    "B": "Aichi–Nagoya, Japan",
+    "A": "Hazrat Thuwaybah",
+    "B": "Hazrat Hassan bin Thabit",
     "C": "Hazrat Muawiya",
-    "D": "Navi (Navanethem) Pillay, South Africa"
+    "D": "Aswad Ansi"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Muawiya. Its capital was Damascus. Source: PMS GK PDF p.205.",
@@ -2054,9 +2054,9 @@
    "srcId": "pms-gk-3675",
    "text": "Year 41 AH is called 'Aam-ul-Jama'ah' because?",
    "options": {
-    "A": "head",
-    "B": "7 h 10 min",
-    "C": "7 years",
+    "A": "Hazrat Mus'ab bin Umair",
+    "B": "Hazrat Khadijah",
+    "C": "Hazrat Thuwaybah",
     "D": "Imam Hasan (RA) made peace with Muawiya"
    },
    "answer": "D",
@@ -2076,9 +2076,9 @@
    "srcId": "pms-gk-3676",
    "text": "Umayyad caliph called the 'fifth rightly guided caliph'?",
    "options": {
-    "A": "(x + 5)(x − 4) / ((x + 2)(x − 2))",
-    "B": "7 years",
-    "C": "Hazrat Umar",
+    "A": "Ringgit",
+    "B": "Won",
+    "C": "Taka",
     "D": "Umar bin Abdul Aziz"
    },
    "answer": "D",
@@ -2120,10 +2120,10 @@
    "srcId": "pms-gk-3678",
    "text": "Founder of the Abbasid caliphate (750)?",
    "options": {
-    "A": "About 7,500 ft",
-    "B": "Faraz Tahir",
+    "A": "Hazrat Mus'ab bin Umair",
+    "B": "Hazrat Khadijah",
     "C": "Abu al-Abbas al-Saffah",
-    "D": "Ajay Banga"
+    "D": "Hazrat Thuwaybah"
    },
    "answer": "C",
    "explanation": "Correct answer: Abu al-Abbas al-Saffah. They defeated the Umayyads at the Battle of the Zab. Source: PMS GK PDF p.206.",
@@ -2167,7 +2167,7 @@
     "A": "Khyber Pakhtunkhwa",
     "B": "Ibn Arabi",
     "C": "Abd al-Rahman I",
-    "D": "53 of 120"
+    "D": "Peso"
    },
    "answer": "C",
    "explanation": "Correct answer: Abd al-Rahman I. II took the title of caliph in 929. Source: PMS GK PDF p.206.",
@@ -2363,8 +2363,8 @@
    "text": "Founder of the Seljuk empire?",
    "options": {
     "A": "Primary data",
-    "B": "Hazrat Mus'ab bin Umair",
-    "C": "Article 31",
+    "B": "Beijing",
+    "C": "New Delhi",
     "D": "Tughril Beg"
    },
    "answer": "D",
@@ -2428,10 +2428,10 @@
    "srcId": "pms-gk-3693",
    "text": "'Sihah Sittah' (six authentic books) are?",
    "options": {
-    "A": "Beijing, China",
+    "A": "Wahshi",
     "B": "Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa'i, Ibn Majah",
-    "C": "Pakistan (Sindh, Punjab) and India",
-    "D": "British Indian Ocean Territory (UK)"
+    "C": "Hazrat Israfil",
+    "D": "Hazrat Abu Ubaidah bin Jarrah"
    },
    "answer": "B",
    "explanation": "Correct answer: Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa'i, Ibn Majah. Some count Muwatta instead of Ibn Majah. Source: PMS GK PDF p.206.",
@@ -2605,9 +2605,9 @@
    "text": "First Qazi-ul-Quzat (chief judge), author of 'Kitab al-Kharaj'?",
    "options": {
     "A": "Imam Abu Yusuf",
-    "B": "Extended military courts by 2 years",
-    "C": "Article 203C",
-    "D": "Ghulam Muhammad"
+    "B": "Hazrat Israfil",
+    "C": "Hazrat Abu Ubaidah bin Jarrah",
+    "D": "Hazrat Dawood"
    },
    "answer": "A",
    "explanation": "Correct answer: Imam Abu Yusuf. He was a student of Abu Hanifa. Source: PMS GK PDF p.207.",
@@ -2626,7 +2626,7 @@
    "srcId": "pms-gk-3702",
    "text": "Ja'fari (Shia) fiqh is named after?",
    "options": {
-    "A": "Isnad (Sanad) / Matn",
+    "A": "Hazrat Hassan bin Thabit",
     "B": "Hazrat Zaid bin Harithah",
     "C": "Imam Abu Hanifa",
     "D": "Imam Ja'far al-Sadiq"
@@ -2693,9 +2693,9 @@
    "text": "Author of Sahih Muslim?",
    "options": {
     "A": "Imam Muslim bin Hajjaj",
-    "B": "Baghdad Pact",
-    "C": "Mount Kilimanjaro",
-    "D": "Babur defeated Ibrahim Lodi"
+    "B": "Abu Jahl",
+    "C": "Hazrat Bilal",
+    "D": "Imam Malik"
    },
    "answer": "A",
    "explanation": "Correct answer: Imam Muslim bin Hajjaj. Bukhari was his teacher. Source: PMS GK PDF p.207.",
@@ -2824,10 +2824,10 @@
    "srcId": "pms-gk-3711",
    "text": "Last wife the Prophet ﷺ married?",
    "options": {
-    "A": "Roger Federer and Novak Djokovic",
+    "A": "Hazrat Israfil",
     "B": "Hazrat Maymunah",
-    "C": "4 years",
-    "D": "Hingol River"
+    "C": "Hazrat Abu Ubaidah bin Jarrah",
+    "D": "Hazrat Dawood"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Maymunah. They married in 7 AH. Source: PMS GK PDF p.207.",
@@ -2847,8 +2847,8 @@
    "text": "Mother of the Believers who was Umar's daughter?",
    "options": {
     "A": "Abu Bakr, Umar, Usman, Ali",
-    "B": "661 AD",
-    "C": "Purna Swaraj",
+    "B": "Wahshi",
+    "C": "Hazrat Israfil",
     "D": "Hazrat Hafsa"
    },
    "answer": "D",
@@ -2890,10 +2890,10 @@
    "srcId": "pms-gk-3714",
    "text": "First free adult man to accept Islam?",
    "options": {
-    "A": "Extended military courts by 2 years",
-    "B": "Multidimensional Poverty Index",
+    "A": "Hazrat Khadijah",
+    "B": "Hazrat Israfil",
     "C": "Hazrat Abu Bakr",
-    "D": "Sub-Saharan Africa"
+    "D": "Hazrat Mus'ab bin Umair"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Abu Bakr. Ali was the first child, Khadija the first woman and Zaid the first freed slave. Source: PMS GK PDF p.207.",
@@ -2912,10 +2912,10 @@
    "srcId": "pms-gk-3715",
    "text": "First martyr of Islam?",
    "options": {
-    "A": "New York",
+    "A": "Hazrat Thuwaybah",
     "B": "Hazrat Sumayyah",
-    "C": "Sébastien Lecornu",
-    "D": "Zhao Leji"
+    "C": "Hazrat Hassan bin Thabit",
+    "D": "Aswad Ansi"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Sumayyah. She was the mother of Ammar. Source: PMS GK PDF p.208.",
@@ -2935,9 +2935,9 @@
    "text": "Chief scribe of revelation, who led the Quran compilation?",
    "options": {
     "A": "Hazrat Zaid bin Thabit",
-    "B": "Brutus and Cassius",
-    "C": "Yuji Iwasawa",
-    "D": "Auguste Comte"
+    "B": "Hazrat Ali",
+    "C": "Abu Jahl",
+    "D": "Hazrat Bilal"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Zaid bin Thabit. He served under both Abu Bakr and Usman. Source: PMS GK PDF p.208.",
@@ -2957,9 +2957,9 @@
    "text": "'Poet of the Prophet ﷺ'?",
    "options": {
     "A": "Hazrat Hassan bin Thabit",
-    "B": "Rouble / Hryvnia",
-    "C": "Anatol Lieven",
-    "D": "Justice Ayesha A. Malik"
+    "B": "Hazrat Abu Bakr",
+    "C": "Aswad Ansi",
+    "D": "Hazrat Ayyub"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Hassan bin Thabit. He defended Islam in verse. Source: PMS GK PDF p.208.",
@@ -2978,9 +2978,9 @@
    "srcId": "pms-gk-3718",
    "text": "Companion who narrated the most hadith?",
    "options": {
-    "A": "A New World",
-    "B": "Mechanical energy",
-    "C": "Ctrl +;",
+    "A": "Hazrat Abu Bakr",
+    "B": "Hazrat Usman",
+    "C": "Hazrat Hamza",
     "D": "Hazrat Abu Hurairah"
    },
    "answer": "D",
@@ -3000,9 +3000,9 @@
    "srcId": "pms-gk-3719",
    "text": "Companion called 'Sayyid-ush-Shuhada'?",
    "options": {
-    "A": "Qasim, Abdullah (Tayyab/Tahir), Ibrahim",
-    "B": "622 AD",
-    "C": "Hazrat Umar (RA), 637–638 CE",
+    "A": "Aswad Ansi",
+    "B": "Hazrat Ayyub",
+    "C": "Hazrat Hassan bin Thabit",
     "D": "Hazrat Hamza"
    },
    "answer": "D",
@@ -3022,9 +3022,9 @@
    "srcId": "pms-gk-3720",
    "text": "Companion called 'Saifullah'?",
    "options": {
-    "A": "Spreading baseless rumours",
-    "B": "Little Boy",
-    "C": "10th year of Nabuwwat",
+    "A": "Hazrat Usman",
+    "B": "Hazrat Umar",
+    "C": "Hazrat Abu Bakr",
     "D": "Hazrat Khalid bin Walid"
    },
    "answer": "D",
@@ -3045,9 +3045,9 @@
    "text": "Companion called 'Asadullah' (Lion of Allah)?",
    "options": {
     "A": "Hazrat Ali",
-    "B": "Sheikh Saadi Shirazi",
-    "C": "Article 218",
-    "D": "Caretaker setup and Election Commission"
+    "B": "Hazrat Khalid bin Walid",
+    "C": "Abu Jahl",
+    "D": "Hazrat Hamza"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Ali. Ali's title is Haider-e-Karrar. Source: PMS GK PDF p.208.",
@@ -3067,9 +3067,9 @@
    "text": "Prophet's ﷺ wet-nurse in the desert?",
    "options": {
     "A": "Hazrat Halima Sa'diyah",
-    "B": "Umar bin Abdul Aziz",
-    "C": "Marka-e-Haq",
-    "D": "Surah At-Tawbah"
+    "B": "Wahshi",
+    "C": "Hazrat Israfil",
+    "D": "Hazrat Abu Ubaidah bin Jarrah"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Halima Sa'diyah. She was from Banu Sa'd. Source: PMS GK PDF p.208.",
@@ -3154,7 +3154,7 @@
    "srcId": "pms-gk-3727",
    "text": "Philosopher who commented on Aristotle ('The Commentator')?",
    "options": {
-    "A": "Chao Phraya",
+    "A": "Kathmandu",
     "B": "Henry Kissinger",
     "C": "Ibn Rushd",
     "D": "Soviet Union"
@@ -3176,9 +3176,9 @@
    "srcId": "pms-gk-3728",
    "text": "Theologian who wrote 'Ihya Ulum al-Din'?",
    "options": {
-    "A": "Vitamin C",
-    "B": "Protium, deuterium, tritium",
-    "C": "Gland, Switzerland",
+    "A": "Hazrat Mus'ab bin Umair",
+    "B": "Hazrat Khadijah",
+    "C": "Hazrat Thuwaybah",
     "D": "Imam al-Ghazali"
    },
    "answer": "D",
@@ -3243,8 +3243,8 @@
    "text": "Mathematician-poet who reformed the calendar (Jalali)?",
    "options": {
     "A": "Using military force to seize it",
-    "B": "More than 832,000",
-    "C": "About 49,651 MW",
+    "B": "Riyal",
+    "C": "Lira",
     "D": "Omar Khayyam"
    },
    "answer": "D",
@@ -3264,7 +3264,7 @@
    "srcId": "pms-gk-3732",
    "text": "Physician who described pulmonary circulation?",
    "options": {
-    "A": "Imam Shafi'i",
+    "A": "London",
     "B": "Ibn al-Nafis",
     "C": "Andreas Vesalius",
     "D": "Archimedes"
@@ -3288,8 +3288,8 @@
    "options": {
     "A": "Abdul Khaliq",
     "B": "Nasir al-Din al-Tusi",
-    "C": "1 bronze",
-    "D": "10 Tbps"
+    "C": "Peso",
+    "D": "Dollar"
    },
    "answer": "B",
    "explanation": "Correct answer: Nasir al-Din al-Tusi. He devised the 'Tusi couple'. Source: PMS GK PDF p.208.",
@@ -3376,7 +3376,7 @@
    "options": {
     "A": "Kishanganga Hydroelectric Project",
     "B": "Data Ganj Bakhsh",
-    "C": "36π cm³",
+    "C": "Helsinki",
     "D": "The history of the universe"
    },
    "answer": "B",
@@ -3396,7 +3396,7 @@
    "srcId": "pms-gk-3739",
    "text": "Subcontinent reformer who opposed Akbar's Din-i-Ilahi?",
    "options": {
-    "A": "Charles Babbage",
+    "A": "Rome",
     "B": "Sheikh Ahmad Sirhindi",
     "C": "Diabetes mellitus",
     "D": "Platypus and echidna"
@@ -3420,7 +3420,7 @@
    "options": {
     "A": "Chandra and Bhaga",
     "B": "One of the world's largest salt mines",
-    "C": "C-1 to C-5",
+    "C": "Washington, D.C.",
     "D": "Shah Waliullah"
    },
    "answer": "D",
@@ -3441,9 +3441,9 @@
    "text": "Leader of the Faraizi Movement in Bengal?",
    "options": {
     "A": "Haji Shariatullah",
-    "B": "First Chinese woman to walk in space",
-    "C": "623 years",
-    "D": "Wind speed"
+    "B": "Haji Dost Muhammad",
+    "C": "Titu Mir",
+    "D": "Syed Ahmed Barelvi"
    },
    "answer": "A",
    "explanation": "Correct answer: Haji Shariatullah. His son Dudu Miyan continued it. Source: PMS GK PDF p.209.",
@@ -3572,10 +3572,10 @@
    "srcId": "pms-gk-3747",
    "text": "'Aam-ul-Huzn' (Year of Sorrow) refers to the death of?",
    "options": {
-    "A": "Joseph Aspdin",
-    "B": "Pituitary gland",
+    "A": "Hazrat Hamza",
+    "B": "Hazrat Khalid bin Walid",
     "C": "Hazrat Khadijah (RA) and Abu Talib",
-    "D": "Zurich, Switzerland"
+    "D": "Imam Abu Hanifa"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Khadijah (RA) and Abu Talib. It was the 10th year of Prophethood. Source: PMS GK PDF p.209.",
@@ -3682,10 +3682,10 @@
    "srcId": "pms-gk-3752",
    "text": "Change of Qibla from Bait-ul-Maqdis to the Ka'bah took place in?",
    "options": {
-    "A": "Suleiman the Magnificent",
+    "A": "1 AH",
     "B": "2 AH",
-    "C": "Lord Minto",
-    "D": "Central Treaty Organization"
+    "C": "3 AH",
+    "D": "4 AH"
    },
    "answer": "B",
    "explanation": "Correct answer: 2 AH. It is in Surah Al-Baqarah (2:144). The mosque is called Masjid al-Qiblatain. Source: PMS GK PDF p.210.",
@@ -3726,9 +3726,9 @@
    "srcId": "pms-gk-3754",
    "text": "Quraysh leader killed at Badr?",
    "options": {
-    "A": "No chemical bonds",
-    "B": "Philip Noel-Baker",
-    "C": "Percy Spencer",
+    "A": "Hazrat Israfil",
+    "B": "Hazrat Mus'ab bin Umair",
+    "C": "Wahshi",
     "D": "Abu Jahl"
    },
    "answer": "D",
@@ -3770,9 +3770,9 @@
    "srcId": "pms-gk-3756",
    "text": "Commander of the archers at Uhud?",
    "options": {
-    "A": "About 5–6 litres",
+    "A": "Taka",
     "B": "Abdullah bin Jubair",
-    "C": "Vitamin K",
+    "C": "Baht",
     "D": "Heat, fuel and oxygen"
    },
    "answer": "B",
@@ -3792,10 +3792,10 @@
    "srcId": "pms-gk-3757",
    "text": "Hazrat Hamza (RA) was martyred at Uhud by?",
    "options": {
-    "A": "Oxygen",
+    "A": "Hazrat Israfil",
     "B": "Wahshi",
-    "C": "CaCO₃",
-    "D": "Brain"
+    "C": "Hazrat Mus'ab bin Umair",
+    "D": "Imam Malik"
    },
    "answer": "B",
    "explanation": "Correct answer: Wahshi. later embraced Islam and killed Musailma at Yamama. Source: PMS GK PDF p.210.",
@@ -3814,10 +3814,10 @@
    "srcId": "pms-gk-3758",
    "text": "'Sayyid-ush-Shuhada' (leader of martyrs)?",
    "options": {
-    "A": "Heat, fuel and oxygen",
+    "A": "Wahshi",
     "B": "Hazrat Hamza",
-    "C": "Doppler effect",
-    "D": "Partial hydrogenation of vegetable oils"
+    "C": "Imam Malik",
+    "D": "Imam Abu Hanifa"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Hamza. He is buried at Uhud. Source: PMS GK PDF p.210.",
@@ -3880,9 +3880,9 @@
    "srcId": "pms-gk-3761",
    "text": "Who wrote the Treaty of Hudaybiyyah?",
    "options": {
-    "A": "Valentina Tereshkova",
-    "B": "Mehmed II 'the Conqueror'",
-    "C": "European Economic Community",
+    "A": "Hazrat Israfil",
+    "B": "Hazrat Mus'ab bin Umair",
+    "C": "Wahshi",
     "D": "Hazrat Ali"
    },
    "answer": "D",
@@ -3990,7 +3990,7 @@
    "srcId": "pms-gk-3766",
    "text": "Last expedition (Ghazwa) of the Prophet ﷺ?",
    "options": {
-    "A": "Volga",
+    "A": "Stockholm",
     "B": "Tabuk",
     "C": "Dinar",
     "D": "Tögrög"
@@ -4035,9 +4035,9 @@
    "text": "Who led the Hajj of 9 AH?",
    "options": {
     "A": "Abu Bakr, Umar, Usman, Ali",
-    "B": "m^(1/5) · n^(−6/5)",
+    "B": "Hazrat Abu Ubaidah bin Jarrah",
     "C": "Hazrat Abu Bakr",
-    "D": "Calling (Caller) Line Identification"
+    "D": "Hazrat Khadijah"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Abu Bakr. Ali (RA) proclaimed the opening of Surah Bara'ah. Source: PMS GK PDF p.210.",
@@ -4144,9 +4144,9 @@
    "srcId": "pms-gk-3773",
    "text": "Companion called 'Amin-ul-Ummah'?",
    "options": {
-    "A": "Light energy into electrical energy",
-    "B": "Richter scale",
-    "C": "Pacific Ocean",
+    "A": "Hazrat Abu Bakr",
+    "B": "Hazrat Usman",
+    "C": "Hazrat Hamza",
     "D": "Abu Ubaidah bin al-Jarrah"
    },
    "answer": "D",
@@ -4191,7 +4191,7 @@
     "A": "Abdullah bin Zubair",
     "B": "The Federal Cabinet / Prime Minister",
     "C": "Peace Pipeline",
-    "D": "Article 213"
+    "D": "Peso"
    },
    "answer": "A",
    "explanation": "Correct answer: Abdullah bin Zubair. His mother was Asma bint Abi Bakr. Source: PMS GK PDF p.211.",
@@ -4210,10 +4210,10 @@
    "srcId": "pms-gk-3776",
    "text": "Charter of Madinah (Meesaq-e-Madinah) was concluded in?",
    "options": {
-    "A": "Karachi; World Bank",
-    "B": "Hazrat Umar (RA), in 17 AH",
+    "A": "2 AH",
+    "B": "3 AH",
     "C": "1 AH",
-    "D": "Omar Khayyam"
+    "D": "4 AH"
    },
    "answer": "C",
    "explanation": "Correct answer: 1 AH. It was concluded with the Jewish tribes and others in Madinah. Source: PMS GK PDF p.211.",
@@ -4255,9 +4255,9 @@
    "text": "Hijri calendar was introduced by?",
    "options": {
     "A": "Hazrat Umar (RA), in 17 AH",
-    "B": "Abu Sufyan",
-    "C": "was",
-    "D": "5 days"
+    "B": "Hazrat Abu Bakr (RA), in 11 AH",
+    "C": "Hazrat Usman (RA), in 20 AH",
+    "D": "Hazrat Ali (RA), in 35 AH"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Umar (RA), in 17 AH. It is dated from the Hijrah (622). Source: PMS GK PDF p.211.",
@@ -4365,9 +4365,9 @@
    "text": "Surah whose recitation moved Hazrat Umar (RA) to accept Islam?",
    "options": {
     "A": "Surah Taha",
-    "B": "Nazir Sabir",
-    "C": "Fiji(country island near australia)",
-    "D": "Men's team squash and men's cricket"
+    "B": "Surah Yaseen",
+    "C": "Surah Al-Baqarah",
+    "D": "Surah Al-Fatiha"
    },
    "answer": "A",
    "explanation": "Correct answer: Surah Taha. He heard it at his sister Fatima's house. Source: PMS GK PDF p.236.",
@@ -4409,9 +4409,9 @@
    "text": "Cousin of the Prophet ﷺ called 'Tarjuman-ul-Quran'?",
    "options": {
     "A": "Hazrat Abdullah bin Abbas",
-    "B": "Sohail Mahmood",
-    "C": "Christina Lamb",
-    "D": "280 Articles and 12 Schedules"
+    "B": "Imam Abu Hanifa",
+    "C": "Hazrat Mus'ab bin Umair",
+    "D": "Hazrat Khadijah"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Abdullah bin Abbas. He was a great early commentator on the Quran. Source: PMS GK PDF p.236.",
@@ -4430,9 +4430,9 @@
    "srcId": "pms-gk-4308",
    "text": "Prophet born after Hazrat Zakariya (AS) prayed for a child?",
    "options": {
-    "A": "Calcium oxychloride",
-    "B": "Urban heat island effect",
-    "C": "Blood-forming tissues",
+    "A": "Hazrat Thuwaybah",
+    "B": "Hazrat Hassan bin Thabit",
+    "C": "Aswad Ansi",
     "D": "Hazrat Yahya"
    },
    "answer": "D",
@@ -4475,9 +4475,9 @@
    "text": "False claimant to prophethood during the Prophet's ﷺ lifetime, in Yemen?",
    "options": {
     "A": "Aswad Ansi",
-    "B": "2 years",
-    "C": "Soft copy",
-    "D": "United States"
+    "B": "Hazrat Ali",
+    "C": "Hazrat Usman",
+    "D": "Hazrat Umar"
    },
    "answer": "A",
    "explanation": "Correct answer: Aswad Ansi. Musaylimah (al-Kadhdhab) was killed at Yamamah under Abu Bakr. Source: PMS GK PDF p.238.",
@@ -4519,9 +4519,9 @@
    "text": "First president of Anjuman-e-Himayat-e-Islam, Lahore (1884)?",
    "options": {
     "A": "Khalifa Hamid-ud-Din",
-    "B": "12 nautical miles",
-    "C": "Niccolò Machiavelli",
-    "D": "Siachen Glacier"
+    "B": "Khwaja Nazimuddin",
+    "C": "Syed Ameer Ali",
+    "D": "Qazi Hameeduddin"
    },
    "answer": "A",
    "explanation": "Correct answer: Khalifa Hamid-ud-Din. It ran Islamia College Lahore, and Iqbal recited poems at its annual sessions. Source: PMS GK PDF p.240.",
@@ -4562,10 +4562,10 @@
    "srcId": "pms-gk-4361",
    "text": "In Mawakhat (brotherhood) at Madinah, Hazrat Abu Ayyub Ansari's brother was?",
    "options": {
-    "A": "Roosevelt Hotel",
+    "A": "Imam Abu Hanifa",
     "B": "Hazrat Mus'ab bin Umair",
-    "C": "LCM 144, HCF 18",
-    "D": "17/12"
+    "C": "Hazrat Bilal",
+    "D": "Hazrat Khalid bin Walid"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Mus'ab bin Umair. The Prophet ﷺ stayed at Abu Ayyub's house when he first arrived in Madinah. Source: PMS GK PDF p.241.",
@@ -4585,9 +4585,9 @@
    "text": "Umayyad caliph who made Arabic the official language of administration?",
    "options": {
     "A": "Mushtaq Ahmad Yousufi",
-    "B": "Hazrat Maymunah",
+    "B": "Helsinki",
     "C": "Abdul Malik bin Marwan",
-    "D": "12th Nabawi"
+    "D": "Athens"
    },
    "answer": "C",
    "explanation": "Correct answer: Abdul Malik bin Marwan. He also built the Dome of the Rock (691) and introduced Islamic coins (dinar). Source: PMS GK PDF p.241.",
@@ -4629,7 +4629,7 @@
    "text": "Umm-ul-Momineen Umm Salama (RA) gave the Prophet ﷺ famous advice at?",
    "options": {
     "A": "Larry Fink",
-    "B": "More than 832,000",
+    "B": "Pretoria",
     "C": "Boron or cadmium",
     "D": "Treaty of Hudaybiyyah"
    },
@@ -4650,10 +4650,10 @@
    "srcId": "pms-gk-4370",
    "text": "The compiled Quranic manuscript of Abu Bakr's era was kept with?",
    "options": {
-    "A": "Princess Reema bint Bandar",
+    "A": "Hazrat Mus'ab bin Umair",
     "B": "Hazrat Hafsa",
-    "C": "Novelist / short-story writer",
-    "D": "Ayesha Farooq"
+    "C": "Hazrat Khadijah",
+    "D": "Hazrat Thuwaybah"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Hafsa. Hazrat Usman (RA) used it to prepare the standard copies. Source: PMS GK PDF p.242.",
@@ -4674,7 +4674,7 @@
    "options": {
     "A": "Formic (methanoic) acid",
     "B": "Paris, France",
-    "C": "About 17 m",
+    "C": "Manila",
     "D": "The Mediterranean"
    },
    "answer": "D",
@@ -4760,9 +4760,9 @@
    "srcId": "pms-gk-4523",
    "text": "'Israel' is the title of which Prophet?",
    "options": {
-    "A": "Sulphur dioxide",
-    "B": "Cai Lun",
-    "C": "Agra (1797) / Delhi",
+    "A": "Hazrat Ali",
+    "B": "Abu Jahl",
+    "C": "Hazrat Bilal",
     "D": "Hazrat Yaqub"
    },
    "answer": "D",
@@ -4782,9 +4782,9 @@
    "srcId": "pms-gk-4525",
    "text": "The Ifk incident (slander against Hazrat Aisha RA) is mentioned in?",
    "options": {
-    "A": "Hazrat Abu Ayyub Ansari",
+    "A": "Surah Al-Mulk",
     "B": "Surah At-Tawbah",
-    "C": "75 lakh (Nanakshahi) rupees",
+    "C": "Surah Ar-Rahman",
     "D": "Surah An-Nur"
    },
    "answer": "D",
@@ -4804,8 +4804,8 @@
    "srcId": "pms-gk-4526",
    "text": "Companion described as the best Quran reciter?",
    "options": {
-    "A": "Paris, France",
-    "B": "Thomas Hobbes",
+    "A": "Aswad Ansi",
+    "B": "Hazrat Umar",
     "C": "Hazrat Ubayy bin Ka'b",
     "D": "Charles de Gaulle"
    },
@@ -4827,7 +4827,7 @@
    "text": "'Al-Farooq' (biography of Hazrat Umar) was written by?",
    "options": {
     "A": "Allama Shibli Nomani",
-    "B": "20th Asian Games, Aichi–Nagoya, Japan",
+    "B": "Dinar",
     "C": "Operation Midnight Hammer",
     "D": "Venezuela 'doublet' quakes"
    },
@@ -4893,7 +4893,7 @@
    "text": "Pre-Islamic Arabic name for Friday?",
    "options": {
     "A": "Florence Nightingale",
-    "B": "Tim Berners-Lee",
+    "B": "Won",
     "C": "The Hague, Netherlands",
     "D": "Yawm al-'Aruba"
    },
@@ -4915,7 +4915,7 @@
    "text": "A military expedition the Prophet ﷺ did not personally join is called?",
    "options": {
     "A": "Measurement",
-    "B": "K2",
+    "B": "Peso",
     "C": "Sariyya",
     "D": "USA"
    },
@@ -4936,10 +4936,10 @@
    "srcId": "pms-gk-4613",
    "text": "Longest verse (ayah) of the Quran?",
    "options": {
-    "A": "Robert E. Hall and Michael Woodford",
+    "A": "Al-Ma'idah 5:89",
     "B": "Al-Baqarah 2:282",
-    "C": "Multi-mission communication satellite",
-    "D": "661 AD"
+    "C": "Al-Baqarah 2:255",
+    "D": "Al-Imran 3:154"
    },
    "answer": "B",
    "explanation": "Correct answer: Al-Baqarah 2:282. It instructs believers to write down loan agreements. Source: PMS GK PDF p.254.",
@@ -4980,8 +4980,8 @@
    "srcId": "pms-gk-4679",
    "text": "The Prophet's ﷺ father Hazrat Abdullah died?",
    "options": {
-    "A": "Multi-mission communication satellite",
-    "B": "661 AD",
+    "A": "Bolivar",
+    "B": "Yen",
     "C": "Before the Prophet's birth",
     "D": "Lawlessness / misrule"
    },
@@ -5002,10 +5002,10 @@
    "srcId": "pms-gk-4759",
    "text": "Rightly-guided Caliph who died a natural death?",
    "options": {
-    "A": "Dmitri Mendeleev",
-    "B": "Dr M.D. Taseer",
+    "A": "Hazrat Dawood",
+    "B": "Hazrat Thuwaybah",
     "C": "Hazrat Abu Bakr",
-    "D": "3 AH"
+    "D": "Hazrat Abu Ubaidah bin Jarrah"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Abu Bakr. Umar, Usman and Ali (RA) were all martyred. Source: PMS GK PDF p.262.",
@@ -5027,7 +5027,7 @@
     "A": "Bern",
     "B": "Seven",
     "C": "Taka",
-    "D": "Indus"
+    "D": "Tehran"
    },
    "answer": "B",
    "explanation": "Correct answer: Seven. This is the origin of the Sa'i in Hajj and Umrah. Source: PMS GK PDF p.262.",
@@ -5046,7 +5046,7 @@
    "srcId": "pms-gk-4761",
    "text": "Madani surahs mainly deal with?",
    "options": {
-    "A": "Mediterranean Sea",
+    "A": "Peso",
     "B": "Semi-synthetic fibre made from cellulose",
     "C": "Laws and social injunctions",
     "D": "Gravitational pull of the Moon"
@@ -5068,9 +5068,9 @@
    "srcId": "pms-gk-4763",
    "text": "First wet-nurse of the Prophet ﷺ after his mother?",
    "options": {
-    "A": "About 384,400 km",
-    "B": "Solids only",
-    "C": "سب",
+    "A": "Abu Jahl",
+    "B": "Hazrat Hamza",
+    "C": "Hazrat Ali",
     "D": "Hazrat Thuwaybah"
    },
    "answer": "D",
@@ -5157,9 +5157,9 @@
    "text": "Hazrat Ali (RA) was martyred in?",
    "options": {
     "A": "Ramadan 40 AH",
-    "B": "SDR 914 million",
-    "C": "Iran and Oman",
-    "D": "143rd out of 145"
+    "B": "Muharram 61 AH",
+    "C": "Safar 40 AH",
+    "D": "Rajab 40 AH"
    },
    "answer": "A",
    "explanation": "Correct answer: Ramadan 40 AH. He was struck by Ibn Muljam. His shrine is in Najaf. Source: PMS GK PDF p.266.",
@@ -5288,10 +5288,10 @@
    "srcId": "pms-gk-4940",
    "text": "'Al-Bidaya wan-Nihaya' (history of Islam) is by?",
    "options": {
-    "A": "About 2,640 km",
+    "A": "Dhaka",
     "B": "Ibn Kathir",
     "C": "Habib Bourguiba",
-    "D": "Imam Shafi'i"
+    "D": "Jakarta"
    },
    "answer": "B",
    "explanation": "Correct answer: Ibn Kathir. He also wrote 'Tafsir Ibn Kathir'. Source: PMS GK PDF p.271.",
@@ -5360,7 +5360,7 @@
     "D": "Ahad"
    },
    "answer": "B",
-   "explanation": "Correct answer: A.J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. The Quran concordance was made by Fuad Abdul Baqi. Source: PMS GK PDF p.271.",
+   "explanation": "Correct answer: A.J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. J. Wensinck. The Quran concordance was made by Fuad Abdul Baqi. Source: PMS GK PDF p.271.",
    "section": "PMS/PPSC Past Papers · J-17 · PPSC Personal Assistant & Assistant (S&GAD)",
    "sources": [
     "PMS GK PDF p.271"
@@ -5398,10 +5398,10 @@
    "srcId": "pms-gk-4993",
    "text": "Literal meaning of 'Zakat'?",
    "options": {
-    "A": "Muhammad Munir",
+    "A": "A giant storm on Jupiter",
     "B": "To purify / to grow",
-    "C": "Article 25A",
-    "D": "King of forts"
+    "C": "Military affairs",
+    "D": "Synthetic fibre"
    },
    "answer": "B",
    "explanation": "Correct answer: To purify / to grow. It is the third pillar of Islam. Source: PMS GK PDF p.273.",
@@ -5420,10 +5420,10 @@
    "srcId": "pms-gk-4995",
    "text": "Companion whose pre-Islamic name was Abd al-Ka'bah?",
    "options": {
-    "A": "Kunar province",
+    "A": "James Watt",
     "B": "Hazrat Abu Bakr",
-    "C": "Catherine Connolly",
-    "D": "Lai Ka-ying"
+    "C": "Hayatullah Ansari",
+    "D": "Claudia Sheinbaum"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Abu Bakr. His titles were Siddiq and 'Atiq'. Source: PMS GK PDF p.274.",
@@ -5443,9 +5443,9 @@
    "text": "Hazrat Khalid bin Walid (RA) earned the title 'Saifullah' at?",
    "options": {
     "A": "Mu'tah",
-    "B": "Atta-ur-Rahman",
-    "C": "Whitefly",
-    "D": "Archimedes"
+    "B": "Canberra",
+    "C": "Satyagraha",
+    "D": "Plato"
    },
    "answer": "A",
    "explanation": "Correct answer: Mu'tah. was a sariya, not a ghazwa, because the Prophet ﷺ did not take part. Source: PMS GK PDF p.274.",
@@ -5464,9 +5464,9 @@
    "srcId": "pms-gk-4997",
    "text": "Prophet sent to the Thamud?",
    "options": {
-    "A": "Paris, France",
-    "B": "Bloodiest British battle of World War I",
-    "C": "Rome, Italy",
+    "A": "Disk Operating System",
+    "B": "Alexia Putellas",
+    "C": "Johannes Gutenberg",
     "D": "Hazrat Salih"
    },
    "answer": "D",
@@ -5486,9 +5486,9 @@
    "srcId": "pms-gk-4999",
    "text": "Surah describing itself as 'Ahsan-ul-Qasas' (best of stories)?",
    "options": {
-    "A": "Electrical activity of the brain",
-    "B": "Montreal Protocol",
-    "C": "Diabetes mellitus",
+    "A": "Ernest Hemingway",
+    "B": "Syed Ameer Ali",
+    "C": "María Corina Machado",
     "D": "Surah Yusuf"
    },
    "answer": "D",
@@ -5508,9 +5508,9 @@
    "srcId": "pms-gk-5026",
    "text": "Khilafat Movement was led by?",
    "options": {
-    "A": "Tawrat–Musa, Zabur–Dawud, Injil–Isa, Quran–Muhammad ﷺ",
-    "B": "China's National People's Congress",
-    "C": "Karnal (East Punjab, now Haryana, India), 1895",
+    "A": "Edmund Hillary & Tenzing Norgay",
+    "B": "Aedes aegypti",
+    "C": "Chakwal district",
     "D": "Ali brothers — Maulana Muhammad Ali Jauhar & Shaukat Ali"
    },
    "answer": "D",
@@ -5530,10 +5530,10 @@
    "srcId": "pms-gk-5049",
    "text": "Declaring a hadith narrator reliable is called?",
    "options": {
-    "A": "Sukkur",
+    "A": "Father",
     "B": "Ta'dil",
-    "C": "Parasitology",
-    "D": "Mawdu'"
+    "C": "Infrared",
+    "D": "Ultrasonic"
    },
    "answer": "B",
    "explanation": "Correct answer: Ta'dil. Jarh means criticising a narrator. Source: PMS GK PDF p.276.",
@@ -5552,10 +5552,10 @@
    "srcId": "pms-gk-5050",
    "text": "Literal meaning of 'Hajj'?",
    "options": {
-    "A": "Iliana Iotova",
+    "A": "712 CE",
     "B": "Intention / resolve to visit",
-    "C": "Aryna Sabalenka",
-    "D": "Chairman Joint Chiefs of Staff Committee"
+    "C": "Speeds up a reaction without being used up",
+    "D": "Wheat, rice, cotton and sugarcane"
    },
    "answer": "B",
    "explanation": "Correct answer: Intention / resolve to visit. Hajj became obligatory in 9 AH. Source: PMS GK PDF p.276.",
@@ -5575,9 +5575,9 @@
    "text": "Namaz-e-Kusoof is prayed during a?",
    "options": {
     "A": "Solar eclipse",
-    "B": "Qutb-ud-din Aibak",
-    "C": "To make false promises",
-    "D": "Wah Cantt"
+    "B": "Indian Councils Act 1909",
+    "C": "Solid carbon dioxide",
+    "D": "پاؤں"
    },
    "answer": "A",
    "explanation": "Correct answer: Solar eclipse. Namaz-e-Khusoof is for a lunar eclipse. Source: PMS GK PDF p.279.",
@@ -5596,10 +5596,10 @@
    "srcId": "pms-gk-5102",
    "text": "Number of categories of Zakat recipients in the Quran?",
    "options": {
-    "A": "12",
+    "A": "3",
     "B": "8",
-    "C": "11",
-    "D": "1"
+    "C": "13",
+    "D": "-2"
    },
    "answer": "B",
    "explanation": "Correct answer: 8. They include the poor, the needy, debtors and wayfarers. Source: PMS GK PDF p.279.",
@@ -5618,10 +5618,10 @@
    "srcId": "pms-gk-5103",
    "text": "Who gave the Prophet ﷺ his final ghusl?",
    "options": {
-    "A": "Mark Carney",
-    "B": "Donald Trump",
+    "A": "Hayatullah Ansari",
+    "B": "United Arab Emirates",
     "C": "Hazrat Ali",
-    "D": "Iva Petrova"
+    "D": "Sheikh Ahmad Sirhindi"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Ali. Hazrat Abbas and Usama helped. Source: PMS GK PDF p.279.",
@@ -5640,10 +5640,10 @@
    "srcId": "pms-gk-5104",
    "text": "Masjid-e-Dirar is mentioned in?",
    "options": {
-    "A": "Wild poliovirus type 1",
+    "A": "Wasim Sajjad",
     "B": "Surah At-Tawbah",
-    "C": "Mexican dwarf wheat",
-    "D": "Bones and teeth"
+    "C": "Aswad Ansi",
+    "D": "Nur-ud-din Muhammad Salim"
    },
    "answer": "B",
    "explanation": "Correct answer: Surah At-Tawbah. It was built by hypocrites and demolished after Tabuk. Source: PMS GK PDF p.279.",
@@ -5663,9 +5663,9 @@
    "text": "First commander at Mu'tah?",
    "options": {
     "A": "Hazrat Zaid bin Harithah",
-    "B": "General Sir Frank Messervy",
-    "C": "Hazrat Khalid bin Walid",
-    "D": "Harun al-Rashid and especially al-Ma'mun"
+    "B": "Dissuade / deter",
+    "C": "Rouble / Hryvnia",
+    "D": "10 years"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Zaid bin Harithah. Ja'far and then Abdullah bin Rawaha took over, followed by Khalid. Source: PMS GK PDF p.279.",
@@ -5685,9 +5685,9 @@
    "text": "Companion buried in Istanbul?",
    "options": {
     "A": "Hazrat Abu Ayyub Ansari",
-    "B": "Muhammad bin Tughlaq",
-    "C": "Purna Swaraj",
-    "D": "Maulana Muhammad Qasim Nanautawi"
+    "B": "Alexia Putellas",
+    "C": "Vitamin K",
+    "D": "Sultan Muhammad Quli Qutb Shah"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Abu Ayyub Ansari. He was the Prophet's ﷺ host in Madina. Source: PMS GK PDF p.282.",
@@ -5706,10 +5706,10 @@
    "srcId": "pms-gk-5158",
    "text": "Surah containing punishments for zina and qazf?",
    "options": {
-    "A": "Be obsessed with an idea",
-    "B": "Canis Major Dwarf",
+    "A": "Ajeet Javed",
+    "B": "Federal Assembly",
     "C": "Surah An-Nur",
-    "D": "Roosevelt Hotel"
+    "D": "Jonathan Swift"
    },
    "answer": "C",
    "explanation": "Correct answer: Surah An-Nur. It also contains the 'Verse of Light' (24:35). Source: PMS GK PDF p.282.",
@@ -5728,10 +5728,10 @@
    "srcId": "pms-gk-5159",
    "text": "Hazrat Bilal (RA) was the slave of?",
    "options": {
-    "A": "Bell Laboratories",
+    "A": "15th",
     "B": "Umayyah bin Khalaf",
-    "C": "Fitna al-Hindustan",
-    "D": "Hyderabad Kingsmen"
+    "C": "Hazrat Hassan bin Thabit",
+    "D": "About $17.2 billion"
    },
    "answer": "B",
    "explanation": "Correct answer: Umayyah bin Khalaf. Abu Bakr freed him, and Umayyah was killed at Badr. Source: PMS GK PDF p.282.",
@@ -5750,10 +5750,10 @@
    "srcId": "pms-gk-5160",
    "text": "Muslim strength at Uhud?",
    "options": {
-    "A": "About 1000",
+    "A": "Sugar concentration",
     "B": "About 700",
-    "C": "About 840",
-    "D": "About 420"
+    "C": "Judicial appointments",
+    "D": "Novelist / short-story writer"
    },
    "answer": "B",
    "explanation": "Correct answer: About 700. Abdullah bin Ubayy withdrew 300 men. Source: PMS GK PDF p.282.",
@@ -5772,10 +5772,10 @@
    "srcId": "pms-gk-5205",
    "text": "Hazrat Umar (RA) was stabbed while leading?",
    "options": {
-    "A": "Excessively eager to please; servile",
+    "A": "127th",
     "B": "Fajr prayer",
-    "C": "Ibn al-Nafis",
-    "D": "Imam Hasan (RA) made peace with Muawiya"
+    "C": "Isnad (Sanad) / Matn",
+    "D": "Ousmane Dembélé / Aitana Bonmatí"
    },
    "answer": "B",
    "explanation": "Correct answer: Fajr prayer. Abu Lu'lu'a carried out the attack in 23 AH. Source: PMS GK PDF p.284.",
@@ -5794,10 +5794,10 @@
    "srcId": "pms-gk-5207",
    "text": "Last Abbasid caliph of Baghdad?",
    "options": {
-    "A": "Iltutmish",
+    "A": "Rand",
     "B": "Al-Musta'sim",
-    "C": "Revive",
-    "D": "Steadfast"
+    "C": "Kathmandu",
+    "D": "COP21"
    },
    "answer": "B",
    "explanation": "Correct answer: Al-Musta'sim. Hulagu sacked Baghdad. Abbasid caliphs continued in name in Cairo afterwards. Source: PMS GK PDF p.284.",
@@ -5816,9 +5816,9 @@
    "srcId": "pms-gk-5208",
    "text": "Who mediated between Hazrat Usman (RA) and the rebels?",
    "options": {
-    "A": "شہر",
-    "B": "Jaime Ferrán",
-    "C": "Zhu Rongji",
+    "A": "Hazrat Sulaiman",
+    "B": "Khalida Hussain",
+    "C": "Shah Abdul Latif Bhittai",
     "D": "Hazrat Ali"
    },
    "answer": "D",
@@ -5839,9 +5839,9 @@
    "text": "Hadith collections arranged by fiqh chapters?",
    "options": {
     "A": "Sunan",
-    "B": "Musnad",
-    "C": "Hasan",
-    "D": "Mu'jam"
+    "B": "F11",
+    "C": "England",
+    "D": "Naira"
    },
    "answer": "A",
    "explanation": "Correct answer: Sunan. (e.g., Abu Dawud, Tirmidhi, Nasa'i, Ibn Majah). A Musnad is arranged by Companion. Source: PMS GK PDF p.286.",
@@ -5860,10 +5860,10 @@
    "srcId": "pms-gk-5251",
    "text": "Umayyad capital?",
    "options": {
-    "A": "Mountaineer",
-    "B": "Skardu",
+    "A": "Bahawalpur",
+    "B": "Questionnaire",
     "C": "Damascus",
-    "D": "Tin"
+    "D": "Travelling"
    },
    "answer": "C",
    "explanation": "Correct answer: Damascus. The Abbasid capital was Baghdad (762). Source: PMS GK PDF p.286.",
@@ -5883,9 +5883,9 @@
    "text": "Who did the Prophet ﷺ leave in charge of Madina during Tabuk?",
    "options": {
     "A": "Hazrat Ali",
-    "B": "Arundhati Roy",
-    "C": "Zhu Rongji",
-    "D": "Bernard Baruch"
+    "B": "Indus Delta",
+    "C": "Ajay Banga",
+    "D": "Sub-Saharan Africa"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Ali. The Prophet ﷺ told him 'You are to me as Harun was to Musa'. Source: PMS GK PDF p.286.",
@@ -5904,10 +5904,10 @@
    "srcId": "pms-gk-5289",
    "text": "First wife the Prophet ﷺ married after Hazrat Khadija (RA)?",
    "options": {
-    "A": "C-1 to C-5",
-    "B": "Build-up of soluble salts in the soil",
+    "A": "Shah Jahan",
+    "B": "Joseph Aoun",
     "C": "Hazrat Sawda",
-    "D": "Medulla oblongata"
+    "D": "Karl Landsteiner"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Sawda. Hazrat Aisha (RA) came next. Source: PMS GK PDF p.288.",
@@ -5926,10 +5926,10 @@
    "srcId": "pms-gk-5323",
    "text": "Surah At-Tin swears by fig, olive, Mount Sinai and?",
    "options": {
-    "A": "The Sacred Mosque of Jerusalem",
+    "A": "Karl Deisseroth, Peter Hegemann, Georg Nagel",
     "B": "This secure city (Makkah)",
-    "C": "The Valley of Tuwa",
-    "D": "The city of Madinah"
+    "C": "National Archives of Pakistan, Islamabad",
+    "D": "Kishanganga, called the Neelum in Pakistan"
    },
    "answer": "B",
    "explanation": "Correct answer: This secure city (Makkah). 'This secure city' — Makkah. It has 8 verses. Source: PMS GK PDF p.290.",
@@ -5948,10 +5948,10 @@
    "srcId": "pms-gk-5354",
    "text": "Hazrat Usman (RA) was martyred while reciting?",
    "options": {
-    "A": "Charles Napier defeated the Talpur Mirs",
-    "B": "Xi Jinping / Li Qiang",
+    "A": "Nara Canal",
+    "B": "Syed Usman Marwandi",
     "C": "The Quran",
-    "D": "Jean-Jacques Rousseau"
+    "D": "King Abdulaziz Ibn Saud"
    },
    "answer": "C",
    "explanation": "Correct answer: The Quran. He was martyred in 35 AH. Source: PMS GK PDF p.291.",
@@ -5970,10 +5970,10 @@
    "srcId": "pms-gk-5355",
    "text": "First translation of the Quran in the subcontinent was into?",
    "options": {
-    "A": "Flawless",
-    "B": "Gaza",
+    "A": "Length",
+    "B": "Newton",
     "C": "Persian",
-    "D": "GPU"
+    "D": "Evaporation"
    },
    "answer": "C",
    "explanation": "Correct answer: Persian. His sons later translated it into Urdu. Source: PMS GK PDF p.291. Note: PDF key says Persian (Shah Waliullah, 1737). Q4109 marks Sindhi (9th-c. Alor tradition). Key kept per PDF. PDF key: Persian (Shah Waliullah, 1737). Q4109 marks Sindhi (9th-c. Alor tradition).",
@@ -5992,10 +5992,10 @@
    "srcId": "pms-gk-5398",
    "text": "Hadith Qudsi is?",
    "options": {
-    "A": "Newton's third law / conservation of momentum",
-    "B": "Pahalgam (Indian-occupied Kashmir), 22 April 2025",
+    "A": "Chaudhry Rahmat Ali, 'Now or Never'",
+    "B": "Taiyuan Satellite Launch Centre (Shanxi)",
     "C": "Allah's words conveyed in the Prophet's ﷺ wording",
-    "D": "National Committee for the Administration of Gaza"
+    "D": "Join two rails"
    },
    "answer": "C",
    "explanation": "Correct answer: Allah's words conveyed in the Prophet's ﷺ wording. It is not part of the Quran. Source: PMS GK PDF p.293.",
@@ -6014,10 +6014,10 @@
    "srcId": "pms-gk-5399",
    "text": "Whose advice did the Prophet ﷺ follow at Hudaybiyyah (to shave and sacrifice first)?",
    "options": {
-    "A": "Gutenberg Bible",
-    "B": "Khalid bin Walid defeated the Byzantines",
+    "A": "Computerised National Identity Card",
+    "B": "Hur Mujahideen",
     "C": "Hazrat Umm Salamah",
-    "D": "South Korea and Japan"
+    "D": "Global Innovation Index"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Umm Salamah. The Companions then followed. Source: PMS GK PDF p.293.",
@@ -6036,9 +6036,9 @@
    "srcId": "pms-gk-5400",
    "text": "The Mushaf compiled under Abu Bakr (RA) was kept with?",
    "options": {
-    "A": "Baking soda",
-    "B": "Pascal's law",
-    "C": "Rafflesia arnoldii",
+    "A": "Genetically Modified Organism",
+    "B": "Mirza Muhammad Hasan Qateel",
+    "C": "Ngozi Okonjo-Iweala",
     "D": "Hazrat Hafsa"
    },
    "answer": "D",
@@ -6059,9 +6059,9 @@
    "text": "Hadith narrated by too few to be mutawatir?",
    "options": {
     "A": "Khabar-e-Ahad",
-    "B": "Norway",
-    "C": "Mercury",
-    "D": "BCC"
+    "B": "Toronto",
+    "C": "Cryptogams",
+    "D": "Charbeta"
    },
    "answer": "A",
    "explanation": "Correct answer: Khabar-e-Ahad. A mutawatir hadith gives certain knowledge. Source: PMS GK PDF p.293.",
@@ -6080,10 +6080,10 @@
    "srcId": "pms-gk-5504",
    "text": "Surah Al-Anfal calls wealth and children a?",
    "options": {
-    "A": "Al-Farabi",
-    "B": "AlphaFold",
+    "A": "Electromagnetism",
+    "B": "London",
     "C": "Fitnah",
-    "D": "Algorithm"
+    "D": "Sofia"
    },
    "answer": "C",
    "explanation": "Correct answer: Fitnah. See 8:28. Source: PMS GK PDF p.299.",
@@ -6102,9 +6102,9 @@
    "srcId": "pms-gk-5524",
    "text": "British PM during the Khilafat Movement (about 1920)?",
    "options": {
-    "A": "Navanethem (Navi) Pillay",
-    "B": "Trygve Lie",
-    "C": "World Competitiveness Ranking",
+    "A": "Mir Zafarullah Khan Jamali",
+    "B": "Aaron Hardie",
+    "C": "Arabian Peninsula",
     "D": "David Lloyd George"
    },
    "answer": "D",
@@ -6125,9 +6125,9 @@
    "text": "'Ghazwa al-Usrah' (expedition of hardship)?",
    "options": {
     "A": "Tabuk",
-    "B": "Pakpattan",
-    "C": "Majlis-e-Shoora",
-    "D": "Likud"
+    "B": "Jhelum",
+    "C": "Mu'tah",
+    "D": "Herpetology"
    },
    "answer": "A",
    "explanation": "Correct answer: Tabuk. It took place in the summer heat of 9 AH. Source: PMS GK PDF p.301.",
@@ -6146,9 +6146,9 @@
    "srcId": "pms-gk-5561",
    "text": "Sahifa of Hammam bin Munabbih preserves hadith from?",
    "options": {
-    "A": "Islamabad United",
-    "B": "Munshi Mehboob Alam",
-    "C": "Registers, then cache",
+    "A": "French Alps",
+    "B": "Ada Lovelace",
+    "C": "Justice Sir Abdul Rashid",
     "D": "Hazrat Abu Hurairah"
    },
    "answer": "D",
@@ -6168,10 +6168,10 @@
    "srcId": "pms-gk-5578",
    "text": "Province called 'Bab-ul-Islam'?",
    "options": {
-    "A": "Tennis",
+    "A": "Kenya",
     "B": "Sindh",
-    "C": "Anandamath",
-    "D": "Ringgit"
+    "C": "Tungsten",
+    "D": "NaHCO3"
    },
    "answer": "B",
    "explanation": "Correct answer: Sindh. It was the gateway of Islam in 712. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.302.",
@@ -6190,10 +6190,10 @@
    "srcId": "pms-gk-5602",
    "text": "Umayyad caliph who issued the first purely Islamic coinage?",
    "options": {
-    "A": "Ethyl mercaptan",
-    "B": "Gland, Switzerland",
+    "A": "than",
+    "B": "New moon and full moon",
     "C": "Abdul Malik bin Marwan",
-    "D": "Ethanol and carbon dioxide"
+    "D": "mare"
    },
    "answer": "C",
    "explanation": "Correct answer: Abdul Malik bin Marwan. He also made Arabic the language of administration. Source: PMS GK PDF p.303.",
@@ -6213,9 +6213,9 @@
    "text": "Number of sons of Hazrat Yaqub (AS)?",
    "options": {
     "A": "12",
-    "B": "14",
-    "C": "20",
-    "D": "9"
+    "B": "7",
+    "C": "17",
+    "D": "2"
    },
    "answer": "A",
    "explanation": "Correct answer: 12. They became the 12 tribes of Israel. Source: PMS GK PDF p.303.",
@@ -6234,10 +6234,10 @@
    "srcId": "pms-gk-5604",
    "text": "First Amir-e-Hajj in Islam (9 AH)?",
    "options": {
-    "A": "South Africa, Zimbabwe and Namibia",
+    "A": "Khwaja Mir Dard",
     "B": "Hazrat Abu Bakr",
-    "C": "Ankara, Türkiye",
-    "D": "Kristalina Georgieva"
+    "C": "Bulleh Shah",
+    "D": "Javed Miandad"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Abu Bakr. Hazrat Ali (RA) announced Surah Bara'at during it. Source: PMS GK PDF p.303.",
@@ -6256,9 +6256,9 @@
    "srcId": "pms-gk-5605",
    "text": "Prophet ﷺ married Hazrat Zainab bint Jahsh (RA) in?",
    "options": {
-    "A": "Dante Alighieri",
-    "B": "Helen Keller",
-    "C": "Robben Island",
+    "A": "Hazrat Abu Bakr (RA), led by Zaid bin Thabit",
+    "B": "TTP and ISIS-Khorasan",
+    "C": "Apollo 11",
     "D": "5 AH"
    },
    "answer": "D",
@@ -6278,10 +6278,10 @@
    "srcId": "pms-gk-5641",
    "text": "Mother of Hazrat Ali (RA)?",
    "options": {
-    "A": "Calcium sulphate dihydrate",
+    "A": "Oxalic acid",
     "B": "Fatima bint Asad",
-    "C": "About 7.4",
-    "D": "Vitamin K"
+    "C": ".xlsx",
+    "D": "Baking soda"
    },
    "answer": "B",
    "explanation": "Correct answer: Fatima bint Asad. She helped raise the Prophet ﷺ. Source: PMS GK PDF p.305.",
@@ -6300,10 +6300,10 @@
    "srcId": "pms-gk-5643",
    "text": "Enemy the Prophet ﷺ personally killed at Uhud?",
    "options": {
-    "A": "Allotropes of carbon",
-    "B": "3/2 and −4",
+    "A": "Kofi Annan and the United Nations",
+    "B": "About 9.8 m/s²",
     "C": "Ubayy bin Khalaf",
-    "D": "Gabriel's wing"
+    "D": "at"
    },
    "answer": "C",
    "explanation": "Correct answer: Ubayy bin Khalaf. He was the only one. Source: PMS GK PDF p.305.",
@@ -6322,10 +6322,10 @@
    "srcId": "pms-gk-5719",
    "text": "Companion who killed his own disbelieving father at Badr?",
    "options": {
-    "A": "Mushtaq Ahmad Yousufi",
+    "A": "It is the anniversary of Alfred Nobel's death",
     "B": "Hazrat Abu Ubaidah bin al-Jarrah",
-    "C": "Hazrat Hassan bin Thabit",
-    "D": "10 AH"
+    "C": "Innovation-driven economic growth",
+    "D": "Macroscopic quantum tunnelling in electric circuits"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Abu Ubaidah bin al-Jarrah. He is called 'Amin-ul-Ummah'. Source: PMS GK PDF p.309.",
@@ -6344,9 +6344,9 @@
    "srcId": "pms-gk-5720",
    "text": "Fabricated hadith is called?",
    "options": {
-    "A": "Saturn",
-    "B": "Graphite",
-    "C": "NDCs",
+    "A": "Spain",
+    "B": "Industrious",
+    "C": "Ammonia",
     "D": "Mawdu'"
    },
    "answer": "D",
@@ -6366,9 +6366,9 @@
    "srcId": "pms-gk-5722",
    "text": "Hadith slightly below sahih in authenticity?",
    "options": {
-    "A": "Bern",
-    "B": "Taka",
-    "C": "Indus",
+    "A": "Ireland",
+    "B": "Ilm-e-Arooz",
+    "C": "Din-i-Ilahi",
     "D": "Hasan"
    },
    "answer": "D",
@@ -6388,9 +6388,9 @@
    "srcId": "pms-gk-5723",
    "text": "First caliph titled 'Amir-ul-Mu'minin'?",
    "options": {
-    "A": "Granada, Spain",
-    "B": "Iva Petrova",
-    "C": "Shahnaz Begum",
+    "A": "Surah At-Tawbah",
+    "B": "Keir Starmer",
+    "C": "Hazrat Muawiya",
     "D": "Hazrat Umar"
    },
    "answer": "D",
@@ -6410,10 +6410,10 @@
    "srcId": "pms-gk-5724",
    "text": "Hadith with a single narrator at some level of the chain?",
    "options": {
-    "A": "Athens",
+    "A": "Neptune",
     "B": "Gharib",
-    "C": "Collusion",
-    "D": "Batavia"
+    "C": "Cyprus",
+    "D": "Greek"
    },
    "answer": "B",
    "explanation": "Correct answer: Gharib. It may still be sahih. Source: PMS GK PDF p.309.",
@@ -6432,10 +6432,10 @@
    "srcId": "pms-gk-5837",
    "text": "Uncle of the Prophet ﷺ who was also nursed by Thuwaybah?",
    "options": {
-    "A": "Cholistan desert",
-    "B": "Free and compulsory education",
+    "A": "Ayesha Jalal",
+    "B": "Sri Jayawardenepura Kotte",
     "C": "Hazrat Hamza",
-    "D": "Third review"
+    "D": "World War I"
    },
    "answer": "C",
    "explanation": "Correct answer: Hazrat Hamza. He was the Prophet's foster brother. Source: PMS GK PDF p.314.",
@@ -6454,10 +6454,10 @@
    "srcId": "pms-gk-5838",
    "text": "The Prophet ﷺ stayed at Abu Ayyub Ansari's house for about?",
    "options": {
-    "A": "8 months",
+    "A": "5.95months",
     "B": "7 months",
-    "C": "10 months",
-    "D": "12 months"
+    "C": "7.84months",
+    "D": "6.51months"
    },
    "answer": "B",
    "explanation": "Correct answer: 7 months. He stayed until his own quarters were built. Source: PMS GK PDF p.315.",
@@ -6476,10 +6476,10 @@
    "srcId": "pms-gk-5839",
    "text": "Companion who shielded the Prophet ﷺ with his body at Uhud?",
    "options": {
-    "A": "Talha Talib",
+    "A": "National language",
     "B": "Hazrat Talha bin Ubaidullah",
-    "C": "Teri Yaad",
-    "D": "16 years"
+    "C": "Strait of Gibraltar",
+    "D": "International trade in endangered species"
    },
    "answer": "B",
    "explanation": "Correct answer: Hazrat Talha bin Ubaidullah. His hand was paralysed. Source: PMS GK PDF p.315.",
@@ -6499,9 +6499,9 @@
    "text": "Father of Hazrat Hafsa (RA)?",
    "options": {
     "A": "Hazrat Umar",
-    "B": "Miguel de Cervantes",
-    "C": "Yen / Renminbi",
-    "D": "Zaheer-ud-Din Babur"
+    "B": "Col. Rafiuddin",
+    "C": "Kamil Idris",
+    "D": "Olympus Mons"
    },
    "answer": "A",
    "explanation": "Correct answer: Hazrat Umar. She kept the compiled Mushaf. Source: PMS GK PDF p.316.",
@@ -6520,9 +6520,9 @@
    "srcId": "pms-gk-5870",
    "text": "Companion tasked with compiling the Quran under Abu Bakr (RA)?",
    "options": {
-    "A": "Womesh Chunder Bonnerjee",
-    "B": "University of the Punjab, Lahore",
-    "C": "High pressure to low pressure",
+    "A": "Hong Kong's first astronaut",
+    "B": "A moderator in CANDU reactors",
+    "C": "Nahj al-Balagha",
     "D": "Zaid bin Thabit"
    },
    "answer": "D",
@@ -6543,9 +6543,9 @@
    "text": "Fort of Khyber conquered by Hazrat Ali (RA)?",
    "options": {
     "A": "Qamus",
-    "B": "Algeria",
-    "C": "Saba",
-    "D": "Horse"
+    "B": "Colón",
+    "C": "Shilling",
+    "D": "Dinar"
    },
    "answer": "A",
    "explanation": "Correct answer: Qamus. Khyber was taken in 7 AH. Source: PMS GK PDF p.316.",
@@ -6565,9 +6565,9 @@
    "text": "Capital of the Umayyad Caliphate?",
    "options": {
     "A": "Damascus",
-    "B": "PRSS-1",
-    "C": "Venezuela",
-    "D": "Latin"
+    "B": "PAN",
+    "C": "DHCP",
+    "D": "Ruby"
    },
    "answer": "A",
    "explanation": "Correct answer: Damascus. The Abbasids moved the capital to Baghdad (762). Source: PMS GK PDF p.317.",
@@ -6586,10 +6586,10 @@
    "srcId": "pms-gk-5884",
    "text": "Who destroyed the Abbasid Caliphate at Baghdad (1258)?",
    "options": {
-    "A": "Martin Luther King Jr",
+    "A": "Sir Abdul Rashid",
     "B": "The Mongols under Hulagu Khan",
-    "C": "Justice Shahabuddin",
-    "D": "Prime Minister"
+    "C": "Qutb-ud-din Aibak",
+    "D": "Fundamental Rights"
    },
    "answer": "B",
    "explanation": "Correct answer: The Mongols under Hulagu Khan. The last caliph was Al-Musta'sim. Source: PMS GK PDF p.317.",
@@ -6608,9 +6608,9 @@
    "srcId": "pms-gk-5949",
    "text": "Day of the week Hazrat Abu Bakr (RA) died?",
    "options": {
-    "A": "Sofia",
-    "B": "Laqab",
-    "C": "Boxer",
+    "A": "Zimbabwe",
+    "B": "Six",
+    "C": "Xinjiang",
     "D": "Monday"
    },
    "answer": "D",
@@ -6630,10 +6630,10 @@
    "srcId": "pms-gk-5950",
    "text": "Surah that calls the Prophet ' ﷺ Khatam-un-Nabiyyin'?",
    "options": {
-    "A": "Epoch defined by human impact on Earth",
-    "B": "Johannes Kepler",
+    "A": "Moti Masjid",
+    "B": "Iliana Iotova",
     "C": "Surah Al-Ahzab",
-    "D": "Gulf of Oman"
+    "D": "Umm Ayman"
    },
    "answer": "C",
    "explanation": "Correct answer: Surah Al-Ahzab. It is also the only surah to name a companion (Zaid). Source: PMS GK PDF p.320.",
@@ -6652,10 +6652,10 @@
    "srcId": "pms-gk-5960",
    "text": "Hazrat Khalid bin Walid (RA) embraced Islam in?",
    "options": {
-    "A": "6 AH",
-    "B": "10 AH",
+    "A": "33 at birth, about 26 in adults",
+    "B": "Speed of ships/aircraft",
     "C": "8 AH",
-    "D": "3 AH"
+    "D": "100√3 cm²"
    },
    "answer": "C",
    "explanation": "Correct answer: 8 AH. He was titled 'Saifullah'. Source: PMS GK PDF p.321.",
@@ -6674,9 +6674,9 @@
    "srcId": "pms-gk-5962",
    "text": "Cave where the Prophet ﷺ and Abu Bakr (RA) hid during the Hijrah?",
    "options": {
-    "A": "Kathmandu",
-    "B": "About 22 lakh square miles",
-    "C": "Cave Hira",
+    "A": "Potassium hydroxide",
+    "B": "Oxalic acid",
+    "C": ".xlsx",
     "D": "Cave of Thawr"
    },
    "answer": "D",
@@ -6697,9 +6697,9 @@
    "text": "Sister of Hazrat Umar whose recitation led to his conversion?",
    "options": {
     "A": "Fatimah bint al-Khattab",
-    "B": "Brice Oligui Nguema",
-    "C": "Lai Ka-ying",
-    "D": "Aisam-ul-Haq Qureshi"
+    "B": "The first synthetic plastic",
+    "C": "8.5–10.5 mg/dL",
+    "D": "Doppler effect"
    },
    "answer": "A",
    "explanation": "Correct answer: Fatimah bint al-Khattab. She was reciting Surah Taha. Source: PMS GK PDF p.321.",
@@ -6718,10 +6718,10 @@
    "srcId": "pms-gk-5966",
    "text": "Master who tortured Hazrat Bilal (RA)?",
    "options": {
-    "A": "Karakoram Range",
+    "A": "Medulla oblongata",
     "B": "Umayyah bin Khalaf",
-    "C": "Solidify / clot",
-    "D": "Auto Outline"
+    "C": "Hazrat Abu Ubaidah bin al-Jarrah",
+    "D": "Magnetic north"
    },
    "answer": "B",
    "explanation": "Correct answer: Umayyah bin Khalaf. Abu Bakr (RA) bought and freed Bilal. Source: PMS GK PDF p.321.",
@@ -6740,9 +6740,9 @@
    "srcId": "pms-gk-5967",
    "text": "Najaf (shrine of Hazrat Ali RA) is in?",
    "options": {
-    "A": "Satyagraha",
-    "B": "Khairpur",
-    "C": "Tarbela",
+    "A": "Mississippi",
+    "B": "Buriganga",
+    "C": "UTC+5",
     "D": "Iraq"
    },
    "answer": "D",
@@ -6785,9 +6785,9 @@
    "text": "Surah with 'Bismillah' twice?",
    "options": {
     "A": "Surah An-Naml",
-    "B": "Calcium oxide",
-    "C": "About 5–6 litres",
-    "D": "Coast redwoods"
+    "B": "Khawaja Nazimuddin",
+    "C": "Friedrich Merz",
+    "D": "Bering Strait"
    },
    "answer": "A",
    "explanation": "Correct answer: Surah An-Naml. Surah At-Tawbah has none. Source: PMS GK PDF p.323.",
@@ -6802,58 +6802,14 @@
    "syllabusSubPoint": "all"
   },
   {
-   "id": 6004,
-   "srcId": "pms-gk-6004",
-   "text": "Prophet called 'Adam-e-Sani' (Second Adam)?",
-   "options": {
-    "A": "Hazrat Nuh",
-    "B": "Israeli strike on Doha, Qatar",
-    "C": "Muhammad Bashir",
-    "D": "Robert Hall and Michael Woodford"
-   },
-   "answer": "A",
-   "explanation": "Correct answer: Hazrat Nuh. Humanity descended through him after the Flood. Source: PMS GK PDF p.323.",
-   "section": "PMS/PPSC Past Papers · J-41 · PMS-relevant GK from BS-17 Papers (AD Local",
-   "sources": [
-    "PMS GK PDF p.323"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "k",
-   "syllabusSubPoint": "all"
-  },
-  {
-   "id": 6052,
-   "srcId": "pms-gk-6052",
-   "text": "Prophet titled 'Naji-Ullah'?",
-   "options": {
-    "A": "Rouble / Lira",
-    "B": "Hazrat Nuh",
-    "C": "Treaty of Versailles",
-    "D": "Anatol Lieven"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: Hazrat Nuh. He was saved in the Ark. Source: PMS GK PDF p.325.",
-   "section": "PMS/PPSC Past Papers · J-42 · PMS-relevant GK from BS-17 Papers",
-   "sources": [
-    "PMS GK PDF p.325"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "k",
-   "syllabusSubPoint": "all"
-  },
-  {
    "id": 6053,
    "srcId": "pms-gk-6053",
    "text": "Collection of Hazrat Ali's (RA) sermons and letters?",
    "options": {
-    "A": "World War I",
-    "B": "Miscellaneous leftover items",
+    "A": "Article 242",
+    "B": "Weather satellite",
     "C": "Nahj al-Balagha",
-    "D": "2/5"
+    "D": "Article 184(3)"
    },
    "answer": "C",
    "explanation": "Correct answer: Nahj al-Balagha. It was compiled by Sharif Razi. Source: PMS GK PDF p.325.",
@@ -6873,9 +6829,9 @@
    "text": "Son of Hazrat Ismail (AS) from whose line the Quraysh descend?",
    "options": {
     "A": "Qaydar",
-    "B": "Mantle",
-    "C": "Markhor",
-    "D": "Ohm"
+    "B": "Microplastics",
+    "C": "Alveoli",
+    "D": "Fluorine"
    },
    "answer": "A",
    "explanation": "Correct answer: Qaydar. The Prophet ﷺ descends from Adnan, of this line. Source: PMS GK PDF p.325.",
@@ -6894,9 +6850,9 @@
    "srcId": "pms-gk-6066",
    "text": "Surah called the 'Preface of the Quran'?",
    "options": {
-    "A": "Vienna, Austria",
-    "B": "Speaker of the National Assembly",
-    "C": "Multan and Mirpur Khas",
+    "A": "Hazrat Dawud",
+    "B": "Hans J. Morgenthau",
+    "C": "Minto–Morley Reforms",
     "D": "Surah Al-Fatihah"
    },
    "answer": "D",
@@ -6938,10 +6894,10 @@
    "srcId": "pms-gk-6152",
    "text": "First translation of the Quran into a Western language?",
    "options": {
-    "A": "EO-1",
+    "A": "Buner",
     "B": "Latin",
     "C": "Karkh",
-    "D": "Eye"
+    "D": "Nowshera"
    },
    "answer": "B",
    "explanation": "Correct answer: Latin. It was commissioned by Peter the Venerable. Source: PMS GK PDF p.330.",
@@ -6983,9 +6939,9 @@
    "text": "Approximate area of the Islamic state under Hazrat Umar (RA)?",
    "options": {
     "A": "About 22 lakh square miles",
-    "B": "About 30 lakh square miles",
-    "C": "About 12 lakh square miles",
-    "D": "About 18 lakh square miles"
+    "B": "121st in inputs, 72nd in outputs",
+    "C": "Blue whale",
+    "D": "Verinag spring"
    },
    "answer": "A",
    "explanation": "Correct answer: About 22 lakh square miles. It included Iraq, Persia, Syria, Palestine and Egypt. Source: PMS GK PDF p.330.",
@@ -7004,9 +6960,9 @@
    "srcId": "pms-gk-6187",
    "text": "Article on the proper organisation of Zakat (Islamic way of life)?",
    "options": {
-    "A": "Warming of the eastern Pacific Ocean",
-    "B": "Sodium carbonate",
-    "C": "Gilgit-Baltistan and Chitral",
+    "A": "Removal or impeachment of the President",
+    "B": "About 150 years",
+    "C": "3 (no gold, 1 silver, 2 bronze), 31st",
     "D": "Article 31"
    },
    "answer": "D",
@@ -7026,9 +6982,9 @@
    "srcId": "pms-gk-6288",
    "text": "Hazrat Ali (RA) shifted the capital to?",
    "options": {
-    "A": "Himalayas",
-    "B": "Mardan",
-    "C": "F11",
+    "A": "Iodine",
+    "B": "Sindh",
+    "C": "Russia",
     "D": "Kufa"
    },
    "answer": "D",
@@ -7070,10 +7026,10 @@
    "srcId": "pms-gk-6303",
    "text": "Hazrat Ali (RA) was martyred in?",
    "options": {
-    "A": "860 AD",
-    "B": "500 AD",
+    "A": "Oxygen and acetylene",
+    "B": "Ultraviolet (UV) rays",
     "C": "661 AD",
-    "D": "730 AD"
+    "D": "Accept the consequences"
    },
    "answer": "C",
    "explanation": "Correct answer: 661 AD. He was killed by Ibn Muljam, a Kharijite. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.338.",

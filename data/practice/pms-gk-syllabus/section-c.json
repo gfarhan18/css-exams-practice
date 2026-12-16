@@ -1,7 +1,7 @@
 {
  "section": "c",
  "title": "Biological Sciences",
- "count": 397,
+ "count": 398,
  "questions": [
   {
    "id": 2253,
@@ -206,10 +206,10 @@
    "srcId": "pms-gk-2262",
    "text": "Enzyme in saliva that begins starch digestion?",
    "options": {
-    "A": "Hazrat Aisha",
+    "A": "Pepsin",
     "B": "Salivary amylase",
-    "C": "Reduce data redundancy",
-    "D": "Mirza Muhammad Hasan Qateel"
+    "C": "Trypsin",
+    "D": "Lipase"
    },
    "answer": "B",
    "explanation": "Correct answer: Salivary amylase. Protein digestion starts in the stomach with pepsin. Fat is digested mainly in the small intestine by lipase, with help from bile. Source: PMS GK PDF p.133.",
@@ -360,10 +360,10 @@
    "srcId": "pms-gk-2271",
    "text": "Malaria is caused by?",
    "options": {
-    "A": "Peso",
-    "B": "Isaac Newton",
+    "A": "Plasmodium (a protozoan), spread by female Culex mosquitoes",
+    "B": "Salmonella (a bacterium), spread by contaminated water",
     "C": "Plasmodium (a protozoan), spread by female Anopheles mosquitoes",
-    "D": "An unspecialised cell that can develop into other cell types"
+    "D": "Vibrio (a bacterium), spread by Aedes mosquitoes"
    },
    "answer": "C",
    "explanation": "Correct answer: Plasmodium (a protozoan), spread by female Anopheles mosquitoes. Dengue is a virus spread by Aedes aegypti mosquitoes, which bite in the daytime. Source: PMS GK PDF p.133.",
@@ -449,9 +449,9 @@
    "text": "Gene-editing tool that won the Chemistry Nobel 2020?",
    "options": {
     "A": "CRISPR-Cas9",
-    "B": "SiO₂",
-    "C": "Chishtiya",
-    "D": "Lion"
+    "B": "TALEN (Fok1 nuclease fusion)",
+    "C": "Zinc-finger nucleases (ZFN-Fok1)",
+    "D": "Cre-lox (bacteriophage P1)"
    },
    "answer": "A",
    "explanation": "Correct answer: CRISPR-Cas9. It is used like 'genetic scissors' to edit DNA precisely. Source: PMS GK PDF p.134.",
@@ -470,9 +470,9 @@
    "srcId": "pms-gk-2280",
    "text": "National animal of Pakistan?",
    "options": {
-    "A": "Chlorination",
-    "B": "NDCs",
-    "C": "Bauxite",
+    "A": "Snow leopard",
+    "B": "Himalayan ibex",
+    "C": "Urial",
     "D": "Markhor"
    },
    "answer": "D",
@@ -514,10 +514,10 @@
    "srcId": "pms-gk-2282",
    "text": "Largest animal ever known?",
    "options": {
-    "A": "Article 232",
+    "A": "African elephant",
     "B": "Blue whale",
-    "C": "Yahya Merchant",
-    "D": "National Finance Commission"
+    "C": "Whale shark",
+    "D": "Colossal squid"
    },
    "answer": "B",
    "explanation": "Correct answer: Blue whale. The largest land animal is the African elephant and the fastest land animal is the cheetah (≈110 km/h). Source: PMS GK PDF p.134.",
@@ -580,10 +580,10 @@
    "srcId": "pms-gk-2308",
    "text": "A solar cell converts?",
    "options": {
-    "A": "The history of the universe",
-    "B": "Rupee",
+    "A": "Heat energy into mechanical energy",
+    "B": "Chemical energy into electrical energy",
     "C": "Light energy into electrical energy",
-    "D": "x² + 4x + 3 = 0"
+    "D": "Sound energy into light energy"
    },
    "answer": "C",
    "explanation": "Correct answer: Light energy into electrical energy. It works on the photoelectric/photovoltaic effect. A battery converts chemical energy into electricity. Source: PMS GK PDF p.136.",
@@ -646,10 +646,10 @@
    "srcId": "pms-gk-2330",
    "text": "HIV mainly attacks which cells?",
    "options": {
-    "A": "Platelets",
+    "A": "CD8 cytotoxic T cells",
     "B": "CD4 T-helper cells",
-    "C": "Red blood cells",
-    "D": "Hepatocytes"
+    "C": "CD19 B cells",
+    "D": "CD56 natural killer cells"
    },
    "answer": "B",
    "explanation": "Correct answer: CD4 T-helper cells. This weakens immunity and leads to AIDS. HIV is a retrovirus. Source: PMS GK PDF p.137.",
@@ -690,10 +690,10 @@
    "srcId": "pms-gk-2332",
    "text": "Iron-containing protein that carries oxygen in blood?",
    "options": {
-    "A": "Binary",
-    "B": "Honshu",
+    "A": "Myoglobin",
+    "B": "Keratin",
     "C": "Haemoglobin",
-    "D": "UTC+5"
+    "D": "Collagen"
    },
    "answer": "C",
    "explanation": "Correct answer: Haemoglobin. Iron deficiency causes anaemia. Platelets help blood clot, and white blood cells fight infection. Source: PMS GK PDF p.137.",
@@ -822,9 +822,9 @@
    "srcId": "pms-gk-2338",
    "text": "Bacteria that fix nitrogen in legume root nodules?",
    "options": {
-    "A": "Uranium-235",
-    "B": "Cirrus",
-    "C": "Chlorofluorocarbons",
+    "A": "Azotobacter",
+    "B": "Nitrosomonas",
+    "C": "Lactobacillus",
     "D": "Rhizobium"
    },
    "answer": "D",
@@ -1020,10 +1020,10 @@
    "srcId": "pms-gk-2387",
    "text": "Hepatitis C differs from Hepatitis B because?",
    "options": {
-    "A": "Franc",
-    "B": "Peso",
+    "A": "A vaccine exists for Hep C, but no cure",
+    "B": "Hep C spreads through contaminated food and water, unlike Hep B",
     "C": "No vaccine exists for Hep C, but it is curable with antivirals",
-    "D": "Isaac Newton"
+    "D": "Hep C affects only the kidneys, while Hep B affects the liver"
    },
    "answer": "C",
    "explanation": "Correct answer: No vaccine exists for Hep C, but it is curable with antivirals. Hepatitis B has a vaccine (part of the pentavalent shot) but is usually managed rather than cured. Source: PMS GK PDF p.141.",
@@ -1042,9 +1042,9 @@
    "srcId": "pms-gk-2388",
    "text": "Pentavalent vaccine protects against?",
    "options": {
-    "A": "Pound",
-    "B": "A 48-bit hardware address of a network card",
-    "C": "Won",
+    "A": "Measles, mumps, rubella, polio and tuberculosis",
+    "B": "Diphtheria, tetanus, polio, measles and typhoid",
+    "C": "Cholera, typhoid, hepatitis A, rabies and influenza",
     "D": "Diphtheria, tetanus, pertussis, hepatitis B and Hib"
    },
    "answer": "D",
@@ -1218,10 +1218,10 @@
    "srcId": "pms-gk-2396",
    "text": "MRI scans use?",
    "options": {
-    "A": "High-energy phosphate bond",
+    "A": "Ultrasound waves",
     "B": "Strong magnetic fields and radio waves",
-    "C": "Adipose (fat) tissue",
-    "D": "Ray Tomlinson"
+    "C": "Ionising ultraviolet light",
+    "D": "X-rays only"
    },
    "answer": "B",
    "explanation": "Correct answer: Strong magnetic fields and radio waves. A CT scan uses X-rays and ultrasound uses sound waves. An ECG records the heart and an EEG the brain. Source: PMS GK PDF p.141.",
@@ -1284,10 +1284,10 @@
    "srcId": "pms-gk-2399",
    "text": "Vitamin B12 is found naturally mainly in?",
    "options": {
-    "A": "Rajab Ali Baig Suroor",
+    "A": "Citrus fruits",
     "B": "Animal foods",
-    "C": "Haji Shariatullah",
-    "D": "969 AD"
+    "C": "Green leafy vegetables",
+    "D": "Cereals and legumes"
    },
    "answer": "B",
    "explanation": "Correct answer: Animal foods. Strict vegans risk deficiency, which causes anaemia and nerve damage. Source: PMS GK PDF p.141.",
@@ -1306,10 +1306,10 @@
    "srcId": "pms-gk-2400",
    "text": "Rabies is transmitted mainly through?",
    "options": {
-    "A": "Data Ganj Bakhsh",
+    "A": "Mosquito bites",
     "B": "Bites of infected animals",
-    "C": "Byzantines, under Khalid bin Walid",
-    "D": "Hazrat Ayyub"
+    "C": "Contaminated drinking water",
+    "D": "Airborne respiratory droplets"
    },
    "answer": "B",
    "explanation": "Correct answer: Bites of infected animals. It is almost always fatal once symptoms start, so vaccination soon after a bite is crucial. Source: PMS GK PDF p.141.",
@@ -1482,10 +1482,10 @@
    "srcId": "pms-gk-2438",
    "text": "Largest muscle in the human body?",
    "options": {
-    "A": "9 Dhul Hijjah",
-    "B": "Spreading baseless rumours",
+    "A": "Quadriceps femoris",
+    "B": "Latissimus dorsi",
     "C": "Gluteus maximus",
-    "D": "Little Boy"
+    "D": "Biceps brachii"
    },
    "answer": "C",
    "explanation": "Correct answer: Gluteus maximus. The smallest muscle is the stapedius in the middle ear. Source: PMS GK PDF p.144.",
@@ -1702,10 +1702,10 @@
    "srcId": "pms-gk-2455",
    "text": "A hydrogen fuel cell produces electricity with by-product?",
    "options": {
-    "A": "Magnesium",
-    "B": "Copper",
+    "A": "Carbon dioxide",
+    "B": "Methane",
     "C": "Water",
-    "D": "M87*"
+    "D": "Hydrogen peroxide"
    },
    "answer": "C",
    "explanation": "Correct answer: Water. 'Green hydrogen' is made using renewable power. Source: PMS GK PDF p.145.",
@@ -1746,10 +1746,10 @@
    "srcId": "pms-gk-2474",
    "text": "Universal blood donor / universal recipient?",
    "options": {
-    "A": "Chinua Achebe",
+    "A": "AB positive / O negative",
     "B": "O negative / AB positive",
-    "C": "Grand National Assembly",
-    "D": "12 nautical miles"
+    "C": "O positive / AB negative",
+    "D": "A negative / AB positive"
    },
    "answer": "B",
    "explanation": "Correct answer: O negative / AB positive. Karl Landsteiner discovered blood groups in 1901. Source: PMS GK PDF p.146.",
@@ -1856,10 +1856,10 @@
    "srcId": "pms-gk-2479",
    "text": "Polio is caused by a virus that attacks?",
    "options": {
-    "A": "Imam Abu Yusuf",
+    "A": "Respiratory system",
     "B": "Nervous system",
-    "C": "5th year of Nabuwwat",
-    "D": "Hazrat Israfil"
+    "C": "Digestive system",
+    "D": "Circulatory system"
    },
    "answer": "B",
    "explanation": "Correct answer: Nervous system. Pakistan and Afghanistan are the last two countries with wild polio. Jonas Salk made the injected vaccine and Albert Sabin the oral one. Source: PMS GK PDF p.146.",
@@ -1879,9 +1879,9 @@
    "text": "Typhoid is spread mainly through?",
    "options": {
     "A": "Contaminated food and water",
-    "B": "152nd out of 181",
-    "C": "Milan and Cortina d'Ampezzo, Italy",
-    "D": "Fifth term"
+    "B": "Mosquito bites",
+    "C": "Airborne droplets",
+    "D": "Direct skin contact"
    },
    "answer": "A",
    "explanation": "Correct answer: Contaminated food and water. Pakistan has an extensively drug-resistant (XDR) strain. Source: PMS GK PDF p.146.",
@@ -1944,9 +1944,9 @@
    "srcId": "pms-gk-2483",
    "text": "The 'pacemaker' of the heart?",
    "options": {
-    "A": "24 days",
-    "B": "Be exactly right",
-    "C": "Good luck",
+    "A": "Atrioventricular (AV) node",
+    "B": "Bundle of His",
+    "C": "Purkinje fibres",
     "D": "Sinoatrial (SA) node"
    },
    "answer": "D",
@@ -1966,10 +1966,10 @@
    "srcId": "pms-gk-2484",
    "text": "Basic unit of the nervous system?",
    "options": {
-    "A": "Shenzhou-24",
-    "B": "Sui",
+    "A": "Nephron",
+    "B": "Neuroglia",
     "C": "Neuron",
-    "D": "Uracil"
+    "D": "Axon sheath"
    },
    "answer": "C",
    "explanation": "Correct answer: Neuron. The brain has about 86 billion neurons. Source: PMS GK PDF p.146.",
@@ -2092,6 +2092,28 @@
    "category": "Everyday Science",
    "syllabusSection": "c",
    "syllabusSubPoint": "viii"
+  },
+  {
+   "id": 2539,
+   "srcId": "pms-gk-2539",
+   "text": "Cells were first described (cork, 1665) by?",
+   "options": {
+    "A": "Antonie van Leeuwenhoek",
+    "B": "Matthias Schleiden",
+    "C": "Robert Hooke",
+    "D": "Rudolf Virchow"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: Robert Hooke. Leeuwenhoek first saw bacteria. Source: PMS GK PDF p.149.",
+   "section": "Everyday Science · D-23 · Biology Essentials",
+   "sources": [
+    "PMS GK PDF p.149"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "i"
   },
   {
    "id": 2540,
@@ -2230,10 +2252,10 @@
    "srcId": "pms-gk-2616",
    "text": "Smallest bone in the human body?",
    "options": {
-    "A": "Writ jurisdiction of the High Courts",
-    "B": "Fatima Jinnah",
+    "A": "Femur (thigh bone)",
+    "B": "Hyoid, in the neck",
     "C": "Stapes (stirrup), in the middle ear",
-    "D": "26th Amendment"
+    "D": "Malleus (hammer), in the ear"
    },
    "answer": "C",
    "explanation": "Correct answer: Stapes (stirrup), in the middle ear. The malleus and incus are the other ear ossicles. Source: PMS GK PDF p.153.",
@@ -2296,10 +2318,10 @@
    "srcId": "pms-gk-2619",
    "text": "Largest organ overall?",
    "options": {
-    "A": "Tesla",
-    "B": "Villi",
+    "A": "Liver",
+    "B": "Brain",
     "C": "Skin",
-    "D": "M87*"
+    "D": "Lungs"
    },
    "answer": "C",
    "explanation": "Correct answer: Skin. It is about 16% of body weight. Source: PMS GK PDF p.153.",
@@ -2649,9 +2671,9 @@
    "text": "Enzyme in saliva?",
    "options": {
     "A": "Salivary amylase",
-    "B": "96 cm²",
-    "C": "Punjab Civil Secretariat, Lahore",
-    "D": "B.R. Ambedkar and Tej Bahadur Sapru"
+    "B": "Pepsin",
+    "C": "Trypsin",
+    "D": "Lipase"
    },
    "answer": "A",
    "explanation": "Correct answer: Salivary amylase. It starts starch digestion. Source: PMS GK PDF p.154.",
@@ -2692,10 +2714,10 @@
    "srcId": "pms-gk-2637",
    "text": "Insulin was discovered by?",
    "options": {
-    "A": "Internet of Things",
+    "A": "Fleming and Florey",
     "B": "Banting and Best",
-    "C": "K2 / Godwin-Austen",
-    "D": "Land of Giants"
+    "C": "Pasteur and Koch",
+    "D": "Watson and Crick"
    },
    "answer": "B",
    "explanation": "Correct answer: Banting and Best. Banting shared the 1923 Nobel Prize. Source: PMS GK PDF p.154.",
@@ -2759,9 +2781,9 @@
    "text": "Night blindness is caused by deficiency of?",
    "options": {
     "A": "Vitamin A",
-    "B": "Hazrat Muawiya",
-    "C": "Surah Yusuf",
-    "D": "Computerised National Identity Card"
+    "B": "Vitamin C",
+    "C": "Vitamin D",
+    "D": "Vitamin K"
    },
    "answer": "A",
    "explanation": "Correct answer: Vitamin A. Carrots are rich in beta-carotene. Source: PMS GK PDF p.154.",
@@ -2780,10 +2802,10 @@
    "srcId": "pms-gk-2641",
    "text": "Rickets is caused by deficiency of?",
    "options": {
-    "A": "Charles Darwin",
-    "B": "220–230 V, 50 Hz",
+    "A": "Vitamin C",
+    "B": "Vitamin A",
     "C": "Vitamin D",
-    "D": "Living Indus Initiative"
+    "D": "Vitamin K"
    },
    "answer": "C",
    "explanation": "Correct answer: Vitamin D. It makes bones soft. Source: PMS GK PDF p.154.",
@@ -2802,10 +2824,10 @@
    "srcId": "pms-gk-2642",
    "text": "Beriberi is caused by deficiency of?",
    "options": {
-    "A": "General Assembly",
-    "B": "Ctrl + D",
+    "A": "Vitamin B12",
+    "B": "Vitamin B6",
     "C": "Vitamin B1",
-    "D": "Sceptical / suspicious"
+    "D": "Vitamin B3"
    },
    "answer": "C",
    "explanation": "Correct answer: Vitamin B1. It was common where polished rice was eaten. Source: PMS GK PDF p.154.",
@@ -2824,10 +2846,10 @@
    "srcId": "pms-gk-2643",
    "text": "Anaemia is commonly caused by deficiency of?",
    "options": {
-    "A": "Sophia",
+    "A": "Calcium",
     "B": "Iron",
-    "C": "F5",
-    "D": "Gilgit"
+    "C": "Vitamin C",
+    "D": "Sodium"
    },
    "answer": "B",
    "explanation": "Correct answer: Iron. Haemoglobin contains iron. Source: PMS GK PDF p.154.",
@@ -2846,10 +2868,10 @@
    "srcId": "pms-gk-2644",
    "text": "Disease where the body attacks its own insulin-producing cells?",
    "options": {
-    "A": "Leo XIV",
+    "A": "Type 2 diabetes",
     "B": "Type 1 diabetes",
-    "C": "Second Field Marshal",
-    "D": "Far side of the Moon"
+    "C": "Type 3c diabetes",
+    "D": "Type 5 diabetes"
    },
    "answer": "B",
    "explanation": "Correct answer: Type 1 diabetes. Type 2 is mainly due to insulin resistance. Source: PMS GK PDF p.154.",
@@ -2978,9 +3000,9 @@
    "srcId": "pms-gk-2743",
    "text": "Site of photosynthesis in a cell?",
    "options": {
-    "A": "Tesla",
-    "B": "Villi",
-    "C": "M87*",
+    "A": "Mitochondrion",
+    "B": "Ribosome",
+    "C": "Golgi apparatus",
     "D": "Chloroplast"
    },
    "answer": "D",
@@ -3044,10 +3066,10 @@
    "srcId": "pms-gk-2746",
    "text": "Cell organelle that controls cell activities?",
    "options": {
-    "A": "Chile",
-    "B": "Himalayas",
+    "A": "Mitochondrion",
+    "B": "Ribosome",
     "C": "Nucleus",
-    "D": "K2"
+    "D": "Cell wall"
    },
    "answer": "C",
    "explanation": "Correct answer: Nucleus. It contains DNA. Robert Brown discovered it (1831). Source: PMS GK PDF p.159.",
@@ -3264,10 +3286,10 @@
    "srcId": "pms-gk-2756",
    "text": "Insect-eating plant example?",
    "options": {
-    "A": "15th",
+    "A": "Rose / lotus",
     "B": "Venus flytrap / pitcher plant",
-    "C": "Dirham",
-    "D": "A Government of National Unity"
+    "C": "Sundew / mulberry",
+    "D": "Aloe vera / acacia"
    },
    "answer": "B",
    "explanation": "Correct answer: Venus flytrap / pitcher plant. They live in nitrogen-poor soils. Source: PMS GK PDF p.159.",
@@ -3397,9 +3419,9 @@
    "text": "DNA double-helix structure was described by?",
    "options": {
     "A": "Watson and Crick",
-    "B": "To be famous / dominant",
-    "C": "Riyal",
-    "D": "Hazrat Hanzala"
+    "B": "Wilkins and Franklin",
+    "C": "Mendel and Morgan",
+    "D": "Pasteur and Koch"
    },
    "answer": "A",
    "explanation": "Correct answer: Watson and Crick. They used Rosalind Franklin's X-ray photographs. Source: PMS GK PDF p.159.",
@@ -3419,9 +3441,9 @@
    "text": "Bases in DNA?",
    "options": {
     "A": "Adenine, Thymine, Guanine, Cytosine",
-    "B": "Stop at the very start",
-    "C": "(x + 5)(x − 4) / ((x + 2)(x − 2))",
-    "D": "Sadruddin Hashwani"
+    "B": "Adenine, Uracil, Guanine, Cytosine",
+    "C": "Adenine, Thymine, Glycine, Cytosine",
+    "D": "Alanine, Thymine, Guanine, Uracil"
    },
    "answer": "A",
    "explanation": "Correct answer: Adenine, Thymine, Guanine, Cytosine. RNA has uracil instead of thymine. Source: PMS GK PDF p.159.",
@@ -3440,9 +3462,9 @@
    "srcId": "pms-gk-2764",
    "text": "Largest mammal?",
    "options": {
-    "A": "District governments with Nazims",
-    "B": "Local government",
-    "C": "Crossed 179,000 points",
+    "A": "African elephant",
+    "B": "Whale shark",
+    "C": "Sperm whale",
     "D": "Blue whale"
    },
    "answer": "D",
@@ -3595,9 +3617,9 @@
    "text": "Animal with three hearts?",
    "options": {
     "A": "Octopus",
-    "B": "London",
-    "C": "DeepSeek-R1",
-    "D": "Margaret Thatcher"
+    "B": "Squid",
+    "C": "Jellyfish",
+    "D": "Starfish"
    },
    "answer": "A",
    "explanation": "Correct answer: Octopus. Its blood is blue (haemocyanin). Source: PMS GK PDF p.160.",
@@ -3638,10 +3660,10 @@
    "srcId": "pms-gk-2773",
    "text": "Cold-blooded animals are called?",
    "options": {
-    "A": "Electromagnetism",
-    "B": "Appalachians",
+    "A": "Homeotherms",
+    "B": "Poikilotherms (ectotherms)",
     "C": "Poikilotherms",
-    "D": "Lisp"
+    "D": "Endotherms"
    },
    "answer": "C",
    "explanation": "Correct answer: Poikilotherms. Mammals and birds are warm-blooded. Source: PMS GK PDF p.160.",
@@ -3705,9 +3727,9 @@
    "text": "Bread and yoghurt making use?",
    "options": {
     "A": "Yeast (fermentation) / Lactobacillus",
-    "B": "Fiscal deficit",
-    "C": "8 to 28",
-    "D": "Justice Ayesha Malik"
+    "B": "Aspergillus / Streptococcus",
+    "C": "Penicillium / Rhizobium",
+    "D": "Rhizopus / Salmonella"
    },
    "answer": "A",
    "explanation": "Correct answer: Yeast (fermentation) / Lactobacillus. Yeast releases CO₂ that makes dough rise. Source: PMS GK PDF p.160.",
@@ -3814,10 +3836,10 @@
    "srcId": "pms-gk-2781",
    "text": "Polio vaccines were developed by?",
    "options": {
-    "A": "António José Seguro",
+    "A": "Louis Pasteur and Robert Koch",
     "B": "Jonas Salk (injected) and Albert Sabin",
-    "C": "75th",
-    "D": "Ratko Mladić"
+    "C": "Edward Jenner and Joseph Lister",
+    "D": "Alexander Fleming and Ronald Ross"
    },
    "answer": "B",
    "explanation": "Correct answer: Jonas Salk (injected) and Albert Sabin. Pakistan uses OPV in campaigns. Source: PMS GK PDF p.160.",
@@ -3924,10 +3946,10 @@
    "srcId": "pms-gk-2786",
    "text": "Mosquito that transmits dengue and chikungunya?",
    "options": {
-    "A": "India beat New Zealand by 96 runs",
-    "B": "Yangtze River, China",
+    "A": "Anopheles stephensi",
+    "B": "Culex quinquefasciatus",
     "C": "Aedes aegypti",
-    "D": "Jeddah, Saudi Arabia"
+    "D": "Anopheles gambiae"
    },
    "answer": "C",
    "explanation": "Correct answer: Aedes aegypti. It bites by day. Source: PMS GK PDF p.160.",
@@ -4012,9 +4034,9 @@
    "srcId": "pms-gk-2850",
    "text": "Which blood cells carry oxygen?",
    "options": {
-    "A": "Baht",
-    "B": "12 nautical miles",
-    "C": "Electroweak unification theory",
+    "A": "White blood cells",
+    "B": "Platelets",
+    "C": "Plasma cells",
     "D": "Red blood cells"
    },
    "answer": "D",
@@ -4100,9 +4122,9 @@
    "srcId": "pms-gk-2854",
    "text": "Who discovered blood groups (ABO) in 1901?",
    "options": {
-    "A": "1 bronze",
-    "B": "Khunjerab–Sost crossing",
-    "C": "Ali Shaath",
+    "A": "William Harvey",
+    "B": "Paul Ehrlich",
+    "C": "Rudolf Virchow",
     "D": "Karl Landsteiner"
    },
    "answer": "D",
@@ -4166,9 +4188,9 @@
    "srcId": "pms-gk-2857",
    "text": "Disease caused by lack of insulin action?",
    "options": {
-    "A": "Anchorage, Alaska",
-    "B": "Chagai, Balochistan",
-    "C": "C-1 to C-5",
+    "A": "Goitre",
+    "B": "Addison's disease",
+    "C": "Cushing's syndrome",
     "D": "Diabetes mellitus"
    },
    "answer": "D",
@@ -4364,9 +4386,9 @@
    "srcId": "pms-gk-2866",
    "text": "Deficiency of calcium causes weak?",
    "options": {
-    "A": "Silica sand + soda ash + limestone",
-    "B": "Sulphurous smog",
-    "C": "About 35,786 km",
+    "A": "Hair and nails",
+    "B": "Eyes and skin",
+    "C": "Lungs and liver",
     "D": "Bones and teeth"
    },
    "answer": "D",
@@ -4408,10 +4430,10 @@
    "srcId": "pms-gk-2868",
    "text": "Which vitamin is also called ascorbic acid?",
    "options": {
-    "A": "DROP TABLE",
+    "A": "Vitamin A",
     "B": "Vitamin C",
-    "C": "Hazrat Juwairiyah",
-    "D": "Qutbuddin Aibak"
+    "C": "Vitamin D",
+    "D": "Vitamin E"
    },
    "answer": "B",
    "explanation": "Correct answer: Vitamin C. It is water-soluble. Source: PMS GK PDF p.164.",
@@ -4607,9 +4629,9 @@
    "text": "Which vaccine protects against polio (oral)?",
    "options": {
     "A": "OPV",
-    "B": "Superconductor",
-    "C": "Transpiration",
-    "D": "CRISPR-Cas9"
+    "B": "BCG",
+    "C": "MMR",
+    "D": "DPT"
    },
    "answer": "A",
    "explanation": "Correct answer: OPV. IPV (Salk) is injected. Source: PMS GK PDF p.165.",
@@ -4650,9 +4672,9 @@
    "srcId": "pms-gk-2879",
    "text": "Which hepatitis types spread via contaminated water/food?",
    "options": {
-    "A": "Vitamin K",
-    "B": "17 days",
-    "C": "Edwin Hubble",
+    "A": "B and C",
+    "B": "B and D",
+    "C": "C and D",
     "D": "A and E"
    },
    "answer": "D",
@@ -4827,9 +4849,9 @@
    "text": "Which part of the brain controls breathing and heartbeat?",
    "options": {
     "A": "Medulla oblongata",
-    "B": "Human insulin",
-    "C": "Ultraviolet (UV) rays",
-    "D": "120/80 mmHg"
+    "B": "Cerebrum",
+    "C": "Cerebellum",
+    "D": "Hypothalamus"
    },
    "answer": "A",
    "explanation": "Correct answer: Medulla oblongata. It sits at the base of the brainstem. Source: PMS GK PDF p.165.",
@@ -4870,9 +4892,9 @@
    "srcId": "pms-gk-2889",
    "text": "Which gas do humans exhale in larger proportion than inhale?",
    "options": {
-    "A": "10 years",
-    "B": "Hazrat Hassan bin Thabit",
-    "C": "711 AD",
+    "A": "Oxygen",
+    "B": "Nitrogen",
+    "C": "Argon",
     "D": "Carbon dioxide"
    },
    "answer": "D",
@@ -4892,9 +4914,9 @@
    "srcId": "pms-gk-2890",
    "text": "Which part of the eye controls the amount of light entering?",
    "options": {
-    "A": "Barometer",
-    "B": "Four",
-    "C": "Aditya-L1",
+    "A": "Cornea",
+    "B": "Retina",
+    "C": "Sclera",
     "D": "Iris"
    },
    "answer": "D",
@@ -4936,10 +4958,10 @@
    "srcId": "pms-gk-2892",
    "text": "Defect of the eye where distant objects look blurred?",
    "options": {
-    "A": "Carbon-14",
+    "A": "Hypermetropia",
     "B": "Myopia",
-    "C": "Adrenaline",
-    "D": "NaHCO3"
+    "C": "Colour blindness",
+    "D": "Night blindness"
    },
    "answer": "B",
    "explanation": "Correct answer: Myopia. Corrected with concave lenses. Source: PMS GK PDF p.165.",
@@ -5244,9 +5266,9 @@
    "srcId": "pms-gk-2906",
    "text": "Which artery carries deoxygenated blood?",
    "options": {
-    "A": "Byzantines, under Khalid bin Walid",
-    "B": "Hazrat Ayyub",
-    "C": "622 CE",
+    "A": "Aorta",
+    "B": "Carotid artery",
+    "C": "Femoral artery",
     "D": "Pulmonary artery"
    },
    "answer": "D",
@@ -5399,9 +5421,9 @@
    "text": "Who developed the polio vaccine (injected, 1955)?",
    "options": {
     "A": "Jonas Salk",
-    "B": "The Big Board",
-    "C": "Hazrat Ibrahim",
-    "D": "Hazrat Yahya"
+    "B": "Albert Sabin",
+    "C": "Edward Jenner",
+    "D": "Louis Pasteur"
    },
    "answer": "A",
    "explanation": "Correct answer: Jonas Salk. Sabin developed the oral vaccine. Source: PMS GK PDF p.166.",
@@ -5486,9 +5508,9 @@
    "srcId": "pms-gk-2917",
    "text": "Who wrote the 'Book of Optics' (Kitab al-Manazir)?",
    "options": {
-    "A": "Ali Brothers",
-    "B": "Global Innovation Index",
-    "C": "4th",
+    "A": "Al-Khwarizmi",
+    "B": "Ibn Sina",
+    "C": "Al-Biruni",
     "D": "Ibn al-Haytham"
    },
    "answer": "D",
@@ -5552,10 +5574,10 @@
    "srcId": "pms-gk-2920",
    "text": "Which Pakistani scientist won the Nobel Prize in Physics (1979)?",
    "options": {
-    "A": "Very small",
-    "B": "Primary pollutants",
+    "A": "Dr A. Q. Khan",
+    "B": "Dr Samar Mubarakmand",
     "C": "Dr Abdus Salam",
-    "D": "17 days"
+    "D": "Dr Pervez Hoodbhoy"
    },
    "answer": "C",
    "explanation": "Correct answer: Dr Abdus Salam. Shared with Glashow and Weinberg for electroweak unification. Source: PMS GK PDF p.166.",
@@ -5597,9 +5619,9 @@
    "text": "Which are Pakistan's four major crops?",
    "options": {
     "A": "Wheat, rice, cotton and sugarcane",
-    "B": "26 Rafale-M",
-    "C": "A sudden, unexpected event",
-    "D": "Ranikot Fort, Sindh"
+    "B": "Wheat, rice, maize and barley",
+    "C": "Wheat, cotton, sugarcane and tobacco",
+    "D": "Rice, maize, millet and potatoes"
    },
    "answer": "A",
    "explanation": "Correct answer: Wheat, rice, cotton and sugarcane. They contribute most of the value added of important crops. Source: PMS GK PDF p.170.",
@@ -5641,9 +5663,9 @@
    "text": "Which season are Kharif crops sown in?",
    "options": {
     "A": "April–June, harvested October–December",
-    "B": "29 August",
-    "C": "21 June",
-    "D": "Early January"
+    "B": "October–December, harvested April–June",
+    "C": "January–March, harvested July–September",
+    "D": "July–August, harvested January–February"
    },
    "answer": "A",
    "explanation": "Correct answer: April–June, harvested October–December. Rice, cotton, sugarcane and maize are Kharif crops. Source: PMS GK PDF p.170.",
@@ -5663,9 +5685,9 @@
    "text": "The Green Revolution in the 1960s introduced which high-yielding wheat varieties to Pakistan?",
    "options": {
     "A": "Mexican dwarf wheat",
-    "B": "Ho Chi Minh",
-    "C": "Rand / Naira",
-    "D": "19 countries + EU + African Union"
+    "B": "Canadian red spring wheat",
+    "C": "Australian durum wheat",
+    "D": "American hard winter wheat"
    },
    "answer": "A",
    "explanation": "Correct answer: Mexican dwarf wheat. (Mexipak, developed with Norman Borlaug's work). It raised wheat yields sharply. Source: PMS GK PDF p.170.",
@@ -5684,9 +5706,9 @@
    "srcId": "pms-gk-3005",
    "text": "Who is known as the father of the Green Revolution?",
    "options": {
-    "A": "Paris, France",
-    "B": "About 7.4",
-    "C": "Rh factor",
+    "A": "M. S. Swaminathan",
+    "B": "Justus von Liebig",
+    "C": "Gregor Mendel",
     "D": "Norman Borlaug"
    },
    "answer": "D",
@@ -5992,9 +6014,9 @@
    "srcId": "pms-gk-3019",
    "text": "What does 'GMO' stand for?",
    "options": {
-    "A": "Light travels faster than sound",
-    "B": "COP27, Sharm el-Sheikh",
-    "C": "Solid carbon dioxide",
+    "A": "Genetically Mutated Organism",
+    "B": "Genomic Marker Operation",
+    "C": "Gene Mapping Outcome",
     "D": "Genetically Modified Organism"
    },
    "answer": "D",
@@ -6014,10 +6036,10 @@
    "srcId": "pms-gk-3020",
    "text": "Which Pakistani rice variety is world famous for its aroma?",
    "options": {
-    "A": "F5",
-    "B": "Gilgit",
+    "A": "Jasmine",
+    "B": "Sona Masuri",
     "C": "Basmati",
-    "D": "Sindh"
+    "D": "Arborio"
    },
    "answer": "C",
    "explanation": "Correct answer: Basmati. Super Basmati is the main export variety. Source: PMS GK PDF p.171.",
@@ -6191,9 +6213,9 @@
    "text": "What is 'integrated pest management (IPM)'?",
    "options": {
     "A": "Combining biological, cultural and chemical controls to manage pests",
-    "B": "Won",
-    "C": "Riyal",
-    "D": "South Africa (3), Bolivia (La Paz & Sucre), Netherlands (Amsterdam & The Hague)"
+    "B": "Using only chemical pesticides at the maximum dose",
+    "C": "Genetically modifying crops to produce pesticides only",
+    "D": "Importing pest-resistant seeds from abroad"
    },
    "answer": "A",
    "explanation": "Correct answer: Combining biological, cultural and chemical controls to manage pests. It reduces pesticide use. Source: PMS GK PDF p.171.",
@@ -6322,10 +6344,10 @@
    "srcId": "pms-gk-3034",
    "text": "Which gas do plants release in photosynthesis?",
    "options": {
-    "A": "Spain",
+    "A": "Carbon dioxide",
     "B": "Oxygen",
-    "C": "Uranium-235",
-    "D": "Cirrus"
+    "C": "Nitrogen",
+    "D": "Hydrogen"
    },
    "answer": "B",
    "explanation": "Correct answer: Oxygen. The word equation: CO₂ + H₂O → glucose + O₂. Source: PMS GK PDF p.172.",
@@ -6410,10 +6432,10 @@
    "srcId": "pms-gk-3038",
    "text": "What is the 'Kisan Card' scheme in Punjab (2024–25)?",
    "options": {
-    "A": "Sufiyan Muqeem (Peshawar Zalmi), 22 wickets",
+    "A": "A loan scheme for buying tractors",
     "B": "A card for farmers to get inputs and subsidies",
-    "C": "Higher pressure raises water's boiling point",
-    "D": "Rand"
+    "C": "A pension card for retired farmers",
+    "D": "A voucher scheme for farm labourers' wages"
    },
    "answer": "B",
    "explanation": "Correct answer: A card for farmers to get inputs and subsidies. It was launched by the Punjab government. Source: PMS GK PDF p.172.",
@@ -6432,10 +6454,10 @@
    "srcId": "pms-gk-3039",
    "text": "What does the 'FAO' stand for?",
    "options": {
-    "A": "Alt + Enter",
-    "B": "Extremely happy",
+    "A": "Food and Aid Organization",
+    "B": "Fisheries and Agriculture Organization",
     "C": "Food and Agriculture Organization",
-    "D": "64 cm"
+    "D": "Federation of Agricultural Organizations"
    },
    "answer": "C",
    "explanation": "Correct answer: Food and Agriculture Organization. It is headquartered in Rome. Source: PMS GK PDF p.172.",
@@ -6476,9 +6498,9 @@
    "srcId": "pms-gk-3081",
    "text": "Which gene-editing tool is derived from a bacterial immune system?",
    "options": {
-    "A": "Euro",
-    "B": "Nairobi",
-    "C": "Finland",
+    "A": "TALEN (Fok1 nuclease fusion)",
+    "B": "Zinc-finger nucleases (ZFN-Fok1)",
+    "C": "Cre-lox (bacteriophage P1)",
     "D": "CRISPR-Cas9"
    },
    "answer": "D",
@@ -6498,9 +6520,9 @@
    "srcId": "pms-gk-3082",
    "text": "Which two scientists won the 2020 Nobel Prize in Chemistry for CRISPR?",
    "options": {
-    "A": "M. John Harrison, 'The End of Everything'",
-    "B": "Mahatma Gandhi",
-    "C": "A 48-bit hardware address of a network card",
+    "A": "Frances Arnold and George Smith",
+    "B": "Benjamin List and David MacMillan",
+    "C": "Feng Zhang and George Church",
     "D": "Emmanuelle Charpentier and Jennifer Doudna"
    },
    "answer": "D",
@@ -6652,10 +6674,10 @@
    "srcId": "pms-gk-3089",
    "text": "Down syndrome is caused by an extra copy of which chromosome?",
    "options": {
-    "A": "In reality",
-    "B": "Umerkot, Sindh",
+    "A": "Chromosome 18",
+    "B": "Chromosome 13",
     "C": "Chromosome 21",
-    "D": "1/3"
+    "D": "Chromosome 8"
    },
    "answer": "C",
    "explanation": "Correct answer: Chromosome 21. It is the most common chromosomal disorder. Source: PMS GK PDF p.175.",
@@ -6718,9 +6740,9 @@
    "srcId": "pms-gk-3092",
    "text": "Which scientists won the 2023 Nobel Prize in Medicine for mRNA vaccine work?",
    "options": {
-    "A": "Articles 62 and 63",
-    "B": "Definition of a Muslim",
-    "C": "Deng Xiaoping",
+    "A": "Jennifer Doudna and Emmanuelle Charpentier",
+    "B": "Uğur Şahin and Özlem Türeci",
+    "C": "James Allison and Tasuku Honjo",
     "D": "Katalin Karikó and Drew Weissman"
    },
    "answer": "D",
@@ -6806,9 +6828,9 @@
    "srcId": "pms-gk-3096",
    "text": "What is a 'stem cell'?",
    "options": {
-    "A": "Peso",
-    "B": "Isaac Newton",
-    "C": "Margaret Thatcher",
+    "A": "A cell that has lost its nucleus and cannot divide",
+    "B": "A cell found only in plant stems",
+    "C": "A fully specialised cell of the nervous system",
     "D": "An unspecialised cell that can develop into other cell types"
    },
    "answer": "D",
@@ -7027,9 +7049,9 @@
    "text": "Which radiation therapy isotope is used for cancer treatment?",
    "options": {
     "A": "Cobalt-60",
-    "B": "Truce",
-    "C": "Jumla-e-Mo'tarza",
-    "D": "Jhelum"
+    "B": "Carbon-14",
+    "C": "Uranium-235",
+    "D": "Radon-222"
    },
    "answer": "A",
    "explanation": "Correct answer: Cobalt-60. It gives gamma rays. Source: PMS GK PDF p.175.",
@@ -7180,10 +7202,10 @@
    "srcId": "pms-gk-3113",
    "text": "What is the 'Sehat Card' in Pakistan?",
    "options": {
-    "A": "Deng Xiaoping",
+    "A": "A subsidised food ration card for poor households",
     "B": "A health insurance programme providing hospital cover",
-    "C": "Something that distracts from the real issue",
-    "D": "Pethick-Lawrence, Stafford Cripps, A.V. Alexander"
+    "C": "A cash transfer programme for widows",
+    "D": "A national identity card for health workers"
    },
    "answer": "B",
    "explanation": "Correct answer: A health insurance programme providing hospital cover. It is run by the Government of Pakistan and provinces. Source: PMS GK PDF p.176.",
@@ -7246,9 +7268,9 @@
    "srcId": "pms-gk-3116",
    "text": "Which first vaccine was developed by Edward Jenner?",
    "options": {
-    "A": "10th Nabawi",
-    "B": "Hazrat Usman",
-    "C": "Universal Serial Bus",
+    "A": "Rabies vaccine",
+    "B": "Anthrax vaccine",
+    "C": "BCG vaccine",
     "D": "Smallpox vaccine"
    },
    "answer": "D",
@@ -7378,9 +7400,9 @@
    "srcId": "pms-gk-3122",
    "text": "What is a 'biosensor'?",
    "options": {
-    "A": "Principles of democracy, freedom, equality, tolerance and social justice as enunciated by Islam",
-    "B": "Dollar",
-    "C": "Albert Einstein",
+    "A": "A device that measures temperature and converts it into digital data",
+    "B": "A test strip that only changes colour with pH",
+    "C": "A bacterial culture used only to detect pollution",
     "D": "A device that detects a biological substance and converts it into a signal"
    },
    "answer": "D",
@@ -7444,9 +7466,9 @@
    "srcId": "pms-gk-3125",
    "text": "Which blood group is the universal donor?",
    "options": {
-    "A": "Apollo 17",
-    "B": "Innovation-driven economic growth",
-    "C": "Karachi; World Bank",
+    "A": "AB positive",
+    "B": "A negative",
+    "C": "O positive",
     "D": "O negative"
    },
    "answer": "D",
@@ -7488,10 +7510,10 @@
    "srcId": "pms-gk-3127",
    "text": "What is the 'Rh factor'?",
    "options": {
-    "A": "About 2 years",
+    "A": "An antibody in blood plasma",
     "B": "An antigen on red blood cells",
-    "C": "Ctrl + D",
-    "D": "Hakim Ahmad Shuja"
+    "C": "A clotting protein in platelets",
+    "D": "A hormone secreted by the liver"
    },
    "answer": "B",
    "explanation": "Correct answer: An antigen on red blood cells. It matters in pregnancy. Source: PMS GK PDF p.177.",
@@ -7554,7 +7576,7 @@
    "srcId": "pms-gk-3844",
    "text": "Kidney specialist?",
    "options": {
-    "A": "PRSS-1",
+    "A": "Seoul",
     "B": "Clear",
     "C": "Nephrologist",
     "D": "Polyglot"
@@ -7620,7 +7642,7 @@
    "srcId": "pms-gk-3990",
    "text": "Smallpox vaccine?",
    "options": {
-    "A": "Kabul River",
+    "A": "Bern",
     "B": "Edward Jenner",
     "C": "Arif Masoud",
     "D": "Principles of Policy"
@@ -7665,7 +7687,7 @@
    "text": "First cloned mammal (1996)?",
    "options": {
     "A": "The Mediterranean",
-    "B": "About 5 litres",
+    "B": "Athens",
     "C": "Dolly the sheep",
     "D": "Earth comes between the Sun and Moon"
    },
@@ -7686,8 +7708,8 @@
    "srcId": "pms-gk-4096",
    "text": "Vitamin E is mainly stored in?",
    "options": {
-    "A": "Sputnik 1",
-    "B": "Winston Churchill",
+    "A": "Peso",
+    "B": "Dollar",
     "C": "Adipose (fat) tissue",
     "D": "North and South Islands of New Zealand"
    },
@@ -7776,8 +7798,8 @@
    "options": {
     "A": "About 2 million",
     "B": "About 500,000",
-    "C": "About 5 million",
-    "D": "About 50,000"
+    "C": "About 1 million",
+    "D": "About 5 million"
    },
    "answer": "A",
    "explanation": "Correct answer: About 2 million. Honey is concentrated nectar stored in the hive. Source: PMS GK PDF p.230.",
@@ -7950,7 +7972,7 @@
    "srcId": "pms-gk-4405",
    "text": "Enzymes that cut DNA at specific sites?",
    "options": {
-    "A": "95th out of 139",
+    "A": "Naypyidaw",
     "B": "Restriction enzymes",
     "C": "Board of Peace",
     "D": "Harini Amarasuriya"
@@ -8126,10 +8148,10 @@
    "srcId": "pms-gk-4731",
    "text": "Vitamin made in skin on exposure to sunlight?",
    "options": {
-    "A": "Samina Baig",
+    "A": "Vitamin B",
     "B": "Vitamin D",
-    "C": "The 'Antalya Pact'",
-    "D": "150th birth anniversary"
+    "C": "Vitamin A",
+    "D": "Vitamin K"
    },
    "answer": "B",
    "explanation": "Correct answer: Vitamin D. Lack of vitamin D causes rickets in children. Source: PMS GK PDF p.260.",
@@ -8258,10 +8280,10 @@
    "srcId": "pms-gk-5068",
    "text": "Pakistan–France nuclear reprocessing plant agreement was signed in?",
    "options": {
-    "A": "1986",
+    "A": "1974",
     "B": "1976",
-    "C": "1996",
-    "D": "1981"
+    "C": "1978",
+    "D": "1971"
    },
    "answer": "B",
    "explanation": "Correct answer: 1976. It was cancelled under US pressure. Source: PMS GK PDF p.277.",
@@ -8280,9 +8302,9 @@
    "srcId": "pms-gk-5082",
    "text": "Test recording the brain's electrical activity?",
    "options": {
-    "A": "Kwashiorkor",
-    "B": "Becquerel",
-    "C": "Danube",
+    "A": "Appalachians",
+    "B": "Blessing",
+    "C": "Ilm-e-Bayan",
     "D": "EEG"
    },
    "answer": "D",
@@ -8302,10 +8324,10 @@
    "srcId": "pms-gk-5303",
    "text": "Fastest land animal?",
    "options": {
-    "A": "Caracas",
+    "A": "Kasur",
     "B": "Cheetah",
-    "C": "Gold",
-    "D": "Ashgabat"
+    "C": "Thatta",
+    "D": "Tarbela"
    },
    "answer": "B",
    "explanation": "Correct answer: Cheetah. The peregrine falcon is the fastest animal overall. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.289.",
@@ -8325,9 +8347,9 @@
    "text": "First cholera vaccine (1885)?",
    "options": {
     "A": "Jaime Ferrán",
-    "B": "Feroz Khan Noon",
-    "C": "Waldemar Haffkine",
-    "D": "Alexander Fleming"
+    "B": "I. I. Chundrigar",
+    "C": "The Hague",
+    "D": "Ghulam Abbas"
    },
    "answer": "A",
    "explanation": "Correct answer: Jaime Ferrán. Haffkine improved it in India. Source: PMS GK PDF p.289.",
@@ -8346,10 +8368,10 @@
    "srcId": "pms-gk-5339",
    "text": "Brain part for balance and coordination?",
    "options": {
-    "A": "Eratosthenes",
-    "B": "Ghubar-e-Ayyam",
+    "A": "Pluto",
+    "B": "Uranium-235",
     "C": "Cerebellum",
-    "D": "Phagocytosis"
+    "D": "Electrocardiograph"
    },
    "answer": "C",
    "explanation": "Correct answer: Cerebellum. The medulla controls breathing and heartbeat. Source: PMS GK PDF p.290.",
@@ -8368,9 +8390,9 @@
    "srcId": "pms-gk-5385",
    "text": "Species found only in one region?",
    "options": {
-    "A": "Stagflation",
-    "B": "WIPO",
-    "C": "Ahmedabad",
+    "A": "DeepSeek",
+    "B": "GPU",
+    "C": "DDoS",
     "D": "Endemic"
    },
    "answer": "D",
@@ -8390,10 +8412,10 @@
    "srcId": "pms-gk-5434",
    "text": "Making glucose from non-carbohydrate sources?",
    "options": {
-    "A": "Cairo",
+    "A": "Polytetrafluoroethylene",
     "B": "Gluconeogenesis",
-    "C": "EEG",
-    "D": "Aurangzeb"
+    "C": "CFCs",
+    "D": "Iron"
    },
    "answer": "B",
    "explanation": "Correct answer: Gluconeogenesis. Glycolysis breaks glucose down into pyruvate. Source: PMS GK PDF p.295.",
@@ -8412,10 +8434,10 @@
    "srcId": "pms-gk-5435",
    "text": "Main structural protein of skin, bone and tendons?",
    "options": {
-    "A": "Wahdat-ul-Shuhood",
-    "B": "Farhad",
+    "A": "Gilgit",
+    "B": "Amstel",
     "C": "Collagen",
-    "D": "Khabar-e-Ahad"
+    "D": "Tagus"
    },
    "answer": "C",
    "explanation": "Correct answer: Collagen. Vitamin C is needed to make it. Source: PMS GK PDF p.295.",
@@ -8434,9 +8456,9 @@
    "srcId": "pms-gk-5440",
    "text": "Bees visit roughly how many flowers to make one pound of honey?",
    "options": {
-    "A": "About 200,000",
-    "B": "About 500,000",
-    "C": "About 5 million",
+    "A": "36 AH",
+    "B": "About $41.6 billion",
+    "C": "Australia / Asia",
     "D": "About 2 million"
    },
    "answer": "D",
@@ -8456,9 +8478,9 @@
    "srcId": "pms-gk-5453",
    "text": "Enzymes that cut DNA at specific sequences?",
    "options": {
-    "A": "Josh Malihabadi",
-    "B": "Umm Ayman",
-    "C": "1 AH",
+    "A": "Apollo 17",
+    "B": "Distance light travels in one year",
+    "C": "Elimination of atomic weapons",
     "D": "Restriction enzymes"
    },
    "answer": "D",
@@ -8479,9 +8501,9 @@
    "text": "Populations of different species living together form a?",
    "options": {
     "A": "Community",
-    "B": "Mysore",
-    "C": "Indonesia",
-    "D": "Rivers"
+    "B": "Wazirabad",
+    "C": "Kasur",
+    "D": "Thatta"
    },
    "answer": "A",
    "explanation": "Correct answer: Community. An ecosystem is a community plus its environment. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.296.",
@@ -8500,10 +8522,10 @@
    "srcId": "pms-gk-5700",
    "text": "CRISPR-Cas9 is used to?",
    "options": {
-    "A": "Speed of ships/aircraft",
-    "B": "Liver; gallbladder",
+    "A": "Calcium oxychloride",
+    "B": "Twisting spiral design",
     "C": "Edit DNA sequences",
-    "D": "Alfred Wegener"
+    "D": "About 1/6"
    },
    "answer": "C",
    "explanation": "Correct answer: Edit DNA sequences. Doudna and Charpentier won the Nobel in 2020. Source: PMS GK PDF p.308.",
@@ -8523,9 +8545,9 @@
    "text": "Pakistan's first nuclear power plant, KANUPP (1972), is at?",
    "options": {
     "A": "Karachi",
-    "B": "KANUPP",
-    "C": "Google",
-    "D": "Ituri"
+    "B": "Ultrasonic",
+    "C": "Jupiter",
+    "D": "Distance"
    },
    "answer": "A",
    "explanation": "Correct answer: Karachi. Chashma (C-1 to C-4) and K-2/K-3 came later. Source: PMS GK PDF p.311.",
@@ -8545,9 +8567,9 @@
    "text": "Organ where urea is formed?",
    "options": {
     "A": "Liver",
-    "B": "Linguist",
-    "C": "Tanqeed",
-    "D": "President"
+    "B": "M87*",
+    "C": "Eutrophication",
+    "D": "Rhizobium"
    },
    "answer": "A",
    "explanation": "Correct answer: Liver. Urea is formed via the ornithine cycle and excreted by the kidneys. Source: PMS GK PDF p.316.",
@@ -8567,9 +8589,9 @@
    "text": "'Man is a social animal' was said by?",
    "options": {
     "A": "Aristotle",
-    "B": "Cones",
-    "C": "Antarctica",
-    "D": "Silica"
+    "B": "Ibn-e-Safi",
+    "C": "Al-Kindi",
+    "D": "Qiyas"
    },
    "answer": "A",
    "explanation": "Correct answer: Aristotle. He wrote 'Politics'. Source: PMS GK PDF p.318.",
@@ -8610,10 +8632,10 @@
    "srcId": "pms-gk-6027",
    "text": "Organ called the 'graveyard of RBCs'?",
    "options": {
-    "A": "Venezuela",
+    "A": "Musaddas",
     "B": "Spleen",
-    "C": "Latin",
-    "D": "Venice"
+    "C": "Al-Musta'sim",
+    "D": "Clifton"
    },
    "answer": "B",
    "explanation": "Correct answer: Spleen. The liver also breaks down old RBCs. Source: PMS GK PDF p.324.",
@@ -8632,10 +8654,10 @@
    "srcId": "pms-gk-6050",
    "text": "Zika virus was first identified (1947) in?",
    "options": {
-    "A": "Graphology",
+    "A": "Cedi",
     "B": "Uganda",
-    "C": "Tabuk",
-    "D": "Tajikistan"
+    "C": "Kyat",
+    "D": "Euro"
    },
    "answer": "B",
    "explanation": "Correct answer: Uganda. It is spread by Aedes mosquitoes. Source: PMS GK PDF p.325.",
@@ -8655,9 +8677,9 @@
    "text": "Organ with rods and cones?",
    "options": {
     "A": "Eye",
-    "B": "Fitnah",
-    "C": "Covalent",
-    "D": "Coal"
+    "B": "Router",
+    "C": "Kernel",
+    "D": "SaaS"
    },
    "answer": "A",
    "explanation": "Correct answer: Eye. Rods give dim-light vision and cones colour vision. Source: PMS GK PDF p.328.",
@@ -8676,10 +8698,10 @@
    "srcId": "pms-gk-6246",
    "text": "5th Heart of Asia–Istanbul Process conference (December 2015) was held in?",
    "options": {
-    "A": "Joule",
+    "A": "Swat",
     "B": "Islamabad",
-    "C": "Kidney",
-    "D": "PakSat-MM1"
+    "C": "Nishan-e-Pakistan",
+    "D": "Bang-e-Dra"
    },
    "answer": "B",
    "explanation": "Correct answer: Islamabad. The process is focused on Afghanistan. Source: PMS GK PDF p.335.",
@@ -8698,9 +8720,9 @@
    "srcId": "pms-gk-6248",
    "text": "Country certified malaria-free by the WHO in 2021?",
    "options": {
-    "A": "Interferon",
-    "B": "Rubai",
-    "C": "UNFPA",
+    "A": "KANUPP-1",
+    "B": "Yashar",
+    "C": "Doha",
     "D": "China"
    },
    "answer": "D",
@@ -8720,10 +8742,10 @@
    "srcId": "pms-gk-6264",
    "text": "World Diabetes Day?",
    "options": {
-    "A": "14 August",
-    "B": "17 November",
+    "A": "12 November",
+    "B": "15 November",
     "C": "14 November",
-    "D": "7 November"
+    "D": "17 November"
    },
    "answer": "C",
    "explanation": "Correct answer: 14 November. Banting and Best discovered insulin in 1921. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.336.",

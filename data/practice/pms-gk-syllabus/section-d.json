@@ -1,7 +1,7 @@
 {
  "section": "d",
  "title": "Environment Studies",
- "count": 323,
+ "count": 324,
  "questions": [
   {
    "id": 2283,
@@ -52,10 +52,10 @@
    "srcId": "pms-gk-2287",
    "text": "Air-pollution particles most harmful to health in Lahore's smog?",
    "options": {
-    "A": "Dirham",
-    "B": "Somoni",
+    "A": "PM10",
+    "B": "PM15",
     "C": "PM2.5",
-    "D": "Belgium"
+    "D": "PM100"
    },
    "answer": "C",
    "explanation": "Correct answer: PM2.5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 5. . They go deep into the lungs and blood. The Air Quality Index (AQI) measures pollution, and above 300 is 'hazardous'. Source: PMS GK PDF p.134.",
@@ -140,10 +140,10 @@
    "srcId": "pms-gk-2360",
    "text": "Ground-level ozone is?",
    "options": {
-    "A": "Henley Passport Index",
+    "A": "A protective layer shielding the Earth from UV",
     "B": "A harmful secondary pollutant",
-    "C": "61, the most since the Second World War",
-    "D": "Hong Kong"
+    "C": "A primary pollutant emitted directly by vehicles",
+    "D": "A naturally occurring greenhouse gas in the stratosphere"
    },
    "answer": "B",
    "explanation": "Correct answer: A harmful secondary pollutant. Ozone in the stratosphere protects us, but ground-level ozone harms the lungs and crops. Source: PMS GK PDF p.139.",
@@ -163,9 +163,9 @@
    "text": "London-type smog is chiefly?",
    "options": {
     "A": "Sulphurous smog",
-    "B": "Z.A. Bhutto",
-    "C": "Hyderabad Deccan",
-    "D": "75 lakh (Nanakshahi) rupees"
+    "B": "Photochemical smog",
+    "C": "Volcanic smog",
+    "D": "Radioactive smog"
    },
    "answer": "A",
    "explanation": "Correct answer: Sulphurous smog. Los Angeles-type smog is photochemical (NOx + VOCs + sunlight → ozone). Lahore's smog is a mix of both. Source: PMS GK PDF p.139.",
@@ -184,10 +184,10 @@
    "srcId": "pms-gk-2430",
    "text": "Ozone's chemical formula?",
    "options": {
-    "A": "Wazirabad",
-    "B": "Karachi",
+    "A": "O2",
+    "B": "O4",
     "C": "O3",
-    "D": "Islamabad"
+    "D": "CO3"
    },
    "answer": "C",
    "explanation": "Correct answer: O3. It forms when ultraviolet light splits O2. Ozone smells sharp, as near photocopiers. Source: PMS GK PDF p.143.",
@@ -228,9 +228,9 @@
    "srcId": "pms-gk-2458",
    "text": "The '3Rs' of waste management?",
    "options": {
-    "A": "Mercury and Venus",
-    "B": "About 3 × 10⁸ m/s",
-    "C": "32 / 20",
+    "A": "Refuse, Recycle, Rebuild",
+    "B": "Reuse, Repair, Reject",
+    "C": "Reduce, Reclaim, Refill",
     "D": "Reduce, Reuse, Recycle"
    },
    "answer": "D",
@@ -312,14 +312,36 @@
    "syllabusSubPoint": "ii"
   },
   {
+   "id": 2605,
+   "srcId": "pms-gk-2605",
+   "text": "'Recharge Pakistan' project aims to?",
+   "options": {
+    "A": "Build coal-fired power plants along riverbanks",
+    "B": "Use ecosystem-based measures to recharge groundwater and reduce floods",
+    "C": "Expand cotton exports by draining all wetlands",
+    "D": "Construct new motorway corridors through flood plains only"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Use ecosystem-based measures to recharge groundwater and reduce floods. It is supported by the Green Climate Fund. Source: PMS GK PDF p.152.",
+   "section": "Everyday Science · D-26 · Climate Change & Environment (PMS focus)",
+   "sources": [
+    "PMS GK PDF p.152"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Everyday Science",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i"
+  },
+  {
    "id": 2609,
    "srcId": "pms-gk-2609",
    "text": "Carbon credits traded between countries fall under Paris Agreement article?",
    "options": {
     "A": "Article 6",
-    "B": "(32/3)πr³",
-    "C": "Ubayy bin Khalaf",
-    "D": "24 days"
+    "B": "Article 2",
+    "C": "Article 4",
+    "D": "Article 9"
    },
    "answer": "A",
    "explanation": "Correct answer: Article 6. Pakistan signed its first 6.2 deal with Norway. Source: PMS GK PDF p.152.",
@@ -339,9 +361,9 @@
    "text": "Smog that troubles Lahore each winter is mainly?",
    "options": {
     "A": "Photochemical and particulate (PM2.5) pollution",
-    "B": "President's power to promulgate ordinances",
-    "C": "Bolivar",
-    "D": "Euro"
+    "B": "Industrial sulphurous smog (SO2)",
+    "C": "Volcanic ash and dust (PM10)",
+    "D": "Radioactive fallout (Cs-137)"
    },
    "answer": "A",
    "explanation": "Correct answer: Photochemical and particulate (PM2.5) pollution. 5) pollution. 5) pollution. 5) pollution. 5) pollution. 5) pollution. 5) pollution. 5) pollution. 5) pollution. 5) pollution. 5) pollution. 5) pollution. 5) pollution. 5) pollution. It is worsened by crop burning and vehicles. Source: PMS GK PDF p.152.",
@@ -558,10 +580,10 @@
    "srcId": "pms-gk-2796",
    "text": "CITES regulates?",
    "options": {
-    "A": "Mahatma Gandhi",
-    "B": "Stronger human rights oversight of artificial intelligence",
+    "A": "International trade in endangered species",
+    "B": "Marine fisheries quotas",
     "C": "International trade in endangered species",
-    "D": "National Technology Fund under the Ministry of IT"
+    "D": "Ozone-depleting chemicals"
    },
    "answer": "C",
    "explanation": "Correct answer: International trade in endangered species. It was signed in Washington. Source: PMS GK PDF p.161.",
@@ -602,10 +624,10 @@
    "srcId": "pms-gk-2798",
    "text": "UNFCCC was adopted at?",
    "options": {
-    "A": "Yen",
+    "A": "Kyoto Conference",
     "B": "Rio Earth Summit",
-    "C": "Hazrat Hafsa",
-    "D": "1 AH"
+    "C": "Paris Conference",
+    "D": "Copenhagen Summit"
    },
    "answer": "B",
    "explanation": "Correct answer: Rio Earth Summit. COPs are its annual meetings. Source: PMS GK PDF p.161.",
@@ -624,10 +646,10 @@
    "srcId": "pms-gk-2799",
    "text": "'Loss and Damage Fund' was agreed at?",
    "options": {
-    "A": "Red Sea",
+    "A": "COP26, Glasgow",
     "B": "COP27, Sharm el-Sheikh",
-    "C": "Karl Benz",
-    "D": "Miscellaneous leftover items"
+    "C": "COP28, Dubai",
+    "D": "COP21, Paris"
    },
    "answer": "B",
    "explanation": "Correct answer: COP27, Sharm el-Sheikh. It was operationalised at COP28 in Dubai. Source: PMS GK PDF p.161.",
@@ -712,10 +734,10 @@
    "srcId": "pms-gk-2803",
    "text": "El Niño refers to?",
    "options": {
-    "A": "Fiji(country island near australia)",
-    "B": "20th Asian Games, Aichi–Nagoya, Japan",
+    "A": "Cooling of the eastern Pacific Ocean",
+    "B": "Warming of the Atlantic Ocean",
     "C": "Warming of the eastern Pacific Ocean",
-    "D": "Operation Midnight Hammer"
+    "D": "Cooling of the Indian Ocean"
    },
    "answer": "C",
    "explanation": "Correct answer: Warming of the eastern Pacific Ocean. It often brings drought to South Asia. La Niña is the cooling phase. Source: PMS GK PDF p.161.",
@@ -735,9 +757,9 @@
    "text": "Smog in Lahore is worst in?",
    "options": {
     "A": "November–December",
-    "B": "9 December",
-    "C": "1 July – 30 June",
-    "D": "3 December"
+    "B": "June–July",
+    "C": "March–April",
+    "D": "August–September"
    },
    "answer": "A",
    "explanation": "Correct answer: November–December. Crop burning, vehicles and temperature inversion all contribute. Source: PMS GK PDF p.161.",
@@ -800,10 +822,10 @@
    "srcId": "pms-gk-2807",
    "text": "Gas responsible for the 'rotten egg' smell?",
    "options": {
-    "A": "Riyal",
-    "B": "Sheikh Saadi Shirazi",
+    "A": "Sulphur dioxide",
+    "B": "Ammonia",
     "C": "Hydrogen sulphide",
-    "D": "Siachen Glacier"
+    "D": "Methane"
    },
    "answer": "C",
    "explanation": "Correct answer: Hydrogen sulphide. It is toxic and found in sewers and volcanic gases. Source: PMS GK PDF p.161.",
@@ -822,9 +844,9 @@
    "srcId": "pms-gk-2808",
    "text": "Energy source in the Sun?",
    "options": {
-    "A": "Article 19A",
-    "B": "Wasim Sajjad",
-    "C": "Tribal Areas",
+    "A": "Burning of hydrogen",
+    "B": "Fission of uranium",
+    "C": "Combustion of carbon",
     "D": "Nuclear fusion of hydrogen into helium"
    },
    "answer": "D",
@@ -844,10 +866,10 @@
    "srcId": "pms-gk-2809",
    "text": "Pakistan's nuclear power plants are at?",
    "options": {
-    "A": "Calcium oxychloride",
+    "A": "Lahore (L-1) and Faisalabad (F-2)",
     "B": "Karachi (K-2, K-3) and Chashma",
-    "C": "Urban heat island effect",
-    "D": "Blood-forming tissues"
+    "C": "Karachi (K-1) and Hyderabad (H-2)",
+    "D": "Islamabad (I-2) and Multan (M-3)"
    },
    "answer": "B",
    "explanation": "Correct answer: Karachi (K-2, K-3) and Chashma. C-5 is under construction. Source: PMS GK PDF p.161.",
@@ -866,9 +888,9 @@
    "srcId": "pms-gk-2810",
    "text": "World's largest hydropower plant?",
    "options": {
-    "A": "Copper and zinc",
-    "B": "3.785 litres",
-    "C": "Zaynab and Muzoon",
+    "A": "Itaipu Dam",
+    "B": "Grand Coulee Dam",
+    "C": "Tarbela Dam",
     "D": "Three Gorges Dam"
    },
    "answer": "D",
@@ -911,9 +933,9 @@
    "text": "Net-zero means?",
    "options": {
     "A": "Balancing emissions with removals",
-    "B": "The Simla Agreement",
-    "C": "Article 89",
-    "D": "Operation Gibraltar"
+    "B": "Eliminating all emissions",
+    "C": "Doubling emissions with offsets",
+    "D": "Reducing GDP to cut emissions"
    },
    "answer": "A",
    "explanation": "Correct answer: Balancing emissions with removals. Most countries target 2050–2070. Source: PMS GK PDF p.161.",
@@ -1086,10 +1108,10 @@
    "srcId": "pms-gk-3047",
    "text": "Which layer of the Earth is liquid?",
    "options": {
-    "A": "Addis Ababa, Ethiopia",
-    "B": "Article 251",
+    "A": "Inner core",
+    "B": "Mantle",
     "C": "Outer core",
-    "D": "Article 199"
+    "D": "Crust"
    },
    "answer": "C",
    "explanation": "Correct answer: Outer core. The inner core is solid. Source: PMS GK PDF p.172.",
@@ -1306,10 +1328,10 @@
    "srcId": "pms-gk-3057",
    "text": "The 'Ring of Fire' is in which ocean?",
    "options": {
-    "A": "Asim Iftikhar Ahmad",
-    "B": "200 nautical miles",
+    "A": "Atlantic Ocean",
+    "B": "Indian Ocean",
     "C": "Pacific Ocean",
-    "D": "Adding to someone's pain"
+    "D": "Arctic Ocean"
    },
    "answer": "C",
    "explanation": "Correct answer: Pacific Ocean. Most volcanoes and earthquakes occur there. Source: PMS GK PDF p.173.",
@@ -1372,10 +1394,10 @@
    "srcId": "pms-gk-3060",
    "text": "What is 'El Niño'?",
    "options": {
-    "A": "Socrates → Plato → Aristotle → Alexander the Great",
+    "A": "Cooling of Pacific surface waters affecting global weather",
     "B": "Warming of Pacific surface waters affecting global weather",
-    "C": "Sufiyan Muqeem (Peshawar Zalmi), 22 wickets",
-    "D": "Higher pressure raises water's boiling point"
+    "C": "Warming of Atlantic surface waters causing hurricanes",
+    "D": "Seasonal reversal of monsoon winds over the Indian Ocean"
    },
    "answer": "B",
    "explanation": "Correct answer: Warming of Pacific surface waters affecting global weather. It often reduces monsoon rains over South Asia. Source: PMS GK PDF p.173.",
@@ -1417,9 +1439,9 @@
    "text": "What is the 'monsoon'?",
    "options": {
     "A": "Seasonal reversal of winds bringing heavy rain",
-    "B": "Abraham Lincoln",
-    "C": "Mikhail Gorbachev",
-    "D": "Mahatma Gandhi"
+    "B": "Permanent dry desert wind only",
+    "C": "Daily sea breeze with no rain",
+    "D": "Year-round polar airflow"
    },
    "answer": "A",
    "explanation": "Correct answer: Seasonal reversal of winds bringing heavy rain. The South Asian monsoon is July–September. Source: PMS GK PDF p.173.",
@@ -1460,10 +1482,10 @@
    "srcId": "pms-gk-3064",
    "text": "Which are the thin wispy high clouds?",
    "options": {
-    "A": "Alt+Ctrl+O",
+    "A": "Cumulus",
     "B": "Cirrus",
-    "C": "F1",
-    "D": "Talmeeh"
+    "C": "Stratus",
+    "D": "Nimbostratus"
    },
    "answer": "B",
    "explanation": "Correct answer: Cirrus. They signal changing weather. Source: PMS GK PDF p.173.",
@@ -1505,9 +1527,9 @@
    "text": "What is the 'dew point'?",
    "options": {
     "A": "Temperature at which air becomes saturated and dew forms",
-    "B": "Paris, France",
-    "C": "Emmanuelle Charpentier and Jennifer Doudna",
-    "D": "Emily said that she might leave the next day"
+    "B": "Temperature at which water boils at sea level",
+    "C": "Temperature at which air pressure is lowest",
+    "D": "Temperature at which ice melts"
    },
    "answer": "A",
    "explanation": "Correct answer: Temperature at which air becomes saturated and dew forms. Cooling below it causes condensation. Source: PMS GK PDF p.173.",
@@ -1526,9 +1548,9 @@
    "srcId": "pms-gk-3067",
    "text": "What is a 'cyclone'?",
    "options": {
-    "A": "Institute for Economics and Peace (IEP), Sydney",
-    "B": "Dark colours absorb heat, light colours reflect it",
-    "C": "Aam-ul-Feel (Year of the Elephant), about 570–571 AD",
+    "A": "A high-pressure system with outward winds",
+    "B": "A narrow tube of rotating air from cloud to ground",
+    "C": "A seasonal wind reversal over oceans",
     "D": "A low-pressure system with spiralling winds"
    },
    "answer": "D",
@@ -1570,10 +1592,10 @@
    "srcId": "pms-gk-3069",
    "text": "What is an 'anticyclone'?",
    "options": {
-    "A": "Mikhail Gorbachev",
-    "B": "Both Houses of Parliament + four Provincial Assemblies",
+    "A": "Low-pressure cyclonic storm",
+    "B": "Intertropical convergence zone",
     "C": "A high-pressure system with clear weather",
-    "D": "Mahatma Gandhi"
+    "D": "Cold front thunderstorm cluster"
    },
    "answer": "C",
    "explanation": "Correct answer: A high-pressure system with clear weather. Winds spiral outward from the centre. Source: PMS GK PDF p.173.",
@@ -1747,9 +1769,9 @@
    "text": "Which is the world's largest coral reef system?",
    "options": {
     "A": "Great Barrier Reef",
-    "B": "Hazrat Saad bin Abi Waqqas",
-    "C": "AI that interprets images and video",
-    "D": "Machine learning"
+    "B": "Belize Barrier Reef",
+    "C": "New Caledonia Barrier Reef",
+    "D": "Mesoamerican Reef"
    },
    "answer": "A",
    "explanation": "Correct answer: Great Barrier Reef. It is visible from space. Source: PMS GK PDF p.174.",
@@ -1812,9 +1834,9 @@
    "srcId": "pms-gk-3080",
    "text": "Which layer contains the ozone layer?",
    "options": {
-    "A": "Semiconductor",
-    "B": "Honey",
-    "C": "CRISPR-Cas9",
+    "A": "Troposphere",
+    "B": "Mesosphere",
+    "C": "Thermosphere",
     "D": "Stratosphere"
    },
    "answer": "D",
@@ -1923,9 +1945,9 @@
    "text": "Pakistan's largest freshwater lake?",
    "options": {
     "A": "Manchar Lake",
-    "B": "head",
-    "C": "7 h 10 min",
-    "D": "7 years"
+    "B": "Haleji Lake",
+    "C": "Rawal Lake",
+    "D": "Satpara Lake"
    },
    "answer": "A",
    "explanation": "Correct answer: Manchar Lake. Keenjhar Lake supplies water to Karachi. Source: PMS GK PDF p.181.",
@@ -2010,10 +2032,10 @@
    "srcId": "pms-gk-3222",
    "text": "Longest river in the world?",
    "options": {
-    "A": "Sophia",
-    "B": "F5",
+    "A": "Yangtze",
+    "B": "Mississippi",
     "C": "Nile",
-    "D": "Beta-carotene"
+    "D": "Congo"
    },
    "answer": "C",
    "explanation": "Correct answer: Nile. The Amazon is the largest by volume of water. The Indus is about 3,180 km long and rises in Tibet near Lake Mansarovar. Source: PMS GK PDF p.182.",
@@ -2142,10 +2164,10 @@
    "srcId": "pms-gk-3228",
    "text": "Largest continent / smallest continent?",
    "options": {
-    "A": "Mohammad Bagher Ghalibaf",
+    "A": "Africa / Australia",
     "B": "Asia / Australia",
-    "C": "GMT/UTC +5",
-    "D": "Karambar Lake"
+    "C": "North America / Antarctica",
+    "D": "Asia / Antarctica"
    },
    "answer": "B",
    "explanation": "Correct answer: Asia / Australia. Asia covers about 30% of the world's land. Source: PMS GK PDF p.182.",
@@ -2186,10 +2208,10 @@
    "srcId": "pms-gk-3230",
    "text": "Largest lake in the world by area?",
    "options": {
-    "A": "SDR 914 million",
-    "B": "Delay",
+    "A": "Lake Superior",
+    "B": "Lake Victoria",
     "C": "Caspian Sea",
-    "D": "136th out of 182"
+    "D": "Lake Baikal"
    },
    "answer": "C",
    "explanation": "Correct answer: Caspian Sea. Lake Superior is the largest freshwater lake by area, and Lake Baikal (Russia) is the deepest and oldest. Source: PMS GK PDF p.182.",
@@ -2252,9 +2274,9 @@
    "srcId": "pms-gk-3233",
    "text": "Lowest point on land?",
    "options": {
-    "A": "NASA, Roscosmos, ESA, JAXA, CSA",
-    "B": "Global Terrorism Index",
-    "C": "3 (no gold, 1 silver, 2 bronze), 31st",
+    "A": "Death Valley",
+    "B": "Qattara Depression",
+    "C": "Lake Assal",
     "D": "Dead Sea shore"
    },
    "answer": "D",
@@ -2296,10 +2318,10 @@
    "srcId": "pms-gk-3235",
    "text": "Suez Canal (1869) connects?",
    "options": {
-    "A": "Imam Muslim bin Hajjaj",
-    "B": "6 AH",
+    "A": "Red Sea and Arabian Sea",
+    "B": "Black Sea and Mediterranean Sea",
     "C": "Mediterranean Sea and Red Sea",
-    "D": "Wuquf at Arafat"
+    "D": "Persian Gulf and Mediterranean Sea"
    },
    "answer": "C",
    "explanation": "Correct answer: Mediterranean Sea and Red Sea. Egypt nationalised it in 1956, which led to the Suez Crisis. The Panama Canal (1914) connects the Atlantic and Pacific. Source: PMS GK PDF p.182.",
@@ -2340,10 +2362,10 @@
    "srcId": "pms-gk-3237",
    "text": "Great Barrier Reef is located off?",
    "options": {
-    "A": "Hazrat Abu Ubaidah bin al-Jarrah",
+    "A": "Western Australia",
     "B": "Queensland, Australia",
-    "C": "Jaun Elia",
-    "D": "One left alone and helpless"
+    "C": "Northern Territory",
+    "D": "New South Wales"
    },
    "answer": "B",
    "explanation": "Correct answer: Queensland, Australia. It is the world's largest coral reef system, threatened by bleaching from warming seas. Source: PMS GK PDF p.182.",
@@ -2472,10 +2494,10 @@
    "srcId": "pms-gk-3243",
    "text": "Longest river in Asia / Europe?",
    "options": {
-    "A": "Saadat Hasan Manto",
-    "B": "Ibn al-Nafis",
+    "A": "Yellow River / Danube",
+    "B": "Mekong / Dnieper",
     "C": "Yangtze / Volga",
-    "D": "711 AD"
+    "D": "Ganges / Rhine"
    },
    "answer": "C",
    "explanation": "Correct answer: Yangtze / Volga. The Volga flows into the Caspian Sea, and the Three Gorges Dam is on the Yangtze. Source: PMS GK PDF p.183.",
@@ -2825,9 +2847,9 @@
    "text": "Smallest country?",
    "options": {
     "A": "Vatican City",
-    "B": "Operation Neptune Spear",
-    "C": "Wind speed",
-    "D": "Shift + F3"
+    "B": "Monaco",
+    "C": "San Marino",
+    "D": "Nauru"
    },
    "answer": "A",
    "explanation": "Correct answer: Vatican City. Monaco is second smallest. Source: PMS GK PDF p.184.",
@@ -2868,10 +2890,10 @@
    "srcId": "pms-gk-3261",
    "text": "Highest plateau?",
    "options": {
-    "A": "Guglielmo Marconi",
+    "A": "Altiplano",
     "B": "Tibetan Plateau",
-    "C": "Average Earth–Sun distance",
-    "D": "About 1.5–3.5"
+    "C": "Ethiopian Highlands",
+    "D": "Colorado Plateau"
    },
    "answer": "B",
    "explanation": "Correct answer: Tibetan Plateau. Its average height is about 4,500 m. The Pamir is also called the 'Roof of the World'. Source: PMS GK PDF p.184.",
@@ -2891,9 +2913,9 @@
    "text": "Largest coral reef system?",
    "options": {
     "A": "Great Barrier Reef, Australia",
-    "B": "16th",
-    "C": "Khalida Hussain",
-    "D": "Alt + Enter"
+    "B": "Belize Barrier Reef, Belize",
+    "C": "Red Sea Coral Reef, Egypt",
+    "D": "New Caledonia Barrier Reef, France"
    },
    "answer": "A",
    "explanation": "Correct answer: Great Barrier Reef, Australia. It is threatened by bleaching. Source: PMS GK PDF p.184.",
@@ -2934,10 +2956,10 @@
    "srcId": "pms-gk-3264",
    "text": "Highest capital city (seat of government)?",
    "options": {
-    "A": "Siachen Glacier",
+    "A": "Quito, Ecuador",
     "B": "La Paz, Bolivia",
-    "C": "Article 95",
-    "D": "Saindak and Reko Diq"
+    "C": "Bogotá, Colombia",
+    "D": "Kathmandu, Nepal"
    },
    "answer": "B",
    "explanation": "Correct answer: La Paz, Bolivia. Sucre is Bolivia's constitutional capital. Source: PMS GK PDF p.184.",
@@ -2979,9 +3001,9 @@
    "text": "Longest mountain range on land / highest?",
    "options": {
     "A": "Andes / Himalayas",
-    "B": "800 g",
-    "C": "New content",
-    "D": "Internet of Things"
+    "B": "Himalayas / Andes",
+    "C": "Rockies / Alps",
+    "D": "Urals / Karakoram"
    },
    "answer": "A",
    "explanation": "Correct answer: Andes / Himalayas. Mount Everest is 8,849 m high. Source: PMS GK PDF p.184.",
@@ -3023,9 +3045,9 @@
    "text": "Highest peak of the Hindu Kush?",
    "options": {
     "A": "Tirich Mir",
-    "B": "Yawm al-'Aruba",
-    "C": "PakSat-MM1",
-    "D": "A ∩ B = ∅"
+    "B": "Noshaq",
+    "C": "Istor-o-Nal",
+    "D": "Saraghrar"
    },
    "answer": "A",
    "explanation": "Correct answer: Tirich Mir. K2 is in the Karakoram and Nanga Parbat in the Himalayas. Source: PMS GK PDF p.184.",
@@ -3133,9 +3155,9 @@
    "text": "Lake that supplies drinking water to Karachi?",
    "options": {
     "A": "Keenjhar (Kalri) Lake",
-    "B": "Glaciers' Preservation",
-    "C": "Robert Clive defeated Siraj-ud-Daula",
-    "D": "Article 50"
+    "B": "Manchar Lake",
+    "C": "Saif-ul-Malook Lake",
+    "D": "Rawal Lake"
    },
    "answer": "A",
    "explanation": "Correct answer: Keenjhar (Kalri) Lake. Haleji Lake is also in Thatta. Source: PMS GK PDF p.184.",
@@ -3198,9 +3220,9 @@
    "srcId": "pms-gk-3276",
    "text": "Thal Desert lies between?",
    "options": {
-    "A": "René Laennec",
-    "B": "About 120 days",
-    "C": "Nairobi, Kenya",
+    "A": "Ravi and Chenab",
+    "B": "Sutlej and Beas",
+    "C": "Indus and Kabul",
     "D": "Indus and Jhelum rivers"
    },
    "answer": "D",
@@ -3221,9 +3243,9 @@
    "text": "Indus River rises near?",
    "options": {
     "A": "Lake Mansarovar / Mount Kailash, Tibet",
-    "B": "Vitamin D",
-    "C": "Basel, Switzerland",
-    "D": "Louise Brown"
+    "B": "Gangotri Glacier / Gaumukh, Uttarakhand",
+    "C": "Zemu Glacier / Kangchenjunga, Sikkim",
+    "D": "Baltoro Glacier / Concordia, Baltistan"
    },
    "answer": "A",
    "explanation": "Correct answer: Lake Mansarovar / Mount Kailash, Tibet. It is about 3,180 km long and enters the Arabian Sea near Thatta. Source: PMS GK PDF p.185.",
@@ -3264,9 +3286,9 @@
    "srcId": "pms-gk-3279",
    "text": "Chenab is formed by the union of?",
    "options": {
-    "A": "Article 232",
-    "B": "Yahya Merchant",
-    "C": "National Finance Commission",
+    "A": "Beas and Sutlej",
+    "B": "Ravi and Tawi",
+    "C": "Kishanganga and Neelum",
     "D": "Chandra and Bhaga"
    },
    "answer": "D",
@@ -3331,9 +3353,9 @@
    "text": "Deosai Plains are called?",
    "options": {
     "A": "Land of Giants",
-    "B": "The Moon comes between the Sun and Earth",
-    "C": "About 343 m/s",
-    "D": "6; 8"
+    "B": "Valley of Flowers",
+    "C": "Roof of the World",
+    "D": "Land of Lakes"
    },
    "answer": "A",
    "explanation": "Correct answer: Land of Giants. 'Land of Giants' (one of the highest plateaus). They are home to Himalayan brown bears. Source: PMS GK PDF p.185.",
@@ -3352,10 +3374,10 @@
    "srcId": "pms-gk-3283",
    "text": "Largest national park in Pakistan?",
    "options": {
-    "A": "Animal foods",
+    "A": "Deosai National Park",
     "B": "Hingol National Park",
-    "C": "About 70–100 mg/dL",
-    "D": "Louis Pasteur"
+    "C": "Khunjerab National Park",
+    "D": "Margalla Hills National Park"
    },
    "answer": "B",
    "explanation": "Correct answer: Hingol National Park. It has the Princess of Hope rock and the Hinglaj temple. Source: PMS GK PDF p.185.",
@@ -3397,9 +3419,9 @@
    "text": "Pakistan's largest offshore island?",
    "options": {
     "A": "Astola Island",
-    "B": "Mars and Jupiter",
-    "C": "6.022 × 10²³",
-    "D": "Proxima Centauri"
+    "B": "Churna Island",
+    "C": "Manora Island",
+    "D": "Bhit Island"
    },
    "answer": "A",
    "explanation": "Correct answer: Astola Island. It is a marine protected area since 2017 and is also called 'Haft Talar'. Source: PMS GK PDF p.185.",
@@ -3484,10 +3506,10 @@
    "srcId": "pms-gk-3290",
    "text": "Pakistan's standard time?",
    "options": {
-    "A": "Anandamath",
-    "B": "Epicureanism",
+    "A": "UTC+5:30",
+    "B": "UTC+4",
     "C": "UTC+5",
-    "D": "Tritium"
+    "D": "UTC+6"
    },
    "answer": "C",
    "explanation": "Correct answer: UTC+5. Pakistan has used no daylight saving since 2009. Source: PMS GK PDF p.185.",
@@ -3506,10 +3528,10 @@
    "srcId": "pms-gk-3291",
    "text": "Biafo Glacier is in the?",
    "options": {
-    "A": "Bacteria",
-    "B": "Chlorination",
+    "A": "Himalayas near Kashmir",
+    "B": "Karakoram range, Gilgit-Baltistan",
     "C": "Karakoram",
-    "D": "NDCs"
+    "D": "Hindu Kush, Afghanistan"
    },
    "answer": "C",
    "explanation": "Correct answer: Karakoram. It joins the Hispar Glacier to form a long ice corridor. Source: PMS GK PDF p.185.",
@@ -3638,10 +3660,10 @@
    "srcId": "pms-gk-3297",
    "text": "Baghdad stands on the?",
    "options": {
-    "A": "Coulomb",
+    "A": "Euphrates",
     "B": "Tigris",
-    "C": "O3",
-    "D": "Ganymede"
+    "C": "Jordan River",
+    "D": "Karun River"
    },
    "answer": "B",
    "explanation": "Correct answer: Tigris. Basra is on the Shatt al-Arab. Source: PMS GK PDF p.185.",
@@ -3660,10 +3682,10 @@
    "srcId": "pms-gk-3298",
    "text": "Capitals on the Danube?",
    "options": {
-    "A": "16 years",
-    "B": "Martin Cooper",
+    "A": "Vienna, Prague, Budapest, Belgrade",
+    "B": "Berlin, Bratislava, Budapest, Belgrade",
     "C": "Vienna, Bratislava, Budapest, Belgrade",
-    "D": "Kamila Shamsie"
+    "D": "Vienna, Bratislava, Bucharest, Zagreb"
    },
    "answer": "C",
    "explanation": "Correct answer: Vienna, Bratislava, Budapest, Belgrade. The Danube flows through 10 countries. Source: PMS GK PDF p.186.",
@@ -3726,10 +3748,10 @@
    "srcId": "pms-gk-3301",
    "text": "Berlin stands on the?",
    "options": {
-    "A": "Tharparkar",
+    "A": "Mediterranean Sea",
     "B": "Spree",
-    "C": "Tagus",
-    "D": "Pacific"
+    "C": "Mekong",
+    "D": "Mississippi"
    },
    "answer": "B",
    "explanation": "Correct answer: Spree. Hamburg is on the Elbe. Source: PMS GK PDF p.186.",
@@ -3748,9 +3770,9 @@
    "srcId": "pms-gk-3302",
    "text": "Kolkata stands on the?",
    "options": {
-    "A": "Transpiration",
-    "B": "Liver",
-    "C": "Ohm",
+    "A": "Mekong",
+    "B": "Mississippi",
+    "C": "Jhelum",
     "D": "Hooghly"
    },
    "answer": "D",
@@ -3770,9 +3792,9 @@
    "srcId": "pms-gk-3303",
    "text": "Delhi stands on the?",
    "options": {
-    "A": "UAE",
-    "B": "Anandamath",
-    "C": "Epicureanism",
+    "A": "Mississippi",
+    "B": "Hooghly",
+    "C": "Ganges",
     "D": "Yamuna"
    },
    "answer": "D",
@@ -3792,10 +3814,10 @@
    "srcId": "pms-gk-3304",
    "text": "Dhaka stands on the?",
    "options": {
-    "A": "Gaza",
-    "B": "MICR",
+    "A": "Volga",
+    "B": "Chenab",
     "C": "Buriganga",
-    "D": "Modem"
+    "D": "Nile"
    },
    "answer": "C",
    "explanation": "Correct answer: Buriganga. It is part of the Ganges delta. Source: PMS GK PDF p.186.",
@@ -3814,9 +3836,9 @@
    "srcId": "pms-gk-3305",
    "text": "Lahore stands on the?",
    "options": {
-    "A": "Mazi-e-Baeed",
-    "B": "Mechanical",
-    "C": "Libya",
+    "A": "Mekong",
+    "B": "Mississippi",
+    "C": "Hooghly",
     "D": "Ravi"
    },
    "answer": "D",
@@ -3836,9 +3858,9 @@
    "srcId": "pms-gk-3306",
    "text": "Khartoum is at the confluence of?",
    "options": {
-    "A": "Hingol River",
+    "A": "Hanoi",
     "B": "Blue Nile and White Nile",
-    "C": "About Rs533,629",
+    "C": "Bangkok",
     "D": "CDU/CSU led by Friedrich Merz"
    },
    "answer": "B",
@@ -3902,10 +3924,10 @@
    "srcId": "pms-gk-3309",
    "text": "Bangkok stands on the?",
    "options": {
-    "A": "3 AH",
-    "B": "A Muslim who met a Companion",
+    "A": "Yamuna",
+    "B": "Seine",
     "C": "Chao Phraya",
-    "D": "More than 832,000"
+    "D": "North Sea"
    },
    "answer": "C",
    "explanation": "Correct answer: Chao Phraya. It is known for floating markets. Source: PMS GK PDF p.186.",
@@ -3924,10 +3946,10 @@
    "srcId": "pms-gk-3310",
    "text": "'China's Sorrow'?",
    "options": {
-    "A": "Shanghai",
-    "B": "Yangtze",
+    "A": "Ganges",
+    "B": "Thames",
     "C": "Huang He",
-    "D": "Ho Chi Minh"
+    "D": "Rio Grande"
    },
    "answer": "C",
    "explanation": "Correct answer: Huang He. It has caused devastating floods. Source: PMS GK PDF p.186.",
@@ -3990,10 +4012,10 @@
    "srcId": "pms-gk-3313",
    "text": "New Orleans stands on the?",
    "options": {
-    "A": "Beta-carotene",
-    "B": "Loam",
+    "A": "Spree",
+    "B": "Ravi",
     "C": "Mississippi",
-    "D": "Microscope"
+    "D": "Danube"
    },
    "answer": "C",
    "explanation": "Correct answer: Mississippi. St Louis is also on the Mississippi. Source: PMS GK PDF p.186.",
@@ -4056,9 +4078,9 @@
    "srcId": "pms-gk-3316",
    "text": "Montreal stands on the?",
    "options": {
-    "A": "The Houthis",
-    "B": "Jasprit Bumrah",
-    "C": "António José Seguro",
+    "A": "Seine",
+    "B": "Danube",
+    "C": "Ganges",
     "D": "St Lawrence River"
    },
    "answer": "D",
@@ -4079,7 +4101,7 @@
    "text": "Largest landlocked country?",
    "options": {
     "A": "Denmark",
-    "B": "Shenzhou-23",
+    "B": "Peso",
     "C": "Kazakhstan",
     "D": "Johannesburg"
    },
@@ -4144,7 +4166,7 @@
    "srcId": "pms-gk-3320",
    "text": "Countries enclaved within Italy?",
    "options": {
-    "A": "About 8 minutes 20 seconds",
+    "A": "Abuja",
     "B": "Pure gold",
     "C": "Vatican City and San Marino",
     "D": "Light travels faster than sound"
@@ -4210,7 +4232,7 @@
    "srcId": "pms-gk-3323",
    "text": "The five Great Lakes (HOMES)?",
    "options": {
-    "A": "622 CE",
+    "A": "London",
     "B": "Huron, Ontario, Michigan, Erie, Superior",
     "C": "Arithmetic Logic Unit",
     "D": "John McCarthy"
@@ -4254,8 +4276,8 @@
    "srcId": "pms-gk-3325",
    "text": "Smallest continent / largest?",
    "options": {
-    "A": "About 343 m/s",
-    "B": "6; 8",
+    "A": "Riyal",
+    "B": "Lira",
     "C": "CERN's Large Hadron Collider",
     "D": "Australia / Asia"
    },
@@ -4300,7 +4322,7 @@
    "options": {
     "A": "Plato",
     "B": "Hala",
-    "C": "KANUPP-1",
+    "C": "Washington, D.C.",
     "D": "Botswana"
    },
    "answer": "D",
@@ -4364,7 +4386,7 @@
    "srcId": "pms-gk-3330",
    "text": "Country containing the Equator, Tropic of Capricorn and on two hemispheres in S. America?",
    "options": {
-    "A": "O3",
+    "A": "Peso",
     "B": "Brazil",
     "C": "Ganymede",
     "D": "Osmosis"
@@ -4452,7 +4474,7 @@
    "srcId": "pms-gk-3336",
    "text": "Highest peak in Balochistan?",
    "options": {
-    "A": "Hazrat Juwairiyah",
+    "A": "Colombo",
     "B": "Qutbuddin Aibak",
     "C": "Zarghun Ghar",
     "D": "Stop the spread of nuclear weapons"
@@ -4543,7 +4565,7 @@
     "A": "Murree district",
     "B": "Tribal Areas",
     "C": "Granada, Spain",
-    "D": "Hazrat Bilal"
+    "D": "Athens"
    },
    "answer": "A",
    "explanation": "Correct answer: Murree district. It is known as the 'Queen of Hills'. Source: PMS GK PDF p.187.",
@@ -4672,7 +4694,7 @@
    "srcId": "pms-gk-3346",
    "text": "Sindh's largest lake and wetland near Jamshoro?",
    "options": {
-    "A": "LAN",
+    "A": "Warsaw",
     "B": "ENIAC",
     "C": "Tropopause",
     "D": "Manchar"
@@ -4719,7 +4741,7 @@
     "A": "France",
     "B": "Uruguay",
     "C": "Tharparkar",
-    "D": "PRSS-1"
+    "D": "Peso"
    },
    "answer": "C",
    "explanation": "Correct answer: Tharparkar. Islamkot is the hub town. Source: PMS GK PDF p.188.",
@@ -4760,9 +4782,9 @@
    "srcId": "pms-gk-3351",
    "text": "Largest and deepest ocean?",
    "options": {
-    "A": "Copper and gold",
-    "B": "Atacama Desert",
-    "C": "Arnold Raphel",
+    "A": "Danube",
+    "B": "Mediterranean Sea",
+    "C": "Mekong",
     "D": "Pacific Ocean"
    },
    "answer": "D",
@@ -4782,10 +4804,10 @@
    "srcId": "pms-gk-3352",
    "text": "Ocean shaped like the letter 'S'?",
    "options": {
-    "A": "Petroleum and LNG",
-    "B": "Removed Article 58(2)(b)",
+    "A": "Mekong",
+    "B": "Mississippi",
     "C": "Atlantic Ocean",
-    "D": "Article 184(3)"
+    "D": "Hooghly"
    },
    "answer": "C",
    "explanation": "Correct answer: Atlantic Ocean. The Mid-Atlantic Ridge runs down its middle. Source: PMS GK PDF p.188.",
@@ -4870,7 +4892,7 @@
    "srcId": "pms-gk-3356",
    "text": "Largest inland body of water (lake)?",
    "options": {
-    "A": "165 of 166",
+    "A": "Riyadh",
     "B": "Caspian Sea",
     "C": "Dick Schoof",
     "D": "Gustavo Petro"
@@ -4892,7 +4914,7 @@
    "srcId": "pms-gk-3357",
    "text": "Deepest and oldest lake?",
    "options": {
-    "A": "About 1.5–3.5",
+    "A": "Nairobi",
     "B": "Rayleigh scattering of short wavelengths",
     "C": "Magnetic north",
     "D": "Lake Baikal"
@@ -4916,7 +4938,7 @@
    "options": {
     "A": "Ghubar-e-Ayyam",
     "B": "Global Peace Index",
-    "C": "About 4.7 million",
+    "C": "Paris",
     "D": "Lake Victoria"
    },
    "answer": "D",
@@ -4961,7 +4983,7 @@
     "A": "Convex mirror",
     "B": "Ijtihad",
     "C": "Lake Titicaca",
-    "D": "K2"
+    "D": "Beijing"
    },
    "answer": "C",
    "explanation": "Correct answer: Lake Titicaca. It lies at about 3,812 m. Source: PMS GK PDF p.188.",
@@ -4983,7 +5005,7 @@
     "A": "Chief Justice Iftikhar Muhammad Chaudhry",
     "B": "New Guinea",
     "C": "Chaudhry Rahmat Ali, 'Now or Never'",
-    "D": "20.0–34.9"
+    "D": "Hanoi"
    },
    "answer": "B",
    "explanation": "Correct answer: New Guinea. Borneo is third and Madagascar fourth. Source: PMS GK PDF p.188.",
@@ -5047,7 +5069,7 @@
    "text": "'Emerald Isle'?",
    "options": {
     "A": "Ireland",
-    "B": "Binary",
+    "B": "London",
     "C": "Uracil",
     "D": "Urea"
    },
@@ -5068,7 +5090,7 @@
    "srcId": "pms-gk-3365",
    "text": "'Pearl of the Indian Ocean'?",
    "options": {
-    "A": "Hazrat Bilal",
+    "A": "Stockholm",
     "B": "Sri Lanka",
     "C": "Graphics Interchange Format",
     "D": "EU AI Act"
@@ -5090,7 +5112,7 @@
    "srcId": "pms-gk-3366",
    "text": "Largest archipelago country?",
    "options": {
-    "A": "M-3",
+    "A": "Peso",
     "B": "Nucleolus",
     "C": "Indonesia",
     "D": "Zimbabwe"
@@ -5135,9 +5157,9 @@
    "text": "Sea between Europe and Africa?",
    "options": {
     "A": "Mediterranean Sea",
-    "B": "Sir Arthur Conan Doyle",
-    "C": "The Gambia",
-    "D": "About 101"
+    "B": "Tiber",
+    "C": "Elbe",
+    "D": "Chenab"
    },
    "answer": "A",
    "explanation": "Correct answer: Mediterranean Sea. It connects to the Atlantic via the Strait of Gibraltar. Source: PMS GK PDF p.189.",
@@ -5313,7 +5335,7 @@
     "A": "Balochistan",
     "B": "Galvanometer",
     "C": "Monday",
-    "D": "POP3"
+    "D": "Rand"
    },
    "answer": "A",
    "explanation": "Correct answer: Balochistan. It is Pakistan's first Marine Protected Area (2017). Source: PMS GK PDF p.189.",
@@ -5354,7 +5376,7 @@
    "srcId": "pms-gk-3378",
    "text": "Churna Island is known for?",
    "options": {
-    "A": "175 years",
+    "A": "Yen",
     "B": "Deliberate / systematic",
     "C": "Diving and snorkelling",
     "D": "Comedian / actor"
@@ -5400,7 +5422,7 @@
    "options": {
     "A": "Gobi",
     "B": "Coulomb",
-    "C": "O3",
+    "C": "Bolivar",
     "D": "Ganymede"
    },
    "answer": "A",
@@ -5421,7 +5443,7 @@
    "text": "Kalahari Desert is in?",
    "options": {
     "A": "Botswana, Namibia and South Africa",
-    "B": "120/80 mmHg",
+    "B": "Oslo",
     "C": "Nuclear fusion of hydrogen into helium",
     "D": "Formic (methanoic) acid"
    },
@@ -5552,9 +5574,9 @@
    "srcId": "pms-gk-3387",
    "text": "Second-highest mountain?",
    "options": {
-    "A": "Ashraf Aman",
-    "B": "Wright brothers",
-    "C": "Mumtaz Mufti",
+    "A": "K3",
+    "B": "K4",
+    "C": "K5",
     "D": "K2 / Godwin-Austen"
    },
    "answer": "D",
@@ -5640,10 +5662,10 @@
    "srcId": "pms-gk-3391",
    "text": "Highest peak in Europe (commonly)?",
    "options": {
-    "A": "About 1,000–1,050 km",
+    "A": "Abuja",
     "B": "Mount Elbrus",
     "C": "C. Wright Mills",
-    "D": "Article 31"
+    "D": "Naypyidaw"
    },
    "answer": "B",
    "explanation": "Correct answer: Mount Elbrus. Mont Blanc is the highest in the Alps. Source: PMS GK PDF p.190.",
@@ -5685,7 +5707,7 @@
    "text": "Highest peak in Australia (mainland)?",
    "options": {
     "A": "Mount Kosciuszko",
-    "B": "Article 97",
+    "B": "Brasília",
     "C": "Alexander Zverev / Mirra Andreeva",
     "D": "Yair Lapid"
    },
@@ -5728,7 +5750,7 @@
    "srcId": "pms-gk-3395",
    "text": "Mountains separating Europe from Asia?",
    "options": {
-    "A": "≈101.3 kPa",
+    "A": "Seoul",
     "B": "Concave (diverging) lens",
     "C": "Dead Sea",
     "D": "Ural Mountains"
@@ -5753,7 +5775,7 @@
     "A": "Mont Blanc",
     "B": "General Muhammad Shariff",
     "C": "Kachhi plain, Bolan",
-    "D": "Among the top 5"
+    "D": "Abuja"
    },
    "answer": "A",
    "explanation": "Correct answer: Mont Blanc. It lies on the France–Italy border. Source: PMS GK PDF p.190.",
@@ -5774,7 +5796,7 @@
    "options": {
     "A": "Bosnia and Herzegovina",
     "B": "Northwest Africa",
-    "C": "732 AD",
+    "C": "Helsinki",
     "D": "Fidel Castro"
    },
    "answer": "B",
@@ -5816,7 +5838,7 @@
    "srcId": "pms-gk-3399",
    "text": "Appalachians and Rockies are in?",
    "options": {
-    "A": "Abu Bakr, Umar, Usman, Ali",
+    "A": "Washington, D.C.",
     "B": "Subscriber Identity Module",
     "C": "North America",
     "D": "Ministry of IT & Telecom"
@@ -5860,9 +5882,9 @@
    "srcId": "pms-gk-3401",
    "text": "'Sorrow of China'?",
    "options": {
-    "A": "Munshi Premchand",
-    "B": "Womesh Chunder Bonnerjee",
-    "C": "About 150 years",
+    "A": "North Sea",
+    "B": "Tiber",
+    "C": "Elbe",
     "D": "Huang He"
    },
    "answer": "D",
@@ -5882,10 +5904,10 @@
    "srcId": "pms-gk-3402",
    "text": "'Sorrow of Bengal'?",
    "options": {
-    "A": "32-bit / 128-bit",
+    "A": "Elbe",
     "B": "Damodar River",
-    "C": "About 400 km above Earth",
-    "D": "Beta cells of the pancreas"
+    "C": "Chenab",
+    "D": "Nile"
    },
    "answer": "B",
    "explanation": "Correct answer: Damodar River. The Damodar Valley Corporation (1948) was set up to control its floods. Source: PMS GK PDF p.190.",
@@ -5948,9 +5970,9 @@
    "srcId": "pms-gk-3405",
    "text": "River forming much of the US–Mexico border?",
    "options": {
-    "A": "Hazrat Umar (RA), in 17 AH",
-    "B": "Hazrat Abu Hurairah",
-    "C": "12 Rabi-ul-Awwal 11 AH",
+    "A": "Euphrates",
+    "B": "Volga",
+    "C": "Jhelum",
     "D": "Rio Grande"
    },
    "answer": "D",
@@ -5970,7 +5992,7 @@
    "srcId": "pms-gk-3406",
    "text": "Danube flows into the?",
    "options": {
-    "A": "Hazrat Maryam",
+    "A": "Riyadh",
     "B": "Black Sea",
     "C": "Non-Fungible Token",
     "D": "Google researchers"
@@ -5992,9 +6014,9 @@
    "srcId": "pms-gk-3407",
    "text": "Rhine flows into the?",
    "options": {
-    "A": "About 70–100 mg/dL",
-    "B": "Deisseroth, Hegemann and Nagel",
-    "C": "10 Tbps",
+    "A": "Seine",
+    "B": "Rio Grande",
+    "C": "Tiber",
     "D": "North Sea"
    },
    "answer": "D",
@@ -6080,7 +6102,7 @@
    "srcId": "pms-gk-3411",
    "text": "Khunjerab Pass connects?",
    "options": {
-    "A": "China's Chang'e-6",
+    "A": "Washington, D.C.",
     "B": "Pakistan (GB) and China",
     "C": "India's Balakot strike",
     "D": "Miami (Trump National Doral), USA"
@@ -6103,7 +6125,7 @@
    "text": "Bolan Pass connects?",
    "options": {
     "A": "Quetta and Sibi",
-    "B": "75 lakh (Nanakshahi) rupees",
+    "B": "Bangkok",
     "C": "Ibn Kathir",
     "D": "Habeas corpus"
    },
@@ -6124,7 +6146,7 @@
    "srcId": "pms-gk-3413",
    "text": "Lowari Pass connects?",
    "options": {
-    "A": "About 30 years",
+    "A": "Warsaw",
     "B": "Tartaric acid",
     "C": "Poet and critic",
     "D": "Dir and Chitral"
@@ -6213,7 +6235,7 @@
    "text": "Strait between India and Sri Lanka?",
    "options": {
     "A": "Palk Strait",
-    "B": "Restore the Indus River ecosystem",
+    "B": "Seoul",
     "C": "Sodium carbonate",
     "D": "The British monarch"
    },
@@ -6234,7 +6256,7 @@
    "srcId": "pms-gk-3418",
    "text": "Strait connecting the Atlantic and the Mediterranean?",
    "options": {
-    "A": "About 4.7 million",
+    "A": "Won",
     "B": "Sheikh Tamim bin Hamad Al Thani",
     "C": "Strait of Gibraltar",
     "D": "Tedros Adhanom Ghebreyesus"
@@ -6278,7 +6300,7 @@
    "srcId": "pms-gk-3420",
    "text": "Suez Canal links?",
    "options": {
-    "A": "Leonardo da Vinci",
+    "A": "Peso",
     "B": "Willis Carrier",
     "C": "Mediterranean and Red Sea",
     "D": "Nairobi, Kenya"
@@ -6300,9 +6322,9 @@
    "srcId": "pms-gk-3421",
    "text": "Ring of Fire surrounds the?",
    "options": {
-    "A": "Annulled by the Constitutional Court",
-    "B": "Idealistic but unrealistic",
-    "C": "Dick Schoof",
+    "A": "Hooghly",
+    "B": "Yamuna",
+    "C": "Seine",
     "D": "Pacific Ocean"
    },
    "answer": "D",
@@ -6347,7 +6369,7 @@
     "A": "Tarique Rahman",
     "B": "Prime Meridian",
     "C": "Peripheral immune tolerance",
-    "D": "27th Amendment"
+    "D": "Dollar"
    },
    "answer": "B",
    "explanation": "Correct answer: Prime Meridian. The International Date Line is at about 180°. Source: PMS GK PDF p.191.",
@@ -6372,7 +6394,7 @@
     "D": "About 23.5° N"
    },
    "answer": "D",
-   "explanation": "Correct answer: About 23.5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. It passes south of Pakistan, through India (Gujarat), Bangladesh and Myanmar. Karachi lies at about 24.9° N. Source: PMS GK PDF p.191.",
+   "explanation": "Correct answer: About 23.5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. 5° N. It passes south of Pakistan, through India (Gujarat), Bangladesh and Myanmar. Karachi lies at about 24.9° N. Source: PMS GK PDF p.191.",
    "section": "Geography · E-10 · World Physical Geography: Deserts, Mountains,",
    "sources": [
     "PMS GK PDF p.191"
@@ -6388,9 +6410,9 @@
    "srcId": "pms-gk-3425",
    "text": "Pakistan's standard time (PST)?",
    "options": {
-    "A": "Ctrl +;",
-    "B": "Murray River, Australia",
-    "C": "100√3 cm²",
+    "A": "GMT/UTC −5",
+    "B": "GMT/UTC +8",
+    "C": "GMT/UTC +5:30",
     "D": "GMT/UTC +5"
    },
    "answer": "D",
@@ -6432,9 +6454,9 @@
    "srcId": "pms-gk-4126",
    "text": "Pakistan approved its policy framework under which Article of the Paris Agreement (carbon markets)?",
    "options": {
-    "A": "Writ jurisdiction of the High Courts",
+    "A": "Article 62",
     "B": "Article 6",
-    "C": "Badaber near Peshawar",
+    "C": "Article 41",
     "D": "Article 89"
    },
    "answer": "B",
@@ -6498,7 +6520,7 @@
    "srcId": "pms-gk-4237",
    "text": "Mountain range separating Europe from Asia?",
    "options": {
-    "A": "About 695,081 miles",
+    "A": "Kathmandu",
     "B": "door",
     "C": "Los Angeles",
     "D": "Ural Mountains"
@@ -6522,7 +6544,7 @@
    "options": {
     "A": "Nanga Parbat",
     "B": "Thomas Hobbes",
-    "C": "Charles de Gaulle",
+    "C": "Baghdad",
     "D": "Queen Elizabeth II"
    },
    "answer": "A",
@@ -6544,7 +6566,7 @@
    "options": {
     "A": "Protium, deuterium, tritium",
     "B": "Raymond Lindeman",
-    "C": "9 kcal",
+    "C": "Hudson",
     "D": "Hingol River"
    },
    "answer": "D",
@@ -6586,9 +6608,9 @@
    "srcId": "pms-gk-4581",
    "text": "Mojave Desert is in?",
    "options": {
-    "A": "637–638 AD",
+    "A": "Peso",
     "B": "United States",
-    "C": "Hazrat Ibrahim with Hazrat Ismail",
+    "C": "Dollar",
     "D": "IBM Deep Blue"
    },
    "answer": "B",
@@ -6652,10 +6674,10 @@
    "srcId": "pms-gk-4691",
    "text": "Africa was called the 'Dark Continent' because?",
    "options": {
-    "A": "Macroscopic quantum tunnelling in electric circuits",
-    "B": "Armed forces acting in aid of civil power",
+    "A": "Europeans knew little of its interior in the 1800s",
+    "B": "It lacked railways mapped by Europeans until the 1900s",
     "C": "It was little known to Europeans in the 19th century",
-    "D": "Plants making glucose from CO₂ and water using sunlight"
+    "D": "Its heartland was poorly charted by Europeans until the 20th century"
    },
    "answer": "C",
    "explanation": "Correct answer: It was little known to Europeans in the 19th century. The phrase was used by H.M. Stanley. Source: PMS GK PDF p.258.",
@@ -6677,7 +6699,7 @@
     "A": "The Federal Cabinet / Prime Minister",
     "B": "Badaber near Peshawar",
     "C": "New Zealand",
-    "D": "26th Amendment"
+    "D": "Canberra"
    },
    "answer": "C",
    "explanation": "Correct answer: New Zealand. It is New Zealand's longest glacier. Source: PMS GK PDF p.260.",
@@ -6698,7 +6720,7 @@
    "options": {
     "A": "Practical, focused on results",
     "B": "Mont Blanc",
-    "C": "Hazrat Khadijah (RA) and Abu Talib",
+    "C": "Berlin",
     "D": "Abd al-Rahman I"
    },
    "answer": "B",
@@ -6740,9 +6762,9 @@
    "srcId": "pms-gk-5033",
    "text": "Most atmospheric ozone lies in the?",
    "options": {
-    "A": "Bombay",
-    "B": "Nvidia",
-    "C": "Marka-e-Haq",
+    "A": "Basant",
+    "B": "Dentist",
+    "C": "Mehrgarh",
     "D": "Stratosphere"
    },
    "answer": "D",
@@ -6763,9 +6785,9 @@
    "text": "Local name of the Cholistan Desert?",
    "options": {
     "A": "Rohi",
-    "B": "Lion",
-    "C": "Rekhta",
-    "D": "Rasul"
+    "B": "Ovum",
+    "C": "Indonesia",
+    "D": "Ameeran"
    },
    "answer": "A",
    "explanation": "Correct answer: Rohi. Derawar Fort is there. Thar is called 'Thar' in Sindh. Source: PMS GK PDF p.278.",
@@ -6784,9 +6806,9 @@
    "srcId": "pms-gk-5077",
    "text": "Largest lake in China?",
    "options": {
-    "A": "Hazrat Juwairiyah",
-    "B": "Third review",
-    "C": "Moti Masjid",
+    "A": "Adam Smith",
+    "B": "Aryna Sabalenka",
+    "C": "Computerised National Identity Card",
     "D": "Qinghai Lake"
    },
    "answer": "D",
@@ -6806,10 +6828,10 @@
    "srcId": "pms-gk-5132",
    "text": "Highest peak of the Salt Range?",
    "options": {
-    "A": "Chenab",
+    "A": "Amylase",
     "B": "Sakesar",
-    "C": "Kuwait",
-    "D": "Frank"
+    "C": "Myopia",
+    "D": "Histology"
    },
    "answer": "B",
    "explanation": "Correct answer: Sakesar. Khewra salt mine is in the Salt Range. Source: PMS GK PDF p.280.",
@@ -6829,9 +6851,9 @@
    "text": "Highest glacier in the world?",
    "options": {
     "A": "Khumbu Glacier",
-    "B": "Siachen Glacier",
-    "C": "Baltoro Glacier",
-    "D": "Biafo Glacier"
+    "B": "Alexander Graham Bell",
+    "C": "Hazrat Yaqub",
+    "D": "Hyderabad Kingsmen"
    },
    "answer": "A",
    "explanation": "Correct answer: Khumbu Glacier. Climbers cross the Khumbu Icefall on Everest. Source: PMS GK PDF p.280.",
@@ -6850,10 +6872,10 @@
    "srcId": "pms-gk-5190",
    "text": "Namib Desert spans?",
    "options": {
-    "A": "Khurshid Mahmud Kasuri",
-    "B": "Bano Qudsia",
+    "A": "Hingol National Park, Balochistan",
+    "B": "D. Gukesh (India)",
     "C": "Namibia, Angola and South Africa",
-    "D": "UN Security Council"
+    "D": "Brazil, Russia, India, China"
    },
    "answer": "C",
    "explanation": "Correct answer: Namibia, Angola and South Africa. It is the world's oldest desert. Source: PMS GK PDF p.283.",
@@ -6872,9 +6894,9 @@
    "srcId": "pms-gk-5225",
    "text": "Longest glacier outside the polar regions?",
    "options": {
-    "A": "NISAR",
-    "B": "Defence",
-    "C": "Quetta",
+    "A": "Humour",
+    "B": "Liver",
+    "C": "Uprising",
     "D": "Fedchenko"
    },
    "answer": "D",
@@ -6894,10 +6916,10 @@
    "srcId": "pms-gk-5264",
    "text": "Highest peak in Canada?",
    "options": {
-    "A": "Supervised learning",
-    "B": "Arabian Peninsula",
+    "A": "Thomas Hobbes",
+    "B": "Control Panel",
     "C": "Mount Logan",
-    "D": "Lake Mansarovar / Mount Kailash, Tibet"
+    "D": "Second Global Stocktake"
    },
    "answer": "C",
    "explanation": "Correct answer: Mount Logan. Denali in Alaska is North America's highest. Source: PMS GK PDF p.287.",
@@ -6916,10 +6938,10 @@
    "srcId": "pms-gk-5438",
    "text": "Photochemical smog is a ___ pollutant?",
    "options": {
-    "A": "Natural",
+    "A": "Lion",
     "B": "Secondary",
-    "C": "Tertiary",
-    "D": "Primary"
+    "C": "Dullness",
+    "D": "Cheetah"
    },
    "answer": "B",
    "explanation": "Correct answer: Secondary. It forms from nitrogen oxides and VOCs in sunlight. Source: PMS GK PDF p.295.",
@@ -6938,9 +6960,9 @@
    "srcId": "pms-gk-5543",
    "text": "Mount Mitchell, highest peak east of the Mississippi, is in the?",
    "options": {
-    "A": "OSCE",
-    "B": "Rabat",
-    "C": "Lira",
+    "A": "Hypermetropia",
+    "B": "Genetics",
+    "C": "HIV",
     "D": "Appalachians"
    },
    "answer": "D",
@@ -6960,10 +6982,10 @@
    "srcId": "pms-gk-5830",
    "text": "Mount Elbrus, Europe's highest peak, is in?",
    "options": {
-    "A": "Travelling",
-    "B": "Ilm-e-Arooz",
+    "A": "Transpiration",
+    "B": "Teflon",
     "C": "Russia",
-    "D": "Affluent"
+    "D": "Osmosis"
    },
    "answer": "C",
    "explanation": "Correct answer: Russia. Mont Blanc is the highest in the Alps. Source: PMS GK PDF p.314.",
@@ -6982,9 +7004,9 @@
    "srcId": "pms-gk-5831",
    "text": "Only continent lying in all four hemispheres?",
    "options": {
-    "A": "Melatonin",
-    "B": "Father",
-    "C": "Tungsten",
+    "A": "Haemoglobin",
+    "B": "Ism-e-Zarf",
+    "C": "Zia-ul-Haq",
     "D": "Africa"
    },
    "answer": "D",
@@ -7004,10 +7026,10 @@
    "srcId": "pms-gk-6024",
    "text": "Mount Logan, Canada's highest peak, is in?",
    "options": {
-    "A": "Pluto",
+    "A": "Mardan",
     "B": "Canada",
-    "C": "Cirrus",
-    "D": "Fe"
+    "C": "Turkmenistan",
+    "D": "Batavia"
    },
    "answer": "B",
    "explanation": "Correct answer: Canada. Denali is North America's highest. Source: PMS GK PDF p.324.",
@@ -7048,10 +7070,10 @@
    "srcId": "pms-gk-6065",
    "text": "Gas most damaging to the ozone layer?",
    "options": {
-    "A": "Justify",
+    "A": "Stratosphere",
     "B": "Chlorofluorocarbons",
-    "C": "Natality",
-    "D": "IPS"
+    "C": "Cracking",
+    "D": "Scarcity"
    },
    "answer": "B",
    "explanation": "Correct answer: Chlorofluorocarbons. The Montreal Protocol was signed in 1987. Source: PMS GK PDF p.326.",
@@ -7070,10 +7092,10 @@
    "srcId": "pms-gk-6071",
    "text": "'Desert Fox' of World War II?",
    "options": {
-    "A": "Lactic acid",
-    "B": "Type 1 diabetes",
+    "A": "Maryam Nawaz",
+    "B": "Banu Qaynuqa",
     "C": "Field Marshal Erwin Rommel",
-    "D": "Plane mirrors"
+    "D": "Air Marshal Nur Khan"
    },
    "answer": "C",
    "explanation": "Correct answer: Field Marshal Erwin Rommel. He was defeated at El Alamein. Source: PMS GK PDF p.326.",
@@ -7092,9 +7114,9 @@
    "srcId": "pms-gk-6249",
    "text": "Highest peak of the Salt Range?",
    "options": {
-    "A": "Ladakh",
-    "B": "Congo",
-    "C": "Uranium-235",
+    "A": "Ituri",
+    "B": "Tianwen-2",
+    "C": "Antimony",
     "D": "Sakesar"
    },
    "answer": "D",
