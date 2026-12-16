@@ -1,0 +1,1507 @@
+{
+  "batch": 3,
+  "idStart": 301,
+  "idEnd": 450,
+  "items": [
+    {
+      "id": 301,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Lee Jae-myung",
+        "B": "Yoon Suk Yeol",
+        "C": "Moon Jae-in",
+        "D": "Han Duck-soo"
+      }
+    },
+    {
+      "id": 302,
+      "subpoint": "a.ix",
+      "options": {
+        "A": "Maria Ressa",
+        "B": "María Corina Machado",
+        "C": "Narges Mohammadi",
+        "D": "Oleksandra Matviichuk"
+      }
+    },
+    {
+      "id": 303,
+      "subpoint": "a.ix",
+      "options": {
+        "A": "Macroscopic quantum tunnelling in superconducting circuits",
+        "B": "Attosecond pulses of light for studying electron dynamics",
+        "C": "John Clarke, Michel Devoret, John Martinis",
+        "D": "Machine learning with artificial neural networks"
+      }
+    },
+    {
+      "id": 304,
+      "subpoint": "a.ix",
+      "options": {
+        "A": "Directed evolution of enzymes and phage display",
+        "B": "Kitagawa, Robson, Yaghi",
+        "C": "Arnold, Smith and Winter for enzyme evolution",
+        "D": "Development of lithium-ion batteries"
+      }
+    },
+    {
+      "id": 305,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Daron Acemoglu, Simon Johnson and James Robinson",
+        "B": "Claudia Goldin",
+        "C": "Joel Mokyr, Philippe Aghion, Peter Howitt",
+        "D": "Ben Bernanke, Douglas Diamond and Philip Dybvig"
+      }
+    },
+    {
+      "id": 306,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Ousmane Dembélé / Aitana Bonmatí",
+        "B": "Rodri / Aitana Bonmatí",
+        "C": "Kylian Mbappé / Alexia Putellas",
+        "D": "Vinícius Júnior / Sam Kerr"
+      }
+    },
+    {
+      "id": 307,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Real Madrid",
+        "B": "Manchester City",
+        "C": "Bayern Munich",
+        "D": "Paris Saint-Germain"
+      }
+    },
+    {
+      "id": 308,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Flamengo",
+        "B": "Chelsea",
+        "C": "Manchester City",
+        "D": "Real Madrid"
+      }
+    },
+    {
+      "id": 309,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Australia beat India",
+        "B": "South Africa beat Australia",
+        "C": "India beat Australia",
+        "D": "England beat Australia"
+      }
+    },
+    {
+      "id": 310,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Pakistan",
+        "B": "India",
+        "C": "Sri Lanka",
+        "D": "Bangladesh"
+      }
+    },
+    {
+      "id": 311,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Australia",
+        "B": "England",
+        "C": "India",
+        "D": "South Africa"
+      }
+    },
+    {
+      "id": 312,
+      "subpoint": "a.i",
+      "options": {
+        "A": "13% of GDP",
+        "B": "7% of GDP",
+        "C": "5% of GDP",
+        "D": "3% of GDP"
+      }
+    },
+    {
+      "id": 313,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Kananaskis, Canada",
+        "B": "Hiroshima, Japan",
+        "C": "Apulia, Italy",
+        "D": "Elmau, Germany"
+      }
+    },
+    {
+      "id": 314,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Johannesburg, South Africa",
+        "B": "Rio de Janeiro, Brazil",
+        "C": "Kazan, Russia",
+        "D": "Xiamen, China"
+      }
+    },
+    {
+      "id": 315,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Operation Desert Storm",
+        "B": "Operation Enduring Freedom",
+        "C": "Operation Iraqi Freedom",
+        "D": "Operation Midnight Hammer"
+      }
+    },
+    {
+      "id": 316,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Sindh (Indus) and Balochistan",
+        "B": "Gilgit-Baltistan and Azad Kashmir",
+        "C": "Sindh and Balochistan only",
+        "D": "Punjab (Ravi, Sutlej, Chenab) and KP"
+      }
+    },
+    {
+      "id": 317,
+      "subpoint": "a.i",
+      "options": {
+        "A": "14%",
+        "B": "19%",
+        "C": "16%",
+        "D": "22%"
+      }
+    },
+    {
+      "id": 318,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "Juan Guaidó",
+        "B": "Nicolás Maduro",
+        "C": "Gustavo Petro",
+        "D": "Jair Bolsonaro"
+      }
+    },
+    {
+      "id": 319,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "Ferenc Gyurcsány",
+        "B": "Viktor Orbán",
+        "C": "Gordon Bajnai",
+        "D": "Péter Medgyessy"
+      }
+    },
+    {
+      "id": 320,
+      "subpoint": "a.vi",
+      "options": {
+        "A": "Viktor Orbán",
+        "B": "Klára Dobrev",
+        "C": "Ferenc Gyurcsány",
+        "D": "Péter Magyar"
+      }
+    },
+    {
+      "id": 321,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "Marcelo Rebelo de Sousa",
+        "B": "André Ventura",
+        "C": "António José Seguro",
+        "D": "Luís Montenegro"
+      }
+    },
+    {
+      "id": 322,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "Jair Bolsonaro",
+        "B": "Fernando Haddad",
+        "C": "Ciro Gomes",
+        "D": "Luiz Inácio Lula da Silva"
+      }
+    },
+    {
+      "id": 323,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "10 January 2027",
+        "B": "5 April 2026",
+        "C": "5 January 2027",
+        "D": "12 January 2027"
+      }
+    },
+    {
+      "id": 324,
+      "subpoint": "a.viii",
+      "options": {
+        "A": "Gadi Eisenkot (Yashar party), a former IDF chief: Israel Defense Forces",
+        "B": "Benny Gantz (National Unity), a former IDF chief and defence minister",
+        "C": "Naftali Bennett (Yamina), a former Prime Minister",
+        "D": "Yair Lapid (Yesh Atid), a former Prime Minister"
+      }
+    },
+    {
+      "id": 325,
+      "subpoint": "a.viii",
+      "options": {
+        "A": "Yair Lapid",
+        "B": "Israel Katz",
+        "C": "Gideon Sa'ar",
+        "D": "Eli Cohen"
+      }
+    },
+    {
+      "id": 326,
+      "subpoint": "a.ix",
+      "options": {
+        "A": "Rebeca Grynspan",
+        "B": "Amina Mohammed",
+        "C": "Volker Türk",
+        "D": "Helen Clark"
+      }
+    },
+    {
+      "id": 327,
+      "subpoint": "a.ix",
+      "options": {
+        "A": "António Guterres and Helen Clark",
+        "B": "Michelle Bachelet (Chile) and Macky Sall",
+        "C": "Kofi Annan and Boutros Boutros-Ghali",
+        "D": "Kevin Rudd and Helen Clark"
+      }
+    },
+    {
+      "id": 328,
+      "subpoint": "a.ix",
+      "options": {
+        "A": "General Assembly elects the Secretary-General without Security Council input",
+        "B": "Security Council recommends; General Assembly appoints",
+        "C": "Security Council appoints directly without General Assembly approval",
+        "D": "The outgoing Secretary-General selects the successor"
+      }
+    },
+    {
+      "id": 329,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "Zaire ebolavirus",
+        "B": "Bundibugyo virus",
+        "C": "Sudan ebolavirus",
+        "D": "Ebola Reston virus"
+      }
+    },
+    {
+      "id": 330,
+      "subpoint": "a.vi",
+      "options": {
+        "A": "March 2026",
+        "B": "April 2026",
+        "C": "June 2026",
+        "D": "May 2026"
+      }
+    },
+    {
+      "id": 331,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "26 June 2026",
+        "B": "28 June 2027",
+        "C": "28 September 2026",
+        "D": "26 August 2026"
+      }
+    },
+    {
+      "id": 332,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "Pakistan and India",
+        "B": "United States and Iran",
+        "C": "China and Russia",
+        "D": "United States and Russia"
+      }
+    },
+    {
+      "id": 333,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "14",
+        "B": "10",
+        "C": "17",
+        "D": "20"
+      }
+    },
+    {
+      "id": 334,
+      "subpoint": "a.viii",
+      "options": {
+        "A": "Ratification by the US Congress alone",
+        "B": "Approval by Iran's Majlis without UN involvement",
+        "C": "A non-binding joint press communiqué",
+        "D": "A binding UN Security Council resolution"
+      }
+    },
+    {
+      "id": 335,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "Bulgaria",
+        "B": "Croatia",
+        "C": "Romania",
+        "D": "Poland"
+      }
+    },
+    {
+      "id": 336,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "INF Treaty",
+        "B": "New START",
+        "C": "SALT II",
+        "D": "Open Skies Treaty"
+      }
+    },
+    {
+      "id": 337,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "Orange Revolution",
+        "B": "Flamingo Revolution",
+        "C": "Velvet Revolution",
+        "D": "Rose Revolution"
+      }
+    },
+    {
+      "id": 338,
+      "subpoint": "a.i",
+      "options": {
+        "A": "4.7%",
+        "B": "3.1%",
+        "C": "2.0%",
+        "D": "1.8%"
+      }
+    },
+    {
+      "id": 339,
+      "subpoint": "a.i",
+      "options": {
+        "A": "4.2%",
+        "B": "4.6%",
+        "C": "3.7%",
+        "D": "2.4%"
+      }
+    },
+    {
+      "id": 340,
+      "subpoint": "a.v",
+      "options": {
+        "A": "$1,700",
+        "B": "$1,901",
+        "C": "$2,500",
+        "D": "$3,800"
+      }
+    },
+    {
+      "id": 341,
+      "subpoint": "a.v",
+      "options": {
+        "A": "Rs 126.9 trillion",
+        "B": "Rs 253.8 trillion",
+        "C": "Rs 152.3 trillion",
+        "D": "Rs 101.5 trillion"
+      }
+    },
+    {
+      "id": 342,
+      "subpoint": "a.v",
+      "options": {
+        "A": "Middle East conflict, 2023 floods and US tariffs",
+        "B": "Middle East conflict, 2028 floods and US tariffs",
+        "C": "Middle East conflict, 2020 floods and US tariffs",
+        "D": "Middle East conflict, 2025 floods and US tariffs"
+      }
+    },
+    {
+      "id": 343,
+      "subpoint": "a.i",
+      "options": {
+        "A": "About 0.5% of GDP",
+        "B": "About 0.7% of GDP",
+        "C": "About 0.4% of GDP",
+        "D": "About 0.6% of GDP"
+      }
+    },
+    {
+      "id": 344,
+      "subpoint": "a.v",
+      "options": {
+        "A": "About $22.5 billion",
+        "B": "About $20.4 billion",
+        "C": "About $25.7 billion",
+        "D": "About $17.2 billion"
+      }
+    },
+    {
+      "id": 345,
+      "subpoint": "a.v",
+      "options": {
+        "A": "About 28.9%",
+        "B": "About 14.8%",
+        "C": "About 43.0%",
+        "D": "About 30.7%"
+      }
+    },
+    {
+      "id": 346,
+      "subpoint": "a.v",
+      "options": {
+        "A": "About 44.4 million tonnes",
+        "B": "About 44.1 million tonnes",
+        "C": "About 29.6 million tonnes",
+        "D": "About 14.8 million tonnes"
+      }
+    },
+    {
+      "id": 347,
+      "subpoint": "a.v",
+      "options": {
+        "A": "About 6.1%",
+        "B": "About 6.5%",
+        "C": "About 7.9%",
+        "D": "About 5.3%"
+      }
+    },
+    {
+      "id": 348,
+      "subpoint": "a.v",
+      "options": {
+        "A": "About $580 million",
+        "B": "About $1900 million",
+        "C": "About $480 million",
+        "D": "About $959 million"
+      }
+    },
+    {
+      "id": 349,
+      "subpoint": "a.i",
+      "options": {
+        "A": "14 August 2025",
+        "B": "1 May 2026",
+        "C": "8 May 2026",
+        "D": "12 March 2025"
+      }
+    },
+    {
+      "id": 350,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Extended Fund Facility",
+        "B": "Poverty Reduction and Growth Trust",
+        "C": "Stand-By Arrangement",
+        "D": "Resilience and Sustainability Facility"
+      }
+    },
+    {
+      "id": 351,
+      "subpoint": "a.i",
+      "options": {
+        "A": "About 12.2%",
+        "B": "About 7.2%",
+        "C": "About 9.7%",
+        "D": "About 4.9%"
+      }
+    },
+    {
+      "id": 352,
+      "subpoint": "a.ii",
+      "options": {
+        "A": "Khunjerab–Sost crossing",
+        "B": "Torkham–Landi Kotal crossing",
+        "C": "Chaman–Spin Boldak crossing",
+        "D": "Wagah–Attari crossing"
+      }
+    },
+    {
+      "id": 353,
+      "subpoint": "a.ii",
+      "options": {
+        "A": "11 Tbps",
+        "B": "4 Tbps",
+        "C": "10 Tbps",
+        "D": "9 Tbps"
+      }
+    },
+    {
+      "id": 354,
+      "subpoint": "a.xi",
+      "options": {
+        "A": "Sweden",
+        "B": "Germany",
+        "C": "Norway",
+        "D": "United Kingdom"
+      }
+    },
+    {
+      "id": 355,
+      "subpoint": "a.v",
+      "options": {
+        "A": "140th birth anniversary",
+        "B": "120th birth anniversary",
+        "C": "300th birth anniversary",
+        "D": "150th birth anniversary"
+      }
+    },
+    {
+      "id": 356,
+      "subpoint": "a.v",
+      "options": {
+        "A": "$10 billion over 10 years",
+        "B": "$24 billion over 14 years",
+        "C": "$18 billion over 8 years",
+        "D": "$20 billion over 10 years"
+      }
+    },
+    {
+      "id": 357,
+      "subpoint": "a.v",
+      "options": {
+        "A": "10 medals (2 silver, 8 bronze), no gold",
+        "B": "7 medals (2 silver, 5 bronze), no gold",
+        "C": "12 medals (4 silver, 8 bronze), no gold",
+        "D": "15 medals (3 silver, 12 bronze), no gold"
+      }
+    },
+    {
+      "id": 358,
+      "subpoint": "a.v",
+      "options": {
+        "A": "Men's hockey and women's cricket",
+        "B": "Women's team squash and men's kabaddi",
+        "C": "Men's cricket and women's hockey",
+        "D": "Men's team squash and men's cricket"
+      }
+    },
+    {
+      "id": 359,
+      "subpoint": "a.v",
+      "options": {
+        "A": "India",
+        "B": "South Korea",
+        "C": "Malaysia",
+        "D": "Japan"
+      }
+    },
+    {
+      "id": 360,
+      "subpoint": "a.v",
+      "options": {
+        "A": "Ahmed Chishti",
+        "B": "Asim Khan",
+        "C": "Waleed bin Zafar",
+        "D": "Usman Aslam"
+      }
+    },
+    {
+      "id": 361,
+      "subpoint": "a.v",
+      "options": {
+        "A": "League of Legends",
+        "B": "Mobile Legends: Bang Bang",
+        "C": "Valorant",
+        "D": "PUBG Mobile"
+      }
+    },
+    {
+      "id": 362,
+      "subpoint": "a.v",
+      "options": {
+        "A": "30th Asian Games, Aichi–Nagoya, Japan",
+        "B": "28th Asian Games, Aichi–Nagoya, Japan",
+        "C": "20th Asian Games, Aichi–Nagoya, Japan",
+        "D": "22nd Asian Games, Aichi–Nagoya, Japan"
+      }
+    },
+    {
+      "id": 363,
+      "subpoint": "a.v",
+      "options": {
+        "A": "December 2025",
+        "B": "November 2026",
+        "C": "December 2026",
+        "D": "January 2027"
+      }
+    },
+    {
+      "id": 364,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Defence expenditure, about Rs 3 trillion",
+        "B": "Federal PSDP, about Rs 1 trillion",
+        "C": "Pensions and allowances, about Rs 2 trillion",
+        "D": "Interest (mark-up) payments, about Rs 8.05 trillion"
+      }
+    },
+    {
+      "id": 365,
+      "subpoint": "a.i",
+      "options": {
+        "A": "About Rs 2 trillion (+17%), about 1.9% of GDP",
+        "B": "About Rs 6 trillion (+10%), about 1.1% of GDP",
+        "C": "About Rs 5 trillion (+20%), about 2.5% of GDP",
+        "D": "About Rs 3 trillion (+18%), about 2.1% of GDP"
+      }
+    },
+    {
+      "id": 366,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Rs 8 trillion",
+        "B": "Rs 6 trillion",
+        "C": "Rs 1 trillion",
+        "D": "Rs 2 trillion"
+      }
+    },
+    {
+      "id": 367,
+      "subpoint": "a.i",
+      "options": {
+        "A": "4% / 8.2%",
+        "B": "8% / 10.3%",
+        "C": "2% / 5.6%",
+        "D": "5% / 4.1%"
+      }
+    },
+    {
+      "id": 368,
+      "subpoint": "a.i",
+      "options": {
+        "A": "5.4% of GDP",
+        "B": "3.6% of GDP",
+        "C": "2.5% of GDP",
+        "D": "4.1% of GDP"
+      }
+    },
+    {
+      "id": 369,
+      "subpoint": "a.i",
+      "options": {
+        "A": "About Rs 10.68 trillion",
+        "B": "About Rs 11.59 trillion",
+        "C": "About Rs 15.26 trillion",
+        "D": "About Rs 7.63 trillion"
+      }
+    },
+    {
+      "id": 370,
+      "subpoint": "a.i",
+      "options": {
+        "A": "15%",
+        "B": "9%",
+        "C": "5%",
+        "D": "2%"
+      }
+    },
+    {
+      "id": 371,
+      "subpoint": "a.i",
+      "options": {
+        "A": "0.87%",
+        "B": "1.25%",
+        "C": "1.71%",
+        "D": "1.48%"
+      }
+    },
+    {
+      "id": 372,
+      "subpoint": "a.i",
+      "options": {
+        "A": "B",
+        "B": "BB-",
+        "C": "B+",
+        "D": "BB"
+      }
+    },
+    {
+      "id": 373,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Nuclear propulsion",
+        "B": "Air-Independent Propulsion",
+        "C": "Diesel-electric-only propulsion",
+        "D": "Surface-to-air missile batteries"
+      }
+    },
+    {
+      "id": 374,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Operation Zarb-e-Azb",
+        "B": "Operation Ghazab lil-Haq",
+        "C": "Operation Radd-ul-Fasaad",
+        "D": "Operation Swift Retort"
+      }
+    },
+    {
+      "id": 375,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Qatar",
+        "B": "Türkiye",
+        "C": "China",
+        "D": "Saudi Arabia"
+      }
+    },
+    {
+      "id": 376,
+      "subpoint": "a.i",
+      "options": {
+        "A": "'Justice Mission 2024'",
+        "B": "'Justice Mission 2026'",
+        "C": "'Justice Mission 2025'",
+        "D": "'Justice Mission 2027'"
+      }
+    },
+    {
+      "id": 377,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Blockading Taiwan's major ports",
+        "B": "Deterring outside intervention",
+        "C": "Seizing Taiwan's offshore islands",
+        "D": "Declaring Taiwan independence"
+      }
+    },
+    {
+      "id": 378,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Freedom Shield",
+        "B": "Han Kuang",
+        "C": "Keystone",
+        "D": "Cobra Gold"
+      }
+    },
+    {
+      "id": 379,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Bihar, Uttar Pradesh, Maharashtra, Karnataka",
+        "B": "Assam, Kerala, Tamil Nadu, West Bengal",
+        "C": "Gujarat, Rajasthan, Punjab, Haryana",
+        "D": "Odisha, Andhra Pradesh, Telangana, Jharkhand"
+      }
+    },
+    {
+      "id": 380,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Spain 1–0 Argentina (after extra time), 19 July 2026",
+        "B": "Spain 2–1 Argentina (after penalties), 19 July 2026",
+        "C": "Argentina 1–0 Spain (after extra time), 19 July 2026",
+        "D": "Spain 1–1 Argentina (Argentina win on penalties), 19 July 2026"
+      }
+    },
+    {
+      "id": 381,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "France",
+        "B": "England",
+        "C": "Brazil",
+        "D": "Germany"
+      }
+    },
+    {
+      "id": 382,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Lionel Messi",
+        "B": "Kylian Mbappé",
+        "C": "Rodri",
+        "D": "Jude Bellingham"
+      }
+    },
+    {
+      "id": 383,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Harry Kane",
+        "B": "Kylian Mbappé",
+        "C": "Erling Haaland",
+        "D": "Lamine Yamal"
+      }
+    },
+    {
+      "id": 384,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Unai Simón / Pau Cubarsí",
+        "B": "Emiliano Martínez / Jude Bellingham",
+        "C": "Gianluigi Donnarumma / Lamine Yamal",
+        "D": "Jordan Pickford / Phil Foden"
+      }
+    },
+    {
+      "id": 385,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "India beat New Zealand by 96 runs",
+        "B": "India beat Australia by 65 runs",
+        "C": "New Zealand beat India by 4 wickets",
+        "D": "Pakistan beat India by 5 wickets"
+      }
+    },
+    {
+      "id": 386,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "First to win 4 titles, first to lose a final at home",
+        "B": "First to host three consecutive T20 World Cups",
+        "C": "First to win 3 titles, first to defend it, first to win at home",
+        "D": "First team to win 2 titles without defending the crown"
+      }
+    },
+    {
+      "id": 387,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Suryakumar Yadav",
+        "B": "Virat Kohli",
+        "C": "Jasprit Bumrah",
+        "D": "Sahibzada Farhan"
+      }
+    },
+    {
+      "id": 388,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Shaheen Afridi",
+        "B": "Mitchell Starc",
+        "C": "Jasprit Bumrah",
+        "D": "Mark Wood"
+      }
+    },
+    {
+      "id": 389,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "England",
+        "B": "India",
+        "C": "South Africa",
+        "D": "Australia"
+      }
+    },
+    {
+      "id": 390,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Carlos Alcaraz",
+        "B": "Jannik Sinner",
+        "C": "Novak Djokovic",
+        "D": "Alexander Zverev"
+      }
+    },
+    {
+      "id": 391,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Aryna Sabalenka",
+        "B": "Iga Świątek",
+        "C": "Coco Gauff",
+        "D": "Elena Rybakina"
+      }
+    },
+    {
+      "id": 392,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Carlos Alcaraz / Iga Świątek",
+        "B": "Jannik Sinner / Aryna Sabalenka",
+        "C": "Alexander Zverev / Mirra Andreeva",
+        "D": "Novak Djokovic / Coco Gauff"
+      }
+    },
+    {
+      "id": 393,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Carlos Alcaraz / Iga Świątek",
+        "B": "Alexander Zverev / Aryna Sabalenka",
+        "C": "Jannik Sinner / Linda Nosková",
+        "D": "Novak Djokovic / Mirra Andreeva"
+      }
+    },
+    {
+      "id": 394,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Carlos Alcaraz",
+        "B": "Alexander Zverev",
+        "C": "Jannik Sinner",
+        "D": "Novak Djokovic"
+      }
+    },
+    {
+      "id": 395,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "12",
+        "B": "5",
+        "C": "7",
+        "D": "3"
+      }
+    },
+    {
+      "id": 396,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Norway",
+        "B": "Germany",
+        "C": "United States",
+        "D": "Canada"
+      }
+    },
+    {
+      "id": 397,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Simen Hegstad Krüger",
+        "B": "Ole Einar Bjørndalen",
+        "C": "Petter Northug Jr.",
+        "D": "Johannes Høsflot Klæbo"
+      }
+    },
+    {
+      "id": 398,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "18 golds",
+        "B": "16 golds",
+        "C": "12 golds",
+        "D": "6 golds"
+      }
+    },
+    {
+      "id": 399,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Ukrainian civil society and human rights defenders",
+        "B": "International Criminal Court and its officials",
+        "C": "European Court of Human Rights",
+        "D": "UN Human Rights Council rapporteurs"
+      }
+    },
+    {
+      "id": 400,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "European Commission",
+        "B": "European Parliament",
+        "C": "European Council",
+        "D": "Council of Europe"
+      }
+    },
+    {
+      "id": 401,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Architects of AI",
+        "B": "Donald Trump",
+        "C": "Volodymyr Zelenskyy",
+        "D": "Climate activists"
+      }
+    },
+    {
+      "id": 402,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Red Bull Racing",
+        "B": "Mercedes",
+        "C": "Ferrari",
+        "D": "McLaren"
+      }
+    },
+    {
+      "id": 403,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Sahibzada Farhan",
+        "B": "Babar Azam",
+        "C": "Mohammad Rizwan",
+        "D": "Fakhar Zaman"
+      }
+    },
+    {
+      "id": 404,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Peshawar Zalmi",
+        "B": "Lahore Qalandars",
+        "C": "Islamabad United",
+        "D": "Karachi Kings"
+      }
+    },
+    {
+      "id": 405,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Quetta Gladiators",
+        "B": "Lahore Qalandars",
+        "C": "Hyderabad Kingsmen",
+        "D": "Multan Sultans"
+      }
+    },
+    {
+      "id": 406,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Shaheen Afridi",
+        "B": "Babar Azam",
+        "C": "Mohammad Rizwan",
+        "D": "Shadab Khan"
+      }
+    },
+    {
+      "id": 407,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Abbas Afridi",
+        "B": "Shaheen Afridi",
+        "C": "Naseem Shah",
+        "D": "Sufiyan Muqeem"
+      }
+    },
+    {
+      "id": 408,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Babar Azam",
+        "B": "Aaron Hardie",
+        "C": "Sufiyan Muqeem",
+        "D": "Shaheen Afridi"
+      }
+    },
+    {
+      "id": 409,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Saim Ayub",
+        "B": "Hunain Shah",
+        "C": "Azam Khan",
+        "D": "Haseebullah Khan"
+      }
+    },
+    {
+      "id": 410,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Netherlands",
+        "B": "Germany",
+        "C": "Belgium",
+        "D": "Australia"
+      }
+    },
+    {
+      "id": 411,
+      "subpoint": "a.i",
+      "options": {
+        "A": "1971, 1978, 1982, 1998",
+        "B": "1971, 1978, 1982, 1994",
+        "C": "1971, 1978, 1982, 1990",
+        "D": "1971, 1978, 1982, 1999"
+      }
+    },
+    {
+      "id": 412,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Belgium and the Netherlands",
+        "B": "India and Pakistan",
+        "C": "Australia and New Zealand",
+        "D": "Germany and Spain"
+      }
+    },
+    {
+      "id": 413,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Argentina",
+        "B": "Netherlands",
+        "C": "Australia",
+        "D": "England"
+      }
+    },
+    {
+      "id": 414,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "Pete Conrad, Alan Bean and Richard Gordon",
+        "B": "Reid Wiseman, Victor Glover, Christina Koch (NASA) and Jeremy Hansen",
+        "C": "Frank Borman, James Lovell and William Anders",
+        "D": "Neil Armstrong, Buzz Aldrin and Michael Collins"
+      }
+    },
+    {
+      "id": 415,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "Farthest humans have travelled from Earth",
+        "B": "First crewed lunar landing",
+        "C": "First spacewalk from an American spacecraft",
+        "D": "First docking in Earth orbit"
+      }
+    },
+    {
+      "id": 416,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "Integrity",
+        "B": "Endurance",
+        "C": "Discovery",
+        "D": "Odyssey"
+      }
+    },
+    {
+      "id": 417,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "About 350,000 miles",
+        "B": "About 1,400,000 miles",
+        "C": "About 490,000 miles",
+        "D": "About 695,081 miles"
+      }
+    },
+    {
+      "id": 418,
+      "subpoint": "a.ix",
+      "options": {
+        "A": "Han Kang",
+        "B": "Louise Glück",
+        "C": "Jon Fosse",
+        "D": "Anne Carson"
+      }
+    },
+    {
+      "id": 419,
+      "subpoint": "a.ix",
+      "options": {
+        "A": "Maria Ressa",
+        "B": "International Atomic Energy Agency",
+        "C": "Doctors Without Borders",
+        "D": "Navi Pillay"
+      }
+    },
+    {
+      "id": 420,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Svante Pääbo",
+        "B": "Deisseroth, Hegemann and Nagel",
+        "C": "David Julius and Ardem Patapoutian",
+        "D": "Katalin Karikó and Drew Weissman"
+      }
+    },
+    {
+      "id": 421,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Gravitational waves from merging black holes",
+        "B": "Climate and economic growth modelling",
+        "C": "Superconductivity in twisted bilayer graphene",
+        "D": "Neutrino astronomy"
+      }
+    },
+    {
+      "id": 422,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Directed evolution of enzymes",
+        "B": "Metal-organic frameworks for gas storage",
+        "C": "Lithium-ion battery electrodes",
+        "D": "Non-linear effects and autocatalysis in asymmetric synthesis"
+      }
+    },
+    {
+      "id": 423,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Daron Acemoglu, Simon Johnson and James Robinson",
+        "B": "Claudia Goldin",
+        "C": "Ben Bernanke, Douglas Diamond and Philip Dybvig",
+        "D": "Robert Hall and Michael Woodford"
+      }
+    },
+    {
+      "id": 424,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "2 bronze",
+        "B": "1 bronze",
+        "C": "3 medals (1 silver, 2 bronze)",
+        "D": "2 silver, no bronze"
+      }
+    },
+    {
+      "id": 425,
+      "subpoint": "a.xii",
+      "options": {
+        "A": "Fatima Zahra",
+        "B": "Mary Kom",
+        "C": "Nicola Adams",
+        "D": "Lauren Price"
+      }
+    },
+    {
+      "id": 426,
+      "subpoint": "a.i",
+      "options": {
+        "A": "Arshad Nadeem",
+        "B": "Rumesh Pathirage",
+        "C": "Neeraj Chopra",
+        "D": "Anderson Peters"
+      }
+    },
+    {
+      "id": 427,
+      "subpoint": "a.i",
+      "options": {
+        "A": "England",
+        "B": "Australia",
+        "C": "Canada",
+        "D": "India"
+      }
+    },
+    {
+      "id": 428,
+      "subpoint": "a.vi",
+      "options": {
+        "A": "Dubai, UAE",
+        "B": "Sharm el-Sheikh, Egypt",
+        "C": "Baku, Azerbaijan",
+        "D": "Antalya, Türkiye"
+      }
+    },
+    {
+      "id": 429,
+      "subpoint": "a.vi",
+      "options": {
+        "A": "The Glasgow Climate Pact",
+        "B": "The 'Antalya Pact'",
+        "C": "The Dubai Consensus on climate finance",
+        "D": "The Global Stocktake decision"
+      }
+    },
+    {
+      "id": 430,
+      "subpoint": "a.vi",
+      "options": {
+        "A": "Glasgow, United Kingdom",
+        "B": "Marrakech, Morocco",
+        "C": "Katowice, Poland",
+        "D": "Belém, Brazil"
+      }
+    },
+    {
+      "id": 431,
+      "subpoint": "a.vi",
+      "options": {
+        "A": "Fiji(country island near australia)",
+        "B": "Bonn, Germany",
+        "C": "Abu Dhabi, UAE",
+        "D": "Geneva, Switzerland"
+      }
+    },
+    {
+      "id": 432,
+      "subpoint": "a.vi",
+      "options": {
+        "A": "150",
+        "B": "194",
+        "C": "170",
+        "D": "290"
+      }
+    },
+    {
+      "id": 433,
+      "subpoint": "a.xi",
+      "options": {
+        "A": "COP33",
+        "B": "COP32",
+        "C": "COP31",
+        "D": "COP35"
+      }
+    },
+    {
+      "id": 434,
+      "subpoint": "a.xi",
+      "options": {
+        "A": "Astana, Kazakhstan",
+        "B": "Bishkek, Kyrgyzstan",
+        "C": "Tianjin, China",
+        "D": "Dushanbe, Tajikistan"
+      }
+    },
+    {
+      "id": 435,
+      "subpoint": "a.xi",
+      "options": {
+        "A": "India",
+        "B": "China",
+        "C": "Russia",
+        "D": "Pakistan"
+      }
+    },
+    {
+      "id": 436,
+      "subpoint": "a.xi",
+      "options": {
+        "A": "Islamabad",
+        "B": "Lahore",
+        "C": "Karachi",
+        "D": "Urumqi"
+      }
+    },
+    {
+      "id": 437,
+      "subpoint": "a.xi",
+      "options": {
+        "A": "16",
+        "B": "12",
+        "C": "15",
+        "D": "10"
+      }
+    },
+    {
+      "id": 438,
+      "subpoint": "a.xi",
+      "options": {
+        "A": "Iran",
+        "B": "India",
+        "C": "Pakistan",
+        "D": "Belarus"
+      }
+    },
+    {
+      "id": 439,
+      "subpoint": "a.xi",
+      "options": {
+        "A": "Shanghai",
+        "B": "Beijing",
+        "C": "St Petersburg",
+        "D": "Almaty"
+      }
+    },
+    {
+      "id": 440,
+      "subpoint": "a.xi",
+      "options": {
+        "A": "Kazan, Russia",
+        "B": "New Delhi, India",
+        "C": "Johannesburg, South Africa",
+        "D": "Brasília, Brazil"
+      }
+    },
+    {
+      "id": 441,
+      "subpoint": "a.xi",
+      "options": {
+        "A": "India",
+        "B": "China",
+        "C": "Russia",
+        "D": "Brazil"
+      }
+    },
+    {
+      "id": 442,
+      "subpoint": "a.xi",
+      "options": {
+        "A": "17",
+        "B": "11",
+        "C": "13",
+        "D": "7"
+      }
+    },
+    {
+      "id": 443,
+      "subpoint": "a.xi",
+      "options": {
+        "A": "Kazan, Russia",
+        "B": "Rio de Janeiro, Brazil",
+        "C": "Johannesburg, South Africa",
+        "D": "Xiamen, China"
+      }
+    },
+    {
+      "id": 444,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "Dennis Francis",
+        "B": "Philemon Yang",
+        "C": "Csaba Kőrösi",
+        "D": "Khalilur Rahman"
+      }
+    },
+    {
+      "id": 445,
+      "subpoint": "a.xif",
+      "options": {
+        "A": "Dennis Francis",
+        "B": "Annalena Baerbock",
+        "C": "Philemon Yang",
+        "D": "Volkan Bozkır"
+      }
+    },
+    {
+      "id": 446,
+      "subpoint": "a.iv",
+      "options": {
+        "A": "Summit of the Future: multilateral solutions for a better tomorrow",
+        "B": "Restoring trust, managing transformation: a UN that delivers for all",
+        "C": "Peace for all, dignity for all",
+        "D": "Building trust in a fractured world"
+      }
+    },
+    {
+      "id": 447,
+      "subpoint": "a.ix",
+      "options": {
+        "A": "31 March 2026",
+        "B": "28 December 2026",
+        "C": "31 December 2026",
+        "D": "28 February 2026"
+      }
+    },
+    {
+      "id": 448,
+      "subpoint": "a.xi",
+      "options": {
+        "A": "13 August 2025",
+        "B": "15 January 2025",
+        "C": "19 December 2024",
+        "D": "13 November 2025"
+      }
+    },
+    {
+      "id": 449,
+      "subpoint": "a.xi",
+      "options": {
+        "A": "Supreme Judicial Council",
+        "B": "Federal Constitutional Court",
+        "C": "Federal Shariat Court",
+        "D": "Supreme Court of Pakistan"
+      }
+    },
+    {
+      "id": 450,
+      "subpoint": "a.xi",
+      "options": {
+        "A": "Justice Aminuddin Khan",
+        "B": "Justice Qazi Faez Isa",
+        "C": "Justice Munir Ahmad Khan",
+        "D": "Justice Yahya Afridi"
+      }
+    }
+  ]
+}
