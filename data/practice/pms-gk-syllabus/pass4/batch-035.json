@@ -1,1657 +1,1507 @@
 {
-  "batch": 35,
-  "idStart": 5101,
-  "idEnd": 5250,
-  "items": [
-    {
-      "id": 5101,
-      "subpoint": "k.all",
-      "options": {
-        "A": "Solar eclipse",
-        "B": "Qutb-ud-din Aibak",
-        "C": "To make false promises",
-        "D": "Wah Cantt"
-      },
-      "explanation": "Correct answer: Solar eclipse. Namaz-e-Khusoof is for a lunar eclipse. Source: PMS GK PDF p.279."
-    },
-    {
-      "id": 5102,
-      "subpoint": "k.all",
-      "options": {
-        "A": "3",
-        "B": "8",
-        "C": "13",
-        "D": "-2"
-      },
-      "explanation": "Correct answer: 8. They include the poor, the needy, debtors and wayfarers. Source: PMS GK PDF p.279."
-    },
-    {
-      "id": 5103,
-      "subpoint": "k.all",
-      "options": {
-        "A": "Hayatullah Ansari",
-        "B": "United Arab Emirates",
-        "C": "Hazrat Ali",
-        "D": "Sheikh Ahmad Sirhindi"
-      },
-      "explanation": "Correct answer: Hazrat Ali. Hazrat Abbas and Usama helped. Source: PMS GK PDF p.279."
-    },
-    {
-      "id": 5104,
-      "subpoint": "k.all",
-      "options": {
-        "A": "Wasim Sajjad",
-        "B": "Surah At-Tawbah",
-        "C": "Aswad Ansi",
-        "D": "Nur-ud-din Muhammad Salim"
-      },
-      "explanation": "Correct answer: Surah At-Tawbah. It was built by hypocrites and demolished after Tabuk. Source: PMS GK PDF p.279."
-    },
-    {
-      "id": 5105,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Hazrat Zaid bin Harithah",
-        "B": "General Sir Frank Messervy",
-        "C": "Hazrat Khalid bin Walid",
-        "D": "Harun al-Rashid and especially al-Ma'mun"
-      },
-      "explanation": "Correct answer: Hazrat Zaid bin Harithah. Ja'far and then Abdullah bin Rawaha took over, followed by Khalid. Source: PMS GK PDF p.279."
-    },
-    {
-      "id": 5106,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Tagus",
-        "B": "Spree",
-        "C": "Mehr-e-Mu'ajjal",
-        "D": "Ganges–Brahmaputra"
-      },
-      "explanation": "Correct answer: Mehr-e-Mu'ajjal. Mehr-e-Muwajjal is deferred. Source: PMS GK PDF p.279."
-    },
-    {
-      "id": 5107,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Marie Curie",
-        "B": "Péter Magyar / António José Seguro",
-        "C": "Hazrat Sa'd bin Mu'adh",
-        "D": "Manila / the Philippines"
-      },
-      "explanation": "Correct answer: Hazrat Sa'd bin Mu'adh. This followed the Battle of the Trench. Source: PMS GK PDF p.279."
-    },
-    {
-      "id": 5108,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Rajab Ali Baig Suroor",
-        "B": "Asghar Sodai",
-        "C": "Sarojini Naidu",
-        "D": "Vladimir Lenin"
-      },
-      "explanation": "Correct answer: Vladimir Lenin. Stalin succeeded him in 1924. Source: PMS GK PDF p.279."
-    },
-    {
-      "id": 5109,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "2",
-        "B": "7",
-        "C": "12",
-        "D": "-3"
-      },
-      "explanation": "Correct answer: 7. There are 5 players on court. Source: PMS GK PDF p.279."
-    },
-    {
-      "id": 5110,
-      "subpoint": "a.xi",
-      "options": {
-        "A": "Krona / krone",
-        "B": "Tipu Sultan was killed at Seringapatam",
-        "C": "Bosnia and Herzegovina",
-        "D": "Stop the spread of nuclear weapons"
-      },
-      "explanation": "Correct answer: Stop the spread of nuclear weapons. Pakistan, India and Israel have never signed it. Source: PMS GK PDF p.279."
-    },
-    {
-      "id": 5111,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Smallpox",
-        "B": "Linguist",
-        "C": "Mardan",
-        "D": "Turkmenistan"
-      },
-      "explanation": "Correct answer: Linguist. He developed the idea of 'Universal Grammar'. Source: PMS GK PDF p.279."
-    },
-    {
-      "id": 5112,
-      "subpoint": "a.ix",
-      "options": {
-        "A": "Ushr",
-        "B": "Smallpox",
-        "C": "Himala",
-        "D": "Geneva"
-      },
-      "explanation": "Correct answer: Geneva. Henry Dunant founded it in 1863. It has won the Nobel Peace Prize three times. Source: PMS GK PDF p.279."
-    },
-    {
-      "id": 5113,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "General Sahir Shamshad Mirza",
-        "B": "Margaret Thatcher",
-        "C": "General Muhammad Shariff",
-        "D": "General Douglas Gracey"
-      },
-      "explanation": "Correct answer: Margaret Thatcher. Benazir Bhutto was the first woman PM of a Muslim-majority country (1988). Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5114,
-      "subpoint": "f.i",
-      "options": {
-        "A": "Central Treaty Organization",
-        "B": "Andes / Himalayas",
-        "C": "Total internal reflection of light",
-        "D": "Outer core"
-      },
-      "explanation": "Correct answer: Central Treaty Organization. It was the Baghdad Pact (1955) until 1959 and was dissolved in 1979. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5115,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "1900 Antwerp",
-        "B": "1915 Antwerp",
-        "C": "1910 Antwerp",
-        "D": "1920 Antwerp"
-      },
-      "explanation": "Correct answer: 1920 Antwerp. It was designed by Coubertin in 1913 and unveiled in 1914. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5116,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Mirat-ul-Uroos",
-        "B": "Smallpox",
-        "C": "Mardan",
-        "D": "Acrophobia"
-      },
-      "explanation": "Correct answer: Acrophobia. Claustrophobia is fear of enclosed spaces and hydrophobia fear of water. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5117,
-      "subpoint": "h.i",
-      "options": {
-        "A": "1977",
-        "B": "1981",
-        "C": "1979",
-        "D": "1974"
-      },
-      "explanation": "Correct answer: 1979. He shared it with Glashow and Weinberg. He was the first Pakistani Nobel laureate. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5118,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "James Chadwick",
-        "B": "Surah At-Tawbah",
-        "C": "Hyderabad Deccan",
-        "D": "Keir Starmer"
-      },
-      "explanation": "Correct answer: Hyderabad Deccan. He was a famous orator of the Muslim League. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5119,
-      "subpoint": "a.xi",
-      "options": {
-        "A": "Press for a separate Muslim homeland",
-        "B": "Mexican dwarf wheat",
-        "C": "Bones and teeth",
-        "D": "Platypus and echidna"
-      },
-      "explanation": "Correct answer: Press for a separate Muslim homeland. It followed the collapse of the Cabinet Mission Plan. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5120,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Sheikh Mujib-ur-Rahman",
-        "B": "Hazrat Juwairiyah",
-        "C": "Nicușor Dan",
-        "D": "Rajab Ali Baig Suroor"
-      },
-      "explanation": "Correct answer: Sheikh Mujib-ur-Rahman. It demanded provincial autonomy. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5121,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Ayub Khan",
-        "B": "World Food Day",
-        "C": "Tarique Rahman",
-        "D": "Burkina Faso"
-      },
-      "explanation": "Correct answer: Ayub Khan. It had 80,000 members who acted as an electoral college. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5122,
-      "subpoint": "a.xi",
-      "options": {
-        "A": "General Douglas Gracey",
-        "B": "General Sahir Shamshad Mirza",
-        "C": "Justice Sir Abdul Rashid",
-        "D": "Sir Cyril Radcliffe"
-      },
-      "explanation": "Correct answer: Justice Sir Abdul Rashid. He later became Pakistan's first Chief Justice. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5123,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Mississippi",
-        "B": "Second",
-        "C": "Amstel",
-        "D": "Chile"
-      },
-      "explanation": "Correct answer: Second. Messervy was first, and Ayub Khan third and the first Pakistani. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5124,
-      "subpoint": "a.xi",
-      "options": {
-        "A": "April 2009",
-        "B": "April 2011",
-        "C": "April 2008",
-        "D": "April 2010"
-      },
-      "explanation": "Correct answer: April 2010. It restored the parliamentary system. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5125,
-      "subpoint": "a.ix",
-      "options": {
-        "A": "17",
-        "B": "12",
-        "C": "22",
-        "D": "7"
-      },
-      "explanation": "Correct answer: 17. She is the youngest laureate and shared the prize with Kailash Satyarthi. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5126,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "1950",
-        "B": "1954",
-        "C": "1947",
-        "D": "1952"
-      },
-      "explanation": "Correct answer: 1952. Gas supply began in 1955. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5127,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Separate electorates",
-        "B": "Blue whale",
-        "C": "Nairobi, Kenya",
-        "D": "Krona / krone"
-      },
-      "explanation": "Correct answer: Separate electorates. The Nehru Report later rejected the proposals. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5128,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Husain Haqqani",
-        "B": "Pisa, Italy",
-        "C": "Arctic Ocean",
-        "D": "Giza, Egypt"
-      },
-      "explanation": "Correct answer: Pisa, Italy. Galileo is said to have done falling-body experiments there. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5129,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "November 1996",
-        "B": "November 1997",
-        "C": "November 1998",
-        "D": "November 1995"
-      },
-      "explanation": "Correct answer: November 1997. It was built by Daewoo. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5130,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Rasul",
-        "B": "Kyoto",
-        "C": "Bureaucracy",
-        "D": "Galaxy"
-      },
-      "explanation": "Correct answer: Rasul. Barrages on the Indus include Jinnah, Chashma, Taunsa, Guddu, Sukkur and Kotri. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5131,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "A New World",
-        "B": "Minto–Morley Reforms",
-        "C": "Moti Masjid",
-        "D": "Sir Abdul Rashid"
-      },
-      "explanation": "Correct answer: Moti Masjid. It was built under Shah Jahan. A Moti Masjid also stands in Agra Fort. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5132,
-      "subpoint": "d.i",
-      "options": {
-        "A": "Amylase",
-        "B": "Sakesar",
-        "C": "Myopia",
-        "D": "Histology"
-      },
-      "explanation": "Correct answer: Sakesar. Khewra salt mine is in the Salt Range. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5133,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Nevada, USA",
-        "B": "California, USA",
-        "C": "Reduce, Reuse, Recycle",
-        "D": "Utah, USA"
-      },
-      "explanation": "Correct answer: Utah, USA. It is the largest salt lake in the Western Hemisphere. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5134,
-      "subpoint": "d.i",
-      "options": {
-        "A": "Khumbu Glacier",
-        "B": "Alexander Graham Bell",
-        "C": "Hazrat Yaqub",
-        "D": "Hyderabad Kingsmen"
-      },
-      "explanation": "Correct answer: Khumbu Glacier. Climbers cross the Khumbu Icefall on Everest. Source: PMS GK PDF p.280."
-    },
-    {
-      "id": 5135,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Karachi, Port Qasim and Gwadar",
-        "B": "Violet, Indigo, Blue, Green, Yellow, Orange, Red",
-        "C": "Demis Hassabis & John Jumper",
-        "D": "Giza, Egypt"
-      },
-      "explanation": "Correct answer: Karachi, Port Qasim and Gwadar. Port Qasim was opened in 1980. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5136,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Femoral artery",
-        "B": "Radial artery",
-        "C": "Brachial artery",
-        "D": "Very fussy about detail or cleanliness"
-      },
-      "explanation": "Correct answer: Brachial artery. The pulse is usually felt at the radial artery. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5137,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Walter Hunt",
-        "B": "Khalilur Rahman",
-        "C": "Johannes Kepler",
-        "D": "Mauna Loa"
-      },
-      "explanation": "Correct answer: Johannes Kepler. His first law says orbits are ellipses. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5138,
-      "subpoint": "b.iii",
-      "options": {
-        "A": "Epicureanism",
-        "B": "Jasmine",
-        "C": "Kakul",
-        "D": "Anthracite"
-      },
-      "explanation": "Correct answer: Anthracite. Thar coal is lignite, which is low grade. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5139,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Council of Common Interests",
-        "B": "Norwegian Academy of Science and Letters",
-        "C": "Taiyuan Satellite Launch Centre (Shanxi)",
-        "D": "Rayleigh scattering of short wavelengths"
-      },
-      "explanation": "Correct answer: Rayleigh scattering of short wavelengths. Sunsets look red because light travels a longer path. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5140,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Asif Ali Zardari",
-        "B": "Shahbaz Ahmad",
-        "C": "Linus Torvalds",
-        "D": "Michel Foucault"
-      },
-      "explanation": "Correct answer: Linus Torvalds. Linux is open source. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5141,
-      "subpoint": "f.ii",
-      "options": {
-        "A": "Joint Photographic Experts Group",
-        "B": "Network hardware (NIC), permanently",
-        "C": "Ctrl + Shift + =",
-        "D": "Mount Kosciuszko"
-      },
-      "explanation": "Correct answer: Ctrl + Shift + =. Ctrl + = gives subscript. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5142,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Farhad",
-        "B": "Nylon",
-        "C": "Spam",
-        "D": "SiO₂"
-      },
-      "explanation": "Correct answer: Spam. Phishing is malicious email. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5143,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "0.00008",
-        "B": "0.00005",
-        "C": "0.00006",
-        "D": "0.00004"
-      },
-      "explanation": "Correct answer: 0.00006. 00006. 00006. 00006. 00006. 00006. 00006. 00006. 00006. 00006. 00006. 00006. 00006. 00006. 3 × 2 = 6, with 5 decimal places. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5144,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "−47",
-        "B": "−60",
-        "C": "−49",
-        "D": "−50"
-      },
-      "explanation": "Correct answer: −50. a + 14d = 20 − 70. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5145,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "109",
-        "B": "119",
-        "C": "104",
-        "D": "114"
-      },
-      "explanation": "Correct answer: 114. The numbers are 19 and 6. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5146,
-      "subpoint": "g.i",
-      "options": {
-        "A": "4: 23",
-        "B": "2: 21",
-        "C": "12: 31",
-        "D": "2: 18"
-      },
-      "explanation": "Correct answer: 2: 21. 7 feet is 84 inches. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5147,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Gabriel's wing",
-        "B": "door",
-        "C": "Methyl isocyanate",
-        "D": "White blood cells"
-      },
-      "explanation": "Correct answer: door. It means avoiding poverty. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5148,
-      "subpoint": "i.all",
-      "options": {
-        "A": "Ladakh",
-        "B": "Borneo",
-        "C": "Muzaffarabad",
-        "D": "Fashion"
-      },
-      "explanation": "Correct answer: Fashion. 'In vogue' means popular. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5149,
-      "subpoint": "i.all",
-      "options": {
-        "A": "Copper and gold",
-        "B": "Milan and Cortina d'Ampezzo",
-        "C": "A sudden, unexpected event",
-        "D": "A complete surprise / out of nowhere"
-      },
-      "explanation": "Correct answer: A sudden, unexpected event. A similar phrase is 'out of the blue'. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5150,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "at",
-        "B": "to",
-        "C": "for",
-        "D": "with"
-      },
-      "explanation": "Correct answer: for. It also means 'a cheque of'. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5151,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "BCC",
-        "B": "Musaddas",
-        "C": "Speak",
-        "D": "Al-Musta'sim"
-      },
-      "explanation": "Correct answer: Speak. A miser avoids spending; a taciturn person avoids speaking. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5152,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Calcium sulphate dihydrate",
-        "B": "Kasur and Ferozepur",
-        "C": "Water vapour",
-        "D": "ادھار محبت کی قینچی ہے"
-      },
-      "explanation": "Correct answer: ادھار محبت کی قینچی ہے. It means debt cuts friendship. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5153,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Diwan-e-Hali",
-        "B": "Gadgets",
-        "C": "Violate",
-        "D": "Naqsh-e-Faryadi"
-      },
-      "explanation": "Correct answer: Diwan-e-Hali. It is the foundation of Urdu criticism. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5154,
-      "subpoint": "j.all",
-      "options": {
-        "A": "Theophrastus",
-        "B": "Venus",
-        "C": "Chloroplast",
-        "D": "Polytetrafluoroethylene"
-      },
-      "explanation": "Correct answer: Venus. Mars is 'Mirrikh'. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5155,
-      "subpoint": "i.all",
-      "options": {
-        "A": "Richard Nixon",
-        "B": "Fundamental Rights",
-        "C": "Haider Ali",
-        "D": "Mirza Muhammad Hasan Qateel"
-      },
-      "explanation": "Correct answer: Mirza Muhammad Hasan Qateel. It was written in 1807. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5156,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Chlorination",
-        "B": "Five",
-        "C": "Convection",
-        "D": "Larynx"
-      },
-      "explanation": "Correct answer: Five. The first edition was in 1841. Source: PMS GK PDF p.281."
-    },
-    {
-      "id": 5157,
-      "subpoint": "k.all",
-      "options": {
-        "A": "Hazrat Abu Ayyub Ansari",
-        "B": "Alexia Putellas",
-        "C": "Vitamin K",
-        "D": "Sultan Muhammad Quli Qutb Shah"
-      },
-      "explanation": "Correct answer: Hazrat Abu Ayyub Ansari. He was the Prophet's ﷺ host in Madina. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5158,
-      "subpoint": "k.all",
-      "options": {
-        "A": "Ajeet Javed",
-        "B": "Federal Assembly",
-        "C": "Surah An-Nur",
-        "D": "Jonathan Swift"
-      },
-      "explanation": "Correct answer: Surah An-Nur. It also contains the 'Verse of Light' (24:35). Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5159,
-      "subpoint": "k.all",
-      "options": {
-        "A": "Bell Laboratories",
-        "B": "Umayyah bin Khalaf",
-        "C": "Fitna al-Hindustan",
-        "D": "Hyderabad Kingsmen"
-      },
-      "explanation": "Correct answer: Umayyah bin Khalaf. Abu Bakr freed him, and Umayyah was killed at Badr. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5160,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "About 1000",
-        "B": "About 700",
-        "C": "About 840",
-        "D": "About 420"
-      },
-      "explanation": "Correct answer: About 700. Abdullah bin Ubayy withdrew 300 men. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5161,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Battle of Badr",
-        "B": "Supreme Leader Ayatollah Ali Khamenei",
-        "C": "South Africa, Zimbabwe and Namibia",
-        "D": "Kharg Island"
-      },
-      "explanation": "Correct answer: Battle of Badr. The Quraysh used it as a reason to fight. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5162,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "10 December",
-        "B": "8 December",
-        "C": "11 December",
-        "D": "13 December"
-      },
-      "explanation": "Correct answer: 10 December. It marks the adoption of the Universal Declaration of Human Rights in 1948. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5163,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Sarvajan Hitaya, Sarvajan Sukhaya",
-        "B": "Afghanistan, Nepal, Bhutan",
-        "C": "Fitna al-Hindustan",
-        "D": "Washington DC, USA"
-      },
-      "explanation": "Correct answer: Washington DC, USA. The British Library is the second largest. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5164,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Quetta",
-        "B": "Hydrogen",
-        "C": "Indonesia",
-        "D": "Chishtiyya"
-      },
-      "explanation": "Correct answer: Indonesia. Bernama is Malaysia's agency and Kyodo is Japan's. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5165,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Libya",
-        "B": "Parotid",
-        "C": "Boxer",
-        "D": "Baseball"
-      },
-      "explanation": "Correct answer: Baseball. The US has no official national sport by law. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5166,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Sir Michael O'Dwyer",
-        "B": "Maulana Shabbir Ahmad Usmani",
-        "C": "General Sahir Shamshad Mirza",
-        "D": "Badruddin Tyabji"
-      },
-      "explanation": "Correct answer: Badruddin Tyabji. Congress was founded in 1885 by A.O. Hume. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5167,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "476 AD",
-        "B": "About 384,400 km",
-        "C": "32 / 20",
-        "D": "x² + x − 6"
-      },
-      "explanation": "Correct answer: 476 AD. It is usually said to end in 1453 or 1492. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5168,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "James Chadwick",
-        "B": "Surah At-Tawbah",
-        "C": "North Macedonia",
-        "D": "Keir Starmer"
-      },
-      "explanation": "Correct answer: North Macedonia. Finland joined in 2023 and Sweden in 2024. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5169,
-      "subpoint": "a.ix",
-      "options": {
-        "A": "Temperature",
-        "B": "Solemn",
-        "C": "Cairo",
-        "D": "Chiniot"
-      },
-      "explanation": "Correct answer: Cairo. It was founded by the Fatimids. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5170,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Dubai",
-        "B": "Sabab",
-        "C": "President",
-        "D": "Asma-ur-Rijal"
-      },
-      "explanation": "Correct answer: Dubai. Pakistan was the official host, but India played its matches in Dubai. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5171,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "880 g",
-        "B": "1200 g",
-        "C": "640 g",
-        "D": "800 g"
-      },
-      "explanation": "Correct answer: 800 g. A women's javelin weighs 600 g. Arshad Nadeem won Olympic gold in 2024 with a throw of 92.97 m. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5172,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Arnold Raphel",
-        "B": "Strategic Mutual Defence Agreement",
-        "C": "Malaysia (peninsula) and Indonesia",
-        "D": "Oxygen and acetylene"
-      },
-      "explanation": "Correct answer: Malaysia (peninsula) and Indonesia. It is one of the world's busiest shipping lanes. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5173,
-      "subpoint": "f.iv",
-      "options": {
-        "A": "Son",
-        "B": "Bang-e-Dra",
-        "C": "SCO",
-        "D": "Jamrud"
-      },
-      "explanation": "Correct answer: SCO. It is run by the Pakistan Army. Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5174,
-      "subpoint": "a.ix",
-      "options": {
-        "A": "Purna Swaraj",
-        "B": "Helen Keller",
-        "C": "Golam Sarwar",
-        "D": "Syed Ameer Ali"
-      },
-      "explanation": "Correct answer: Syed Ameer Ali. He also wrote 'The Spirit of Islam'. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.282."
-    },
-    {
-      "id": 5175,
-      "subpoint": "a.xi",
-      "options": {
-        "A": "Khwaja Mir Dard",
-        "B": "Zhu Rongji",
-        "C": "Lord Linlithgow",
-        "D": "Lord Minto"
-      },
-      "explanation": "Correct answer: Lord Minto. It was led by the Aga Khan III and demanded separate electorates. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5176,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Surah An-Nur",
-        "B": "Kabul River",
-        "C": "Qutbuddin Aibak",
-        "D": "Ankara, Türkiye"
-      },
-      "explanation": "Correct answer: Qutbuddin Aibak. Muhammad bin Qasim conquered Sindh in 712. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5177,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Tenge",
-        "B": "Clifton",
-        "C": "Lyon",
-        "D": "Kanishka"
-      },
-      "explanation": "Correct answer: Clifton. Hawkes Bay and French Beach are other Karachi beaches. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5178,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Muhammad Ali Bogra",
-        "B": "Maulana Zafar Ali Khan",
-        "C": "General Ayub Khan",
-        "D": "Syed Amiruddin Kidwai"
-      },
-      "explanation": "Correct answer: Muhammad Ali Bogra. The order is Liaquat, Nazimuddin, Bogra, then Chaudhry Muhammad Ali. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5179,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Talpur Mirs",
-        "B": "Ferdinand Magellan",
-        "C": "Syed Amiruddin Kedwai",
-        "D": "David Lloyd George"
-      },
-      "explanation": "Correct answer: Syed Amiruddin Kedwai. It was adopted on 11 August 1947. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5180,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Mirpur",
-        "B": "Kamra",
-        "C": "Gujrat",
-        "D": "Kalat"
-      },
-      "explanation": "Correct answer: Kalat. Brahui is a Dravidian language. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5181,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Syed Usman Marwandi",
-        "B": "Sir Muhammad Zafarullah Khan",
-        "C": "Field Marshal Asim Munir",
-        "D": "Air Marshal Asghar Khan"
-      },
-      "explanation": "Correct answer: Air Marshal Asghar Khan. Nur Khan led the PAF in the 1965 war. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5182,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Ankara, Türkiye",
-        "B": "Greedy / ravenous",
-        "C": "Copper and gold",
-        "D": "Syed Hasan Riaz"
-      },
-      "explanation": "Correct answer: Copper and gold. It is one of the world's largest undeveloped deposits. Barrick runs it. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5183,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Kyrylo Budanov",
-        "B": "General Sahir Shamshad Mirza",
-        "C": "Ten Billion Tree Tsunami",
-        "D": "A.J. Wensinck"
-      },
-      "explanation": "Correct answer: General Sahir Shamshad Mirza. The new post is Chief of Defence Forces. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5184,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Corruption Perceptions Index",
-        "B": "Manhattan Project",
-        "C": "Z.A. Bhutto",
-        "D": "Bahlul Lodhi"
-      },
-      "explanation": "Correct answer: Z.A. Bhutto. A. Bhutto. A. Bhutto. A. Bhutto. A. Bhutto. A. Bhutto. A. Bhutto. A. Bhutto. A. Bhutto. A. Bhutto. A. Bhutto. A. Bhutto. A. Bhutto. A. Bhutto. . Pakistan left the Commonwealth and SEATO in 1972. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5185,
-      "subpoint": "f.i",
-      "options": {
-        "A": "President's power to promulgate ordinances",
-        "B": "Reid Wiseman, Victor Glover, Christina Koch (NASA) and Jeremy Hansen",
-        "C": "Punjab Employees Efficiency, Discipline and Accountability Act",
-        "D": "Opposition's team that mirrors and scrutinises government ministers"
-      },
-      "explanation": "Correct answer: Punjab Employees Efficiency, Discipline and Accountability Act. It governs disciplinary action against civil servants. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5186,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "36",
-        "B": "46",
-        "C": "41",
-        "D": "31"
-      },
-      "explanation": "Correct answer: 41. New districts include Murree, Talagang, Wazirabad, Kot Addu and Taunsa. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5187,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Belém, Brazil",
-        "B": "A thousand months",
-        "C": "Shubhanshu Shukla",
-        "D": "Switzerland of Pakistan"
-      },
-      "explanation": "Correct answer: Belém, Brazil. It was held in the Amazon region. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5188,
-      "subpoint": "a.iv",
-      "options": {
-        "A": "About $14.2 billion",
-        "B": "About $15.2 billion",
-        "C": "About $7.9 billion",
-        "D": "About $22.5 billion"
-      },
-      "explanation": "Correct answer: About $15.2 billion. 2 billion. 2 billion. 2 billion. 2 billion. 2 billion. 2 billion. 2 billion. 2 billion. 2 billion. 2 billion. 2 billion. 2 billion. 2 billion. (damage $14.9bn; total need about $30bn+). About 33 million people were affected. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5189,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Mianwali",
-        "B": "CELAC",
-        "C": "Scarcity",
-        "D": "Sagarmatha"
-      },
-      "explanation": "Correct answer: Sagarmatha. The Tibetan name is Chomolungma. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5190,
-      "subpoint": "d.i",
-      "options": {
-        "A": "Hingol National Park, Balochistan",
-        "B": "D. Gukesh (India)",
-        "C": "Namibia, Angola and South Africa",
-        "D": "Brazil, Russia, India, China"
-      },
-      "explanation": "Correct answer: Namibia, Angola and South Africa. It is the world's oldest desert. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5191,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "11",
-        "B": "6",
-        "C": "16",
-        "D": "1"
-      },
-      "explanation": "Correct answer: 11. Its sources are Lake Victoria (White Nile) and Lake Tana (Blue Nile). Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5192,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Epoch defined by human impact on Earth",
-        "B": "Shah Abdul Latif Bhittai",
-        "C": "Navi (Navanethem) Pillay, South Africa",
-        "D": "Jiuquan Satellite Launch Centre, China"
-      },
-      "explanation": "Correct answer: Epoch defined by human impact on Earth. Geologists rejected it as a formal epoch in 2024. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5193,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "H.G. Wells",
-        "B": "Sri Lanka",
-        "C": "Republic of Ireland",
-        "D": "South Africa"
-      },
-      "explanation": "Correct answer: Sri Lanka. It has a 'sacred footprint' revered by several faiths. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5194,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Theocracy",
-        "B": "Polyglot",
-        "C": "Regicide",
-        "D": "GLOF"
-      },
-      "explanation": "Correct answer: GLOF. Climate change makes them more frequent. Source: PMS GK PDF p.283."
-    },
-    {
-      "id": 5195,
-      "subpoint": "b.iv",
-      "options": {
-        "A": "Electron",
-        "B": "Thatta",
-        "C": "Tarbela",
-        "D": "Stagflation"
-      },
-      "explanation": "Correct answer: Electron. Its mass is about 1/1836 of a proton's. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5196,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Sarojini Naidu",
-        "B": "Move food through the gut",
-        "C": "Third Schedule",
-        "D": "Chief Justice Iftikhar Muhammad Chaudhry"
-      },
-      "explanation": "Correct answer: Move food through the gut. It is a wave-like muscle contraction. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5197,
-      "subpoint": "b.i",
-      "options": {
-        "A": "Milky Way",
-        "B": "Mount McKinley",
-        "C": "Justice Muhammad Munir",
-        "D": "Intelligence sharing"
-      },
-      "explanation": "Correct answer: Milky Way. Andromeda is the nearest large galaxy. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5198,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "CD3.4helper T-cells",
-        "B": "CD4.48helper T-cells",
-        "C": "CD3.72helper T-cells",
-        "D": "CD4 helper T-cells"
-      },
-      "explanation": "Correct answer: CD4 helper T-cells. It causes AIDS. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5199,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "1,500 kilobytes",
-        "B": "820 kilobytes",
-        "C": "1,300 kilobytes",
-        "D": "1,024 kilobytes"
-      },
-      "explanation": "Correct answer: 1,024 kilobytes. Strictly, 1 MiB is 1,024 KiB. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5200,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "30",
-        "B": "35",
-        "C": "40",
-        "D": "25"
-      },
-      "explanation": "Correct answer: 35. ÷ 2 = 35. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5201,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "x² + x − 5.1",
-        "B": "x² + x − 6",
-        "C": "x² + x − 5.58",
-        "D": "x² + x − 4.62"
-      },
-      "explanation": "Correct answer: x² + x − 6. Use FOIL to expand. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5202,
-      "subpoint": "g.ii",
-      "options": {
-        "A": "340km",
-        "B": "448km",
-        "C": "372km",
-        "D": "400 km"
-      },
-      "explanation": "Correct answer: 400 km. The speed is 50 km/h. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5203,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "-4",
-        "B": "6",
-        "C": "1",
-        "D": "-9"
-      },
-      "explanation": "Correct answer: 1. 6(3x+1) = 64, so 3x+1 = 4. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5204,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "6",
-        "B": "16",
-        "C": "11",
-        "D": "1"
-      },
-      "explanation": "Correct answer: 11. Each term is the sum of the previous two (Lucas numbers). Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5205,
-      "subpoint": "k.all",
-      "options": {
-        "A": "Excessively eager to please; servile",
-        "B": "Fajr prayer",
-        "C": "Ibn al-Nafis",
-        "D": "Imam Hasan (RA) made peace with Muawiya"
-      },
-      "explanation": "Correct answer: Fajr prayer. Abu Lu'lu'a carried out the attack in 23 AH. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5206,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Vladimir Lenin",
-        "B": "Keir Starmer",
-        "C": "Hazrat Muawiya",
-        "D": "Hazrat Usman"
-      },
-      "explanation": "Correct answer: Hazrat Usman. Hazrat Umar (RA) had been nominated by Abu Bakr (RA). Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5207,
-      "subpoint": "k.all",
-      "options": {
-        "A": "Iltutmish",
-        "B": "Al-Musta'sim",
-        "C": "Revive",
-        "D": "Steadfast"
-      },
-      "explanation": "Correct answer: Al-Musta'sim. Hulagu sacked Baghdad. Abbasid caliphs continued in name in Cairo afterwards. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5208,
-      "subpoint": "k.all",
-      "options": {
-        "A": "شہر",
-        "B": "Jaime Ferrán",
-        "C": "Zhu Rongji",
-        "D": "Hazrat Ali"
-      },
-      "explanation": "Correct answer: Hazrat Ali. Hasan and Husain guarded Usman's house. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5209,
-      "subpoint": "a.iv",
-      "options": {
-        "A": "Hazrat Safiyya",
-        "B": "Sir Sahibzada Abdul Qayyum Khan",
-        "C": "General Sir Frank Messervy",
-        "D": "Maulana Muhammad Qasim Nanautawi"
-      },
-      "explanation": "Correct answer: Hazrat Safiyya. Her father was Huyayy bin Akhtab. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5210,
-      "subpoint": "i.all",
-      "options": {
-        "A": "Temperature",
-        "B": "Reserved",
-        "C": "Solemn",
-        "D": "Chiniot"
-      },
-      "explanation": "Correct answer: Reserved. A taciturn person speaks little. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5211,
-      "subpoint": "i.all",
-      "options": {
-        "A": "Ostrich",
-        "B": "Truce",
-        "C": "Lysosomes",
-        "D": "Isoprene"
-      },
-      "explanation": "Correct answer: Truce. A skirmish is a small fight. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5212,
-      "subpoint": "i.all",
-      "options": {
-        "A": "Completely",
-        "B": "Bauxite",
-        "C": "Loudness",
-        "D": "Anaemia"
-      },
-      "explanation": "Correct answer: Completely. The phrase comes from the parts of a gun. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5213,
-      "subpoint": "i.all",
-      "options": {
-        "A": "Leaving without permission",
-        "B": "Gravitational pull of the Moon",
-        "C": "Alfred Nobel",
-        "D": "Average Earth–Sun distance"
-      },
-      "explanation": "Correct answer: Leaving without permission. Similar to being 'AWOL'. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5214,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Cracking",
-        "B": "Rekhta",
-        "C": "Al-Muqawqis",
-        "D": "Sabab"
-      },
-      "explanation": "Correct answer: Rekhta. Mir and Ghalib called it Rekhta. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5215,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Musaddas",
-        "B": "An-Nahl",
-        "C": "Sophia",
-        "D": "Binary"
-      },
-      "explanation": "Correct answer: Musaddas. Hali's 'Madd-o-Jazr-e-Islam' is the famous example. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5216,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Permanent wilting point",
-        "B": "Army camp",
-        "C": "Elias Howe",
-        "D": "Muhammad Hussain Azad"
-      },
-      "explanation": "Correct answer: Army camp. It comes from the Turkish 'ordu'. Source: PMS GK PDF p.284."
-    },
-    {
-      "id": 5217,
-      "subpoint": "i.all",
-      "options": {
-        "A": "Dewan Bahadur Bhojsingh Pahlajani",
-        "B": "Mathematician and astronomer",
-        "C": "Stroke volume",
-        "D": "Gabriel's wing"
-      },
-      "explanation": "Correct answer: Gabriel's wing. Bang-e-Dra means 'Call of the Marching Bell'. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5218,
-      "subpoint": "j.all",
-      "options": {
-        "A": "A citrus hybrid widely grown around Sargodha",
-        "B": "To be famous / dominant",
-        "C": "اکھاڑنا",
-        "D": "Gall bladder"
-      },
-      "explanation": "Correct answer: اکھاڑنا. It means to rake up old matters. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5219,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Khaur",
-        "B": "Mirpur",
-        "C": "Majaz-e-Mursal",
-        "D": "Kamra"
-      },
-      "explanation": "Correct answer: Majaz-e-Mursal. Isti'ara is based on similarity. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5220,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "16 December 1971",
-        "B": "14 December 1971",
-        "C": "19 December 1971",
-        "D": "16 December 1970"
-      },
-      "explanation": "Correct answer: 16 December 1971. General Niazi surrendered at Ramna (Paltan Maidan). Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5221,
-      "subpoint": "a.xi",
-      "options": {
-        "A": "1973 Constitution",
-        "B": "1979 Constitution",
-        "C": "1968 Constitution",
-        "D": "1967 Constitution"
-      },
-      "explanation": "Correct answer: 1973 Constitution. It is linked to the Ahmadi issue. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5222,
-      "subpoint": "a.iv",
-      "options": {
-        "A": "Governor-General Ghulam Muhammad",
-        "B": "Control Panel",
-        "C": "French Alps",
-        "D": "Abdus Salam"
-      },
-      "explanation": "Correct answer: Governor-General Ghulam Muhammad. It was the first dismissal of a PM. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5223,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "26 Rafale-M",
-        "B": "16 Rafale-M",
-        "C": "32 Rafale-M",
-        "D": "28 Rafale-M"
-      },
-      "explanation": "Correct answer: 26 Rafale-M. They are for the carrier INS Vikrant. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5224,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "56th",
-        "B": "63rd",
-        "C": "55th",
-        "D": "60th"
-      },
-      "explanation": "Correct answer: 60th. Elections are held every 4 years in November. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5225,
-      "subpoint": "d.i",
-      "options": {
-        "A": "Humour",
-        "B": "Liver",
-        "C": "Uprising",
-        "D": "Fedchenko"
-      },
-      "explanation": "Correct answer: Fedchenko. Siachen (about 76 km) is a very close second. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5226,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Descend",
-        "B": "Practical",
-        "C": "Frank",
-        "D": "Karez"
-      },
-      "explanation": "Correct answer: Karez. The same system is called qanat in Iran. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5227,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Kamra",
-        "B": "Tajikistan",
-        "C": "Gujrat",
-        "D": "Jhang"
-      },
-      "explanation": "Correct answer: Tajikistan. Rogun Dam on the same river will be taller. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5228,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Steadfast",
-        "B": "Zero",
-        "C": "Makhtuta",
-        "D": "Education"
-      },
-      "explanation": "Correct answer: Zero. Photons always travel at the speed of light. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5229,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Transparent",
-        "B": "Friendly",
-        "C": "Tahzib-ul-Akhlaq",
-        "D": "Hypothalamus"
-      },
-      "explanation": "Correct answer: Hypothalamus. It also controls the pituitary gland. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5230,
-      "subpoint": "h.ii",
-      "options": {
-        "A": "Graphical User Interface",
-        "B": "Bits per second",
-        "C": "William Ramsay and Morris Travers",
-        "D": "Black Sea"
-      },
-      "explanation": "Correct answer: William Ramsay and Morris Travers. Ramsay also discovered argon (with Rayleigh), krypton and xenon. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5231,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "BCC",
-        "B": "Becquerel",
-        "C": "Tungsten",
-        "D": "Greenland"
-      },
-      "explanation": "Correct answer: BCC. CC recipients can see one another. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5232,
-      "subpoint": "f.vi",
-      "options": {
-        "A": "Doha",
-        "B": "Mercedes",
-        "C": "Encrypted",
-        "D": "France"
-      },
-      "explanation": "Correct answer: Encrypted. Keeping offline backups is the best defence. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5233,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Olympus Mons",
-        "B": "Red bone marrow",
-        "C": "Reduce data redundancy",
-        "D": "Silica sand + soda ash + limestone"
-      },
-      "explanation": "Correct answer: Reduce data redundancy. It was developed by E.F. Codd. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5234,
-      "subpoint": "f.i",
-      "options": {
-        "A": "UN Partition Plan",
-        "B": "Karachi; World Bank",
-        "C": "Rio Grande",
-        "D": "John Blankenbaker"
-      },
-      "explanation": "Correct answer: John Blankenbaker. Apple I (1976) and IBM PC (1981) came later. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5235,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "31/6",
-        "B": "22/4",
-        "C": "20/6",
-        "D": "28/3"
-      },
-      "explanation": "Correct answer: 28/3. 9x = 84. Source: PMS GK PDF p.285."
-    },
-    {
-      "id": 5236,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "8x − 7",
-        "B": "4x − 3",
-        "C": "3x − 2",
-        "D": "11x − 10"
-      },
-      "explanation": "Correct answer: 3x − 2. Factor out 3x. Source: PMS GK PDF p.286."
-    },
-    {
-      "id": 5237,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Redo",
-        "B": "Fifth",
-        "C": "None",
-        "D": "Tirana"
-      },
-      "explanation": "Correct answer: None. b² − 4ac = 5 − 8 = −3. Source: PMS GK PDF p.286."
-    },
-    {
-      "id": 5238,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "-4",
-        "B": "6",
-        "C": "-9",
-        "D": "1"
-      },
-      "explanation": "Correct answer: 1. ÷ (1/2) = 1. Source: PMS GK PDF p.286."
-    },
-    {
-      "id": 5239,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Mohsin-e-Pakistan",
-        "B": "Huroof-e-Muhmala",
-        "C": "Berlin",
-        "D": "Decreases"
-      },
-      "explanation": "Correct answer: Decreases. Shadows are longest at sunrise and sunset. Source: PMS GK PDF p.286."
-    },
-    {
-      "id": 5240,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "1000π cm³",
-        "B": "1005π cm³",
-        "C": "997π cm³",
-        "D": "995π cm³"
-      },
-      "explanation": "Correct answer: 1000π cm³. V = (1/3)πr²h. Source: PMS GK PDF p.286."
-    },
-    {
-      "id": 5241,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "36 km/h",
-        "B": "30.6km/h",
-        "C": "40.32km/h",
-        "D": "33.48km/h"
-      },
-      "explanation": "Correct answer: 36 km/h. 30 ÷ (5/6). Source: PMS GK PDF p.286."
-    },
-    {
-      "id": 5242,
-      "subpoint": "g.ii",
-      "options": {
-        "A": "4√1",
-        "B": "15√12",
-        "C": "6√3",
-        "D": "5√2"
-      },
-      "explanation": "Correct answer: 5√2. √(25 + 25). Source: PMS GK PDF p.286."
-    },
-    {
-      "id": 5243,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "995",
-        "B": "1000",
-        "C": "1005",
-        "D": "990"
-      },
-      "explanation": "Correct answer: 1000. 10³. Source: PMS GK PDF p.286."
-    },
-    {
-      "id": 5244,
-      "subpoint": "i.all",
-      "options": {
-        "A": "Trivial / petty",
-        "B": "Paltry / trivial",
-        "C": "O negative / AB positive",
-        "D": "Negligible / trifling"
-      },
-      "explanation": "Correct answer: Paltry / trivial. It is an American usage. Source: PMS GK PDF p.286."
-    },
-    {
-      "id": 5245,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Malefactor",
-        "B": "Revive",
-        "C": "Delay",
-        "D": "Mazi-e-Baeed"
-      },
-      "explanation": "Correct answer: Delay. A filibuster is a long speech to block a vote. Source: PMS GK PDF p.286."
-    },
-    {
-      "id": 5246,
-      "subpoint": "i.all",
-      "options": {
-        "A": "Nuclear fusion",
-        "B": "Lake Superior",
-        "C": "Very loud",
-        "D": "Yuri Gagarin"
-      },
-      "explanation": "Correct answer: Very loud. It comes from Stentor, a herald in the Iliad. Source: PMS GK PDF p.286."
-    },
-    {
-      "id": 5247,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "with",
-        "B": "for",
-        "C": "by",
-        "D": "of"
-      },
-      "explanation": "Correct answer: for. The idiom is 'no match for'. Source: PMS GK PDF p.286."
-    },
-    {
-      "id": 5248,
-      "subpoint": "i.all",
-      "options": {
-        "A": "Kyrylo Budanov",
-        "B": "Delcy Rodríguez",
-        "C": "Accept / agree",
-        "D": "Lee Jae-myung"
-      },
-      "explanation": "Correct answer: Accept / agree. Demur means to object. Source: PMS GK PDF p.286."
-    },
-    {
-      "id": 5249,
-      "subpoint": "a.vi",
-      "options": {
-        "A": "Hazrat Juwairiyah",
-        "B": "Friedrich Merz",
-        "C": "Bering Strait",
-        "D": "Qazi Hameeduddin"
-      },
-      "explanation": "Correct answer: Hazrat Juwairiyah. Her marriage led to the freeing of her tribe's captives. Source: PMS GK PDF p.286."
-    },
-    {
-      "id": 5250,
-      "subpoint": "k.all",
-      "options": {
-        "A": "Sunan",
-        "B": "Musnad",
-        "C": "Hasan",
-        "D": "Mu'jam"
-      },
-      "explanation": "Correct answer: Sunan. (e.g., Abu Dawud, Tirmidhi, Nasa'i, Ibn Majah). A Musnad is arranged by Companion. Source: PMS GK PDF p.286."
-    }
-  ]
+ "batch": 35,
+ "idStart": 5101,
+ "idEnd": 5250,
+ "items": [
+  {
+   "id": 5101,
+   "subpoint": "k.all",
+   "options": {
+    "A": "Solar eclipse",
+    "B": "Qutb-ud-din Aibak",
+    "C": "To make false promises",
+    "D": "Wah Cantt"
+   }
+  },
+  {
+   "id": 5102,
+   "subpoint": "k.all",
+   "options": {
+    "B": "8",
+    "A": "12",
+    "C": "11",
+    "D": "1"
+   }
+  },
+  {
+   "id": 5103,
+   "subpoint": "k.all",
+   "options": {
+    "C": "Hazrat Ali",
+    "A": "Mark Carney",
+    "B": "Donald Trump",
+    "D": "Iva Petrova"
+   }
+  },
+  {
+   "id": 5104,
+   "subpoint": "k.all",
+   "options": {
+    "B": "Surah At-Tawbah",
+    "A": "Sunan",
+    "C": "Mexican dwarf wheat",
+    "D": "Bones and teeth"
+   }
+  },
+  {
+   "id": 5105,
+   "subpoint": "k.all",
+   "options": {
+    "A": "Hazrat Zaid bin Harithah",
+    "B": "General Sir Frank Messervy",
+    "C": "Hazrat Khalid bin Walid",
+    "D": "Harun al-Rashid and especially al-Ma'mun"
+   }
+  },
+  {
+   "id": 5106,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Mehr-e-Mu'ajjal",
+    "A": "Microprocessors",
+    "B": "Cirque",
+    "D": "Mars"
+   }
+  },
+  {
+   "id": 5107,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Hazrat Sa'd bin Mu'adh",
+    "A": "Marie Curie",
+    "B": "Péter Magyar / António José Seguro",
+    "D": "Manila / the Philippines"
+   }
+  },
+  {
+   "id": 5108,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Vladimir Lenin",
+    "A": "David Hockney",
+    "B": "Aichi–Nagoya, Japan",
+    "C": "Anchorage, Alaska"
+   }
+  },
+  {
+   "id": 5109,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "7",
+    "A": "4",
+    "C": "9",
+    "D": "8"
+   }
+  },
+  {
+   "id": 5110,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Stop the spread of nuclear weapons",
+    "A": "Krona / krone",
+    "B": "Tipu Sultan was killed at Seringapatam",
+    "C": "Bosnia and Herzegovina"
+   }
+  },
+  {
+   "id": 5111,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "Linguist",
+    "A": "GPU",
+    "C": "Ransomware",
+    "D": "Honshu"
+   }
+  },
+  {
+   "id": 5112,
+   "subpoint": "a.ix",
+   "options": {
+    "D": "Geneva",
+    "A": "Ushr",
+    "B": "Smallpox",
+    "C": "Himala"
+   }
+  },
+  {
+   "id": 5113,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "Margaret Thatcher",
+    "A": "Anwar Ibrahim",
+    "C": "Mark Rutte",
+    "D": "Mullah Muhammad Yaqoob"
+   }
+  },
+  {
+   "id": 5114,
+   "subpoint": "f.i",
+   "options": {
+    "A": "Central Treaty Organization",
+    "B": "Light travels faster than sound",
+    "C": "John Blankenbaker",
+    "D": "Depth of water"
+   }
+  },
+  {
+   "id": 5115,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "1920 Antwerp",
+    "A": "1900 Antwerp",
+    "B": "1915 Antwerp",
+    "C": "1910 Antwerp"
+   }
+  },
+  {
+   "id": 5116,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Acrophobia",
+    "A": "MS-DOS",
+    "B": "Türkiye",
+    "C": "Sindhi"
+   }
+  },
+  {
+   "id": 5117,
+   "subpoint": "h.i",
+   "options": {
+    "C": "1979",
+    "A": "1999",
+    "B": "1974",
+    "D": "1983"
+   }
+  },
+  {
+   "id": 5118,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Hyderabad Deccan",
+    "A": "Lake Victoria",
+    "B": "Roald Amundsen",
+    "D": "King Abdulaziz Ibn Saud"
+   }
+  },
+  {
+   "id": 5119,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "Press for a separate Muslim homeland",
+    "B": "Mexican dwarf wheat",
+    "C": "Bones and teeth",
+    "D": "Platypus and echidna"
+   }
+  },
+  {
+   "id": 5120,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "Sheikh Mujib-ur-Rahman",
+    "B": "Recognition of Bangladesh",
+    "C": "Maulana Bhashani",
+    "D": "Ayub Khan"
+   }
+  },
+  {
+   "id": 5121,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "Ayub Khan",
+    "B": "Qudratullah Shahab",
+    "C": "Genghis Khan",
+    "D": "Bahadur Shah Zafar"
+   }
+  },
+  {
+   "id": 5122,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Justice Sir Abdul Rashid",
+    "A": "Federation of Pakistan v. Maulvi Tamizuddin Khan",
+    "B": "Iskander Mirza",
+    "D": "Justice Muhammad Munir"
+   }
+  },
+  {
+   "id": 5123,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "Second",
+    "A": "Fourth",
+    "C": "Third",
+    "D": "First"
+   }
+  },
+  {
+   "id": 5124,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "April 2010",
+    "A": "April 1,708.5",
+    "B": "April 2,251.2",
+    "C": "April 1,869.3"
+   }
+  },
+  {
+   "id": 5125,
+   "subpoint": "a.ix",
+   "options": {
+    "A": "17",
+    "B": "22",
+    "C": "13",
+    "D": "27"
+   }
+  },
+  {
+   "id": 5126,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "1952",
+    "A": "1967",
+    "B": "1947",
+    "C": "1937"
+   }
+  },
+  {
+   "id": 5127,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "Separate electorates",
+    "B": "Font dialog box",
+    "C": "for",
+    "D": "Methane and carbon dioxide"
+   }
+  },
+  {
+   "id": 5128,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "Pisa, Italy",
+    "A": "Arshad Nadeem",
+    "C": "Pahalgam attack",
+    "D": "Allotropes of carbon"
+   }
+  },
+  {
+   "id": 5129,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "November 1997",
+    "A": "November 1,697.45",
+    "C": "November 2,236.64",
+    "D": "November 1,857.21"
+   }
+  },
+  {
+   "id": 5130,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "Rasul",
+    "B": "Urea",
+    "C": "Mole",
+    "D": "OPV"
+   }
+  },
+  {
+   "id": 5131,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Moti Masjid",
+    "A": "Heat, fuel and oxygen",
+    "B": "Doppler effect",
+    "D": "Vitamin A"
+   }
+  },
+  {
+   "id": 5132,
+   "subpoint": "d.i",
+   "options": {
+    "B": "Sakesar",
+    "A": "Chenab",
+    "C": "Kuwait",
+    "D": "Frank"
+   }
+  },
+  {
+   "id": 5133,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Utah, USA",
+    "A": "for",
+    "B": "Sahih al-Bukhari",
+    "C": "British Indian Ocean Territory (UK)"
+   }
+  },
+  {
+   "id": 5134,
+   "subpoint": "d.i",
+   "options": {
+    "A": "Khumbu Glacier",
+    "B": "Siachen Glacier",
+    "C": "Baltoro Glacier",
+    "D": "Biafo Glacier"
+   }
+  },
+  {
+   "id": 5135,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "Karachi, Port Qasim and Gwadar",
+    "B": "World War I",
+    "C": "N.M. Rashid",
+    "D": "Mumtaz Mufti"
+   }
+  },
+  {
+   "id": 5136,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Brachial artery",
+    "A": "Adding to someone's pain",
+    "B": "for",
+    "D": "Hazrat Abdullah bin Amr bin al-As"
+   }
+  },
+  {
+   "id": 5137,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Johannes Kepler",
+    "A": "Pure gold",
+    "B": "for",
+    "D": "Iron oxide (rust) dust"
+   }
+  },
+  {
+   "id": 5138,
+   "subpoint": "b.iii",
+   "options": {
+    "D": "Anthracite",
+    "A": "Apathy",
+    "B": "Silicon",
+    "C": "Truce"
+   }
+  },
+  {
+   "id": 5139,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Rayleigh scattering of short wavelengths",
+    "A": "Mars and Jupiter",
+    "B": "Australia / Asia",
+    "C": "Red, green, blue"
+   }
+  },
+  {
+   "id": 5140,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Linus Torvalds",
+    "A": "Schleiden and Schwann",
+    "B": "Ken Thompson",
+    "D": "LIGO"
+   }
+  },
+  {
+   "id": 5141,
+   "subpoint": "f.ii",
+   "options": {
+    "C": "Ctrl + Shift + =",
+    "A": "Joint Photographic Experts Group",
+    "B": "Network hardware (NIC), permanently",
+    "D": "Mount Kosciuszko"
+   }
+  },
+  {
+   "id": 5142,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Spam",
+    "A": "Goitre",
+    "B": "Zinc",
+    "D": "Tigris"
+   }
+  },
+  {
+   "id": 5143,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "0.00006",
+    "A": "0.00008",
+    "B": "0.00005",
+    "D": "0.00004"
+   }
+  },
+  {
+   "id": 5144,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "−50",
+    "A": "−47",
+    "B": "−60",
+    "C": "−49"
+   }
+  },
+  {
+   "id": 5145,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "114",
+    "A": "91",
+    "B": "68",
+    "C": "170"
+   }
+  },
+  {
+   "id": 5146,
+   "subpoint": "g.i",
+   "options": {
+    "B": "2: 21",
+    "A": "4: 23",
+    "C": "12: 31",
+    "D": "2: 18"
+   }
+  },
+  {
+   "id": 5147,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "door",
+    "A": "gate",
+    "C": "floor",
+    "D": "window"
+   }
+  },
+  {
+   "id": 5148,
+   "subpoint": "i.all",
+   "options": {
+    "D": "Fashion",
+    "A": "Abbottabad",
+    "B": "Boxing",
+    "C": "Euclid"
+   }
+  },
+  {
+   "id": 5149,
+   "subpoint": "i.all",
+   "options": {
+    "C": "A sudden, unexpected event",
+    "A": "Truce",
+    "B": "Zarghun Ghar",
+    "D": "Atacama Desert"
+   }
+  },
+  {
+   "id": 5150,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "for",
+    "A": "at",
+    "B": "to",
+    "D": "with"
+   }
+  },
+  {
+   "id": 5151,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Speak",
+    "A": "Sulphur",
+    "B": "Mitochondria",
+    "D": "Bab-el-Mandeb"
+   }
+  },
+  {
+   "id": 5152,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "ادھار محبت کی قینچی ہے",
+    "A": "جیسی کرنی ویسی بھرنی",
+    "B": "جان ہے تو جہان ہے",
+    "C": "ایک اور ایک گیارہ"
+   }
+  },
+  {
+   "id": 5153,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "Diwan-e-Hali",
+    "B": "Russia",
+    "C": "Estuaries",
+    "D": "Kazakhstan"
+   }
+  },
+  {
+   "id": 5154,
+   "subpoint": "j.all",
+   "options": {
+    "B": "Venus",
+    "A": "Talpur Mirs",
+    "C": "Los Angeles",
+    "D": "Hippocrates"
+   }
+  },
+  {
+   "id": 5155,
+   "subpoint": "i.all",
+   "options": {
+    "D": "Mirza Muhammad Hasan Qateel",
+    "A": "Beijing's imperial palace",
+    "B": "Rouble / Lira",
+    "C": "Treaty of Versailles"
+   }
+  },
+  {
+   "id": 5156,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "Five",
+    "A": "Seven",
+    "C": "Two",
+    "D": "Three"
+   }
+  },
+  {
+   "id": 5157,
+   "subpoint": "k.all",
+   "options": {
+    "A": "Hazrat Abu Ayyub Ansari",
+    "B": "Muhammad bin Tughlaq",
+    "C": "Purna Swaraj",
+    "D": "Maulana Muhammad Qasim Nanautawi"
+   }
+  },
+  {
+   "id": 5158,
+   "subpoint": "k.all",
+   "options": {
+    "C": "Surah An-Nur",
+    "A": "Be obsessed with an idea",
+    "B": "Canis Major Dwarf",
+    "D": "Roosevelt Hotel"
+   }
+  },
+  {
+   "id": 5159,
+   "subpoint": "k.all",
+   "options": {
+    "B": "Umayyah bin Khalaf",
+    "A": "Bell Laboratories",
+    "C": "Fitna al-Hindustan",
+    "D": "Hyderabad Kingsmen"
+   }
+  },
+  {
+   "id": 5160,
+   "subpoint": "k.all",
+   "options": {
+    "B": "About 700",
+    "A": "About 1000",
+    "C": "About 840",
+    "D": "About 420"
+   }
+  },
+  {
+   "id": 5161,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "Battle of Badr",
+    "B": "Australia",
+    "C": "Sayyid Badr Albusaidi",
+    "D": "Mir Amman"
+   }
+  },
+  {
+   "id": 5162,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "10 December",
+    "B": "12xy(x + y)",
+    "C": "1908 London",
+    "D": "50p² + 72q²"
+   }
+  },
+  {
+   "id": 5163,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Washington DC, USA",
+    "A": "Sarvajan Hitaya, Sarvajan Sukhaya",
+    "B": "Afghanistan, Nepal, Bhutan",
+    "C": "Fitna al-Hindustan"
+   }
+  },
+  {
+   "id": 5164,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Indonesia",
+    "A": "Auxin",
+    "B": "Scurvy",
+    "D": "for"
+   }
+  },
+  {
+   "id": 5165,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Baseball",
+    "A": "Meerut",
+    "B": "Punjab",
+    "C": "Galaxy"
+   }
+  },
+  {
+   "id": 5166,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Badruddin Tyabji",
+    "A": "Mediterranean and Red Sea",
+    "B": "Vatican City and San Marino",
+    "C": "Queensland, Australia"
+   }
+  },
+  {
+   "id": 5167,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "476 AD",
+    "B": "950 AD",
+    "C": "430 AD",
+    "D": "570 AD"
+   }
+  },
+  {
+   "id": 5168,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "North Macedonia",
+    "A": "Operation Neptune Spear",
+    "B": "Guglielmo Marconi",
+    "D": "for"
+   }
+  },
+  {
+   "id": 5169,
+   "subpoint": "a.ix",
+   "options": {
+    "C": "Cairo",
+    "A": "Gharib",
+    "B": "Sofia",
+    "D": "Laqab"
+   }
+  },
+  {
+   "id": 5170,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "Dubai",
+    "B": "Interjection",
+    "C": "Kazakhstan",
+    "D": "China"
+   }
+  },
+  {
+   "id": 5171,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "800 g",
+    "A": "880 g",
+    "B": "1200 g",
+    "C": "640 g"
+   }
+  },
+  {
+   "id": 5172,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Malaysia (peninsula) and Indonesia",
+    "A": "Arnold Raphel",
+    "B": "Strategic Mutual Defence Agreement",
+    "D": "Oxygen and acetylene"
+   }
+  },
+  {
+   "id": 5173,
+   "subpoint": "f.iv",
+   "options": {
+    "C": "SCO",
+    "A": "Naypyidaw",
+    "B": "Mirpur",
+    "D": "Hunza"
+   }
+  },
+  {
+   "id": 5174,
+   "subpoint": "a.ix",
+   "options": {
+    "D": "Syed Ameer Ali",
+    "A": "Alexander Zverev / Mirra Andreeva",
+    "B": "Yair Lapid",
+    "C": "Kyrylo Budanov"
+   }
+  },
+  {
+   "id": 5175,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Lord Minto",
+    "A": "Khwaja Mir Dard",
+    "B": "Zhu Rongji",
+    "C": "Lord Linlithgow"
+   }
+  },
+  {
+   "id": 5176,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Qutbuddin Aibak",
+    "A": "Surah An-Nur",
+    "B": "Kabul River",
+    "D": "Ankara, Türkiye"
+   }
+  },
+  {
+   "id": 5177,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "Clifton",
+    "A": "Tharparkar",
+    "C": "Hooghly",
+    "D": "MRI"
+   }
+  },
+  {
+   "id": 5178,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "Muhammad Ali Bogra",
+    "B": "Madagascar and mainland Africa",
+    "C": "Sykes–Picot Agreement",
+    "D": "for"
+   }
+  },
+  {
+   "id": 5179,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Syed Amiruddin Kedwai",
+    "A": "Separate electorates",
+    "B": "Bakht Nasr",
+    "D": "Professional / expert"
+   }
+  },
+  {
+   "id": 5180,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Kalat",
+    "A": "Qasida",
+    "B": "Chenab",
+    "C": "Kuwait"
+   }
+  },
+  {
+   "id": 5181,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Air Marshal Asghar Khan",
+    "A": "Martin Luther King Jr",
+    "B": "Qudratullah Shahab",
+    "C": "Prime Minister"
+   }
+  },
+  {
+   "id": 5182,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Copper and gold",
+    "A": "Ankara, Türkiye",
+    "B": "Greedy / ravenous",
+    "D": "Syed Hasan Riaz"
+   }
+  },
+  {
+   "id": 5183,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "General Sahir Shamshad Mirza",
+    "A": "for",
+    "C": "North Korea",
+    "D": "László Krasznahorkai"
+   }
+  },
+  {
+   "id": 5184,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Z.A. Bhutto",
+    "A": "Kharg Island",
+    "B": "Debt servicing / markup",
+    "D": "for"
+   }
+  },
+  {
+   "id": 5185,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "Punjab Transparency and Right to Information Act of the provincial assembly",
+    "B": "Punjab Local Government Act establishing local bodies and councils",
+    "C": "Punjab Employees Efficiency, Discipline and Accountability Act",
+    "D": "Punjab Civil Servants Act governing appointments, conduct, and service rules"
+   }
+  },
+  {
+   "id": 5186,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "41",
+    "A": "42",
+    "B": "35",
+    "D": "51"
+   }
+  },
+  {
+   "id": 5187,
+   "subpoint": "a.vi",
+   "options": {
+    "A": "Belém, Brazil",
+    "B": "Dubai, UAE",
+    "C": "Baku, Azerbaijan",
+    "D": "Dubai"
+   }
+  },
+  {
+   "id": 5188,
+   "subpoint": "a.iv",
+   "options": {
+    "B": "About $15.2 billion",
+    "A": "About $14.2 billion",
+    "C": "About $7.9 billion",
+    "D": "About $22.5 billion"
+   }
+  },
+  {
+   "id": 5189,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Sagarmatha",
+    "A": "Secondary",
+    "B": "Ism-e-Jamid",
+    "C": "Dullness"
+   }
+  },
+  {
+   "id": 5190,
+   "subpoint": "d.i",
+   "options": {
+    "C": "Namibia, Angola and South Africa",
+    "A": "Khurshid Mahmud Kasuri",
+    "B": "Bano Qudsia",
+    "D": "UN Security Council"
+   }
+  },
+  {
+   "id": 5191,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "11",
+    "B": "16",
+    "C": "1",
+    "D": "5"
+   }
+  },
+  {
+   "id": 5192,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "Epoch defined by human impact on Earth",
+    "B": "Benito Mussolini",
+    "C": "Dr Fehmida Mirza",
+    "D": "Electromagnetism"
+   }
+  },
+  {
+   "id": 5193,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "Sri Lanka",
+    "A": "Argentina",
+    "C": "Salman Rushdie",
+    "D": "was"
+   }
+  },
+  {
+   "id": 5194,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "GLOF",
+    "A": "Jahangir",
+    "B": "Gentle",
+    "C": "Delay"
+   }
+  },
+  {
+   "id": 5195,
+   "subpoint": "b.iv",
+   "options": {
+    "A": "Electron",
+    "B": "Brazil",
+    "C": "Knots",
+    "D": "Nephrologist"
+   }
+  },
+  {
+   "id": 5196,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "Move food through the gut",
+    "A": "Sarojini Naidu",
+    "C": "Third Schedule",
+    "D": "Chief Justice Iftikhar Muhammad Chaudhry"
+   }
+  },
+  {
+   "id": 5197,
+   "subpoint": "b.i",
+   "options": {
+    "A": "Milky Way",
+    "B": "Cocci",
+    "C": "Cairo",
+    "D": "Tesla"
+   }
+  },
+  {
+   "id": 5198,
+   "subpoint": "c.v",
+   "options": {
+    "A": "CD8 cytotoxic T-cells",
+    "B": "CD19 B-lymphocytes",
+    "C": "CD34 haematopoietic cells",
+    "D": "CD4 helper T-cells"
+   }
+  },
+  {
+   "id": 5199,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "1,024 kilobytes",
+    "A": "1,500 kilobytes",
+    "B": "820 kilobytes",
+    "C": "1,300 kilobytes"
+   }
+  },
+  {
+   "id": 5200,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "35",
+    "A": "38",
+    "C": "25",
+    "D": "45"
+   }
+  },
+  {
+   "id": 5201,
+   "subpoint": "g.i",
+   "options": {
+    "A": "x² − x − 6",
+    "B": "x² + x − 6",
+    "C": "x² + 5x + 6",
+    "D": "x² − 5x + 6"
+   }
+  },
+  {
+   "id": 5202,
+   "subpoint": "g.ii",
+   "options": {
+    "D": "400 km",
+    "A": "360 km",
+    "B": "520 km",
+    "C": "320 km"
+   }
+  },
+  {
+   "id": 5203,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "1",
+    "A": "11",
+    "B": "2",
+    "D": "10"
+   }
+  },
+  {
+   "id": 5204,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "11",
+    "A": "17",
+    "B": "16",
+    "D": "6"
+   }
+  },
+  {
+   "id": 5205,
+   "subpoint": "k.all",
+   "options": {
+    "B": "Fajr prayer",
+    "A": "Excessively eager to please; servile",
+    "C": "Ibn al-Nafis",
+    "D": "Imam Hasan (RA) made peace with Muawiya"
+   }
+  },
+  {
+   "id": 5206,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Hazrat Usman",
+    "A": "Field Marshal Muhammad Ayub Khan",
+    "B": "Mughal prince Ahmad Shah Bahadur",
+    "C": "Governor-General Ghulam Muhammad"
+   }
+  },
+  {
+   "id": 5207,
+   "subpoint": "k.all",
+   "options": {
+    "B": "Al-Musta'sim",
+    "A": "Iltutmish",
+    "C": "Revive",
+    "D": "Steadfast"
+   }
+  },
+  {
+   "id": 5208,
+   "subpoint": "k.all",
+   "options": {
+    "D": "Hazrat Ali",
+    "A": "شہر",
+    "B": "Jaime Ferrán",
+    "C": "Zhu Rongji"
+   }
+  },
+  {
+   "id": 5209,
+   "subpoint": "a.iv",
+   "options": {
+    "A": "Hazrat Safiyya",
+    "B": "Rabindranath Tagore",
+    "C": "Abu Sufyan",
+    "D": "Haidar Bakhsh Haidari"
+   }
+  },
+  {
+   "id": 5210,
+   "subpoint": "i.all",
+   "options": {
+    "B": "Reserved",
+    "A": "Interferon",
+    "C": "Rubai",
+    "D": "UNFPA"
+   }
+  },
+  {
+   "id": 5211,
+   "subpoint": "i.all",
+   "options": {
+    "B": "Truce",
+    "A": "Tagus",
+    "C": "PAEC",
+    "D": "Mango"
+   }
+  },
+  {
+   "id": 5212,
+   "subpoint": "i.all",
+   "options": {
+    "A": "Completely",
+    "B": "Chishtiya",
+    "C": "Switch",
+    "D": "Zero"
+   }
+  },
+  {
+   "id": 5213,
+   "subpoint": "i.all",
+   "options": {
+    "A": "Leaving without permission",
+    "B": "Gravitational pull of the Moon",
+    "C": "Alfred Nobel",
+    "D": "Average Earth–Sun distance"
+   }
+  },
+  {
+   "id": 5214,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "Rekhta",
+    "A": "Naypyidaw",
+    "C": "Mirpur",
+    "D": "Hunza"
+   }
+  },
+  {
+   "id": 5215,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "Musaddas",
+    "B": "An-Nahl",
+    "C": "Sophia",
+    "D": "Binary"
+   }
+  },
+  {
+   "id": 5216,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "Army camp",
+    "A": "Permanent wilting point",
+    "C": "Elias Howe",
+    "D": "Muhammad Hussain Azad"
+   }
+  },
+  {
+   "id": 5217,
+   "subpoint": "i.all",
+   "options": {
+    "D": "Gabriel's wing",
+    "A": "Chief Election Commissioner",
+    "B": "A.K. Fazlul Haq",
+    "C": "Truce"
+   }
+  },
+  {
+   "id": 5218,
+   "subpoint": "j.all",
+   "options": {
+    "C": "اکھاڑنا",
+    "A": "جلانا",
+    "B": "دفنانا",
+    "D": "ڈھونڈنا"
+   }
+  },
+  {
+   "id": 5219,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Majaz-e-Mursal",
+    "A": "Ohm",
+    "B": "Denali",
+    "D": "Kwacha"
+   }
+  },
+  {
+   "id": 5220,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "16 December 1971",
+    "B": "19th century",
+    "C": "1920 Antwerp",
+    "D": "60 consecutive fasts"
+   }
+  },
+  {
+   "id": 5221,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "1973 Constitution",
+    "B": "1979 Constitution",
+    "C": "1968 Constitution",
+    "D": "1967 Constitution"
+   }
+  },
+  {
+   "id": 5222,
+   "subpoint": "a.iv",
+   "options": {
+    "A": "Governor-General Ghulam Muhammad",
+    "B": "Lord Linlithgow",
+    "C": "To be very dear / influential",
+    "D": "J. Robert Oppenheimer"
+   }
+  },
+  {
+   "id": 5223,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "26 Rafale-M",
+    "B": "16 Rafale-M",
+    "C": "32 Rafale-M",
+    "D": "28 Rafale-M"
+   }
+  },
+  {
+   "id": 5224,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "60th",
+    "A": "56th",
+    "B": "63rd",
+    "C": "55th"
+   }
+  },
+  {
+   "id": 5225,
+   "subpoint": "d.i",
+   "options": {
+    "D": "Fedchenko",
+    "A": "NISAR",
+    "B": "Defence",
+    "C": "Quetta"
+   }
+  },
+  {
+   "id": 5226,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Karez",
+    "A": "Lyon",
+    "B": "Britain",
+    "C": "Ankara"
+   }
+  },
+  {
+   "id": 5227,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "Tajikistan",
+    "A": "English",
+    "C": "Cocci",
+    "D": "Barbados"
+   }
+  },
+  {
+   "id": 5228,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "Zero",
+    "A": "Denali",
+    "C": "Kwacha",
+    "D": "Dram"
+   }
+  },
+  {
+   "id": 5229,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Hypothalamus",
+    "A": "Petrology",
+    "B": "Manometer",
+    "C": "Huroof-e-Muqatta'at"
+   }
+  },
+  {
+   "id": 5230,
+   "subpoint": "h.ii",
+   "options": {
+    "C": "William Ramsay and Morris Travers",
+    "A": "Graphical User Interface",
+    "B": "Bits per second",
+    "D": "Black Sea"
+   }
+  },
+  {
+   "id": 5231,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "BCC",
+    "B": "Hasan",
+    "C": "Wahdat-ul-Shuhood",
+    "D": "Farhad"
+   }
+  },
+  {
+   "id": 5232,
+   "subpoint": "f.vi",
+   "options": {
+    "C": "Encrypted",
+    "A": "Abbottabad",
+    "B": "Boxing",
+    "D": "Euclid"
+   }
+  },
+  {
+   "id": 5233,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Reduce data redundancy",
+    "A": "Olympus Mons",
+    "B": "Red bone marrow",
+    "D": "Silica sand + soda ash + limestone"
+   }
+  },
+  {
+   "id": 5234,
+   "subpoint": "f.i",
+   "options": {
+    "D": "John Blankenbaker",
+    "A": "Steve Wozniak",
+    "B": "Ed Roberts",
+    "C": "Jack Kilby"
+   }
+  },
+  {
+   "id": 5235,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "28/3",
+    "A": "31/6",
+    "B": "22/4",
+    "C": "20/6"
+   }
+  },
+  {
+   "id": 5236,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "3x − 2",
+    "A": "8x − 7",
+    "B": "4x − 3",
+    "D": "11x − 10"
+   }
+  },
+  {
+   "id": 5237,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "None",
+    "A": "Gujranwala",
+    "B": "Pakistan",
+    "D": "Paleozoic"
+   }
+  },
+  {
+   "id": 5238,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "1",
+    "A": "7",
+    "B": "8",
+    "C": "11"
+   }
+  },
+  {
+   "id": 5239,
+   "subpoint": "a.xi",
+   "options": {
+    "D": "Decreases",
+    "A": "Shilling",
+    "B": "Lari",
+    "C": "Jaipur"
+   }
+  },
+  {
+   "id": 5240,
+   "subpoint": "g.i",
+   "options": {
+    "A": "1000π cm³",
+    "B": "1005π cm³",
+    "C": "997π cm³",
+    "D": "995π cm³"
+   }
+  },
+  {
+   "id": 5241,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "36 km/h",
+    "B": "41 km/h",
+    "C": "33 km/h",
+    "D": "42 km/h"
+   }
+  },
+  {
+   "id": 5242,
+   "subpoint": "g.ii",
+   "options": {
+    "D": "5√2",
+    "A": "4√1",
+    "B": "15√12",
+    "C": "6√3"
+   }
+  },
+  {
+   "id": 5243,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "1000",
+    "A": "1453",
+    "C": "1949",
+    "D": "2014"
+   }
+  },
+  {
+   "id": 5244,
+   "subpoint": "i.all",
+   "options": {
+    "B": "Paltry / trivial",
+    "A": "Liberation Day",
+    "C": "Truce",
+    "D": "Murat Kurum"
+   }
+  },
+  {
+   "id": 5245,
+   "subpoint": "a.xi",
+   "options": {
+    "C": "Delay",
+    "A": "Kip",
+    "B": "Armenia",
+    "D": "Hattin"
+   }
+  },
+  {
+   "id": 5246,
+   "subpoint": "i.all",
+   "options": {
+    "C": "Very loud",
+    "A": "Nuclear fusion",
+    "B": "Lake Superior",
+    "D": "Yuri Gagarin"
+   }
+  },
+  {
+   "id": 5247,
+   "subpoint": "a.xi",
+   "options": {
+    "B": "for",
+    "A": "with",
+    "C": "by",
+    "D": "of"
+   }
+  },
+  {
+   "id": 5248,
+   "subpoint": "i.all",
+   "options": {
+    "C": "Accept / agree",
+    "A": "Kyrylo Budanov",
+    "B": "Delcy Rodríguez",
+    "D": "Lee Jae-myung"
+   }
+  },
+  {
+   "id": 5249,
+   "subpoint": "a.xi",
+   "options": {
+    "A": "Hazrat Juwairiyah",
+    "B": "for",
+    "C": "Winston Churchill",
+    "D": "North and South Islands of New Zealand"
+   }
+  },
+  {
+   "id": 5250,
+   "subpoint": "k.all",
+   "options": {
+    "A": "Sunan",
+    "B": "Musnad",
+    "C": "Hasan",
+    "D": "Mu'jam"
+   }
+  }
+ ]
 }
