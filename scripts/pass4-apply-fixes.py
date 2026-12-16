@@ -14,6 +14,26 @@ FIXES = {
     },
     2539: {"subpoint": "c.i", "A": "Antonie van Leeuwenhoek", "B": "Matthias Schleiden", "D": "Rudolf Virchow"},
     4610: {"subpoint": "j.all", "B": "Comparison (simile)", "C": "Exaggeration (hyperbole)", "D": "Personification"},
+    492: {
+        "A": "The CDP won 218 seats, below a majority",
+        "B": "The LDP–Komeito bloc won 264 seats combined",
+        "D": "The Japan Innovation Party won 172 seats, largest single party",
+    },
+    569: {
+        "D": "High-level GCC summit in Riyadh",
+        "A": "UN General Assembly session in New York",
+        "B": "G7 leaders' meeting in Hiroshima",
+    },
+    572: {
+        "C": "Article 6.4 mechanism for carbon removals only",
+        "A": "Article 6.1 for international transfers",
+        "D": "Article 6.8 for non-market approaches",
+    },
+    587: {
+        "C": "Government of Pakistan (100% state retention)",
+        "A": "Emirates airline-led Gulf consortium",
+        "B": "Turkish Airlines and Qatar Airways partnership",
+    },
     589: {
         "subpoint": "a.i",
         "A": "Saudi Public Investment Fund, Etihad, and Qatar Airways",
