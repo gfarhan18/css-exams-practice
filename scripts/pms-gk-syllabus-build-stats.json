@@ -1,22 +1,21 @@
 {
-  "moved_from_prev_classification": 1954,
+  "moved_from_prev_classification": 1964,
   "explanations_rewritten": 0,
   "distractor_sets_fixed": 0,
-  "a_xi_count": 2057,
+  "a_xi_count": 2063,
   "counts": {
-    "a.i": 676,
+    "a.i": 665,
     "a.vi": 82,
-    "a.xi": 2057,
+    "a.xi": 2063,
     "a.vii": 26,
     "a.ii": 10,
     "a.iv": 182,
     "a.viii": 169,
-    "a.ix": 304,
+    "a.ix": 309,
     "g.i": 62,
-    "a.xii": 343,
+    "a.xii": 344,
     "a.v": 52,
     "b.iv": 234,
-    "a.iii": 11,
     "k.all": 314,
     "h.i": 36,
     "h.ii": 92,
@@ -47,6 +46,7 @@
     "f.vii": 1,
     "j.all": 120,
     "i.all": 213,
+    "a.iii": 10,
     "g.iii": 1,
     "b.ii": 2,
     "a.x": 1
@@ -113,5 +113,5 @@
       "to": "g.i"
     }
   ],
-  "moved_vs_production_main": 1954
+  "moved_vs_production_main": 1964
 }
