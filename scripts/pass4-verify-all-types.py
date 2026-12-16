@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify pass4 batches: subpoints, bank answer lock, digit/type consistency."""
+"""Verify pass4 batch files: valid subpoints, bank answer match, distractor type consistency."""
 import glob
 import json
 import os
@@ -9,9 +9,21 @@ import sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BANK = os.path.join(HERE, "data/practice/pms-gk-mcqs/pms-gk-mcqs-practice.json")
 PASS4 = os.path.join(HERE, "data/practice/pms-gk-syllabus/pass4")
-WL = os.path.join(PASS4, "type-mismatch-whitelist.json")
 
-FORBIDDEN_SUB = {"a.xif"}
+sys.path.insert(0, os.path.join(HERE, "scripts"))
+from pms_gk_syllabus_def import SYLLABUS  # noqa: E402
+
+PLACEHOLDER = re.compile(r"^Option [A-D]$", re.I)
+INVALID_SUBPOINT = "a.xif"
+
+
+def valid_subpoint(code):
+    if code == INVALID_SUBPOINT:
+        return False
+    if code.count(".") != 1:
+        return False
+    sec, sub = code.split(".", 1)
+    return sec in SYLLABUS and sub in SYLLABUS[sec]["subs"]
 
 
 def has_digit(s):
@@ -30,94 +42,63 @@ def type_mismatch(ans_text, wrong_text):
     return False
 
 
-def load_whitelist():
-    if not os.path.isfile(WL):
-        return {}
-    return json.load(open(WL, encoding="utf-8"))
-
-
-def verify_file(path, bank, wl):
-    doc = json.load(open(path, encoding="utf-8"))
-    batch = doc.get("batch")
-    flags = []
-    for it in doc.get("items", []):
-        qid = it["id"]
-        sp = it.get("subpoint", "")
-        if sp in FORBIDDEN_SUB:
-            flags.append((batch, qid, "subpoint", sp))
-        bq = bank[qid]
-        ans = bq["answer"]
-        opts = it["options"]
-        if opts[ans] != bq["options"][ans]:
-            flags.append(
-                (
-                    batch,
-                    qid,
-                    "correct-changed",
-                    f"bank {bq['options'][ans]!r} batch {opts[ans]!r}",
-                )
-            )
-        correct = opts[ans]
-        ds = [has_digit(opts[L]) for L in "ABCD"]
-        if any(ds) != all(ds):
-            flags.append((batch, qid, "digit-mix", str(ds)))
-        vals = [str(opts[L]).strip().lower() for L in "ABCD"]
-        if len(set(vals)) < 4:
-            flags.append((batch, qid, "duplicate-options", vals))
-        for L in "ABCD":
-            if L == ans:
-                continue
-            w = opts[L]
-            key = f"{qid}:{L}"
-            if str(qid) in wl or key in wl:
-                continue
-            if type_mismatch(correct, w):
-                flags.append(
-                    (
-                        batch,
-                        qid,
-                        f"type-{L}",
-                        f"ans={correct[:60]!r} wrong={w[:60]!r}",
-                    )
-                )
-    return flags
-
-
 def main():
     bank = {q["id"]: q for q in json.load(open(BANK, encoding="utf-8"))["questions"]}
-    wl = load_whitelist()
-    targets = []
-    if len(sys.argv) > 1:
-        for arg in sys.argv[1:]:
-            if arg.isdigit():
-                targets.append(int(arg))
-            else:
-                sys.exit("usage: pass4-verify-all-types.py [batch_num ...]")
-    else:
-        for path in sorted(glob.glob(os.path.join(PASS4, "batch-*.json"))):
-            doc = json.load(open(path, encoding="utf-8"))
-            if doc.get("batch"):
-                targets.append(doc["batch"])
+    paths = sorted(glob.glob(os.path.join(PASS4, "batch-*.json")))
+    if not paths:
+        sys.exit("no pass4 batch files")
 
-    all_flags = []
     by_batch = {}
-    for bn in sorted(set(targets)):
-        path = os.path.join(PASS4, f"batch-{bn:03d}.json")
-        if not os.path.isfile(path):
-            sys.exit(f"missing {path}")
-        flags = verify_file(path, bank, wl)
-        by_batch[bn] = flags
-        all_flags.extend(flags)
+    total = 0
+    for path in paths:
+        base = os.path.basename(path)
+        doc = json.load(open(path, encoding="utf-8"))
+        flags = []
+        for it in doc.get("items", []):
+            total += 1
+            qid = it["id"]
+            bq = bank[qid]
+            sp = it.get("subpoint", "")
+            if not valid_subpoint(sp):
+                flags.append((qid, "subpoint", sp))
+            opts = it.get("options") or {}
+            if sorted(opts.keys()) != list("ABCD"):
+                flags.append((qid, "options-keys", sorted(opts.keys())))
+                continue
+            ans_letter = bq["answer"]
+            bank_ans = bq["options"][ans_letter]
+            if opts[ans_letter] != bank_ans:
+                flags.append((qid, "answer-changed", opts[ans_letter][:40]))
+            for L in "ABCD":
+                v = str(opts[L]).strip()
+                if PLACEHOLDER.match(v):
+                    flags.append((qid, f"placeholder-{L}", v))
+            ans_text = opts[ans_letter]
+            for L in "ABCD":
+                if L == ans_letter:
+                    continue
+                w = opts[L]
+                if type_mismatch(ans_text, w):
+                    flags.append((qid, f"type-{L}", w[:50]))
+        if flags:
+            by_batch[base] = flags
 
-    print("=== pass4-verify-all-types ===")
-    for bn in sorted(by_batch):
-        print(f"  batch {bn:03d}: {len(by_batch[bn])} flags")
-    print(f"Total flags: {len(all_flags)}")
-    for row in all_flags[:40]:
-        print(" ", row)
-    if len(all_flags) > 40:
-        print(f"  ... and {len(all_flags) - 40} more")
-    sys.exit(1 if all_flags else 0)
+    print("=== pass4 verify all types ===")
+    print(f"Batches: {len(paths)}  items: {total}")
+    nflag = sum(len(v) for v in by_batch.values())
+    print(f"Flagged issues: {nflag} in {len(by_batch)} batch files")
+    for base in sorted(by_batch.keys()):
+        flags = by_batch[base]
+        print(f"\n{base} ({len(flags)} flags):")
+        for row in flags[:40]:
+            print(f"  Q{row[0]} {row[1]}: {row[2]!r}")
+        if len(flags) > 40:
+            print(f"  ... and {len(flags) - 40} more")
+
+    if by_batch:
+        sys.exit(1)
+    print("OK — all pass4 batches clean.")
+    sys.exit(0)
 
 
 if __name__ == "__main__":

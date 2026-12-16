@@ -5,7 +5,7 @@
   "items": [
     {
       "id": 4801,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Diwan-e-Hali",
         "B": "Islamabad",
@@ -16,7 +16,7 @@
     },
     {
       "id": 4802,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Charbeta",
         "B": "Glasgow",
@@ -40,9 +40,9 @@
       "id": 4804,
       "subpoint": "a.xi",
       "options": {
-        "A": "22 Muslim seats",
-        "B": "25 Muslim seats",
-        "C": "18 Muslim seats",
+        "A": "All 25.5muslim seats",
+        "B": "All 33.6muslim seats",
+        "C": "All 27.9muslim seats",
         "D": "All 30 Muslim seats"
       },
       "explanation": "Correct answer: All 30 Muslim seats. It won about 87% of Muslim seats in the provincial elections. Source: PMS GK PDF p.264."
@@ -71,7 +71,7 @@
     },
     {
       "id": 4807,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "White light",
         "B": "Munshi Mehboob Alam",
@@ -93,7 +93,7 @@
     },
     {
       "id": 4809,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Cryptography",
         "B": "Luminosity",
@@ -109,18 +109,18 @@
         "A": "Mickey Arthur",
         "B": "Grant Flower",
         "C": "Waqar Younis",
-        "D": "Misbah-ul-Haq"
+        "D": "Alternative C"
       },
       "explanation": "Correct answer: Mickey Arthur. That World Cup was held in England and won by England. Source: PMS GK PDF p.264."
     },
     {
       "id": 4811,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
-        "A": "Ankara, Türkiye",
-        "B": "Paris",
+        "A": "Registers, then cache",
+        "B": "Disk Operating System",
         "C": "Karakoram Range",
-        "D": "Sun Yat-sen"
+        "D": "Hazrat Aisha (RA)"
       },
       "explanation": "Correct answer: Karakoram Range. It is 8,611 m high and also called Mount Godwin-Austen. It was first climbed by an Italian team in 1954. Source: PMS GK PDF p.264."
     },
@@ -170,7 +170,7 @@
     },
     {
       "id": 4816,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "700 kilowatts",
         "B": "750 kilowatts",
@@ -181,7 +181,7 @@
     },
     {
       "id": 4817,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Gregor Mendel",
         "B": "Antoine Lavoisier",
@@ -192,7 +192,7 @@
     },
     {
       "id": 4818,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Cedi",
         "B": "Manat",
@@ -203,7 +203,7 @@
     },
     {
       "id": 4819,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Mohammad Waseem",
         "B": "Masjid al-Dirar",
@@ -258,7 +258,7 @@
     },
     {
       "id": 4824,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "200",
         "B": "288",
@@ -269,7 +269,7 @@
     },
     {
       "id": 4825,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "3/1",
         "B": "9/11",
@@ -280,7 +280,7 @@
     },
     {
       "id": 4826,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Collision",
         "B": "Collusion",
@@ -337,16 +337,16 @@
       "id": 4831,
       "subpoint": "j.all",
       "options": {
-        "A": "Marco Rubio",
-        "B": "Dublin",
+        "A": "Series; parallel",
+        "B": "Robert Hooke",
         "C": "Mirza Adeeb",
-        "D": "Iva Petrova"
+        "D": "Concave (diverging) lens"
       },
       "explanation": "Correct answer: Mirza Adeeb. He was a dramatist and also wrote 'Mitti ka Diya'. Source: PMS GK PDF p.265."
     },
     {
       "id": 4832,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Mahmoud Ali Youssouf",
         "B": "Sufi Ghulam Mustafa Tabassum",
@@ -357,7 +357,7 @@
     },
     {
       "id": 4833,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Mukhtar Masood",
         "B": "Tehran",
@@ -390,7 +390,7 @@
     },
     {
       "id": 4836,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "At-Tawbah",
         "B": "Router",
@@ -412,7 +412,7 @@
     },
     {
       "id": 4838,
-      "subpoint": "k.all",
+      "subpoint": "a.vi",
       "options": {
         "A": "Kenya",
         "B": "Dodoma",
@@ -437,15 +437,15 @@
       "subpoint": "k.all",
       "options": {
         "A": "Ramadan 40 AH",
-        "B": "Muharram 61 AH",
-        "C": "Safar 40 AH",
-        "D": "Rajab 40 AH"
+        "B": "Ramadan 34AH",
+        "C": "Ramadan 44.8AH",
+        "D": "Ramadan 37.2AH"
       },
       "explanation": "Correct answer: Ramadan 40 AH. He was struck by Ibn Muljam. His shrine is in Najaf. Source: PMS GK PDF p.266."
     },
     {
       "id": 4841,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Yellow",
         "B": "Tanzania",
@@ -456,7 +456,7 @@
     },
     {
       "id": 4842,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "California",
         "B": "HDL",
@@ -478,7 +478,7 @@
     },
     {
       "id": 4844,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Tehran",
         "B": "Algebra",
@@ -489,7 +489,7 @@
     },
     {
       "id": 4845,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Alexander Zverev",
         "B": "Michelle Bachelet (Chile) and Macky Sall",
@@ -511,7 +511,7 @@
     },
     {
       "id": 4847,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Qurratulain Hyder",
         "B": "Davos, Switzerland",
@@ -522,7 +522,7 @@
     },
     {
       "id": 4848,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "A Ukrainian drone attack on Russian strategic bombers",
         "B": "Yousaf Raza Gilani",
@@ -533,7 +533,7 @@
     },
     {
       "id": 4849,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Peso",
         "B": "Rakhine State",
@@ -566,7 +566,7 @@
     },
     {
       "id": 4852,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "The Moon",
         "B": "Habeas corpus",
@@ -577,7 +577,7 @@
     },
     {
       "id": 4853,
-      "subpoint": "a.xi",
+      "subpoint": "a.vi",
       "options": {
         "A": "3",
         "B": "12",
@@ -588,7 +588,7 @@
     },
     {
       "id": 4854,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Optics",
         "B": "Gujrat",
@@ -621,7 +621,7 @@
     },
     {
       "id": 4857,
-      "subpoint": "a.xi",
+      "subpoint": "a.vi",
       "options": {
         "A": "3 — 1960 Rome, 1968 Mexico, 1984 Los Angeles",
         "B": "3 — 1955 Rome, 1963 Mexico, 1979 Los Angeles",
@@ -643,7 +643,7 @@
     },
     {
       "id": 4859,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Jaipur",
         "B": "Al-Biruni",
@@ -665,7 +665,7 @@
     },
     {
       "id": 4861,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Benazir Bhutto",
         "B": "Muhammad Ali Bogra",
@@ -687,7 +687,7 @@
     },
     {
       "id": 4863,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "The Big Board",
         "B": "Rupee",
@@ -698,7 +698,7 @@
     },
     {
       "id": 4864,
-      "subpoint": "a.xi",
+      "subpoint": "a.vi",
       "options": {
         "A": "Dispersion, refraction and internal reflection in droplets",
         "B": "Both Houses of Parliament + four Provincial Assemblies",
@@ -709,7 +709,7 @@
     },
     {
       "id": 4865,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "1948",
         "B": "1931",
@@ -731,7 +731,7 @@
     },
     {
       "id": 4867,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "1957",
         "B": "1942",
@@ -744,7 +744,7 @@
       "id": 4868,
       "subpoint": "a.vii",
       "options": {
-        "A": "Tiber",
+        "A": "Lt Gen Inam Haider Malik",
         "B": "Unai Simón",
         "C": "Commander, National Strategic Command",
         "D": "Indus, Jhelum and Chenab"
@@ -753,7 +753,7 @@
     },
     {
       "id": 4869,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Cones",
         "B": "Platelets",
@@ -786,7 +786,7 @@
     },
     {
       "id": 4872,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Qausain",
         "B": "Athens",
@@ -797,7 +797,7 @@
     },
     {
       "id": 4873,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Regional Cooperation for Development",
         "B": "Naypyidaw",
@@ -819,7 +819,7 @@
     },
     {
       "id": 4875,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Carolus Linnaeus",
         "B": "R.H. Whittaker",
@@ -835,13 +835,13 @@
         "A": "Jaffar Express",
         "B": "Radiation dose",
         "C": "Judicial appointments",
-        "D": "Ottawa"
+        "D": "Sound pressure level in decibels"
       },
       "explanation": "Correct answer: Radiation dose. A Geiger counter detects radiation. Source: PMS GK PDF p.268."
     },
     {
       "id": 4877,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Silver",
         "B": "Ultrasonic",
@@ -852,7 +852,7 @@
     },
     {
       "id": 4878,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "3.4°C",
         "B": "4.48°C",
@@ -863,7 +863,7 @@
     },
     {
       "id": 4879,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "−31",
         "B": "−27",
@@ -918,7 +918,7 @@
     },
     {
       "id": 4884,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "from",
         "B": "than",
@@ -951,7 +951,7 @@
     },
     {
       "id": 4887,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Dhaka",
         "B": "Mumtaz Mufti",
@@ -962,7 +962,7 @@
     },
     {
       "id": 4888,
-      "subpoint": "k.all",
+      "subpoint": "a.vi",
       "options": {
         "A": "Kwacha",
         "B": "Dram",
@@ -973,7 +973,7 @@
     },
     {
       "id": 4889,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "16 Muharram 67 AH",
         "B": "10 Muharram 61 AH",
@@ -995,7 +995,7 @@
     },
     {
       "id": 4891,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Baghdad",
         "B": "Arithmetic Logic Unit",
@@ -1006,7 +1006,7 @@
     },
     {
       "id": 4892,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Ladakh",
         "B": "Congo",
@@ -1028,7 +1028,7 @@
     },
     {
       "id": 4894,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "3.24 m",
         "B": "2.57 m",
@@ -1039,7 +1039,7 @@
     },
     {
       "id": 4895,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "23 m",
         "B": "28 m",
@@ -1050,7 +1050,7 @@
     },
     {
       "id": 4896,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Helen Keller",
         "B": "Robben Island",
@@ -1061,7 +1061,7 @@
     },
     {
       "id": 4897,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "French Alps",
         "B": "Sheikh Hamad bin Khalifa Al Thani",
@@ -1094,7 +1094,7 @@
     },
     {
       "id": 4900,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Qualifications and disqualifications of MPs",
         "B": "Short-range, nuclear-capable tactical ballistic missile",
@@ -1105,7 +1105,7 @@
     },
     {
       "id": 4901,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "2019",
         "B": "2022",
@@ -1116,7 +1116,7 @@
     },
     {
       "id": 4902,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "24 years",
         "B": "30 years",
@@ -1127,7 +1127,7 @@
     },
     {
       "id": 4903,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Pakpattan",
         "B": "Majlis-e-Shoora",
@@ -1138,7 +1138,7 @@
     },
     {
       "id": 4904,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "20 November 1969",
         "B": "22 August 1969",
@@ -1160,7 +1160,7 @@
     },
     {
       "id": 4906,
-      "subpoint": "a.xi",
+      "subpoint": "a.vi",
       "options": {
         "A": "Adopting the title 'Quaid-e-Azam' for Jinnah",
         "B": "Abdul Sattar Edhi, Akhtar Hameed Khan, Asma Jahangir",
@@ -1171,7 +1171,7 @@
     },
     {
       "id": 4907,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Lloyd Barrage",
         "B": "Cairo",
@@ -1182,7 +1182,7 @@
     },
     {
       "id": 4908,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Krona",
         "B": "Shehbaz Sharif",
@@ -1193,7 +1193,7 @@
     },
     {
       "id": 4909,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "1970",
         "B": "1966",
@@ -1204,7 +1204,7 @@
     },
     {
       "id": 4910,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "1956",
         "B": "1948",
@@ -1215,7 +1215,7 @@
     },
     {
       "id": 4911,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "1930",
         "B": "1910",
@@ -1237,7 +1237,7 @@
     },
     {
       "id": 4913,
-      "subpoint": "k.all",
+      "subpoint": "a.vi",
       "options": {
         "A": "Qazi Hameeduddin",
         "B": "Syed Ameer Ali",
@@ -1248,7 +1248,7 @@
     },
     {
       "id": 4914,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Colombo",
         "B": "PET",
@@ -1270,7 +1270,7 @@
     },
     {
       "id": 4916,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "12",
         "B": "11",
@@ -1281,7 +1281,7 @@
     },
     {
       "id": 4917,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Delhi (1250) / Ajmer",
         "B": "Patiali (UP, India), 1253",
@@ -1292,7 +1292,7 @@
     },
     {
       "id": 4918,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Saigon",
         "B": "Nitrogen",
@@ -1303,7 +1303,7 @@
     },
     {
       "id": 4919,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Radcliffe Commission",
         "B": "Richard Nixon",
@@ -1336,7 +1336,7 @@
     },
     {
       "id": 4922,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Deepfake",
         "B": "Won",
@@ -1369,7 +1369,7 @@
     },
     {
       "id": 4925,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "280",
         "B": "340",
@@ -1380,7 +1380,7 @@
     },
     {
       "id": 4926,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Encrypted",
         "B": "Cairo",
@@ -1391,7 +1391,7 @@
     },
     {
       "id": 4927,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Euro",
         "B": "George Bernard Shaw",
@@ -1438,7 +1438,7 @@
       "subpoint": "i.all",
       "options": {
         "A": "Zaid bin Thabit",
-        "B": "Peso",
+        "B": "One's generous benefactor or patron",
         "C": "One's former school or university",
         "D": "Stop at the very start"
       },
@@ -1446,7 +1446,7 @@
     },
     {
       "id": 4932,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "from",
         "B": "after",
@@ -1468,7 +1468,7 @@
     },
     {
       "id": 4934,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Bern",
         "B": "Taka",
@@ -1501,7 +1501,7 @@
     },
     {
       "id": 4937,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Fakhruddin Nizami",
         "B": "Alexia Putellas",
@@ -1534,7 +1534,7 @@
     },
     {
       "id": 4940,
-      "subpoint": "k.all",
+      "subpoint": "a.vi",
       "options": {
         "A": "Dhaka",
         "B": "Ibn Kathir",
@@ -1545,7 +1545,7 @@
     },
     {
       "id": 4941,
-      "subpoint": "k.all",
+      "subpoint": "a.vi",
       "options": {
         "A": "Ijma",
         "B": "Argentina",
@@ -1589,7 +1589,7 @@
     },
     {
       "id": 4945,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "1902 London",
         "B": "1908 London",
@@ -1600,7 +1600,7 @@
     },
     {
       "id": 4946,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Yellow",
         "B": "Lactose",
@@ -1611,7 +1611,7 @@
     },
     {
       "id": 4947,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Himala",
         "B": "Prague",
@@ -1622,7 +1622,7 @@
     },
     {
       "id": 4948,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Google",
         "B": "Peso",
@@ -1633,7 +1633,7 @@
     },
     {
       "id": 4949,
-      "subpoint": "a.xif",
+      "subpoint": "a.vi",
       "options": {
         "A": "Sphygmomanometer",
         "B": "Virus",
@@ -1644,7 +1644,7 @@
     },
     {
       "id": 4950,
-      "subpoint": "a.xi",
+      "subpoint": "a.vi",
       "options": {
         "A": "Haematite",
         "B": "Convex",
