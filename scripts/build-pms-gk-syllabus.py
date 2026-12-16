@@ -11,13 +11,13 @@ import sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(HERE, "scripts"))
 
-from classify_pms_gk_syllabus import classify_mcq, spot_fix_overrides, force_reclassify_axi  # noqa: E402
 from pms_gk_syllabus_def import SYLLABUS  # noqa: E402
 from pms_gk_explanations import rewrite_explanation  # noqa: E402
 from pms_gk_distractor_fix import fix_distractors, needs_fix, ensure_unique_options  # noqa: E402
 
 BANK_PATH = os.path.join(HERE, "data/practice/pms-gk-mcqs/pms-gk-mcqs-practice.json")
 OUT_DIR = os.path.join(HERE, "data/practice/pms-gk-syllabus")
+MANUAL_MAP_PATH = os.path.join(OUT_DIR, "manual-map.json")
 SET_SIZE = 25
 STATS_PATH = os.path.join(HERE, "scripts/pms-gk-syllabus-build-stats.json")
 
@@ -55,10 +55,19 @@ def main():
     id_to_q = {}
     counts = {}
 
+    if not os.path.isfile(MANUAL_MAP_PATH):
+        sys.exit(f"missing {MANUAL_MAP_PATH} — run merge-manual-maps.py first")
+    mdoc = json.load(open(MANUAL_MAP_PATH, encoding="utf-8"))
+    mmap = {int(k): v for k, v in mdoc["map"].items()}
+    opt_overrides = {int(k): v for k, v in mdoc.get("optionOverrides", {}).items()}
+    if len(mmap) != 6346:
+        sys.exit(f"manual-map has {len(mmap)} entries, need 6346")
+
     for q in qs:
-        sec, sub = classify_mcq(q)
-        sec, sub = spot_fix_overrides(q, sec, sub)
-        sec, sub = force_reclassify_axi(q, sec, sub)
+        code = mmap.get(q["id"])
+        if not code:
+            sys.exit(f"manual-map missing id {q['id']}")
+        sec, sub = code.split(".", 1)
         prev = old_map.get(q["id"])
         if prev and (prev[0], prev[1]) != (sec, sub):
             moved += 1
@@ -74,11 +83,14 @@ def main():
         q["syllabusSection"] = sec
         q["syllabusSubPoint"] = sub
 
-        old_opts = json.dumps(q.get("options"), sort_keys=True)
         if fix_distractors(q) or needs_fix(q):
             if needs_fix(q):
                 fix_distractors(q)
             distractor_fixes += 1
+        if q["id"] in opt_overrides:
+            for L, val in opt_overrides[q["id"]].items():
+                if L in "ABCD":
+                    q["options"][L] = val
         ensure_unique_options(q)
 
         old_exp = q.get("explanation", "")
@@ -132,6 +144,8 @@ def main():
                         "questionIds": part,
                     }
                 )
+            if not ids:
+                continue
             sec_entry["subPoints"].append(
                 {"id": sp_id, "label": sp_label, "count": len(ids), "packs": packs}
             )

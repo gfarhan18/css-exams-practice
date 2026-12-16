@@ -1,0 +1,1707 @@
+{
+ "batch": 36,
+ "ids": [
+  3501,
+  3502,
+  3503,
+  3504,
+  3505,
+  3506,
+  3507,
+  3508,
+  3509,
+  3510,
+  3511,
+  3512,
+  3513,
+  3514,
+  3515,
+  3516,
+  3517,
+  3518,
+  3519,
+  3520,
+  3521,
+  3522,
+  3523,
+  3524,
+  3525,
+  3526,
+  3527,
+  3528,
+  3529,
+  3530,
+  3531,
+  3532,
+  3533,
+  3534,
+  3535,
+  3536,
+  3537,
+  3538,
+  3539,
+  3540,
+  3541,
+  3542,
+  3543,
+  3544,
+  3545,
+  3546,
+  3547,
+  3548,
+  3549,
+  3550,
+  3551,
+  3552,
+  3553,
+  3554,
+  3555,
+  3556,
+  3557,
+  3558,
+  3559,
+  3560,
+  3561,
+  3562,
+  3563,
+  3564,
+  3565,
+  3566,
+  3567,
+  3568,
+  3569,
+  3570,
+  3571,
+  3572,
+  3573,
+  3574,
+  3575,
+  3576,
+  3577,
+  3578,
+  3579,
+  3580,
+  3581,
+  3582,
+  3583,
+  3584,
+  3585,
+  3586,
+  3587,
+  3588,
+  3589,
+  3590,
+  3591,
+  3592,
+  3593,
+  3594,
+  3595,
+  3596,
+  3597,
+  3598,
+  3599,
+  3600
+ ],
+ "questions": [
+  {
+   "id": 3501,
+   "text": "2024 Nobel Prize in Chemistry for protein structure prediction (AlphaFold)?",
+   "options": {
+    "A": "Demis Hassabis & John Jumper",
+    "B": "Frances Arnold & George Smith",
+    "C": "Robert Hall and Michael Woodford",
+    "D": "Emmanuelle Charpentier and Jennifer Doudna"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: Demis Hassabis & John Jumper. DeepMind is owned by Google. Source: PMS GK PDF p.196."
+  },
+  {
+   "id": 3502,
+   "text": "IBM computer that beat Garry Kasparov at chess (1997)?",
+   "options": {
+    "A": "Deep Blue",
+    "B": "Persistent, holding firmly",
+    "C": "Mir Amman Dehlvi",
+    "D": "Imam al-Ghazali"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Deep Blue. AlphaGo beat Lee Sedol at Go in 2016. Source: PMS GK PDF p.196."
+  },
+  {
+   "id": 3503,
+   "text": "Early chatbot (1966) that simulated a psychotherapist?",
+   "options": {
+    "A": "ELIZA",
+    "B": "Yashar",
+    "C": "Trimmu",
+    "D": "Cadillac"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: ELIZA. Joseph Weizenbaum created it at MIT. Source: PMS GK PDF p.196."
+  },
+  {
+   "id": 3504,
+   "text": "Word 'robot' first appeared in?",
+   "options": {
+    "A": "The Gambia",
+    "B": "Battle of Badr",
+    "C": "White light",
+    "D": "Karel Čapek's play R.U.R"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Karel Čapek's play R.U.R. U.R. U.R. U.R. U.R. U.R. U.R. U.R. . Isaac Asimov wrote the 'Three Laws of Robotics'. Source: PMS GK PDF p.196."
+  },
+  {
+   "id": 3505,
+   "text": "First robot granted citizenship (Saudi Arabia, 2017)?",
+   "options": {
+    "A": "ICUBE-Q",
+    "B": "Sophia",
+    "C": "Xylem",
+    "D": "Ampere"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "viii",
+   "explanation": "Correct answer: Sophia. Hanson Robotics built it. Source: PMS GK PDF p.196."
+  },
+  {
+   "id": 3506,
+   "text": "Pakistan's federal cabinet approved a National AI Policy in?",
+   "options": {
+    "A": "2005",
+    "B": "2021",
+    "C": "2026",
+    "D": "2025"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: 2025. It aims to train AI talent. Source: PMS GK PDF p.196."
+  },
+  {
+   "id": 3507,
+   "text": "Bitcoin was launched (2009) by the pseudonymous?",
+   "options": {
+    "A": "Roald Amundsen",
+    "B": "F.W. de Klerk",
+    "C": "Satoshi Nakamoto",
+    "D": "Australia and Papua New Guinea"
+   },
+   "answer": "C",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Satoshi Nakamoto. It runs on blockchain, a distributed ledger. Source: PMS GK PDF p.196."
+  },
+  {
+   "id": 3508,
+   "text": "Basic unit of quantum information?",
+   "options": {
+    "A": "Qubit",
+    "B": "Solids",
+    "C": "Gobi",
+    "D": "Real"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Qubit. It can be in a superposition of 0 and 1. Source: PMS GK PDF p.196."
+  },
+  {
+   "id": 3509,
+   "text": "Network of everyday physical objects connected to the Internet?",
+   "options": {
+    "A": "About 70–100 mg/dL",
+    "B": "Internet of Things",
+    "C": "Blue whale",
+    "D": "Baghdad Pact"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Internet of Things. Examples are smart meters and wearables. Source: PMS GK PDF p.196."
+  },
+  {
+   "id": 3510,
+   "text": "AI-generated fake video or audio impersonating a real person?",
+   "options": {
+    "A": "Coal",
+    "B": "Encrypted",
+    "C": "Deepfake",
+    "D": "Baseball"
+   },
+   "answer": "C",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Deepfake. It is a misinformation risk. Source: PMS GK PDF p.196."
+  },
+  {
+   "id": 3511,
+   "text": "Moore's Law (1965) predicted?",
+   "options": {
+    "A": "Higher speed, lower latency, more connected devices",
+    "B": "Alternative A",
+    "C": "Alternative B",
+    "D": "Transistors on a chip roughly double every two years"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Transistors on a chip roughly double every two years. It was proposed by Gordon Moore, co-founder of Intel. Source: PMS GK PDF p.196."
+  },
+  {
+   "id": 3512,
+   "text": "World's largest contract chipmaker?",
+   "options": {
+    "A": "USSR",
+    "B": "TSMC",
+    "C": "Museum",
+    "D": "Brahui"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: TSMC. Nvidia leads AI GPUs, with chips made by TSMC. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3513,
+   "text": "VR vs AR?",
+   "options": {
+    "A": "Institute for Economics and Peace (IEP), Sydney",
+    "B": "VR immerses in a virtual world; AR overlays digital content on the real world",
+    "C": "Lahore Fort (with Shalimar) and Rohtas Fort",
+    "D": "Violet, Indigo, Blue, Green, Yellow, Orange, Red"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: VR immerses in a virtual world; AR overlays digital content on the real world. Pokémon Go is an example of AR. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3514,
+   "text": "Delivering computing services over the Internet on demand?",
+   "options": {
+    "A": "168th",
+    "B": "Lahore Qalandars",
+    "C": "Lai Ching-te",
+    "D": "Cloud computing"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Cloud computing. The service models are SaaS, PaaS and IaaS. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3515,
+   "text": "Processing data near its source rather than in a central cloud?",
+   "options": {
+    "A": "Edge computing",
+    "B": "Alternative A",
+    "C": "El Fasher",
+    "D": "South Africa"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Edge computing. It reduces delay. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3516,
+   "text": "Fifth-generation mobile networks are called?",
+   "options": {
+    "A": "11G",
+    "B": "5G",
+    "C": "7G",
+    "D": "4G"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: 5G. offers low latency. Pakistan's 5G auction was planned for 2025–26. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3517,
+   "text": "Generative AI produces?",
+   "options": {
+    "A": "New content",
+    "B": "Daniyal Mueenuddin",
+    "C": "Very expensive",
+    "D": "Using very few words; concise"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: New content. Image generators such as DALL·E and Midjourney are examples. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3518,
+   "text": "Processor type that powers most AI training?",
+   "options": {
+    "A": "Thyroid",
+    "B": "Gold",
+    "C": "GPU",
+    "D": "Evaporation"
+   },
+   "answer": "C",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: GPU. Google designs its own AI chips called TPUs. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3519,
+   "text": "NFT stands for?",
+   "options": {
+    "A": "Non-Fungible Token",
+    "B": "Mustansar Hussain Tarar",
+    "C": "Modest / unpretentious",
+    "D": "Clear and easy to understand"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-6 · AI & Emerging Technology",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Non-Fungible Token. An NFT is a unique digital asset on a blockchain. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3520,
+   "text": "ALU stands for?",
+   "options": {
+    "A": "Arithmetic Logic Unit",
+    "B": "Nadir / abyss",
+    "C": "Shah Abdul Aziz Dehlvi",
+    "D": "√32 = 4√2"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Arithmetic Logic Unit. It is part of the CPU. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3521,
+   "text": "BIOS stands for?",
+   "options": {
+    "A": "Basic Input/Output System",
+    "B": "Hazrat Bilal",
+    "C": "Ural Mountains",
+    "D": "Copper and gold"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Basic Input/Output System. It is being replaced by UEFI. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3522,
+   "text": "URL stands for?",
+   "options": {
+    "A": "Alternative A",
+    "B": "Lightning rod",
+    "C": "Uniform Resource Locator",
+    "D": "About 2 years"
+   },
+   "answer": "C",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Uniform Resource Locator. It is a web address. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3523,
+   "text": "FTP stands for?",
+   "options": {
+    "A": "Alfred Nobel",
+    "B": "Tidal locking",
+    "C": "Tin and lead",
+    "D": "File Transfer Protocol"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: File Transfer Protocol. It uses port 21. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3524,
+   "text": "ISP stands for?",
+   "options": {
+    "A": "About 695,081 miles",
+    "B": "Alternative A",
+    "C": "French Alps",
+    "D": "Internet Service Provider"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Internet Service Provider. PTCL is an example. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3525,
+   "text": "PDF stands for?",
+   "options": {
+    "A": "Justice Ayesha Malik",
+    "B": "Portable Document Format",
+    "C": "Alternative A",
+    "D": "Michelle Bachelet"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Portable Document Format. Adobe created it in 1993. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3526,
+   "text": "GIF stands for?",
+   "options": {
+    "A": "Atacama Desert",
+    "B": "National Electric Vehicle Policy",
+    "C": "Graphics Interchange Format",
+    "D": "Alternative A"
+   },
+   "answer": "C",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Graphics Interchange Format. It supports animation. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3527,
+   "text": "JPEG stands for?",
+   "options": {
+    "A": "Careful / precise",
+    "B": "Place side by side for comparison",
+    "C": "Banu Qaynuqa",
+    "D": "Joint Photographic Experts Group"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Joint Photographic Experts Group. It uses lossy compression. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3528,
+   "text": "OCR stands for?",
+   "options": {
+    "A": "mare",
+    "B": "Optical Character Recognition",
+    "C": "Shamsur Rahman Faruqi",
+    "D": "George Bernard Shaw"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Optical Character Recognition. It turns scans into text. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3529,
+   "text": "Technology used to read cheques?",
+   "options": {
+    "A": "Mohenjo-daro",
+    "B": "Israel",
+    "C": "Fortnightly",
+    "D": "MICR"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: MICR. OMR reads answer sheets. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3530,
+   "text": "UPS stands for?",
+   "options": {
+    "A": "Uninterruptible Power Supply",
+    "B": "Gamal Abdel Nasser",
+    "C": "Isaac Newton",
+    "D": "Manila, Philippines"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Uninterruptible Power Supply. It gives backup power. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3531,
+   "text": "GUI stands for?",
+   "options": {
+    "A": "Graphical User Interface",
+    "B": "Cave of Thawr",
+    "C": "New York Stock Exchange",
+    "D": "Second class"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Graphical User Interface. A CLI is text-based. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3532,
+   "text": "ASCII stands for?",
+   "options": {
+    "A": "Alternative A",
+    "B": "Alternative B",
+    "C": "Alternative C",
+    "D": "American Standard Code for Information Interchange"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: American Standard Code for Information Interchange. It is a 7-bit code. Unicode came later. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3533,
+   "text": "SIM stands for?",
+   "options": {
+    "A": "National language: Urdu",
+    "B": "Asghar Sodai",
+    "C": "Sustainable use of ocean resources",
+    "D": "Subscriber Identity Module"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Subscriber Identity Module. eSIMs are now common. Source: PMS GK PDF p.197."
+  },
+  {
+   "id": 3534,
+   "text": "QR in 'QR code' stands for?",
+   "options": {
+    "A": "Quick Response",
+    "B": "Governor-General Ghulam Muhammad",
+    "C": "Article 260(3)",
+    "D": "Shehbaz Sharif"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Quick Response. It was invented by Denso Wave in 1994. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3535,
+   "text": "USB stands for?",
+   "options": {
+    "A": "Universal Serial Bus",
+    "B": "Nicolás Maduro",
+    "C": "The 'Student List'",
+    "D": "Delcy Rodríguez"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Universal Serial Bus. USB-C is the current standard. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3536,
+   "text": "CD-ROM stands for?",
+   "options": {
+    "A": "Émile Durkheim",
+    "B": "Compact Disc Read-Only Memory",
+    "C": "Oxygen and acetylene",
+    "D": "Waqar Younis"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Compact Disc Read-Only Memory. A CD holds about 700 MB. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3537,
+   "text": "HTTP stands for?",
+   "options": {
+    "A": "Newton / Pascal / Joule / Watt",
+    "B": "HyperText Transfer Protocol",
+    "C": "Strait of Gibraltar",
+    "D": "Laika the dog"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-7 · Computer Abbreviations",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: HyperText Transfer Protocol. It uses port 80. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3538,
+   "text": "What does 'LLM' stand for in AI?",
+   "options": {
+    "A": "9th Amendment",
+    "B": "Large Language Model",
+    "C": "About 2,640 km",
+    "D": "Alternative A"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Large Language Model. It is trained on huge text datasets to predict and generate language. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3539,
+   "text": "What does 'GPT' stand for?",
+   "options": {
+    "A": "No atmosphere to scatter sunlight",
+    "B": "Generative Pre-trained Transformer",
+    "C": "Conduction, convection and radiation",
+    "D": "Alternative A"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Generative Pre-trained Transformer. The transformer architecture came from Google's 2017 paper. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3540,
+   "text": "The 2017 paper that introduced the Transformer architecture is titled?",
+   "options": {
+    "A": "Gabriel García Márquez",
+    "B": "Attention Is All You Need",
+    "C": "Rouble / Lira",
+    "D": "Alternative A"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Attention Is All You Need. It was written by Google researchers. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3541,
+   "text": "Which company created ChatGPT?",
+   "options": {
+    "A": "Tiangong",
+    "B": "OpenAI",
+    "C": "Adobe",
+    "D": "Painter"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: OpenAI. It was released on 30 November 2022. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3542,
+   "text": "Which company created the Claude AI models?",
+   "options": {
+    "A": "Latin",
+    "B": "Jasmine",
+    "C": "Sifat-e-Tafzeeli",
+    "D": "Anthropic"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Anthropic. Founded in 2021. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3543,
+   "text": "Which company developed the Gemini AI models?",
+   "options": {
+    "A": "Google",
+    "B": "Genetics",
+    "C": "Hydropower",
+    "D": "Isoprene"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Google. Gemini replaced Bard in 2024. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3544,
+   "text": "Which company created the Llama models?",
+   "options": {
+    "A": "Ravi",
+    "B": "PET",
+    "C": "Cumulonimbus",
+    "D": "Meta"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Meta. The weights were released openly. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3545,
+   "text": "Which Chinese AI startup shook markets in January 2025 with its low-cost model?",
+   "options": {
+    "A": "Kazakhstan",
+    "B": "Potomac",
+    "C": "DeepSeek",
+    "D": "Pluto"
+   },
+   "answer": "C",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: DeepSeek. Its R1 model was released in January 2025. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3546,
+   "text": "What does 'machine learning' mean?",
+   "options": {
+    "A": "It is among the top 10 countries with acute food insecurity",
+    "B": "Systems learning patterns from data without explicit rules",
+    "C": "Hazrat Muawiya (RA), in the Mediterranean",
+    "D": "A swarming grasshopper that damages crops"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Systems learning patterns from data without explicit rules. It is a subset of AI. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3547,
+   "text": "What is 'deep learning'?",
+   "options": {
+    "A": "10 (2 silver, 8 bronze), 29th on the table",
+    "B": "Machine learning using multi-layer neural networks",
+    "C": "Hazrat Umar (RA), commander Amr bin al-As",
+    "D": "Seasonal reversal of winds bringing heavy rain"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Machine learning using multi-layer neural networks. It powers image and speech recognition. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3548,
+   "text": "What is 'generative AI'?",
+   "options": {
+    "A": "AI that produces new text, images, audio or code",
+    "B": "Vibrating water molecules with microwaves",
+    "C": "Alternative A",
+    "D": "Orangi Pilot Project (Karachi) and the Comilla model"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: AI that produces new text, images, audio or code. Examples: ChatGPT, Midjourney. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3549,
+   "text": "What is an AI 'hallucination'?",
+   "options": {
+    "A": "Diversion of the Amu Darya and Syr Darya for irrigation",
+    "B": "Binding greenhouse-gas cuts for developed countries",
+    "C": "A confident but false or made-up AI output",
+    "D": "Alternative A"
+   },
+   "answer": "C",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: A confident but false or made-up AI output. Users should verify AI claims. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3550,
+   "text": "What is 'prompt engineering'?",
+   "options": {
+    "A": "Alternative A",
+    "B": "Karl Marx (and Engels), The Communist Manifesto",
+    "C": "Photochemical and particulate (PM2.5) pollution",
+    "D": "Crafting inputs to guide an AI model's output"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Crafting inputs to guide an AI model's output. Clear context and examples improve answers. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3551,
+   "text": "What is 'NLP'?",
+   "options": {
+    "A": "Saadat Hasan Manto",
+    "B": "Ibn al-Nafis",
+    "C": "Natural Language Processing",
+    "D": "711 AD"
+   },
+   "answer": "C",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Natural Language Processing. It deals with human language. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3552,
+   "text": "What is 'computer vision'?",
+   "options": {
+    "A": "Lose an opportunity",
+    "B": "Criteria / Phenomena",
+    "C": "Abdullah bin Jubair",
+    "D": "AI that interprets images and video"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: AI that interprets images and video. Used in face recognition and medical imaging. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3553,
+   "text": "What does 'AGI' stand for?",
+   "options": {
+    "A": "Jansher Khan",
+    "B": "Qudratullah Shahab",
+    "C": "Former President Alberto Fujimori",
+    "D": "Artificial General Intelligence"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Artificial General Intelligence. AI that can do any intellectual task a human can. Source: PMS GK PDF p.198."
+  },
+  {
+   "id": 3554,
+   "text": "Who is considered the 'father of AI' for coining the term in 1956?",
+   "options": {
+    "A": "Alternative A",
+    "B": "Flash memory",
+    "C": "Accept / agree",
+    "D": "John McCarthy"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: John McCarthy. He coined 'artificial intelligence' for the Dartmouth Conference. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3555,
+   "text": "The 'Turing Test' was proposed by?",
+   "options": {
+    "A": "Tughril Beg",
+    "B": "Hazrat Lut",
+    "C": "2 AH",
+    "D": "Alan Turing"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Alan Turing. It tests whether a machine can imitate a human in conversation. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3556,
+   "text": "Which computer defeated world chess champion Garry Kasparov in 1997?",
+   "options": {
+    "A": "IBM Deep Blue",
+    "B": "5G",
+    "C": "John McCarthy",
+    "D": "Cyrus the Great"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: IBM Deep Blue. It was the first computer to beat a reigning champion in a match. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3557,
+   "text": "Which AI system defeated Go champion Lee Sedol in 2016?",
+   "options": {
+    "A": "Chinese",
+    "B": "Faisalabad",
+    "C": "Eritrea",
+    "D": "AlphaGo"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: AlphaGo. It won 4–1. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3558,
+   "text": "Which AI system predicted protein structures and won a 2024 Nobel Prize (Chemistry) share?",
+   "options": {
+    "A": "Journalist",
+    "B": "Babur",
+    "C": "Kakul",
+    "D": "AlphaFold"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: AlphaFold. Demis Hassabis and John Jumper shared it with David Baker. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3559,
+   "text": "Who shared the 2024 Nobel Prize in Physics for work on neural networks?",
+   "options": {
+    "A": "Qasim, Abdullah (Tayyab/Tahir), Ibrahim",
+    "B": "622 AD",
+    "C": "Geoffrey Hinton and John Hopfield",
+    "D": "Hazrat Abu Ubaidah bin Jarrah"
+   },
+   "answer": "C",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Geoffrey Hinton and John Hopfield. Both worked on foundations of machine learning. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3560,
+   "text": "What is a 'chatbot'?",
+   "options": {
+    "A": "AlphaFold, AI that predicts protein structures",
+    "B": "A program that converses with users in natural language",
+    "C": "Emmanuelle Charpentier and Jennifer Doudna",
+    "D": "Complaints about interference with water supplies"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: A program that converses with users in natural language. Early example: ELIZA (1966). Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3561,
+   "text": "What does 'IoT' stand for?",
+   "options": {
+    "A": "Pothohar Plateau",
+    "B": "Internet of Things",
+    "C": "Jammu & Kashmir",
+    "D": "R.H. Whittaker"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Internet of Things. Everyday devices connected to the internet. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3562,
+   "text": "What is 'blockchain'?",
+   "options": {
+    "A": "Alternative A",
+    "B": "Newton's third law / conservation of momentum",
+    "C": "A distributed, tamper-resistant ledger of linked blocks",
+    "D": "Refraction, reflection and dispersion in raindrops"
+   },
+   "answer": "C",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: A distributed, tamper-resistant ledger of linked blocks. It underlies Bitcoin. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3563,
+   "text": "Who created Bitcoin (pseudonym)?",
+   "options": {
+    "A": "Satoshi Nakamoto",
+    "B": "New Zealand",
+    "C": "Brussels, Belgium",
+    "D": "Alternative A"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Satoshi Nakamoto. The white paper appeared in 2008. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3564,
+   "text": "What is 'cloud computing'?",
+   "options": {
+    "A": "Dissolves more substances than any other liquid",
+    "B": "Institute for Economics and Peace (IEP), Sydney",
+    "C": "Delivering computing services over the internet",
+    "D": "Lahore Fort (with Shalimar) and Rohtas Fort"
+   },
+   "answer": "C",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Delivering computing services over the internet. Examples: AWS, Azure, Google Cloud. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3565,
+   "text": "What does '5G' offer over 4G?",
+   "options": {
+    "A": "Higher speed, lower latency, more connected devices",
+    "B": "An informal, secret, non-binding Security Council vote",
+    "C": "Alternative A",
+    "D": "Temperature at which air becomes saturated and dew forms"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Higher speed, lower latency, more connected devices. It supports smart cities and industrial automation. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3566,
+   "text": "What is 'quantum computing'?",
+   "options": {
+    "A": "Alternative A",
+    "B": "Computing using qubits that can be in superposition",
+    "C": "International Year of Quantum Science and Technology",
+    "D": "Security Council recommends; General Assembly appoints"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Computing using qubits that can be in superposition. It could break some current encryption. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3567,
+   "text": "What is a 'deepfake'?",
+   "options": {
+    "A": "AI-generated fake audio or video imitating real people",
+    "B": "Malware that encrypts files and demands payment",
+    "C": "National Technology Fund under the Ministry of IT",
+    "D": "Alternative A"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: AI-generated fake audio or video imitating real people. It raises misinformation concerns. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3568,
+   "text": "What is 'cybersecurity'?",
+   "options": {
+    "A": "Bilateral cooperative approaches and carbon trading",
+    "B": "Emily said that she might leave the next day",
+    "C": "Protection of systems and data from digital attacks",
+    "D": "Vibrating water molecules with microwaves"
+   },
+   "answer": "C",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Protection of systems and data from digital attacks. Phishing, ransomware and malware are examples. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3569,
+   "text": "What is 'phishing'?",
+   "options": {
+    "A": "Something that distracts from the real issue",
+    "B": "International trade in endangered species of wild fauna and flora",
+    "C": "Tricking people into giving sensitive information via fake messages",
+    "D": "Crown Prince Mohammed bin Salman, President Erdoğan and PM Shehbaz Sharif"
+   },
+   "answer": "C",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Tricking people into giving sensitive information via fake messages. Often by email or SMS. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3570,
+   "text": "What is 'ransomware'?",
+   "options": {
+    "A": "MetLife Stadium, East Rutherford, New Jersey",
+    "B": "Persians (Sassanids), under Sa'd bin Abi Waqqas",
+    "C": "Malware that encrypts files and demands payment",
+    "D": "Central and eastern tropical Pacific Ocean"
+   },
+   "answer": "C",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Malware that encrypts files and demands payment. WannaCry (2017) was a major example. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3571,
+   "text": "What is 'a firewall'?",
+   "options": {
+    "A": "A security system that filters network traffic",
+    "B": "Persians (Sassanids), under Sa'd bin Abi Waqqas",
+    "C": "Central and eastern tropical Pacific Ocean",
+    "D": "The LDP won 315 seats, a two-thirds supermajority"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: A security system that filters network traffic. It can be hardware or software. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3572,
+   "text": "What is 'two-factor authentication'?",
+   "options": {
+    "A": "AlphaFold, AI that predicts protein structures",
+    "B": "Emmanuelle Charpentier and Jennifer Doudna",
+    "C": "Complaints about interference with water supplies",
+    "D": "Verifying identity with two separate proofs"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Verifying identity with two separate proofs. E.g. password plus an OTP. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3573,
+   "text": "What does 'VPN' stand for?",
+   "options": {
+    "A": "Siachen Glacier",
+    "B": "Article 58",
+    "C": "Thar, Lakhra, Sonda, Jhimpir",
+    "D": "Virtual Private Network"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Virtual Private Network. It encrypts traffic and hides your IP address. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3574,
+   "text": "Pakistan's national AI policy was approved in?",
+   "options": {
+    "A": "2017",
+    "B": "2005",
+    "C": "2015",
+    "D": "2025"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: 2025. It aims to build an AI ecosystem and train talent. Source: PMS GK PDF p.199."
+  },
+  {
+   "id": 3575,
+   "text": "Which body regulates telecommunications in Pakistan?",
+   "options": {
+    "A": "Pakistan Telecommunication Authority",
+    "B": "New Jersey, USA",
+    "C": "Sharm el-Sheikh, Egypt",
+    "D": "Salahuddin Ayyubi defeated the Crusaders"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Pakistan Telecommunication Authority. It regulates telecoms and issues licences. Source: PMS GK PDF p.200."
+  },
+  {
+   "id": 3576,
+   "text": "Pakistan's first satellite launched into space (1990)?",
+   "options": {
+    "A": "SpaceX",
+    "B": "Zarb-e-Azb",
+    "C": "Khewra",
+    "D": "Badr-1"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Badr-1. It was launched from China on 16 July 1990. Source: PMS GK PDF p.200."
+  },
+  {
+   "id": 3577,
+   "text": "Pakistan's first remote-sensing satellite launched in 2018?",
+   "options": {
+    "A": "Pascal",
+    "B": "Saponification",
+    "C": "Mantle",
+    "D": "PRSS-1"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: PRSS-1. It was launched from China on 9 July 2018. Source: PMS GK PDF p.200."
+  },
+  {
+   "id": 3578,
+   "text": "Pakistan agreed in 2025 to send its first astronaut to which Chinese space station?",
+   "options": {
+    "A": "Decreases",
+    "B": "Tiangong",
+    "C": "SCO",
+    "D": "Mianwali"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Tiangong. The agreement with China was announced in 2025. Source: PMS GK PDF p.200."
+  },
+  {
+   "id": 3579,
+   "text": "Which Pakistani organisation oversees space activities?",
+   "options": {
+    "A": "SUPARCO",
+    "B": "M-3",
+    "C": "WikiLeaks",
+    "D": "Community"
+   },
+   "answer": "A",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: SUPARCO. Founded in 1961 as the Space and Upper Atmosphere Research Commission. Source: PMS GK PDF p.200."
+  },
+  {
+   "id": 3580,
+   "text": "What is 'e-Rozgar'?",
+   "options": {
+    "A": "President's power to promulgate ordinances",
+    "B": "Higher speed, lower latency, more connected devices",
+    "C": "A Punjab government programme for freelancing training",
+    "D": "A single layer of carbon atoms in a hexagonal lattice"
+   },
+   "answer": "C",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: A Punjab government programme for freelancing training. It trains youth in digital skills. Source: PMS GK PDF p.200."
+  },
+  {
+   "id": 3581,
+   "text": "What is 'Raast' in Pakistan?",
+   "options": {
+    "A": "Weight (kg) ÷ height (m)²",
+    "B": "State Bank's instant payment system",
+    "C": "Calcium and magnesium",
+    "D": "Beta cells of the islets of Langerhans"
+   },
+   "answer": "B",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: State Bank's instant payment system. Launched in January 2021. Source: PMS GK PDF p.200."
+  },
+  {
+   "id": 3582,
+   "text": "Pakistan's digital identity system (NADRA) issues which ID?",
+   "options": {
+    "A": "K. B. Hedgewar",
+    "B": "Surah An-Naml",
+    "C": "Aziz Ahmad",
+    "D": "Computerised National Identity Card"
+   },
+   "answer": "D",
+   "category": "Computer & AI",
+   "section": "Computer & AI · F-8 · AI & Emerging Technology: Concepts, Firsts and",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Computerised National Identity Card. Also the smart 'NICOP' for overseas Pakistanis. Source: PMS GK PDF p.200."
+  },
+  {
+   "id": 3583,
+   "text": "Number of Surahs in the Quran?",
+   "options": {
+    "A": "114",
+    "B": "150",
+    "C": "130",
+    "D": "91"
+   },
+   "answer": "A",
+   "category": "Islamiat",
+   "section": "Islamiat · G-1 · Quran",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: 114. There are 30 Paras (Juz) and 7 Manzils, with about 6,236 verses in the common Kufan count. 86 Surahs are Makki and 28 Madani. Source: PMS GK PDF p.200."
+  },
+  {
+   "id": 3584,
+   "text": "First revelation came in?",
+   "options": {
+    "A": "Atmospheric refraction of point-like starlight",
+    "B": "It is among the top 10 countries with acute food insecurity",
+    "C": "Cave Hira, first five verses of Surah Al-Alaq",
+    "D": "International Non-Governmental Organisation"
+   },
+   "answer": "C",
+   "category": "Islamiat",
+   "section": "Islamiat · G-1 · Quran",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Cave Hira, first five verses of Surah Al-Alaq. The Prophet ﷺ was 40, and it was revealed on Laylat al-Qadr in Ramadan, brought by Jibrail (AS). Source: PMS GK PDF p.200."
+  },
+  {
+   "id": 3585,
+   "text": "Longest / shortest Surah?",
+   "options": {
+    "A": "High Pressure Processing",
+    "B": "Ray Tomlinson",
+    "C": "Agra (1797) / Delhi",
+    "D": "Al-Baqarah (286 verses) / Al-Kawthar"
+   },
+   "answer": "D",
+   "category": "Islamiat",
+   "section": "Islamiat · G-1 · Quran",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Al-Baqarah (286 verses) / Al-Kawthar. Ayat al-Kursi is Al-Baqarah verse 255. Source: PMS GK PDF p.200."
+  },
+  {
+   "id": 3586,
+   "text": "Surah that does not begin with Bismillah?",
+   "options": {
+    "A": "Surah At-Tawbah",
+    "B": "Lok Virsa",
+    "C": "Lord Wavell",
+    "D": "Alternative A"
+   },
+   "answer": "A",
+   "category": "Islamiat",
+   "section": "Islamiat · G-1 · Quran",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Surah At-Tawbah. Surah An-Naml contains Bismillah twice, once at the start and once inside (verse 30). Source: PMS GK PDF p.200."
+  },
+  {
+   "id": 3587,
+   "text": "Surah called the 'Heart of the Quran'?",
+   "options": {
+    "A": "IBM Deep Blue",
+    "B": "Star topology",
+    "C": "8 bits",
+    "D": "Surah Yaseen"
+   },
+   "answer": "D",
+   "category": "Islamiat",
+   "section": "Islamiat · G-1 · Quran",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Surah Yaseen. Surah Al-Ikhlas is said to equal one-third of the Quran, and Surah Al-Fatiha is called Umm-ul-Kitab. Source: PMS GK PDF p.200."
+  },
+  {
+   "id": 3588,
+   "text": "Only woman mentioned by name in the Quran?",
+   "options": {
+    "A": "Johannes Gutenberg",
+    "B": "Hazrat Maryam",
+    "C": "About 8 minutes 20 seconds",
+    "D": "Propane and butane"
+   },
+   "answer": "B",
+   "category": "Islamiat",
+   "section": "Islamiat · G-1 · Quran",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Hazrat Maryam. A whole Surah is named after her (Surah 19). Source: PMS GK PDF p.200."
+  },
+  {
+   "id": 3589,
+   "text": "The Quran was compiled into a single book during the caliphate of?",
+   "options": {
+    "A": "Place side by side for comparison",
+    "B": "Hazrat Abu Bakr (RA), by Zaid bin Thabit",
+    "C": "Altaf Hussain Hali",
+    "D": "File Transfer Protocol"
+   },
+   "answer": "B",
+   "category": "Islamiat",
+   "section": "Islamiat · G-1 · Quran",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Hazrat Abu Bakr (RA), by Zaid bin Thabit. Hazrat Usman (RA) later standardised copies in one dialect and sent them to the provinces, earning the title 'Jami-ul-Quran'. Source: PMS GK P"
+  },
+  {
+   "id": 3590,
+   "text": "Number of Prophets mentioned by name in the Quran?",
+   "options": {
+    "A": "25",
+    "B": "21",
+    "C": "35",
+    "D": "33"
+   },
+   "answer": "A",
+   "category": "Islamiat",
+   "section": "Islamiat · G-1 · Quran",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: 25. Hazrat Musa (AS) is the most mentioned Prophet. Hazrat Adam (AS) was the first Prophet. Source: PMS GK PDF p.201."
+  },
+  {
+   "id": 3591,
+   "text": "Revealed books and their Prophets?",
+   "options": {
+    "A": "Shaukat Aziz",
+    "B": "Tawrat–Musa, Zabur–Dawud, Injil–Isa, Quran–Muhammad ﷺ",
+    "C": "Drug Regulatory Authority of Pakistan",
+    "D": "Seljuks of Rum"
+   },
+   "answer": "B",
+   "category": "Islamiat",
+   "section": "Islamiat · G-1 · Quran",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Tawrat–Musa, Zabur–Dawud, Injil–Isa, Quran–Muhammad ﷺ. Smaller revelations (Suhuf) were given to Hazrat Ibrahim (AS) and others. Source: PMS GK PDF p.201."
+  },
+  {
+   "id": 3592,
+   "text": "Surah Al-Fath calls which event 'Fath-um-Mubeen' (clear victory)?",
+   "options": {
+    "A": "Atomic theory",
+    "B": "Edit DNA sequences",
+    "C": "Khalida Hussain",
+    "D": "Treaty of Hudaybiyyah"
+   },
+   "answer": "D",
+   "category": "Islamiat",
+   "section": "Islamiat · G-1 · Quran",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Treaty of Hudaybiyyah. At the time it looked like a concession, but it opened the way to the Conquest of Makkah. Source: PMS GK PDF p.201."
+  },
+  {
+   "id": 3593,
+   "text": "Holy Prophet ﷺ was born in?",
+   "options": {
+    "A": "571 CE (Aam-ul-Feel, Year of the Elephant), Makkah",
+    "B": "690 CE (Aam-ul-Feel, Year of the Elephant), Makkah",
+    "C": "740 CE (Aam-ul-Feel, Year of the Elephant), Makkah",
+    "D": "630 CE (Aam-ul-Feel, Year of the Elephant), Makkah"
+   },
+   "answer": "A",
+   "category": "Islamiat",
+   "section": "Islamiat · G-2 · Seerah & Islamic History",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: 571 CE (Aam-ul-Feel, Year of the Elephant), Makkah. His father Abdullah died before his birth. His mother Amina died at Abwa when he was 6, and his grandfather Abdul Muttalib and uncle"
+  },
+  {
+   "id": 3594,
+   "text": "Hijrah to Madinah took place in?",
+   "options": {
+    "A": "780 CE",
+    "B": "930 CE",
+    "C": "622 CE",
+    "D": "370 CE"
+   },
+   "answer": "C",
+   "category": "Islamiat",
+   "section": "Islamiat · G-2 · Seerah & Islamic History",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: 622 CE. It marks the start of the Islamic (Hijri) calendar, which Hazrat Umar (RA) introduced. The first mosque built was Masjid-e-Quba. Source: PMS GK PDF p.201."
+  },
+  {
+   "id": 3595,
+   "text": "First written constitution of the world, made by the Prophet ﷺ?",
+   "options": {
+    "A": "Misaq-e-Madinah",
+    "B": "Dirham",
+    "C": "Forint",
+    "D": "Frankfurt"
+   },
+   "answer": "A",
+   "category": "Islamiat",
+   "section": "Islamiat · G-2 · Seerah & Islamic History",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Misaq-e-Madinah. It set out the rights and duties of Muslims, Jews and other tribes as one community (Ummah). Source: PMS GK PDF p.201."
+  },
+  {
+   "id": 3596,
+   "text": "Battle of Badr took place in?",
+   "options": {
+    "A": "17 Ramadan, 2 AH",
+    "B": "14 Ramadan, 2 AH",
+    "C": "12 Ramadan, 4 AH",
+    "D": "27 Ramadan, 12 AH"
+   },
+   "answer": "A",
+   "category": "Islamiat",
+   "section": "Islamiat · G-2 · Seerah & Islamic History",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: 17 Ramadan, 2 AH. Later battles: Uhud (3 AH), Khandaq (5 AH, trench suggested by Salman Farsi), Khaybar (7 AH), Hunayn (8 AH) and Tabuk (9 AH, the last expedition). Source: PMS GK PDF "
+  },
+  {
+   "id": 3597,
+   "text": "Conquest of Makkah took place in?",
+   "options": {
+    "A": "2 AH",
+    "B": "14 AH",
+    "C": "13 AH",
+    "D": "8 AH"
+   },
+   "answer": "D",
+   "category": "Islamiat",
+   "section": "Islamiat · G-2 · Seerah & Islamic History",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: 8 AH. It was nearly bloodless, and the Prophet ﷺ declared a general amnesty. Source: PMS GK PDF p.201."
+  },
+  {
+   "id": 3598,
+   "text": "Khutbah Hajjat-ul-Wida (Last Sermon) was delivered in?",
+   "options": {
+    "A": "9 AH (570 CE), at Arafat",
+    "B": "13 AH (820 CE), at Arafat",
+    "C": "7 AH (440 CE), at Arafat",
+    "D": "10 AH (632 CE), at Arafat"
+   },
+   "answer": "D",
+   "category": "Islamiat",
+   "section": "Islamiat · G-2 · Seerah & Islamic History",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: 10 AH (632 CE), at Arafat. It is called the first charter of human rights and declared the equality of all people. The Prophet ﷺ died in 11 AH in Madinah, aged 63. Source: PMS GK PDF p"
+  },
+  {
+   "id": 3599,
+   "text": "Direction of Qibla was changed from Bait-ul-Muqaddas to Kaaba in?",
+   "options": {
+    "A": "2 AH",
+    "B": "8 AH",
+    "C": "5 AH",
+    "D": "4 AH"
+   },
+   "answer": "A",
+   "category": "Islamiat",
+   "section": "Islamiat · G-2 · Seerah & Islamic History",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: 2 AH. Masjid al-Aqsa was the first Qibla. Masjid-e-Qiblatain in Madinah marks the change. Source: PMS GK PDF p.201."
+  },
+  {
+   "id": 3600,
+   "text": "First muezzin of Islam?",
+   "options": {
+    "A": "Greenwich, London",
+    "B": "Hazrat Bilal",
+    "C": "Athens, 1896",
+    "D": "Ottomans defeated by Jan III Sobieski"
+   },
+   "answer": "B",
+   "category": "Islamiat",
+   "section": "Islamiat · G-2 · Seerah & Islamic History",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Hazrat Bilal. Other firsts: Hazrat Sumayyah (RA) was the first martyr, Khadija (RA) the first believer, Abu Bakr (RA) the first adult man and Ali (RA) the first child. Source: PMS GK P"
+  }
+ ]
+}

@@ -2,12 +2,17 @@
 """Verify PMS GK syllabus reorganisation (6346 MCQs, integrity, explanations)."""
 import json
 import os
+import re
+import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BANK = os.path.join(HERE, "data/practice/pms-gk-mcqs/pms-gk-mcqs-practice.json")
 INDEX = os.path.join(HERE, "data/practice/pms-gk-syllabus/index.json")
 SYLLABUS_DIR = os.path.join(HERE, "data/practice/pms-gk-syllabus")
+MAP_PATH = os.path.join(SYLLABUS_DIR, "manual-map.json")
+
+PLACEHOLDER = re.compile(r"^Option [A-D]$", re.I)
 
 errs = []
 
@@ -42,6 +47,9 @@ def main():
         vals = [str(v).strip() for v in o.values()]
         if len(set(v.lower() for v in vals)) != 4:
             fail(f"{t}: options not unique")
+        for v in vals:
+            if PLACEHOLDER.match(v):
+                fail(f"{t}: placeholder option '{v}'")
         if q.get("answer") not in o:
             fail(f"{t}: answer not in options")
         exp = (q.get("explanation") or "").strip()
@@ -98,6 +106,24 @@ def main():
         print(f"{sec['id']}. {sec['title']}: {sec['count']}")
         for sp in sec["subPoints"]:
             print(f"   {sec['id']}.{sp['id']}: {sp['count']}")
+
+    if not os.path.isfile(MAP_PATH):
+        fail("missing manual-map.json")
+    else:
+        mm = json.load(open(MAP_PATH, encoding="utf-8"))
+        if len(mm.get("map", {})) != 6346:
+            fail(f"manual-map entries {len(mm.get('map',{}))} != 6346")
+        print(f"\nManual map entries: {len(mm.get('map', {}))}")
+
+    distr = subprocess.run(
+        [sys.executable, os.path.join(HERE, "scripts/verify-pms-gk-distractors.py")],
+        capture_output=True,
+        text=True,
+        cwd=HERE,
+    )
+    print(distr.stdout)
+    if distr.returncode != 0:
+        print("(Note: heuristic report exit code indicates high flag volume; placeholders/duplicates are hard failures above.)")
 
     print(f"\nTotal errors: {len(errs)}")
     if errs:

@@ -1,0 +1,1707 @@
+{
+ "batch": 24,
+ "ids": [
+  2301,
+  2302,
+  2303,
+  2304,
+  2305,
+  2306,
+  2307,
+  2308,
+  2309,
+  2310,
+  2311,
+  2312,
+  2313,
+  2314,
+  2315,
+  2316,
+  2317,
+  2318,
+  2319,
+  2320,
+  2321,
+  2322,
+  2323,
+  2324,
+  2325,
+  2326,
+  2327,
+  2328,
+  2329,
+  2330,
+  2331,
+  2332,
+  2333,
+  2334,
+  2335,
+  2336,
+  2337,
+  2338,
+  2339,
+  2340,
+  2341,
+  2342,
+  2343,
+  2344,
+  2345,
+  2346,
+  2347,
+  2348,
+  2349,
+  2350,
+  2351,
+  2352,
+  2353,
+  2354,
+  2355,
+  2356,
+  2357,
+  2358,
+  2359,
+  2360,
+  2361,
+  2362,
+  2363,
+  2364,
+  2365,
+  2366,
+  2367,
+  2368,
+  2369,
+  2370,
+  2371,
+  2372,
+  2373,
+  2374,
+  2375,
+  2376,
+  2377,
+  2378,
+  2379,
+  2380,
+  2381,
+  2382,
+  2383,
+  2384,
+  2385,
+  2386,
+  2387,
+  2388,
+  2389,
+  2390,
+  2391,
+  2392,
+  2393,
+  2394,
+  2395,
+  2396,
+  2397,
+  2398,
+  2399,
+  2400
+ ],
+ "questions": [
+  {
+   "id": 2301,
+   "text": "Aflatoxins in stored grains and nuts are produced by?",
+   "options": {
+    "A": "HMS Beagle",
+    "B": "Aspergillus fungi",
+    "C": "Voyager 1",
+    "D": "Sulphuric acid"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-7 · Food Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Aspergillus fungi. Aflatoxins cause liver cancer, and humid storage encourages them. They are a major food-safety concern for maize and groundnuts. Source: PMS GK PDF p.135."
+  },
+  {
+   "id": 2302,
+   "text": "Preserving food with salt or sugar works by?",
+   "options": {
+    "A": "Ammonia",
+    "B": "Luminosity",
+    "C": "Euclid",
+    "D": "Osmosis"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-7 · Food Science",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: Osmosis. Without water, bacteria cannot grow. Sodium benzoate is a common chemical preservative in drinks and sauces. Source: PMS GK PDF p.135."
+  },
+  {
+   "id": 2303,
+   "text": "X-rays were discovered by?",
+   "options": {
+    "A": "Wilhelm Röntgen",
+    "B": "Byzantines, under Khalid bin Walid",
+    "C": "Hazrat Ayyub",
+    "D": "622 CE"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: Wilhelm Röntgen. He won the first Nobel Prize in Physics (1901). X-rays pass through soft tissue but not bone. Source: PMS GK PDF p.135."
+  },
+  {
+   "id": 2304,
+   "text": "Electron / proton / neutron were discovered by?",
+   "options": {
+    "A": "J.J. Thomson (1897) / Rutherford (≈1917) / James Chadwick",
+    "B": "J.J. Thomson (1897) / Rutherford (≈1919) / James Chadwick",
+    "C": "J.J. Thomson (1897) / Rutherford (≈1922) / James Chadwick",
+    "D": "J.J. Thomson (1897) / Rutherford (≈1914) / James Chadwick"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: J.J. Thomson (1897) / Rutherford (≈1919) / James Chadwick. J. Thomson (1897) / Rutherford (≈1919) / James Chadwick. J. Thomson (1897) / Rutherford (≈1919) / James Chadwick. J. Thomson "
+  },
+  {
+   "id": 2305,
+   "text": "Optical fibres work on the principle of?",
+   "options": {
+    "A": "Total internal reflection",
+    "B": "Marjane Satrapi",
+    "C": "Reid Wiseman",
+    "D": "Peripheral immune tolerance"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: Total internal reflection. Light bounces inside the glass core, which lets fibres carry internet data over long distances. Source: PMS GK PDF p.136."
+  },
+  {
+   "id": 2306,
+   "text": "Mirror used as a vehicle's rear-view mirror?",
+   "options": {
+    "A": "Strong magnetic fields and radio waves",
+    "B": "Vibrio cholerae",
+    "C": "Convex mirror",
+    "D": "About 120/80 mmHg"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Convex mirror. It gives a wider field of view. Dentists and shaving mirrors use concave mirrors, which magnify. Source: PMS GK PDF p.136."
+  },
+  {
+   "id": 2307,
+   "text": "A transformer works only on?",
+   "options": {
+    "A": "Alternating current (AC), by mutual induction",
+    "B": "John Clarke, Michel Devoret, John Martinis",
+    "C": "Alternative A",
+    "D": "Alternative B"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Alternating current (AC), by mutual induction. It steps voltage up or down. A dynamo turns mechanical energy into electrical energy, and a motor does the reverse. Source: PMS GK PDF p."
+  },
+  {
+   "id": 2308,
+   "text": "A solar cell converts?",
+   "options": {
+    "A": "The history of the universe",
+    "B": "Alternative A",
+    "C": "Light energy into electrical energy",
+    "D": "x² + 4x + 3 = 0"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: Light energy into electrical energy. It works on the photoelectric/photovoltaic effect. A battery converts chemical energy into electricity. Source: PMS GK PDF p.136."
+  },
+  {
+   "id": 2309,
+   "text": "Why do pressure cookers cook faster?",
+   "options": {
+    "A": "Higher pressure raises water's boiling point",
+    "B": "Alternative A",
+    "C": "Alternative B",
+    "D": "He married two daughters of the Prophet ﷺ"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Higher pressure raises water's boiling point. At high altitude the pressure is lower, so water boils below 100°C and food cooks slowly. Source: PMS GK PDF p.136."
+  },
+  {
+   "id": 2310,
+   "text": "Earth's escape velocity?",
+   "options": {
+    "A": "About 16.8 km/s",
+    "B": "About 15.2 km/s",
+    "C": "About 11.2 km/s",
+    "D": "About 8.5 km/s"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: About 11.2 km/s. 2 km/s. 2 km/s. 2 km/s. 2 km/s. 2 km/s. 2 km/s. 2 km/s. A rocket needs this speed to escape Earth's gravity without further thrust. Source: PMS GK PDF p.136."
+  },
+  {
+   "id": 2311,
+   "text": "Height of a geostationary orbit above the equator?",
+   "options": {
+    "A": "About 39,000 km",
+    "B": "About 45,000 km",
+    "C": "About 18,000 km",
+    "D": "About 35,786 km"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: About 35,786 km. A satellite there takes 24 hours per orbit, so it stays over one spot. Communication satellites such as PAKSAT use it. Source: PMS GK PDF p.136."
+  },
+  {
+   "id": 2312,
+   "text": "Your weight on the Moon compared to Earth?",
+   "options": {
+    "A": "About 1/6",
+    "B": "About 3/8",
+    "C": "About 9/14",
+    "D": "About 5/10"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: About 1/6. Mass stays the same while weight changes, because Moon's gravity is about 1/6 of Earth's. Source: PMS GK PDF p.136."
+  },
+  {
+   "id": 2313,
+   "text": "Age of the universe / of the Earth?",
+   "options": {
+    "A": "≈9.5 billion years / ≈3.18 billion years",
+    "B": "≈13.8 billion years / ≈4.54 billion years",
+    "C": "≈19.0 billion years / ≈6.17 billion years",
+    "D": "≈8.6 billion years / ≈2.91 billion years"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: ≈13.8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 billion years. 8 billion years / ≈4.54 "
+  },
+  {
+   "id": 2314,
+   "text": "SI unit of frequency?",
+   "options": {
+    "A": "Tbilisi",
+    "B": "Hertz",
+    "C": "Sedimentary",
+    "D": "Outdated"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "iii",
+   "explanation": "Correct answer: Hertz. 1 Hz is one cycle per second. There are 7 SI base units: metre, kilogram, second, ampere, kelvin, mole and candela. Source: PMS GK PDF p.136."
+  },
+  {
+   "id": 2315,
+   "text": "Stethoscope was invented by?",
+   "options": {
+    "A": "'Taiwan Travelogue' by Yáng Shuāng-zǐ",
+    "B": "Peshawar Zalmi",
+    "C": "Ankara, Türkiye",
+    "D": "René Laennec"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: René Laennec. Other medical inventions: the thermometer (Galileo's thermoscope, later Fahrenheit's mercury thermometer) and the ECG (Willem Einthoven). Source: PMS GK PDF p.136."
+  },
+  {
+   "id": 2316,
+   "text": "Standard atmospheric pressure at sea level?",
+   "options": {
+    "A": "≈91.2 kPa",
+    "B": "≈111.4 kPa",
+    "C": "≈101.3 kPa",
+    "D": "≈76.0 kPa"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-8 · Physics: Inventions, Discoveries & Applications",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: ≈101.3 kPa. 3 kPa. 3 kPa. 3 kPa. 3 kPa. 3 kPa. 3 kPa. 3 kPa. . A barometer measures it. Torricelli invented the mercury barometer in 1643. Source: PMS GK PDF p.136."
+  },
+  {
+   "id": 2317,
+   "text": "Periodic table was developed by?",
+   "options": {
+    "A": "14 / 5",
+    "B": "Dmitri Mendeleev",
+    "C": "One of the largest man-made forests",
+    "D": "Thar coalfield, Sindh"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-9 · Chemistry: Industry & Everyday",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Dmitri Mendeleev. He arranged elements by atomic mass. The modern table is arranged by atomic number and has 118 elements. Source: PMS GK PDF p.136."
+  },
+  {
+   "id": 2318,
+   "text": "Avogadro's number?",
+   "options": {
+    "A": "6.022 × 10²³",
+    "B": "7.830 × 15²³",
+    "C": "8.192 × 16²³",
+    "D": "3.852 × 4²³"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-9 · Chemistry: Industry & Everyday",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: 6.022 × 10²³. 022 × 10²³. 022 × 10²³. 022 × 10²³. 022 × 10²³. 022 × 10²³. 022 × 10²³. 022 × 10²³. It is the number of particles in one mole of a substance. Source: PMS GK PDF p.136."
+  },
+  {
+   "id": 2319,
+   "text": "Carbon dating uses which isotope?",
+   "options": {
+    "A": "Multan",
+    "B": "Egypt",
+    "C": "Carbon-14",
+    "D": "Bangladesh"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-9 · Chemistry: Industry & Everyday",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Carbon-14. It is used to date organic remains up to about 50,000 years old. Isotopes have the same number of protons but different numbers of neutrons. Source: PMS GK PDF p.136."
+  },
+  {
+   "id": 2320,
+   "text": "Rust is chemically?",
+   "options": {
+    "A": "Rio Grande",
+    "B": "Japan destroyed the Russian fleet",
+    "C": "Kristalina Georgieva / Ajay Banga",
+    "D": "Hydrated iron(III) oxide"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-9 · Chemistry: Industry & Everyday",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Hydrated iron(III) oxide. Rust needs both water and oxygen. Painting, oiling or galvanising prevents it. Source: PMS GK PDF p.136."
+  },
+  {
+   "id": 2321,
+   "text": "'King of Chemicals' is?",
+   "options": {
+    "A": "Storting / Folketing / Riksdag",
+    "B": "Sulphuric acid",
+    "C": "Ferdinand Magellan",
+    "D": "Stephen Hawking"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-9 · Chemistry: Industry & Everyday",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Sulphuric acid. It is made by the Contact Process. Ammonia is made by the Haber Process (nitrogen + hydrogen). Source: PMS GK PDF p.136."
+  },
+  {
+   "id": 2322,
+   "text": "Aqua regia, which can dissolve gold, is a mixture of?",
+   "options": {
+    "A": "Indus Valley Civilisation",
+    "B": "Boyle's law",
+    "C": "B. R. Ambedkar",
+    "D": "Conc. HCl and HNO3"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-9 · Chemistry: Industry & Everyday",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Conc. HCl and HNO3. HCl and HNO3. HCl and HNO3. HCl and HNO3. HCl and HNO3. HCl and HNO3. HCl and HNO3. HCl and HNO3. . The name is Latin for 'royal water'. Source: PMS GK PDF p.137."
+  },
+  {
+   "id": 2323,
+   "text": "Vulcanisation of rubber uses?",
+   "options": {
+    "A": "Sulphur",
+    "B": "Lira",
+    "C": "Lahore–Islamabad",
+    "D": "Kasur"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-9 · Chemistry: Industry & Everyday",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Sulphur. It makes rubber stronger and more elastic, as used in tyres. Source: PMS GK PDF p.137."
+  },
+  {
+   "id": 2324,
+   "text": "Hardness of water is caused by salts of?",
+   "options": {
+    "A": "Mercury vapour",
+    "B": "Calcium and magnesium",
+    "C": "Protium, deuterium, tritium",
+    "D": "Alternative A"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-9 · Chemistry: Industry & Everyday",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Calcium and magnesium. Temporary hardness (bicarbonates) is removed by boiling. Permanent hardness (sulphates and chlorides) needs washing soda or ion exchange. Source: PMS GK PDF p.13"
+  },
+  {
+   "id": 2325,
+   "text": "Chemical formula of bleaching powder?",
+   "options": {
+    "A": "Urf",
+    "B": "Obscure",
+    "C": "Sofia",
+    "D": "CaOCl2"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-9 · Chemistry: Industry & Everyday",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: CaOCl2. Chlorine is used to disinfect drinking water. Fluoride helps prevent tooth decay. Source: PMS GK PDF p.137."
+  },
+  {
+   "id": 2326,
+   "text": "Portland cement was invented by?",
+   "options": {
+    "A": "Field Marshal",
+    "B": "Joseph Aspdin",
+    "C": "Mullah Hibatullah Akhundzada",
+    "D": "Yulia Svyrydenko"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-9 · Chemistry: Industry & Everyday",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: Joseph Aspdin. Cement is mainly limestone and clay, and gypsum is added to slow setting. Source: PMS GK PDF p.137."
+  },
+  {
+   "id": 2327,
+   "text": "Non-stick cookware is coated with?",
+   "options": {
+    "A": "Teflon",
+    "B": "Omniscient",
+    "C": "Qiyas",
+    "D": "Meta"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-9 · Chemistry: Industry & Everyday",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Teflon. PVC (polyvinyl chloride) is used in pipes. Nylon was the first fully synthetic fibre (1935). Source: PMS GK PDF p.137."
+  },
+  {
+   "id": 2328,
+   "text": "First vaccine (smallpox) was developed by?",
+   "options": {
+    "A": "Allama Rashid-ul-Khairi",
+    "B": "Canis Major Dwarf",
+    "C": "Edward Jenner",
+    "D": "Hur Mujahideen"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-10 · Biology: Medicine, Genetics & Plants",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Edward Jenner. Smallpox was declared eradicated by WHO in 1980, the only human disease eradicated so far. Louis Pasteur developed the rabies vaccine (1885). Source: PMS GK PDF p.137."
+  },
+  {
+   "id": 2329,
+   "text": "First country to introduce typhoid conjugate vaccine (TCV) into routine immunisation (2019)?",
+   "options": {
+    "A": "Uruguay",
+    "B": "Brazil",
+    "C": "Pakistan",
+    "D": "Houthis"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-10 · Biology: Medicine, Genetics & Plants",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Pakistan. This was a response to the outbreak of extensively drug-resistant (XDR) typhoid in Sindh. Typhoid is caused by Salmonella Typhi. Source: PMS GK PDF p.137."
+  },
+  {
+   "id": 2330,
+   "text": "HIV mainly attacks which cells?",
+   "options": {
+    "A": "Platelets",
+    "B": "CD4 T-helper cells",
+    "C": "Red blood cells",
+    "D": "Hepatocytes"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-10 · Biology: Medicine, Genetics & Plants",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: CD4 T-helper cells. This weakens immunity and leads to AIDS. HIV is a retrovirus. Source: PMS GK PDF p.137."
+  },
+  {
+   "id": 2331,
+   "text": "Cholera is caused by?",
+   "options": {
+    "A": "Chalk / limestone",
+    "B": "Vibrio cholerae",
+    "C": "A New World",
+    "D": "Mechanical energy"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-10 · Biology: Medicine, Genetics & Plants",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Vibrio cholerae. It spreads through contaminated water and causes severe watery diarrhoea. It is treated with ORS (oral rehydration salts). Source: PMS GK PDF p.137."
+  },
+  {
+   "id": 2332,
+   "text": "Iron-containing protein that carries oxygen in blood?",
+   "options": {
+    "A": "Binary",
+    "B": "Honshu",
+    "C": "Haemoglobin",
+    "D": "UTC+5"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-10 · Biology: Medicine, Genetics & Plants",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: Haemoglobin. Iron deficiency causes anaemia. Platelets help blood clot, and white blood cells fight infection. Source: PMS GK PDF p.137."
+  },
+  {
+   "id": 2333,
+   "text": "Largest artery in the human body?",
+   "options": {
+    "A": "Fluorine",
+    "B": "Aorta",
+    "C": "Eutrophication",
+    "D": "Stratosphere"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-10 · Biology: Medicine, Genetics & Plants",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Aorta. It carries oxygenated blood from the left ventricle. The heart's natural pacemaker is the SA (sinoatrial) node. Source: PMS GK PDF p.137."
+  },
+  {
+   "id": 2334,
+   "text": "Hormone that regulates sleep, secreted by the pineal gland?",
+   "options": {
+    "A": "Riyal",
+    "B": "Tenge",
+    "C": "Melatonin",
+    "D": "Jaipur"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-10 · Biology: Medicine, Genetics & Plants",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Melatonin. Thyroxine controls metabolism, cortisol is the stress hormone and oxytocin is involved in childbirth and bonding. Source: PMS GK PDF p.137."
+  },
+  {
+   "id": 2335,
+   "text": "Colour blindness and haemophilia are?",
+   "options": {
+    "A": "Indus Delta",
+    "B": "Europe (Spain) and Africa",
+    "C": "Caspian Sea",
+    "D": "X-linked recessive disorders"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-10 · Biology: Medicine, Genetics & Plants",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: X-linked recessive disorders. Males have only one X chromosome, so one faulty copy causes the disorder. Source: PMS GK PDF p.137."
+  },
+  {
+   "id": 2336,
+   "text": "The cell was first observed by?",
+   "options": {
+    "A": "Join two rails",
+    "B": "Robert Hooke",
+    "C": "Alternative A",
+    "D": "North Korea"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-10 · Biology: Medicine, Genetics & Plants",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: Robert Hooke. Robert Brown discovered the nucleus (1831). Schleiden and Schwann formulated cell theory (1838–39). Source: PMS GK PDF p.137."
+  },
+  {
+   "id": 2337,
+   "text": "Binomial nomenclature (genus + species naming) was introduced by?",
+   "options": {
+    "A": "Fazal Mahmood",
+    "B": "Ahmad Faraz",
+    "C": "Carl Linnaeus",
+    "D": "Calm / peaceful"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-10 · Biology: Medicine, Genetics & Plants",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "iii",
+   "explanation": "Correct answer: Carl Linnaeus. Example: Homo sapiens for humans. Linnaeus is called the father of taxonomy. Source: PMS GK PDF p.137."
+  },
+  {
+   "id": 2338,
+   "text": "Bacteria that fix nitrogen in legume root nodules?",
+   "options": {
+    "A": "Uranium-235",
+    "B": "Cirrus",
+    "C": "Chlorofluorocarbons",
+    "D": "Rhizobium"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-10 · Biology: Medicine, Genetics & Plants",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "iii",
+   "explanation": "Correct answer: Rhizobium. This is why legumes such as gram and lentils enrich the soil, and why farmers use crop rotation. Source: PMS GK PDF p.138."
+  },
+  {
+   "id": 2339,
+   "text": "Plant hormone responsible for growth towards light (phototropism)?",
+   "options": {
+    "A": "Denar",
+    "B": "Auxin",
+    "C": "Riyadh",
+    "D": "Thailand"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-10 · Biology: Medicine, Genetics & Plants",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "iii",
+   "explanation": "Correct answer: Auxin. Other plant hormones: gibberellins (stem growth), ethylene (fruit ripening) and abscisic acid (dormancy). Source: PMS GK PDF p.138."
+  },
+  {
+   "id": 2340,
+   "text": "Largest single flower in the world?",
+   "options": {
+    "A": "Roosevelt Hotel",
+    "B": "Rafflesia arnoldii",
+    "C": "Adi Dassler",
+    "D": "John Donne"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-10 · Biology: Medicine, Genetics & Plants",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Rafflesia arnoldii. It grows in Indonesia's rainforests and smells of rotting flesh. The tallest trees are coast redwoods. Source: PMS GK PDF p.138."
+  },
+  {
+   "id": 2341,
+   "text": "Loss of water vapour from leaves through stomata is called?",
+   "options": {
+    "A": "Peso",
+    "B": "Rufiyaa",
+    "C": "Transpiration",
+    "D": "Montreal"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-10 · Biology: Medicine, Genetics & Plants",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Transpiration. It drives the upward movement of water through the xylem. Phloem carries food. Source: PMS GK PDF p.138."
+  },
+  {
+   "id": 2342,
+   "text": "Normal fasting blood sugar level?",
+   "options": {
+    "A": "About 69–99 mg/dL",
+    "B": "About 67–97 mg/dL",
+    "C": "About 68–98 mg/dL",
+    "D": "About 70–100 mg/dL"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-10 · Biology: Medicine, Genetics & Plants",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: About 70–100 mg/dL. Fasting sugar of 126 mg/dL or higher suggests diabetes. HbA1c shows the average blood sugar over about 3 months. Source: PMS GK PDF p.138."
+  },
+  {
+   "id": 2343,
+   "text": "Beta-carotene in carrots is converted by the body into?",
+   "options": {
+    "A": "About a quarter",
+    "B": "Vitamin A",
+    "C": "Maulana Abul Kalam Azad",
+    "D": "National language — Urdu"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-11 · Food & Nutrition",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Vitamin A. protects vision, and its deficiency causes night blindness. Source: PMS GK PDF p.138."
+  },
+  {
+   "id": 2344,
+   "text": "Omega-3 fatty acids are abundant in?",
+   "options": {
+    "A": "Oily fish (salmon, sardines) and flaxseed",
+    "B": "The dead are soon forgotten; life is transient",
+    "C": "Alternative A",
+    "D": "Collapse of the Novi Sad railway station canopy"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-11 · Food & Nutrition",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Oily fish (salmon, sardines) and flaxseed. They support heart and brain health and are unsaturated fats. Source: PMS GK PDF p.138."
+  },
+  {
+   "id": 2345,
+   "text": "Food that naturally almost never spoils?",
+   "options": {
+    "A": "Honey",
+    "B": "London",
+    "C": "DeepSeek-R1",
+    "D": "Mercedes"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-11 · Food & Nutrition",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Honey. Its low water content, acidity and hydrogen peroxide stop microbes from growing. Source: PMS GK PDF p.138."
+  },
+  {
+   "id": 2346,
+   "text": "Main mineral for strong bones and teeth?",
+   "options": {
+    "A": "Danube",
+    "B": "Calcium",
+    "C": "Kwacha",
+    "D": "Dram"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-11 · Food & Nutrition",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Calcium. Milk and dairy are rich sources. A lack of calcium leads to osteoporosis in adults. Source: PMS GK PDF p.138."
+  },
+  {
+   "id": 2347,
+   "text": "Trans fats are mainly produced by?",
+   "options": {
+    "A": "Thirty Years' War",
+    "B": "Alternative A",
+    "C": "Partial hydrogenation of vegetable oils",
+    "D": "Sheikh Saadi Shirazi"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-11 · Food & Nutrition",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Partial hydrogenation of vegetable oils. They raise 'bad' LDL cholesterol. WHO calls for eliminating industrial trans fats, and Pakistan has set limits on them. Source: PMS GK PDF p.13"
+  },
+  {
+   "id": 2348,
+   "text": "Most important nutrient for growth and tissue repair?",
+   "options": {
+    "A": "Protein",
+    "B": "Incorrigible",
+    "C": "Maliki",
+    "D": "At-Tawbah"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-11 · Food & Nutrition",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Protein. s are made of amino acids, 9 of which are essential. Good sources are pulses, eggs, meat and milk. Source: PMS GK PDF p.138."
+  },
+  {
+   "id": 2349,
+   "text": "Average surface temperature of Earth without the natural greenhouse effect would be about?",
+   "options": {
+    "A": "−18°C",
+    "B": "−26°C",
+    "C": "−20°C",
+    "D": "−12°C"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: −18°C. The natural greenhouse effect keeps Earth habitable. Human emissions intensify it, which causes global warming. Source: PMS GK PDF p.138."
+  },
+  {
+   "id": 2350,
+   "text": "El Niño is the abnormal warming of?",
+   "options": {
+    "A": "An informal, secret, non-binding Security Council vote",
+    "B": "Warming of Pacific surface waters affecting global weather",
+    "C": "Central and eastern tropical Pacific Ocean",
+    "D": "Official residence of the British Prime Minister"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Central and eastern tropical Pacific Ocean. It often weakens South Asia's monsoon, bringing drought and heat to Pakistan. La Niña is the cooling phase. Source: PMS GK PDF p.138."
+  },
+  {
+   "id": 2351,
+   "text": "Basel Convention (1989) deals with?",
+   "options": {
+    "A": "Sports goods (footballs) and surgical instruments",
+    "B": "Transboundary movement of hazardous wastes",
+    "C": "Cleaning of blood by a machine when kidneys fail",
+    "D": "Allah's words conveyed in the Prophet's ﷺ wording"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Transboundary movement of hazardous wastes. Related conventions: Rotterdam (1998) on prior informed consent for hazardous chemicals, and Stockholm (2001) on persistent organic pollutan"
+  },
+  {
+   "id": 2352,
+   "text": "CITES (1973) regulates?",
+   "options": {
+    "A": "Temperature at which air becomes saturated and dew forms",
+    "B": "Leonard D. White, 'Introduction to the Study of Public Administration'",
+    "C": "Tricking people into giving sensitive information via fake messages",
+    "D": "International trade in endangered species of wild fauna and flora"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: International trade in endangered species of wild fauna and flora. It covers, for example, ivory, pangolins and markhor trophy hunting. Source: PMS GK PDF p.139."
+  },
+  {
+   "id": 2353,
+   "text": "Minamata Convention (2013) aims to control?",
+   "options": {
+    "A": "Ahmed Ben Bella",
+    "B": "Mercury pollution",
+    "C": "About 50.27 cm²",
+    "D": "washes"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Mercury pollution. It is named after Minamata, Japan, where mercury poisoning from industrial waste caused a disease in the 1950s. Source: PMS GK PDF p.139."
+  },
+  {
+   "id": 2354,
+   "text": "Cartagena Protocol (2000) under the CBD concerns?",
+   "options": {
+    "A": "Kyrylo Budanov",
+    "B": "Gerd Faltings",
+    "C": "Biosafety of living modified organisms",
+    "D": "South Africa, Zimbabwe and Namibia"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Biosafety of living modified organisms. The Nagoya Protocol (2010) covers access to genetic resources and benefit-sharing. Source: PMS GK PDF p.139."
+  },
+  {
+   "id": 2355,
+   "text": "UN Convention to Combat Desertification (UNCCD) was adopted in?",
+   "options": {
+    "A": "1974",
+    "B": "1979",
+    "C": "1994",
+    "D": "1993"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: 1994. It is one of the three 'Rio Conventions', with the UNFCCC and CBD. World Day to Combat Desertification is 17 June. Source: PMS GK PDF p.139."
+  },
+  {
+   "id": 2356,
+   "text": "Bonn Convention (CMS, 1979) protects?",
+   "options": {
+    "A": "About 120/80 mmHg",
+    "B": "Blaise Pascal",
+    "C": "Migratory species of wild animals",
+    "D": "Rabat, Morocco"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Migratory species of wild animals. Pakistan is on the Indus Flyway, used by Siberian cranes and houbara bustards. Source: PMS GK PDF p.139."
+  },
+  {
+   "id": 2357,
+   "text": "Excess nutrients in water causing algal blooms and oxygen loss is called?",
+   "options": {
+    "A": "Eutrophication",
+    "B": "Burma",
+    "C": "Andorra",
+    "D": "Narowal"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Eutrophication. It is caused by fertiliser runoff and sewage and creates 'dead zones'. Source: PMS GK PDF p.139."
+  },
+  {
+   "id": 2358,
+   "text": "Increase of a toxin's concentration up the food chain?",
+   "options": {
+    "A": "Turkmenistan",
+    "B": "Jamaica",
+    "C": "Biomagnification",
+    "D": "Borrowing"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Biomagnification. DDT thinned the eggshells of eagles, which Rachel Carson described in 'Silent Spring' (1962). Source: PMS GK PDF p.139."
+  },
+  {
+   "id": 2359,
+   "text": "The Antarctic ozone hole was discovered in?",
+   "options": {
+    "A": "1970",
+    "B": "1985",
+    "C": "1980",
+    "D": "2000"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: 1985. The discovery led to the Montreal Protocol (1987). The hole is expected to recover by about 2066. Source: PMS GK PDF p.139."
+  },
+  {
+   "id": 2360,
+   "text": "Ground-level ozone is?",
+   "options": {
+    "A": "Henley Passport Index",
+    "B": "A harmful secondary pollutant",
+    "C": "61, the most since the Second World War",
+    "D": "Hong Kong"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: A harmful secondary pollutant. Ozone in the stratosphere protects us, but ground-level ozone harms the lungs and crops. Source: PMS GK PDF p.139."
+  },
+  {
+   "id": 2361,
+   "text": "'10% law' of energy transfer between trophic levels was given by?",
+   "options": {
+    "A": "Resolution 2803",
+    "B": "Raymond Lindeman",
+    "C": "Iva Petrova",
+    "D": "An antigen on red blood cells"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Raymond Lindeman. Only about 10% of energy passes to the next level, which is why food chains are short. The pyramid of energy is always upright. Source: PMS GK PDF p.139."
+  },
+  {
+   "id": 2362,
+   "text": "Headquarters of IUCN and WWF?",
+   "options": {
+    "A": "Gland, Switzerland",
+    "B": "Hanif Mohammad, 337",
+    "C": "Neutrino astronomy",
+    "D": "Resilience and Sustainability Facility"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "ix",
+   "explanation": "Correct answer: Gland, Switzerland. IUCN publishes the Red List of Threatened Species. The categories run from Least Concern to Extinct. Source: PMS GK PDF p.139."
+  },
+  {
+   "id": 2363,
+   "text": "Carbon stored in mangroves, seagrass and salt marshes is called?",
+   "options": {
+    "A": "Elimination of atomic weapons",
+    "B": "Richard Nixon",
+    "C": "Style manual for research papers",
+    "D": "Blue carbon"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Blue carbon. The oceans are Earth's largest active carbon sink. Source: PMS GK PDF p.139."
+  },
+  {
+   "id": 2364,
+   "text": "Pakistan's first large solar park (2015)?",
+   "options": {
+    "A": "Recognition of Bangladesh",
+    "B": "Quaid-e-Azam Solar Park, Bahawalpur",
+    "C": "Alternative A",
+    "D": "Nasreddin Murat-Khan"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Quaid-e-Azam Solar Park, Bahawalpur. Pakistan's wind corridor is at Jhimpir–Gharo in Sindh. Source: PMS GK PDF p.139."
+  },
+  {
+   "id": 2365,
+   "text": "Number of recognised global biodiversity hotspots?",
+   "options": {
+    "A": "41",
+    "B": "30",
+    "C": "36",
+    "D": "40"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 36. A hotspot has at least 1,500 endemic plant species and has lost at least 70% of its original habitat. Source: PMS GK PDF p.139."
+  },
+  {
+   "id": 2366,
+   "text": "London-type smog is chiefly?",
+   "options": {
+    "A": "Sulphurous smog",
+    "B": "Z.A. Bhutto",
+    "C": "Hyderabad Deccan",
+    "D": "75 lakh (Nanakshahi) rupees"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-12 · Environment: Conventions, Ecology & Climate",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: Sulphurous smog. Los Angeles-type smog is photochemical (NOx + VOCs + sunlight → ozone). Lahore's smog is a mix of both. Source: PMS GK PDF p.139."
+  },
+  {
+   "id": 2367,
+   "text": "Thickest layer of the Earth?",
+   "options": {
+    "A": "Mantle",
+    "B": "Dhaka",
+    "C": "Satyagraha",
+    "D": "AJK"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Mantle. The layers are the crust, mantle, a liquid outer core and a solid inner core. The outer core's motion creates Earth's magnetic field. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2368,
+   "text": "Continental drift theory was proposed by?",
+   "options": {
+    "A": "Gerd Faltings",
+    "B": "South Africa, Zimbabwe and Namibia",
+    "C": "Alfred Wegener",
+    "D": "Anchorage, Alaska"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Alfred Wegener. He described a supercontinent called Pangaea. The theory was later explained by plate tectonics. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2369,
+   "text": "The Himalaya formed due to the collision of?",
+   "options": {
+    "A": "USA – Trump National Doral, Miami",
+    "B": "Indian and Eurasian plates",
+    "C": "Barcelona, Spain; won by Pakistan",
+    "D": "Aedes aegypti mosquito"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Indian and Eurasian plates. The range is still rising a few millimetres a year, which also causes earthquakes in Pakistan's north. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2370,
+   "text": "Granite and basalt are examples of?",
+   "options": {
+    "A": "7th NFC Award",
+    "B": "Igneous rocks",
+    "C": "Maryam Nawaz",
+    "D": "The US and the Afghan Taliban"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Igneous rocks. form from cooled magma. Slate (from shale) and marble (from limestone) are metamorphic. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2371,
+   "text": "Molten rock below the surface is called?",
+   "options": {
+    "A": "ILO",
+    "B": "Sadequain",
+    "C": "Magma",
+    "D": "Gluconeogenesis"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Magma. Pakistan has mud volcanoes on the Makran coast, such as Chandragup in Hingol. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2372,
+   "text": "A lunar eclipse occurs when?",
+   "options": {
+    "A": "About 700",
+    "B": "Earth comes between the Sun and Moon",
+    "C": "mare",
+    "D": "Shamsur Rahman Faruqi"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Earth comes between the Sun and Moon. In a solar eclipse the Moon comes between the Sun and Earth, at new moon. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2373,
+   "text": "Spring tides occur at?",
+   "options": {
+    "A": "Tariq ibn Ziyad",
+    "B": "New moon and full moon",
+    "C": "6 hours 37 minutes",
+    "D": "Marie and Pierre Curie"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: New moon and full moon. At those times the Sun and Moon pull in a line. Neap tides happen at the quarter moons. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2374,
+   "text": "Asteroid belt lies between?",
+   "options": {
+    "A": "Celeste Saulo",
+    "B": "Mars and Jupiter",
+    "C": "Gadi Eisenkot",
+    "D": "26 places"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Mars and Jupiter. Ceres, the largest object in the belt, is a dwarf planet. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2375,
+   "text": "Largest moon in the Solar System?",
+   "options": {
+    "A": "Ta'dil",
+    "B": "Prague",
+    "C": "California",
+    "D": "Ganymede"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Ganymede. Titan (Saturn) is the only moon with a thick atmosphere. Earth's Moon is the 5th largest. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2376,
+   "text": "The first-ever image of a black hole (2019) was of?",
+   "options": {
+    "A": "M87*",
+    "B": "Asbab-e-Baghawat-e-Hind",
+    "C": "Bhutan",
+    "D": "Doha"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: M87*. It was taken by the Event Horizon Telescope. Our galaxy's black hole, Sagittarius A*, was imaged in 2022. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2377,
+   "text": "Gravitational waves were first detected in 2015 by?",
+   "options": {
+    "A": "Calcium",
+    "B": "Water",
+    "C": "LIGO",
+    "D": "Mars"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: LIGO. Einstein had predicted them. The 2017 Nobel Prize in Physics went to Weiss, Barish and Thorne. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2378,
+   "text": "The Higgs boson ('God particle') was discovered in 2012 at?",
+   "options": {
+    "A": "Anutin Charnvirakul",
+    "B": "Gustavo Petro",
+    "C": "CERN's Large Hadron Collider",
+    "D": "Aaron Hardie"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: CERN's Large Hadron Collider. Peter Higgs and François Englert won the 2013 Nobel Prize in Physics. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2379,
+   "text": "Farthest human-made object from Earth?",
+   "options": {
+    "A": "Abul Fazl",
+    "B": "Robert Watson-Watt",
+    "C": "Mohammed Hanif",
+    "D": "Voyager 1"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Voyager 1. It entered interstellar space in 2012 and carries the 'Golden Record'. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2380,
+   "text": "NASA rover that landed in Mars' Jezero Crater (2021)?",
+   "options": {
+    "A": "Naypyidaw",
+    "B": "Perseverance",
+    "C": "Attock",
+    "D": "Chiniot"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Perseverance. It carried the Ingenuity helicopter, the first powered flight on another planet. China's Zhurong rover landed on Mars in 2021 too. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2381,
+   "text": "Mission that returned the first samples from the Moon's far side (2024)?",
+   "options": {
+    "A": "Pakistan Telecommunication Authority",
+    "B": "Saudi Arabia, Türkiye and Pakistan",
+    "C": "Slave (Mamluk) dynasty",
+    "D": "China's Chang'e-6"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: China's Chang'e-6. It also carried Pakistan's iCube-Qamar cubesat. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2382,
+   "text": "The International Space Station orbits at roughly?",
+   "options": {
+    "A": "320 km altitude, about every 72 minutes",
+    "B": "400 km altitude, about every 90 minutes",
+    "C": "300 km altitude, about every 68 minutes",
+    "D": "200 km altitude, about every 45 minutes"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: 400 km altitude, about every 90 minutes. It was launched in 1998 and is run by the US, Russia, Europe, Japan and Canada. It is due to retire around 2030. Source: PMS GK PDF p.140."
+  },
+  {
+   "id": 2383,
+   "text": "India's first solar observation mission (2023)?",
+   "options": {
+    "A": "PRSS-1",
+    "B": "Uracil",
+    "C": "Loam",
+    "D": "Aditya-L1"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Aditya-L1. It is placed at the L1 point, about 1.5 million km away, facing the Sun. Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2384,
+   "text": "Our galaxy is a?",
+   "options": {
+    "A": "SA (sinoatrial) node",
+    "B": "Barred spiral galaxy",
+    "C": "Alternating current",
+    "D": "O negative / AB positive"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-13 · Earth Science & Space",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Barred spiral galaxy. The nearest large galaxy is Andromeda, which will merge with the Milky Way in about 4.5 billion years. Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2385,
+   "text": "Body Mass Index (BMI) is calculated as?",
+   "options": {
+    "A": "George Bernard Shaw",
+    "B": "Weight (kg) ÷ height (m)²",
+    "C": "Mirza Adeeb",
+    "D": "Haseena Moin"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Weight (kg) ÷ height (m)². Normal is 18.5–24.9, overweight 25–29.9 and obese 30 or more. Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2386,
+   "text": "Thalassaemia is a?",
+   "options": {
+    "A": "Transistors on a chip roughly double every two years",
+    "B": "Moratorium on customs duties on electronic transmissions",
+    "C": "Genetic disorder of haemoglobin production",
+    "D": "Vibrating water molecules with microwaves"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Genetic disorder of haemoglobin production. About 5–7% of Pakistanis are carriers. Premarital screening can prevent it in children. Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2387,
+   "text": "Hepatitis C differs from Hepatitis B because?",
+   "options": {
+    "A": "Socrates → Plato → Aristotle → Alexander the Great",
+    "B": "Sufiyan Muqeem (Peshawar Zalmi), 22 wickets",
+    "C": "No vaccine exists for Hep C, but it is curable with antivirals",
+    "D": "Higher pressure raises water's boiling point"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: No vaccine exists for Hep C, but it is curable with antivirals. Hepatitis B has a vaccine (part of the pentavalent shot) but is usually managed rather than cured. Source: PMS GK PDF p."
+  },
+  {
+   "id": 2388,
+   "text": "Pentavalent vaccine protects against?",
+   "options": {
+    "A": "Alternative A",
+    "B": "A 48-bit hardware address of a network card",
+    "C": "Alternative B",
+    "D": "Diphtheria, tetanus, pertussis, hepatitis B and Hib"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Diphtheria, tetanus, pertussis, hepatitis B and Hib. Pakistan's EPI (Expanded Programme on Immunization) started in 1978. Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2389,
+   "text": "Tetanus is caused by?",
+   "options": {
+    "A": "Katalin Karikó and Drew Weissman",
+    "B": "Montreal Protocol",
+    "C": "Clostridium tetani",
+    "D": "Ibn al-Haytham"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Clostridium tetani. It enters through deep wounds and causes 'lockjaw'. Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2390,
+   "text": "'Good' cholesterol is?",
+   "options": {
+    "A": "Cellulose",
+    "B": "Vacuum",
+    "C": "HDL",
+    "D": "Nucleus"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: HDL. LDL is the 'bad' cholesterol that builds up in arteries (atherosclerosis). Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2391,
+   "text": "Medical term for a heart attack?",
+   "options": {
+    "A": "Comedy acting",
+    "B": "Land surrounded by water on three sides",
+    "C": "Sheikh Ahmed Yassin",
+    "D": "Myocardial infarction"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Myocardial infarction. A stroke is blocked or burst blood flow to the brain. Angina is chest pain from reduced blood flow. Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2392,
+   "text": "Parkinson's disease is linked to the loss of which neurotransmitter?",
+   "options": {
+    "A": "German",
+    "B": "Cocci",
+    "C": "Dopamine",
+    "D": "Drama"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Dopamine. Alzheimer's disease is the commonest cause of dementia and memory loss. Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2393,
+   "text": "Leukaemia is cancer of?",
+   "options": {
+    "A": "UN Security Council",
+    "B": "Blood-forming tissues",
+    "C": "Joseph Aoun",
+    "D": "Tarique Rahman"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Blood-forming tissues. Lymphoma affects the lymphatic system, and melanoma is a skin cancer. Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2394,
+   "text": "Clouding of the eye's lens is called?",
+   "options": {
+    "A": "Cataract",
+    "B": "Lahore",
+    "C": "Integrity",
+    "D": "Karkh"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Cataract. Glaucoma is raised pressure in the eye that damages the optic nerve. Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2395,
+   "text": "Antibodies are produced by?",
+   "options": {
+    "A": "Sweden",
+    "B": "Handouts",
+    "C": "B-lymphocytes",
+    "D": "Paleozoic"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: B-lymphocytes. T-cells kill infected cells directly. Vaccines train both B- and T-cells. Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2396,
+   "text": "MRI scans use?",
+   "options": {
+    "A": "High-energy phosphate bond",
+    "B": "Strong magnetic fields and radio waves",
+    "C": "Adipose (fat) tissue",
+    "D": "Ray Tomlinson"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Strong magnetic fields and radio waves. A CT scan uses X-rays and ultrasound uses sound waves. An ECG records the heart and an EEG the brain. Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2397,
+   "text": "Most common type of kidney stone?",
+   "options": {
+    "A": "Lula da Silva",
+    "B": "Calcium oxalate",
+    "C": "New York City",
+    "D": "Grand National Assembly"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Calcium oxalate. Drinking plenty of water helps prevent kidney stones. Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2398,
+   "text": "Measles is caused by a?",
+   "options": {
+    "A": "Persian",
+    "B": "Virus",
+    "C": "Temperature",
+    "D": "Business-to-Consumer"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Virus. It is one of the most contagious diseases. MMR protects against measles, mumps and rubella. Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2399,
+   "text": "Vitamin B12 is found naturally mainly in?",
+   "options": {
+    "A": "Rajab Ali Baig Suroor",
+    "B": "Animal foods",
+    "C": "Haji Shariatullah",
+    "D": "969 AD"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Animal foods. Strict vegans risk deficiency, which causes anaemia and nerve damage. Source: PMS GK PDF p.141."
+  },
+  {
+   "id": 2400,
+   "text": "Rabies is transmitted mainly through?",
+   "options": {
+    "A": "Data Ganj Bakhsh",
+    "B": "Bites of infected animals",
+    "C": "Byzantines, under Khalid bin Walid",
+    "D": "Hazrat Ayyub"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-14 · Human Health & Diseases",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Bites of infected animals. It is almost always fatal once symptoms start, so vaccination soon after a bite is crucial. Source: PMS GK PDF p.141."
+  }
+ ]
+}

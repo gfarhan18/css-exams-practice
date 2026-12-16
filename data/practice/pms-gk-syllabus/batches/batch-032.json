@@ -1,0 +1,1707 @@
+{
+ "batch": 32,
+ "ids": [
+  3101,
+  3102,
+  3103,
+  3104,
+  3105,
+  3106,
+  3107,
+  3108,
+  3109,
+  3110,
+  3111,
+  3112,
+  3113,
+  3114,
+  3115,
+  3116,
+  3117,
+  3118,
+  3119,
+  3120,
+  3121,
+  3122,
+  3123,
+  3124,
+  3125,
+  3126,
+  3127,
+  3128,
+  3129,
+  3130,
+  3131,
+  3132,
+  3133,
+  3134,
+  3135,
+  3136,
+  3137,
+  3138,
+  3139,
+  3140,
+  3141,
+  3142,
+  3143,
+  3144,
+  3145,
+  3146,
+  3147,
+  3148,
+  3149,
+  3150,
+  3151,
+  3152,
+  3153,
+  3154,
+  3155,
+  3156,
+  3157,
+  3158,
+  3159,
+  3160,
+  3161,
+  3162,
+  3163,
+  3164,
+  3165,
+  3166,
+  3167,
+  3168,
+  3169,
+  3170,
+  3171,
+  3172,
+  3173,
+  3174,
+  3175,
+  3176,
+  3177,
+  3178,
+  3179,
+  3180,
+  3181,
+  3182,
+  3183,
+  3184,
+  3185,
+  3186,
+  3187,
+  3188,
+  3189,
+  3190,
+  3191,
+  3192,
+  3193,
+  3194,
+  3195,
+  3196,
+  3197,
+  3198,
+  3199,
+  3200
+ ],
+ "questions": [
+  {
+   "id": 3101,
+   "text": "Which imaging technique uses X-rays from many angles to build cross-sections?",
+   "options": {
+    "A": "New START",
+    "B": "Lando Norris",
+    "C": "Sir Garfield (Garry) Sobers",
+    "D": "CT scan"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: CT scan. It uses ionising radiation. Source: PMS GK PDF p.175."
+  },
+  {
+   "id": 3102,
+   "text": "Which imaging device uses high-frequency sound waves?",
+   "options": {
+    "A": "Ultrasound",
+    "B": "Andes",
+    "C": "Seine",
+    "D": "Cedi"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Ultrasound. It is widely used in pregnancy. Source: PMS GK PDF p.175."
+  },
+  {
+   "id": 3103,
+   "text": "Which instrument records heart electrical activity?",
+   "options": {
+    "A": "Electrocardiograph",
+    "B": "OSCE",
+    "C": "Majlis",
+    "D": "Literature"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Electrocardiograph. An EEG records the brain. Source: PMS GK PDF p.175."
+  },
+  {
+   "id": 3104,
+   "text": "What does 'EEG' record?",
+   "options": {
+    "A": "The Moon",
+    "B": "Calcium oxalate",
+    "C": "X-linked recessive disorders",
+    "D": "Electrical activity of the brain"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Electrical activity of the brain. It uses scalp electrodes. Source: PMS GK PDF p.175."
+  },
+  {
+   "id": 3105,
+   "text": "Which device helps a weak heart keep a regular rhythm?",
+   "options": {
+    "A": "Pacemaker",
+    "B": "TCP",
+    "C": "Delay",
+    "D": "Clifton"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Pacemaker. It sends electrical pulses. Source: PMS GK PDF p.175."
+  },
+  {
+   "id": 3106,
+   "text": "Which radiation therapy isotope is used for cancer treatment?",
+   "options": {
+    "A": "Cobalt-60",
+    "B": "Truce",
+    "C": "Jumla-e-Mo'tarza",
+    "D": "Jhelum"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Cobalt-60. It gives gamma rays. Source: PMS GK PDF p.175."
+  },
+  {
+   "id": 3107,
+   "text": "Which Pakistani institute leads nuclear medicine and cancer hospitals (INMOL, etc.)?",
+   "options": {
+    "A": "Bat",
+    "B": "PAEC",
+    "C": "HDL",
+    "D": "Pakistan"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: PAEC. It runs a network of cancer hospitals (INMOL, IRNUM, etc.). Source: PMS GK PDF p.175."
+  },
+  {
+   "id": 3108,
+   "text": "Which Pakistani university institute is famous for chemistry and biological sciences research at Karachi?",
+   "options": {
+    "A": "International Center for Chemical and Biological Sciences (ICCBS), University of Karachi",
+    "B": "Vice Admiral Haji Mohammad Siddiq Choudri",
+    "C": "National Committee for the Administration of Gaza",
+    "D": "Someone living abroad for at least 12 months"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: International Center for Chemical and Biological Sciences (ICCBS), University of Karachi. Founded by Atta-ur-Rahman. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3109,
+   "text": "Who is the Pakistani chemist who headed the HEC and led ICCBS?",
+   "options": {
+    "A": "Kyat",
+    "B": "Ngultrum",
+    "C": "Korea",
+    "D": "Atta-ur-Rahman"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Atta-ur-Rahman. He won the UNESCO Science Prize in 1999. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3110,
+   "text": "Which Pakistani scientist won the Nobel Prize in Physics in 1979?",
+   "options": {
+    "A": "Habib Bourguiba",
+    "B": "Khwaja Moinuddin Chishti",
+    "C": "North Waziristan",
+    "D": "Abdus Salam"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Abdus Salam. He shared it for electroweak unification. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3111,
+   "text": "Where was Abdus Salam born?",
+   "options": {
+    "A": "Basketball",
+    "B": "Iraq",
+    "C": "Jhang",
+    "D": "UNFPA"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Jhang. He founded ICTP in Trieste. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3112,
+   "text": "What is 'telemedicine'?",
+   "options": {
+    "A": "≈13.8 billion years / ≈4.54 billion years",
+    "B": "Delivery of healthcare remotely using communication technology",
+    "C": "A 48-bit hardware address of a network card",
+    "D": "Crown Prince Mohammed bin Salman, President Erdoğan and PM Shehbaz Sharif"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Delivery of healthcare remotely using communication technology. It expanded during COVID-19. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3113,
+   "text": "What is the 'Sehat Card' in Pakistan?",
+   "options": {
+    "A": "Alternative A",
+    "B": "A health insurance programme providing hospital cover",
+    "C": "Something that distracts from the real issue",
+    "D": "Pethick-Lawrence, Stafford Cripps, A.V. Alexander"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: A health insurance programme providing hospital cover. It is run by the Government of Pakistan and provinces. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3114,
+   "text": "What does 'antibiotic resistance' mean?",
+   "options": {
+    "A": "Protection of systems and data from digital attacks",
+    "B": "Two-thirds of the members present and voting",
+    "C": "Plants making glucose from CO₂ and water using sunlight",
+    "D": "Bacteria evolving to survive antibiotic drugs"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "iii",
+   "explanation": "Correct answer: Bacteria evolving to survive antibiotic drugs. Misuse of antibiotics accelerates it. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3115,
+   "text": "Which scientist discovered penicillin?",
+   "options": {
+    "A": "To purify / to grow",
+    "B": "after",
+    "C": "Alexander Fleming",
+    "D": "Nuclear Suppliers Group"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Alexander Fleming. He noticed mould killing bacteria. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3116,
+   "text": "Which first vaccine was developed by Edward Jenner?",
+   "options": {
+    "A": "10th Nabawi",
+    "B": "Hazrat Usman",
+    "C": "Universal Serial Bus",
+    "D": "Smallpox vaccine"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Smallpox vaccine. Smallpox was declared eradicated in 1980. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3117,
+   "text": "Which disease was declared eradicated by WHO in 1980?",
+   "options": {
+    "A": "Smallpox",
+    "B": "Willem-Alexander",
+    "C": "Johannesburg",
+    "D": "Brazil"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Smallpox. Polio remains in Pakistan and Afghanistan. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3118,
+   "text": "Which two countries still have wild poliovirus transmission?",
+   "options": {
+    "A": "Pakistan and Afghanistan",
+    "B": "Tehran, Iran",
+    "C": "France and Italy",
+    "D": "Frankfurt, Germany"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Pakistan and Afghanistan. Pakistan's polio cases are tracked by the National Emergency Operations Centre. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3119,
+   "text": "Which type of poliovirus remains endemic in Pakistan?",
+   "options": {
+    "A": "Wild poliovirus type 2",
+    "B": "Chromosome 21",
+    "C": "Wild poliovirus type 1",
+    "D": "Wild poliovirus type 3"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Wild poliovirus type 1. Types 2 and 3 are eradicated. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3120,
+   "text": "Who developed the first polio vaccine (injected, 1955)?",
+   "options": {
+    "A": "Faiz Ahmed Faiz",
+    "B": "Face something unpleasant bravely",
+    "C": "Excessively eager to please; servile",
+    "D": "Jonas Salk"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Jonas Salk. Albert Sabin developed the oral vaccine. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3121,
+   "text": "What is 'bioinformatics'?",
+   "options": {
+    "A": "International trade in endangered species",
+    "B": "Use of computing to analyse biological data such as DNA sequences",
+    "C": "He married two daughters of the Prophet ﷺ",
+    "D": "Original jurisdiction in matters of public importance and fundamental rights"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Use of computing to analyse biological data such as DNA sequences. Genome databases rely on it. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3122,
+   "text": "What is a 'biosensor'?",
+   "options": {
+    "A": "Principles of democracy, freedom, equality, tolerance and social justice as enunciated by Islam",
+    "B": "Napoleon defeated by Wellington and Blücher",
+    "C": "John Clarke, Michel Devoret, John Martinis",
+    "D": "A device that detects a biological substance and converts it into a signal"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: A device that detects a biological substance and converts it into a signal. Glucometers are an example. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3123,
+   "text": "What is 'hemodialysis'?",
+   "options": {
+    "A": "Farming without synthetic fertilisers and pesticides",
+    "B": "International Non-Governmental Organisation",
+    "C": "Cleaning of blood by a machine when kidneys fail",
+    "D": "Caretaker governments & Election Commission"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Cleaning of blood by a machine when kidneys fail. Dialysis filters waste from blood. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3124,
+   "text": "What is 'organ transplantation'?",
+   "options": {
+    "A": "Alternative A",
+    "B": "An organism whose genes are altered by genetic engineering",
+    "C": "Adopting the title 'Quaid-e-Azam' for Jinnah",
+    "D": "Replacing a failed organ with a donor organ"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Replacing a failed organ with a donor organ. Kidneys are the most transplanted organ. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3125,
+   "text": "Which blood group is the universal donor?",
+   "options": {
+    "A": "Apollo 17",
+    "B": "Innovation-driven economic growth",
+    "C": "Karachi; World Bank",
+    "D": "O negative"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: O negative. AB positive is the universal recipient. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3126,
+   "text": "Who discovered the ABO blood groups?",
+   "options": {
+    "A": "Deterring outside intervention",
+    "B": "Operation Midnight Hammer",
+    "C": "Sahibzada Farhan",
+    "D": "Karl Landsteiner"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Karl Landsteiner. He won the Nobel Prize in 1930. Source: PMS GK PDF p.176."
+  },
+  {
+   "id": 3127,
+   "text": "What is the 'Rh factor'?",
+   "options": {
+    "A": "About 2 years",
+    "B": "An antigen on red blood cells",
+    "C": "Ctrl + D",
+    "D": "Hakim Ahmad Shuja"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-37 · Biotechnology, Genetics and Medical",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: An antigen on red blood cells. It matters in pregnancy. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3128,
+   "text": "Which is Pakistan's largest hydropower dam by installed capacity (existing)?",
+   "options": {
+    "A": "Tarbela",
+    "B": "Mawdu'",
+    "C": "Humiliation",
+    "D": "Berlin"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iii",
+   "explanation": "Correct answer: Tarbela. Mangla is about 1,000 MW. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3129,
+   "text": "Which dam is being built on the Indus near Chilas, Gilgit-Baltistan?",
+   "options": {
+    "A": "About 17 m away",
+    "B": "Mercury and Venus",
+    "C": "Diamer-Bhasha Dam",
+    "D": "About 3 × 10⁸ m/s"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Diamer-Bhasha Dam. It will have about 4,500 MW capacity and 8.1 MAF storage. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3130,
+   "text": "Which hydropower project on the Neelum River was completed in 2018?",
+   "options": {
+    "A": "Banu Saad",
+    "B": "Neelum-Jhelum Hydropower Project",
+    "C": "George Stephenson",
+    "D": "Goods whose import or export is banned"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iii",
+   "explanation": "Correct answer: Neelum-Jhelum Hydropower Project. It diverts water through a tunnel. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3131,
+   "text": "Which Pakistani nuclear power plant is at Chashma (Mianwali)?",
+   "options": {
+    "A": "Article 95",
+    "B": "Multan and Mirpur Khas",
+    "C": "His pet antelope 'Mansraj'",
+    "D": "C-1 to C-5"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "iii",
+   "explanation": "Correct answer: C-1 to C-5. China helped build it. C-5 is a Hualong One design of about 1,200 MW. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3132,
+   "text": "Where is Pakistan's first nuclear power plant (KANUPP) located?",
+   "options": {
+    "A": "Karachi (Paradise Point), 1970",
+    "B": "Karachi (Paradise Point), 1975",
+    "C": "Karachi (Paradise Point), 1967",
+    "D": "Karachi (Paradise Point), 1972"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "iii",
+   "explanation": "Correct answer: Karachi (Paradise Point), 1972. It was built by Canada (CANDU). Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3133,
+   "text": "Which Chinese reactor design is used for K-2 and K-3 at Karachi?",
+   "options": {
+    "A": "Alternative A",
+    "B": "About 174,000 points",
+    "C": "Hualong One",
+    "D": "'B-' (affirmed), stable outlook"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Hualong One. They are 1,100 MW each. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3134,
+   "text": "What is the 'Thar coalfield' primarily used for?",
+   "options": {
+    "A": "Coal-based power generation in Sindh",
+    "B": "Monitor and filter network traffic",
+    "C": "Kaghan Valley",
+    "D": "Keenjhar (Kalri) Lake"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Coal-based power generation in Sindh. It has about 175 billion tonnes of lignite. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3135,
+   "text": "Which gas fields supply much of Pakistan's natural gas (largest)?",
+   "options": {
+    "A": "Spree",
+    "B": "Atacama",
+    "C": "Peso",
+    "D": "Sui"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Sui. Discovered in 1952. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3136,
+   "text": "What is 'LNG'?",
+   "options": {
+    "A": "Low-nitrogen gas",
+    "B": "Liquid nitrogen gas",
+    "C": "Liquefied petroleum gas",
+    "D": "Liquefied natural gas"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Liquefied natural gas. , cooled to about −162°C. Pakistan imports it via Port Qasim. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3137,
+   "text": "What is the chief component of natural gas?",
+   "options": {
+    "A": "HDL",
+    "B": "Methane",
+    "C": "Pakistan",
+    "D": "Scurvy"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Methane. CNG is compressed natural gas. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3138,
+   "text": "What is 'LPG' mainly made of?",
+   "options": {
+    "A": "Cooling of equatorial Pacific waters",
+    "B": "Johannes Kepler",
+    "C": "Propane and butane",
+    "D": "William Harvey"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Propane and butane. It is stored under pressure as a liquid. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3139,
+   "text": "What is a 'solar cell'?",
+   "options": {
+    "A": "A citrus hybrid widely grown around Sargodha",
+    "B": "Two-thirds of the total membership of each House",
+    "C": "Alternative A",
+    "D": "A device converting sunlight directly to electricity"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "c",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: A device converting sunlight directly to electricity. Silicon is the most common material. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3140,
+   "text": "Which material is used in most solar panels?",
+   "options": {
+    "A": "AUG",
+    "B": "ILO",
+    "C": "Sadequain",
+    "D": "Silicon"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Silicon. Perovskite cells are an emerging type. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3141,
+   "text": "Which Pakistani solar park is in Bahawalpur?",
+   "options": {
+    "A": "Vitamin A",
+    "B": "Quaid-e-Azam Solar Park",
+    "C": "9 kcal",
+    "D": "Alternative A"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Quaid-e-Azam Solar Park. Opened in 2015. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3142,
+   "text": "What is a 'wind corridor' region in Pakistan?",
+   "options": {
+    "A": "Liberals under Mark Carney",
+    "B": "Alternative A",
+    "C": "Gharo–Keti Bandar",
+    "D": "Novak Djokovic and Eileen Gu"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Gharo–Keti Bandar. It has a large wind potential. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3143,
+   "text": "What is 'geothermal energy'?",
+   "options": {
+    "A": "Heat from inside the Earth",
+    "B": "Daniyal Mueenuddin",
+    "C": "Alternative A",
+    "D": "Practical, focused on results"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Heat from inside the Earth. Iceland uses it widely. Source: PMS GK PDF p.177."
+  },
+  {
+   "id": 3144,
+   "text": "What is 'biogas' mainly made of?",
+   "options": {
+    "A": "Wheat, barley and rye",
+    "B": "Rayleigh scattering of sunlight",
+    "C": "Methane from decomposed organic waste",
+    "D": "George VI"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Methane from decomposed organic waste. Produced in digesters. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3145,
+   "text": "What is 'green hydrogen'?",
+   "options": {
+    "A": "Verifying identity with two separate proofs",
+    "B": "The Security Council recommends; the General Assembly appoints",
+    "C": "A card for farmers to get inputs and subsidies",
+    "D": "Hydrogen produced by electrolysis using renewable electricity"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Hydrogen produced by electrolysis using renewable electricity. It has no carbon emissions. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3146,
+   "text": "What is 'nuclear fission'?",
+   "options": {
+    "A": "Warming of Pacific surface waters affecting global weather",
+    "B": "Hyperspectral earth-observation satellite",
+    "C": "Splitting of heavy atomic nuclei releasing energy",
+    "D": "President acts on the advice of the Cabinet/PM"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Splitting of heavy atomic nuclei releasing energy. Used in nuclear power plants. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3147,
+   "text": "What is 'nuclear fusion'?",
+   "options": {
+    "A": "Thar, Lakhra, Sonda, Jhimpir",
+    "B": "Shahdara, Lahore",
+    "C": "Free and compulsory education",
+    "D": "Joining of light nuclei releasing energy"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Joining of light nuclei releasing energy. It powers the Sun. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3148,
+   "text": "Which isotope is the main fuel in most nuclear reactors?",
+   "options": {
+    "A": "Uranium-235",
+    "B": "Missouri",
+    "C": "Dirham",
+    "D": "Somoni"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Uranium-235. Natural uranium is only 0.7% U-235. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3149,
+   "text": "What is 'heavy water' (D₂O) used for?",
+   "options": {
+    "A": "Pure gold",
+    "B": "About 17 m away",
+    "C": "A moderator in CANDU reactors",
+    "D": "Mercury and Venus"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: A moderator in CANDU reactors. KANUPP used it. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3150,
+   "text": "Which project aims for nuclear fusion in southern France?",
+   "options": {
+    "A": "ITER",
+    "B": "Wazirabad",
+    "C": "Kasur",
+    "D": "Museum"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: ITER. It is a multinational tokamak experiment. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3151,
+   "text": "What is a 'lithium-ion battery'?",
+   "options": {
+    "A": "Third review of the EFF and second review of the RSF",
+    "B": "Temperature at which air becomes saturated and dew forms",
+    "C": "Rechargeable battery moving lithium ions between electrodes",
+    "D": "National Conference (Sheikh Abdullah) and Muslim Conference"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Rechargeable battery moving lithium ions between electrodes. Used in phones and EVs. Nobel Chemistry 2019 honoured it. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3152,
+   "text": "Who shared the 2019 Nobel Prize in Chemistry for lithium-ion batteries?",
+   "options": {
+    "A": "Goodenough, Whittingham and Yoshino",
+    "B": "Calling (Caller) Line Identification",
+    "C": "Alternative A",
+    "D": "Martin Lings"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Goodenough, Whittingham and Yoshino. It recognised rechargeable batteries. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3153,
+   "text": "What is an 'electric vehicle (EV)' policy of Pakistan's called?",
+   "options": {
+    "A": "Option B",
+    "B": "Total internal reflection of light",
+    "C": "National Electric Vehicle Policy",
+    "D": "Gulf Stream"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: National Electric Vehicle Policy. It targets 30% EV sales by 2030. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3154,
+   "text": "What are 'semiconductors'?",
+   "options": {
+    "A": "Materials with conductivity between conductors and insulators",
+    "B": "Atmospheric refraction of point-like starlight",
+    "C": "Computing using qubits that can be in superposition",
+    "D": "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago and Zimbabwe"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Materials with conductivity between conductors and insulators. Silicon and germanium are examples. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3155,
+   "text": "What is a 'transistor'?",
+   "options": {
+    "A": "Bases such as magnesium hydroxide or calcium carbonate",
+    "B": "A semiconductor device used to amplify or switch signals",
+    "C": "Delivering computing services over the internet",
+    "D": "Alternative A"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: A semiconductor device used to amplify or switch signals. It was invented in 1947 at Bell Labs. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3156,
+   "text": "What is a 'superconductor'?",
+   "options": {
+    "A": "Cave Hira, first five verses of Surah Al-Alaq",
+    "B": "It tends to weaken it and bring drought and heat risk",
+    "C": "Warming of Pacific surface waters affecting global weather",
+    "D": "Material with zero electrical resistance below a critical temperature"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Material with zero electrical resistance below a critical temperature. MRI magnets use them. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3157,
+   "text": "What is 'graphene'?",
+   "options": {
+    "A": "Devices work without manual driver installation",
+    "B": "International Year of Quantum Science and Technology",
+    "C": "A single layer of carbon atoms in a hexagonal lattice",
+    "D": "Security Council recommends; General Assembly appoints"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: A single layer of carbon atoms in a hexagonal lattice. It won the 2010 Nobel Prize in Physics. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3158,
+   "text": "What is 'Bakelite'?",
+   "options": {
+    "A": "Anchorage, Alaska",
+    "B": "Chagai, Balochistan",
+    "C": "Neelum-Jhelum Hydropower Project",
+    "D": "The first synthetic plastic"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: The first synthetic plastic. It was invented by Leo Baekeland. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3159,
+   "text": "What is 'polythene' made from?",
+   "options": {
+    "A": "USSR",
+    "B": "Sahiwal",
+    "C": "Ethylene",
+    "D": "Chaunsa"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Ethylene. It is a thermoplastic. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3160,
+   "text": "Which plastic is used in water bottles?",
+   "options": {
+    "A": "Kidney",
+    "B": "PET",
+    "C": "Antarctica",
+    "D": "Graphite"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: PET. It is recyclable. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3161,
+   "text": "What is 'PVC' used for?",
+   "options": {
+    "A": "Equal representation of the five units",
+    "B": "Stroke volume",
+    "C": "Pipes and cables",
+    "D": "Radcliffe Commission"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Pipes and cables. It releases toxic fumes when burnt. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3162,
+   "text": "What is 'nylon'?",
+   "options": {
+    "A": "A confident but false or made-up AI output",
+    "B": "Alternative A",
+    "C": "A synthetic polymer (polyamide) used in fabrics",
+    "D": "Alternative B"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: A synthetic polymer (polyamide) used in fabrics. It was first made by Wallace Carothers in 1935. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3163,
+   "text": "What is 'rayon'?",
+   "options": {
+    "A": "is",
+    "B": "Semi-synthetic fibre made from cellulose",
+    "C": "12 Rabi-ul-Awwal 11 AH (632 AD), aged 63",
+    "D": "Hazrat Ali"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Semi-synthetic fibre made from cellulose. Called artificial silk. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3164,
+   "text": "What is the alloy of copper and zinc?",
+   "options": {
+    "A": "Hawaii",
+    "B": "Ovum",
+    "C": "Brass",
+    "D": "Qasida"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: Brass. Bronze is copper and tin. Source: PMS GK PDF p.178."
+  },
+  {
+   "id": 3165,
+   "text": "What is 'stainless steel' mainly alloyed with?",
+   "options": {
+    "A": "Mi'raj",
+    "B": "VisiCalc",
+    "C": "Chromium",
+    "D": "Kilimanjaro"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Chromium. It resists rust. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3166,
+   "text": "What is 'cement' mainly made from?",
+   "options": {
+    "A": "Limestone and clay",
+    "B": "Avoid the main point",
+    "C": "Akbar Allahabadi",
+    "D": "Data Ganj Bakhsh"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Limestone and clay. Pakistan is a notable cement exporter. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3167,
+   "text": "Which mineral is the main source of aluminium?",
+   "options": {
+    "A": "Bauxite",
+    "B": "Malaria",
+    "C": "Octopus",
+    "D": "Neon"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Bauxite. The Hall–Héroult process extracts it. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3168,
+   "text": "Which is the best conductor of electricity among metals?",
+   "options": {
+    "A": "Chlorination",
+    "B": "Titan",
+    "C": "D₂O",
+    "D": "Silver"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Silver. Copper is commonly used for wires. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3169,
+   "text": "What is 'fibre optics' based on?",
+   "options": {
+    "A": "Total internal reflection of light",
+    "B": "Chao Phraya",
+    "C": "Queensland, Australia",
+    "D": "Bering Strait"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Total internal reflection of light. It carries internet data. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3170,
+   "text": "What is a 'laser'?",
+   "options": {
+    "A": "Total internal reflection / refraction in hot air",
+    "B": "Malware that encrypts files and demands payment",
+    "C": "Light Amplification by Stimulated Emission of Radiation",
+    "D": "Alternative A"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Light Amplification by Stimulated Emission of Radiation. Used in surgery and communication. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3171,
+   "text": "What does 'LED' stand for?",
+   "options": {
+    "A": "An unrealistic hope",
+    "B": "Light Emitting Diode",
+    "C": "Bangladeshi origin",
+    "D": "Primary treatment"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Light Emitting Diode. It is energy-efficient. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3172,
+   "text": "Who won the Nobel Prize in Physics in 2014 for blue LEDs?",
+   "options": {
+    "A": "Akasaki, Amano and Nakamura",
+    "B": "Peace Pipeline",
+    "C": "Article 213",
+    "D": "Hamoodur Rahman Commission"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-38 · Energy, Power and Materials Technology",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Akasaki, Amano and Nakamura. Blue LEDs enabled white light. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3173,
+   "text": "Pakistan's national space agency is?",
+   "options": {
+    "A": "PCSIR",
+    "B": "SUPARCO",
+    "C": "NESCOM",
+    "D": "PAEC"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: SUPARCO. (Space and Upper Atmosphere Research Commission), founded 1961. It is headquartered in Karachi/Islamabad. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3174,
+   "text": "Pakistan's first satellite, launched in 1990, was?",
+   "options": {
+    "A": "PEMRA",
+    "B": "Gadgets",
+    "C": "Badr-1",
+    "D": "Borrowing"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Badr-1. It was launched from China (Long March). Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3175,
+   "text": "Which Pakistani remote-sensing satellite was launched in July 2018 from China?",
+   "options": {
+    "A": "Helium",
+    "B": "Sphygmomanometer",
+    "C": "Copper",
+    "D": "PRSS-1"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: PRSS-1. It was launched with PakTES-1A. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3176,
+   "text": "Which Pakistani cubesat travelled on China's Chang'e-6 mission in 2024?",
+   "options": {
+    "A": "ICUBE-Qamar",
+    "B": "Hasan",
+    "C": "Al-Kawthar",
+    "D": "GPU"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: ICUBE-Qamar. It was built by IST with SUPARCO and Shanghai University. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3177,
+   "text": "Chang'e-6 (2024) was the first mission to bring samples from which region?",
+   "options": {
+    "A": "Far side of the Moon",
+    "B": "Quetta and Sibi",
+    "C": "Huron, Ontario, Michigan, Erie, Superior",
+    "D": "Somalia, Ethiopia, Eritrea, Djibouti"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Far side of the Moon. It returned to Earth in June 2024. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3178,
+   "text": "Which country's Chandrayaan-3 landed near the lunar south pole in August 2023?",
+   "options": {
+    "A": "India",
+    "B": "Cadillac",
+    "C": "IISD",
+    "D": "Geneva"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: India. It was the first soft landing near the south pole. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3179,
+   "text": "Which telescope was launched in December 2021 and observes in infrared?",
+   "options": {
+    "A": "James Webb Space Telescope",
+    "B": "Justice Tahira Safdar",
+    "C": "Article 227",
+    "D": "Farooq Leghari"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: James Webb Space Telescope. It orbits the Sun–Earth L2 point. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3180,
+   "text": "Which space telescope was launched in 1990?",
+   "options": {
+    "A": "Operation Sherdil",
+    "B": "Hubble Space Telescope",
+    "C": "Hazrat Suhayb ar-Rumi",
+    "D": "Roshaneh Zafar"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Hubble Space Telescope. It orbits Earth. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3181,
+   "text": "Which spacecraft is the farthest human-made object from Earth?",
+   "options": {
+    "A": "O negative / AB positive",
+    "B": "Helium / neon / argon",
+    "C": "Voyager 1",
+    "D": "A harmful secondary pollutant"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Voyager 1. It entered interstellar space in 2012. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3182,
+   "text": "Who was the first human in space (1961)?",
+   "options": {
+    "A": "19th century",
+    "B": "Yuri Gagarin",
+    "C": "Solar wind",
+    "D": "Jinping-I Dam"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Yuri Gagarin. He orbited Earth once. Source: PMS GK PDF p.179."
+  },
+  {
+   "id": 3183,
+   "text": "Who was the first woman in space?",
+   "options": {
+    "A": "Margaret Thatcher",
+    "B": "Valentina Tereshkova",
+    "C": "Sally Ride",
+    "D": "Kalpana Chawla"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Valentina Tereshkova. She flew on Vostok 6. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3184,
+   "text": "Which mission first landed humans on the Moon?",
+   "options": {
+    "A": "Apollo 11",
+    "B": "Dmitri Mendeleev",
+    "C": "Alternative A",
+    "D": "1556 to 1605"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Apollo 11. Armstrong and Aldrin landed; Collins orbited. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3185,
+   "text": "What is the International Space Station's orbital altitude (about)?",
+   "options": {
+    "A": "About 200 km above Earth",
+    "B": "About 400 km above Earth",
+    "C": "About 280 km above Earth",
+    "D": "About 440 km above Earth"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: About 400 km above Earth. It orbits every 90 minutes. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3186,
+   "text": "Which Mars rover landed in February 2021 in Jezero Crater?",
+   "options": {
+    "A": "Lesotho",
+    "B": "Pacific",
+    "C": "Moskva",
+    "D": "Perseverance"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Perseverance. It carried the Ingenuity helicopter. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3187,
+   "text": "Which Indian mission studies the Sun from L1?",
+   "options": {
+    "A": "Kwashiorkor",
+    "B": "Aditya-L1",
+    "C": "Ohm",
+    "D": "Al-Tabari"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Aditya-L1. It is India's first solar mission. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3188,
+   "text": "What is a 'light-year'?",
+   "options": {
+    "A": "Alternative A",
+    "B": "Distance light travels in one year",
+    "C": "Operation Sherdil",
+    "D": "Human error"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Distance light travels in one year. It measures distance, not time. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3189,
+   "text": "Which is the closest star to Earth after the Sun?",
+   "options": {
+    "A": "Nearest the Sun",
+    "B": "Proxima Centauri",
+    "C": "Venus by closest approach",
+    "D": "Barnard's Star"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Proxima Centauri. It is about 4.24 light-years away. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3190,
+   "text": "How long does sunlight take to reach Earth?",
+   "options": {
+    "A": "About 3 minutes 15 seconds",
+    "B": "About 9 minutes 21 seconds",
+    "C": "About 14 minutes 26 seconds",
+    "D": "About 8 minutes 20 seconds"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: About 8 minutes 20 seconds. The Earth–Sun distance is about 150 million km. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3191,
+   "text": "Which planet has the most known moons (2025 count)?",
+   "options": {
+    "A": "California",
+    "B": "Swimming",
+    "C": "Saturn",
+    "D": "Madina"
+   },
+   "answer": "C",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Saturn. 's count passed 200. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3192,
+   "text": "What is the 'Great Red Spot'?",
+   "options": {
+    "A": "Hazrat Zaid bin Harithah",
+    "B": "Hazrat Israfil",
+    "C": "Compact Disc Read-Only Memory",
+    "D": "A giant storm on Jupiter"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: A giant storm on Jupiter. It has lasted for centuries. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3193,
+   "text": "Which planet is known as the 'Red Planet'?",
+   "options": {
+    "A": "Saturn",
+    "B": "Chlorophyll",
+    "C": "Cerebrum",
+    "D": "Mars"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Mars. Iron oxide gives it the colour. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3194,
+   "text": "Which dwarf planet was reclassified in 2006?",
+   "options": {
+    "A": "Chiniot",
+    "B": "Aurangzeb",
+    "C": "Services",
+    "D": "Pluto"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Pluto. The IAU redefined 'planet' in 2006. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3195,
+   "text": "What is a 'black hole'?",
+   "options": {
+    "A": "A region of space with gravity so strong that not even light escapes",
+    "B": "Alternating current (AC), by mutual induction",
+    "C": "Logging in with two different proofs, e.g. password + OTP",
+    "D": "The LDP won 315 seats, a two-thirds supermajority"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: A region of space with gravity so strong that not even light escapes. The first image (M87*) was in 2019. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3196,
+   "text": "Which scientist first proposed the Big Bang theory (the 'primeval atom')?",
+   "options": {
+    "A": "Czech koruna",
+    "B": "Georges Lemaître",
+    "C": "Holy League defeated the Ottoman navy",
+    "D": "European Economic Community"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Georges Lemaître. Hubble confirmed an expanding universe. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3197,
+   "text": "Which Pakistani National Centre carries out physics research (NCP)?",
+   "options": {
+    "A": "Ocean warming",
+    "B": "Ibn Sina",
+    "C": "Reduce, Reuse, Recycle",
+    "D": "National Centre for Physics, Islamabad"
+   },
+   "answer": "D",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: National Centre for Physics, Islamabad. It works on high-energy physics and quantum research and hosts CERN collaboration. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3198,
+   "text": "Which Pakistani scientist led the Pakistan atomic programme as PAEC chair in the 1970s–90s?",
+   "options": {
+    "A": "Munir Ahmad Khan",
+    "B": "Muhammad Zahir Shah",
+    "C": "Bulleh Shah",
+    "D": "Israr Khan Kakar"
+   },
+   "answer": "A",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Munir Ahmad Khan. PAEC was founded in 1956. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3199,
+   "text": "When was the Pakistan Atomic Energy Commission (PAEC) founded?",
+   "options": {
+    "A": "1953",
+    "B": "1956",
+    "C": "1951",
+    "D": "1958"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: 1956. Its first chairman was Nazir Ahmad. Source: PMS GK PDF p.180."
+  },
+  {
+   "id": 3200,
+   "text": "Which Pakistani regulator licenses medicines (DRAP)?",
+   "options": {
+    "A": "London, UK",
+    "B": "Drug Regulatory Authority of Pakistan",
+    "C": "Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa'i, Ibn Majah",
+    "D": "Indian and Eurasian plates"
+   },
+   "answer": "B",
+   "category": "Everyday Science",
+   "section": "Everyday Science · D-39 · Space Missions and Pakistan's Science",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Drug Regulatory Authority of Pakistan. Created by the DRAP Act, 2012. Source: PMS GK PDF p.180."
+  }
+ ]
+}

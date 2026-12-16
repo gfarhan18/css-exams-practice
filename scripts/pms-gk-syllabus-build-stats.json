@@ -1,115 +1,117 @@
 {
-  "moved_from_prev_classification": 3724,
-  "explanations_rewritten": 174,
-  "distractor_sets_fixed": 708,
-  "a_xi_count": 212,
+  "moved_from_prev_classification": 4017,
+  "explanations_rewritten": 180,
+  "distractor_sets_fixed": 64,
+  "a_xi_count": 665,
   "counts": {
-    "a.i": 782,
-    "g.i": 47,
-    "g.ii": 28,
-    "a.iv": 281,
-    "f.i": 111,
-    "a.xi": 212,
-    "a.vii": 45,
-    "a.viii": 106,
-    "a.ix": 83,
-    "a.v": 9,
-    "a.vi": 2401,
-    "d.iii": 17,
-    "h.i": 69,
-    "a.xii": 90,
-    "b.ii": 19,
-    "d.i": 254,
-    "b.vi": 11,
-    "a.x": 9,
-    "b.i": 46,
-    "f.iv": 5,
-    "c.iii": 52,
-    "e.iii": 8,
-    "g.iii": 3,
-    "c.iv": 45,
-    "j.all": 125,
-    "a.iii": 21,
-    "k.all": 234,
-    "b.v": 40,
-    "b.iii": 21,
-    "h.ii": 101,
-    "d.ii": 25,
-    "c.v": 37,
-    "c.vi": 4,
-    "b.iv": 657,
-    "h.iii": 27,
-    "c.ii": 44,
-    "c.viii": 20,
-    "e.ii": 3,
-    "e.i": 4,
+    "a.i": 391,
+    "a.xi": 665,
+    "a.xif": 1799,
+    "a.vii": 26,
+    "a.ii": 10,
+    "a.iv": 166,
+    "a.viii": 160,
+    "a.ix": 309,
+    "a.vi": 103,
+    "a.xii": 263,
+    "a.v": 51,
+    "k.all": 322,
+    "h.i": 34,
+    "b.v": 123,
+    "b.i": 110,
+    "c.iv": 171,
+    "c.v": 32,
+    "b.iv": 226,
+    "h.ii": 91,
+    "c.ii": 17,
+    "c.viii": 69,
+    "c.iii": 105,
+    "d.ii": 41,
+    "d.iii": 6,
+    "c.vi": 3,
+    "e.ii": 2,
+    "g.ii": 19,
+    "h.iii": 94,
+    "b.vi": 5,
+    "e.i": 2,
+    "g.i": 40,
     "d.iv": 1,
-    "f.ii": 33,
+    "d.i": 275,
+    "b.iii": 59,
+    "f.i": 106,
+    "f.ii": 35,
     "f.vi": 7,
-    "f.v": 57,
-    "i.all": 152
+    "f.v": 56,
+    "f.iv": 5,
+    "f.vii": 1,
+    "j.all": 119,
+    "i.all": 213,
+    "a.iii": 10,
+    "g.iii": 1,
+    "b.ii": 2,
+    "a.x": 1
   },
   "sample_reclassifications": [
     {
-      "id": 9,
-      "text": "Size and length of Pakistan's current IMF Extended Fund Facility (EFF)?",
-      "from": "a.iv",
-      "to": "a.i"
-    },
-    {
-      "id": 10,
-      "text": "Which IMF review of the EFF did the Executive Board complete on 8 May 2026?",
-      "from": "a.iv",
-      "to": "a.i"
-    },
-    {
-      "id": 11,
-      "text": "Who led the IMF mission to Pakistan for the third EFF review?",
-      "from": "a.iv",
-      "to": "a.i"
-    },
-    {
-      "id": 12,
-      "text": "IMF Managing Director (2026)?",
-      "from": "a.iv",
-      "to": "a.i"
-    },
-    {
-      "id": 18,
-      "text": "Which group claimed the coordinated attacks across Balochistan on 31 Jan 2026?",
-      "from": "a.xi",
-      "to": "a.i"
-    },
-    {
-      "id": 19,
-      "text": "The BLF briefly seized which town in Khuzdar district in March 2026?",
-      "from": "a.xi",
-      "to": "a.i"
-    },
-    {
-      "id": 20,
-      "text": "What official term does Pakistan use for Baloch separatist groups?",
-      "from": "a.xi",
+      "id": 16,
+      "text": "Which consortium won the bid for 75% of PIA in December 2025?",
+      "from": "g.i",
       "to": "a.i"
     },
     {
       "id": 21,
       "text": "Which train was hijacked by the BLA in March 2025?",
-      "from": "a.xi",
-      "to": "g.ii"
+      "from": "g.ii",
+      "to": "a.i"
     },
     {
       "id": 22,
       "text": "The deadliest attack in Pakistan in the first half of 2026, a train bombing, hap",
-      "from": "a.xi",
-      "to": "g.ii"
+      "from": "g.ii",
+      "to": "a.i"
     },
     {
-      "id": 23,
-      "text": "In 2025 the US designated the BLA (and its Majeed Brigade) as a?",
-      "from": "a.xi",
+      "id": 25,
+      "text": "Who is Pakistan's first astronaut?",
+      "from": "a.iv",
+      "to": "a.xi"
+    },
+    {
+      "id": 26,
+      "text": "Spacecraft that carried Pakistan's first astronaut?",
+      "from": "a.i",
+      "to": "a.xi"
+    },
+    {
+      "id": 27,
+      "text": "Pakistan's backup astronaut candidate trained in China?",
+      "from": "a.i",
+      "to": "a.xi"
+    },
+    {
+      "id": 29,
+      "text": "Which other 'first' flew on Shenzhou-24 along with Pakistan's astronaut?",
+      "from": "a.i",
+      "to": "a.xi"
+    },
+    {
+      "id": 30,
+      "text": "Pakistan\u2013China agreement for a Pakistani astronaut was signed between SUPARCO an",
+      "from": "a.i",
+      "to": "a.xif"
+    },
+    {
+      "id": 39,
+      "text": "GLOF stands for?",
+      "from": "f.i",
       "to": "a.i"
+    },
+    {
+      "id": 42,
+      "text": "Which constitutional amendment created the Federal Constitutional Court?",
+      "from": "a.i",
+      "to": "a.xi"
     }
   ],
-  "moved_vs_production_main": 3724
+  "moved_vs_production_main": 4017
 }

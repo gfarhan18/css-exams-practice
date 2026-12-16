@@ -1,0 +1,1707 @@
+{
+ "batch": 53,
+ "ids": [
+  5201,
+  5202,
+  5203,
+  5204,
+  5205,
+  5206,
+  5207,
+  5208,
+  5209,
+  5210,
+  5211,
+  5212,
+  5213,
+  5214,
+  5215,
+  5216,
+  5217,
+  5218,
+  5219,
+  5220,
+  5221,
+  5222,
+  5223,
+  5224,
+  5225,
+  5226,
+  5227,
+  5228,
+  5229,
+  5230,
+  5231,
+  5232,
+  5233,
+  5234,
+  5235,
+  5236,
+  5237,
+  5238,
+  5239,
+  5240,
+  5241,
+  5242,
+  5243,
+  5244,
+  5245,
+  5246,
+  5247,
+  5248,
+  5249,
+  5250,
+  5251,
+  5252,
+  5253,
+  5254,
+  5255,
+  5256,
+  5257,
+  5258,
+  5259,
+  5260,
+  5261,
+  5262,
+  5263,
+  5264,
+  5265,
+  5266,
+  5267,
+  5268,
+  5269,
+  5270,
+  5271,
+  5272,
+  5273,
+  5274,
+  5275,
+  5276,
+  5277,
+  5278,
+  5279,
+  5280,
+  5281,
+  5282,
+  5283,
+  5284,
+  5285,
+  5286,
+  5287,
+  5288,
+  5289,
+  5290,
+  5291,
+  5292,
+  5293,
+  5294,
+  5295,
+  5296,
+  5297,
+  5298,
+  5299,
+  5300
+ ],
+ "questions": [
+  {
+   "id": 5201,
+   "text": "(x − 2)(x + 3) =?",
+   "options": {
+    "A": "Burkina Faso",
+    "B": "x² + x − 6",
+    "C": "Abdel Fattah el-Sisi",
+    "D": "Yulia Svyrydenko"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: x² + x − 6. Use FOIL to expand. Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5202,
+   "text": "A car covers 150 km in 3 hours. Distance in 8 hours?",
+   "options": {
+    "A": "360 km",
+    "B": "520 km",
+    "C": "320 km",
+    "D": "400 km"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: 400 km. The speed is 50 km/h. Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5203,
+   "text": "If 4 = √(64/(3x+1)), x =?",
+   "options": {
+    "A": "11",
+    "B": "2",
+    "C": "1",
+    "D": "10"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 1. 6(3x+1) = 64, so 3x+1 = 4. Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5204,
+   "text": "Next in 2, 1, 3, 4, 7,?",
+   "options": {
+    "A": "17",
+    "B": "16",
+    "C": "11",
+    "D": "6"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 11. Each term is the sum of the previous two (Lucas numbers). Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5205,
+   "text": "Hazrat Umar (RA) was stabbed while leading?",
+   "options": {
+    "A": "Excessively eager to please; servile",
+    "B": "Fajr prayer",
+    "C": "Ibn al-Nafis",
+    "D": "Imam Hasan (RA) made peace with Muawiya"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Fajr prayer. Abu Lu'lu'a carried out the attack in 23 AH. Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5206,
+   "text": "The six-member shura took 3 days to choose?",
+   "options": {
+    "A": "Articles 62 and 63",
+    "B": "Definition of a Muslim",
+    "C": "280 Articles",
+    "D": "Hazrat Usman"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Hazrat Usman. Hazrat Umar (RA) had been nominated by Abu Bakr (RA). Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5207,
+   "text": "Last Abbasid caliph of Baghdad?",
+   "options": {
+    "A": "Iltutmish",
+    "B": "Al-Musta'sim",
+    "C": "Revive",
+    "D": "Steadfast"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Al-Musta'sim. Hulagu sacked Baghdad. Abbasid caliphs continued in name in Cairo afterwards. Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5208,
+   "text": "Who mediated between Hazrat Usman (RA) and the rebels?",
+   "options": {
+    "A": "شہر",
+    "B": "Jaime Ferrán",
+    "C": "Alternative A",
+    "D": "Hazrat Ali"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Hazrat Ali. Hasan and Husain guarded Usman's house. Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5209,
+   "text": "Mother of the Believers who was daughter of the chief of Banu Nadir?",
+   "options": {
+    "A": "Hazrat Safiyya",
+    "B": "Rabindranath Tagore",
+    "C": "Abu Sufyan",
+    "D": "Haidar Bakhsh Haidari"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Hazrat Safiyya. Her father was Huyayy bin Akhtab. Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5210,
+   "text": "Synonym of 'Taciturn'?",
+   "options": {
+    "A": "Interferon",
+    "B": "Reserved",
+    "C": "Rubai",
+    "D": "UNFPA"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Reserved. A taciturn person speaks little. Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5211,
+   "text": "Antonym of 'Skirmish'?",
+   "options": {
+    "A": "Tagus",
+    "B": "Truce",
+    "C": "PAEC",
+    "D": "Mango"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Truce. A skirmish is a small fight. Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5212,
+   "text": "'Lock, stock and barrel' means?",
+   "options": {
+    "A": "Completely",
+    "B": "Chishtiya",
+    "C": "Switch",
+    "D": "Zero"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Completely. The phrase comes from the parts of a gun. Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5213,
+   "text": "'French leave' means?",
+   "options": {
+    "A": "Leaving without permission",
+    "B": "Gravitational pull of the Moon",
+    "C": "Alfred Nobel",
+    "D": "Average Earth–Sun distance"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Leaving without permission. Similar to being 'AWOL'. Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5214,
+   "text": "Older name of the Urdu language?",
+   "options": {
+    "A": "Naypyidaw",
+    "B": "Rekhta",
+    "C": "Mirpur",
+    "D": "Hunza"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Rekhta. Mir and Ghalib called it Rekhta. Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5215,
+   "text": "Six-line stanza poem?",
+   "options": {
+    "A": "Musaddas",
+    "B": "An-Nahl",
+    "C": "Sophia",
+    "D": "Binary"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Musaddas. Hali's 'Madd-o-Jazr-e-Islam' is the famous example. Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5216,
+   "text": "Literal meaning of 'Urdu'?",
+   "options": {
+    "A": "Permanent wilting point",
+    "B": "Army camp",
+    "C": "Elias Howe",
+    "D": "Muhammad Hussain Azad"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Army camp. It comes from the Turkish 'ordu'. Source: PMS GK PDF p.284."
+  },
+  {
+   "id": 5217,
+   "text": "'Bal-e-Jibril' means?",
+   "options": {
+    "A": "Chief Election Commissioner",
+    "B": "A.K. Fazlul Haq",
+    "C": "Articles 62 and 63",
+    "D": "Gabriel's wing"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Gabriel's wing. Bang-e-Dra means 'Call of the Marching Bell'. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5218,
+   "text": "'___ گڑھے مردے' completes as?",
+   "options": {
+    "A": "جلانا",
+    "B": "دفنانا",
+    "C": "اکھاڑنا",
+    "D": "ڈھونڈنا"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "j",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: اکھاڑنا. It means to rake up old matters. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5219,
+   "text": "Figure of speech: word used for something related but not similar?",
+   "options": {
+    "A": "Ohm",
+    "B": "Denali",
+    "C": "Majaz-e-Mursal",
+    "D": "Kwacha"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-22 · PPSC Assistant 2026 (Paper 1)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Majaz-e-Mursal. Isti'ara is based on similarity. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5220,
+   "text": "Dhaka fell and Bangladesh emerged on?",
+   "options": {
+    "A": "16 December 1971",
+    "B": "7 December 1971",
+    "C": "16 February 1972",
+    "D": "19 December 1971"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 16 December 1971. General Niazi surrendered at Ramna (Paltan Maidan). Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5221,
+   "text": "Constitution that defined 'Muslim' (Article 260(3))?",
+   "options": {
+    "A": "1973 Constitution",
+    "B": "1979 Constitution",
+    "C": "1968 Constitution",
+    "D": "1967 Constitution"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "xi",
+   "explanation": "Correct answer: 1973 Constitution. It is linked to the Ahmadi issue. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5222,
+   "text": "Who dismissed PM Khawaja Nazimuddin (April 1953)?",
+   "options": {
+    "A": "Governor-General Ghulam Muhammad",
+    "B": "Lord Linlithgow",
+    "C": "To be very dear / influential",
+    "D": "J. Robert Oppenheimer"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iv",
+   "explanation": "Correct answer: Governor-General Ghulam Muhammad. It was the first dismissal of a PM. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5223,
+   "text": "Rafale fighters India ordered from France in 2025 (naval version)?",
+   "options": {
+    "A": "26 Rafale-M",
+    "B": "16 Rafale-M",
+    "C": "32 Rafale-M",
+    "D": "28 Rafale-M"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 26 Rafale-M. They are for the carrier INS Vikrant. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5224,
+   "text": "2024 US presidential election was the ___ such election?",
+   "options": {
+    "A": "56th",
+    "B": "63rd",
+    "C": "55th",
+    "D": "60th"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 60th. Elections are held every 4 years in November. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5225,
+   "text": "Longest glacier outside the polar regions?",
+   "options": {
+    "A": "NISAR",
+    "B": "Defence",
+    "C": "Quetta",
+    "D": "Fedchenko"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Fedchenko. Siachen (about 76 km) is a very close second. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5226,
+   "text": "Underground channel irrigation in Balochistan?",
+   "options": {
+    "A": "Lyon",
+    "B": "Britain",
+    "C": "Ankara",
+    "D": "Karez"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Karez. The same system is called qanat in Iran. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5227,
+   "text": "Nurek Dam, among the tallest in the world, is in?",
+   "options": {
+    "A": "English",
+    "B": "Tajikistan",
+    "C": "Cocci",
+    "D": "Barbados"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Tajikistan. Rogun Dam on the same river will be taller. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5228,
+   "text": "Rest mass of a photon?",
+   "options": {
+    "A": "Denali",
+    "B": "Zero",
+    "C": "Kwacha",
+    "D": "Dram"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Zero. Photons always travel at the speed of light. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5229,
+   "text": "Body temperature is regulated by the?",
+   "options": {
+    "A": "Petrology",
+    "B": "Manometer",
+    "C": "Huroof-e-Muqatta'at",
+    "D": "Hypothalamus"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Hypothalamus. It also controls the pituitary gland. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5230,
+   "text": "Neon was discovered by?",
+   "options": {
+    "A": "Graphical User Interface",
+    "B": "Bits per second",
+    "C": "William Ramsay and Morris Travers",
+    "D": "Black Sea"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "h",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: William Ramsay and Morris Travers. Ramsay also discovered argon (with Rayleigh), krypton and xenon. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5231,
+   "text": "Email field that hides recipients from one another?",
+   "options": {
+    "A": "BCC",
+    "B": "Hasan",
+    "C": "Wahdat-ul-Shuhood",
+    "D": "Farhad"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: BCC. CC recipients can see one another. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5232,
+   "text": "Ransomware makes files?",
+   "options": {
+    "A": "Abbottabad",
+    "B": "Boxing",
+    "C": "Encrypted",
+    "D": "Euclid"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Encrypted. Keeping offline backups is the best defence. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5233,
+   "text": "Normalisation in databases aims to?",
+   "options": {
+    "A": "Olympus Mons",
+    "B": "Red bone marrow",
+    "C": "Reduce data redundancy",
+    "D": "Silica sand + soda ash + limestone"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Reduce data redundancy. It was developed by E.F. Codd. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5234,
+   "text": "Credited with the first personal computer (Kenbak-1, 1971)?",
+   "options": {
+    "A": "Steve Wozniak",
+    "B": "Ed Roberts",
+    "C": "Jack Kilby",
+    "D": "John Blankenbaker"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "f",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: John Blankenbaker. Apple I (1976) and IBM PC (1981) came later. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5235,
+   "text": "9x − 12 = 72 → x =?",
+   "options": {
+    "A": "31/6",
+    "B": "22/4",
+    "C": "20/6",
+    "D": "28/3"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 28/3. 9x = 84. Source: PMS GK PDF p.285."
+  },
+  {
+   "id": 5236,
+   "text": "(9x² − 6x) ÷ 3x =?",
+   "options": {
+    "A": "8x − 7",
+    "B": "4x − 3",
+    "C": "3x − 2",
+    "D": "11x − 10"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 3x − 2. Factor out 3x. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5237,
+   "text": "Real roots of 2x² − √5x + 1 = 0?",
+   "options": {
+    "A": "Gujranwala",
+    "B": "Pakistan",
+    "C": "None",
+    "D": "Paleozoic"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: None. b² − 4ac = 5 − 8 = −3. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5238,
+   "text": "1/3 × 3/2 ÷ 1/2 =?",
+   "options": {
+    "A": "7",
+    "B": "8",
+    "C": "11",
+    "D": "1"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 1. ÷ (1/2) = 1. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5239,
+   "text": "As a tower's shadow lengthens, the Sun's elevation?",
+   "options": {
+    "A": "Shilling",
+    "B": "Lari",
+    "C": "Jaipur",
+    "D": "Decreases"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Decreases. Shadows are longest at sunrise and sunset. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5240,
+   "text": "Volume of a cone (r = 10 cm, h = 30 cm)?",
+   "options": {
+    "A": "1000π cm³",
+    "B": "1005π cm³",
+    "C": "997π cm³",
+    "D": "995π cm³"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 1000π cm³. V = (1/3)πr²h. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5241,
+   "text": "30 km in 50 minutes =?",
+   "options": {
+    "A": "36 km/h",
+    "B": "41 km/h",
+    "C": "33 km/h",
+    "D": "42 km/h"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 36 km/h. 30 ÷ (5/6). Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5242,
+   "text": "Distance between (0, 5) and (−5, 0)?",
+   "options": {
+    "A": "4√1",
+    "B": "15√12",
+    "C": "6√3",
+    "D": "5√2"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii",
+   "explanation": "Correct answer: 5√2. √(25 + 25). Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5243,
+   "text": "(100)^1.5 =?",
+   "options": {
+    "A": "994",
+    "B": "1000",
+    "C": "990",
+    "D": "1005"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 1000. 10³. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5244,
+   "text": "Synonym of 'Picayune'?",
+   "options": {
+    "A": "Liberation Day",
+    "B": "Paltry / trivial",
+    "C": "Apollo 17",
+    "D": "Murat Kurum"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Paltry / trivial. It is an American usage. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5245,
+   "text": "Gerrymander: Divide:: Filibuster:?",
+   "options": {
+    "A": "Kip",
+    "B": "Armenia",
+    "C": "Delay",
+    "D": "Hattin"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Delay. A filibuster is a long speech to block a vote. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5246,
+   "text": "Synonym of 'Stentorian'?",
+   "options": {
+    "A": "Nuclear fusion",
+    "B": "Lake Superior",
+    "C": "Very loud",
+    "D": "Yuri Gagarin"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Very loud. It comes from Stentor, a herald in the Iliad. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5247,
+   "text": "'You are no match ___ him.'",
+   "options": {
+    "A": "with",
+    "B": "for",
+    "C": "by",
+    "D": "of"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: for. The idiom is 'no match for'. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5248,
+   "text": "Antonym of 'Demur'?",
+   "options": {
+    "A": "Kyrylo Budanov",
+    "B": "Delcy Rodríguez",
+    "C": "Accept / agree",
+    "D": "Lee Jae-myung"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Accept / agree. Demur means to object. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5249,
+   "text": "Mother of the Believers from the Banu Mustaliq campaign?",
+   "options": {
+    "A": "Hazrat Juwairiyah",
+    "B": "Sputnik 1",
+    "C": "Winston Churchill",
+    "D": "North and South Islands of New Zealand"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Hazrat Juwairiyah. Her marriage led to the freeing of her tribe's captives. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5250,
+   "text": "Hadith collections arranged by fiqh chapters?",
+   "options": {
+    "A": "Sunan",
+    "B": "Musnad",
+    "C": "Hasan",
+    "D": "Mu'jam"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Sunan. (e.g., Abu Dawud, Tirmidhi, Nasa'i, Ibn Majah). A Musnad is arranged by Companion. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5251,
+   "text": "Umayyad capital?",
+   "options": {
+    "A": "Mountaineer",
+    "B": "Skardu",
+    "C": "Damascus",
+    "D": "Tin"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Damascus. The Abbasid capital was Baghdad (762). Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5252,
+   "text": "Who did the Prophet ﷺ leave in charge of Madina during Tabuk?",
+   "options": {
+    "A": "Hazrat Ali",
+    "B": "Arundhati Roy",
+    "C": "Alternative A",
+    "D": "Bernard Baruch"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Hazrat Ali. The Prophet ﷺ told him 'You are to me as Harun was to Musa'. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5253,
+   "text": "'ہاتھ ملنا' means?",
+   "options": {
+    "A": "Paris Agreement",
+    "B": "To regret",
+    "C": "Night blindness",
+    "D": "Adenine, Thymine, Guanine, Cytosine"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "j",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: To regret. Literally it means rubbing hands. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5254,
+   "text": "The second word in 'پانی وانی' is?",
+   "options": {
+    "A": "Türkiye",
+    "B": "Faster",
+    "C": "Clockwise",
+    "D": "Muhmal"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "j",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Muhmal. Another example is 'chai shai'. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5255,
+   "text": "Verb showing state without action (e.g., 'تھا')?",
+   "options": {
+    "A": "Cryptocurrencies",
+    "B": "Herpetology",
+    "C": "Ushr",
+    "D": "Fe'l-e-Naqis"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-23 · PPSC Assistant 2026 (Paper 2)",
+   "syllabusSection": "j",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Fe'l-e-Naqis. These are linking verbs. Source: PMS GK PDF p.286."
+  },
+  {
+   "id": 5256,
+   "text": "Tashkent Declaration (after the 1965 war) was signed in?",
+   "options": {
+    "A": "January 1,671.1",
+    "B": "January 1966",
+    "C": "January 2,201.92",
+    "D": "January 1,828.38"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "xi",
+   "explanation": "Correct answer: January 1966. It was brokered by the USSR (Kosygin). Indian PM Shastri died in Tashkent. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5257,
+   "text": "Pakistan's first Foreign Minister?",
+   "options": {
+    "A": "Sir Muhammad Zafarullah Khan",
+    "B": "Field Marshal Muhammad Ayub Khan",
+    "C": "Air Marshal Asghar Khan",
+    "D": "The President"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Sir Muhammad Zafarullah Khan. He argued Pakistan's case on Kashmir at the UN. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5258,
+   "text": "First Chief Justice of the Federal Constitutional Court (2025)?",
+   "options": {
+    "A": "Justice Shahabuddin",
+    "B": "Muhammad Khan Junejo",
+    "C": "Justice Aminuddin Khan",
+    "D": "Air Marshal Asghar Khan"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Justice Aminuddin Khan. The court was created by the 27th Amendment. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5259,
+   "text": "Bangladesh's Prime Minister after the February 2026 election?",
+   "options": {
+    "A": "Shehbaz Sharif",
+    "B": "Tarique Rahman",
+    "C": "Sheikh Hasina",
+    "D": "Talha Talib"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Tarique Rahman. He is the son of Ziaur Rahman and Khaleda Zia. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5260,
+   "text": "Term of the SBP Governor under the amended SBP Act (2022)?",
+   "options": {
+    "A": "10 years",
+    "B": "5 years",
+    "C": "6 years",
+    "D": "11 years"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 5 years. The governor can be reappointed once. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5261,
+   "text": "Gemstone Hunza in Gilgit-Baltistan is famous for?",
+   "options": {
+    "A": "Concave",
+    "B": "Coulomb",
+    "C": "Fluorine",
+    "D": "Ruby"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Ruby. Swat is famous for emerald. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5262,
+   "text": "Aral Sea is shared by?",
+   "options": {
+    "A": "Surah An-Nur",
+    "B": "Kazakhstan and Uzbekistan",
+    "C": "Kabul River",
+    "D": "Alternative A"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Kazakhstan and Uzbekistan. It shrank after Soviet irrigation diverted the Amu and Syr Darya rivers. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5263,
+   "text": "Capital of Sierra Leone?",
+   "options": {
+    "A": "Theocracy",
+    "B": "Al-Farabi",
+    "C": "AlphaFold",
+    "D": "Freetown"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Freetown. Monrovia is the capital of Liberia. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5264,
+   "text": "Highest peak in Canada?",
+   "options": {
+    "A": "Supervised learning",
+    "B": "Arabian Peninsula",
+    "C": "Mount Logan",
+    "D": "Lake Mansarovar / Mount Kailash, Tibet"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "d",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Mount Logan. Denali in Alaska is North America's highest. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5265,
+   "text": "Solar cells are mostly made of?",
+   "options": {
+    "A": "Eritrea",
+    "B": "Uprising",
+    "C": "Microprocessors",
+    "D": "Silicon"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Silicon. is a semiconductor. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5266,
+   "text": "Smallest planet?",
+   "options": {
+    "A": "Basra",
+    "B": "Mercury",
+    "C": "VLOOKUP",
+    "D": "Bent"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: Mercury. is also closest to the Sun. (This question also appears elsewhere in the bank, so PPSC repeats it.) Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5267,
+   "text": "Water makes up about ___ of an adult body?",
+   "options": {
+    "A": "52%",
+    "B": "60%",
+    "C": "64%",
+    "D": "70%"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 60%. The brain is about 75% water. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5268,
+   "text": "Range of human hearing?",
+   "options": {
+    "A": "18 Hz – 18 kHz",
+    "B": "26 Hz – 26 kHz",
+    "C": "22 Hz – 22 kHz",
+    "D": "20 Hz – 20 kHz"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 20 Hz – 20 kHz. Sounds above that range are ultrasound, and below it infrasound. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5269,
+   "text": "Only big cat that lives in social groups (prides)?",
+   "options": {
+    "A": "Seine",
+    "B": "Lion",
+    "C": "Quetzal",
+    "D": "Đồng"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Lion. A male lion's roar carries about 8 km. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5270,
+   "text": "Ethanol content of rectified spirit?",
+   "options": {
+    "A": "About 97%",
+    "B": "About 90%",
+    "C": "About 85%",
+    "D": "About 95%"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "v",
+   "explanation": "Correct answer: About 95%. Absolute alcohol is 100%. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5271,
+   "text": "Protocol that assigns IP addresses automatically?",
+   "options": {
+    "A": "Becquerel",
+    "B": "DHCP",
+    "C": "Danube",
+    "D": "Birr"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: DHCP. DNS resolves names to addresses. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5272,
+   "text": "Protocols for sending / receiving email?",
+   "options": {
+    "A": "Lightning rod",
+    "B": "Herschelle Gibbs",
+    "C": "The highest point",
+    "D": "SMTP / POP3"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: SMTP / POP3. IMAP keeps mail on the server. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5273,
+   "text": "Testing that new changes haven't broken existing features?",
+   "options": {
+    "A": "Shuaib Qureshi and Sir Ali Imam",
+    "B": "Mathematician and astronomer",
+    "C": "Canada and Mexico",
+    "D": "Regression testing"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Regression testing. Unit testing checks individual parts. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5274,
+   "text": "Missing term: 7, 13, 21,?, 43, 57",
+   "options": {
+    "A": "31",
+    "B": "36",
+    "C": "28",
+    "D": "30"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 31. The gaps are 6, 8, 10, 12, 14. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5275,
+   "text": "Area of an equilateral triangle with perimeter 60 cm?",
+   "options": {
+    "A": "96√2 cm²",
+    "B": "100√3 cm²",
+    "C": "103√6 cm²",
+    "D": "106√9 cm²"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: 100√3 cm². Side = 20; area = (√3/4) × 400. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5276,
+   "text": "Area of one face of a cube with volume 343 m³?",
+   "options": {
+    "A": "46 m²",
+    "B": "47 m²",
+    "C": "49 m²",
+    "D": "41 m²"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "i",
+   "explanation": "Correct answer: 49 m². Side = 7 m. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5277,
+   "text": "Wrong term in 2, 4, 7, 14, 17, 34, 37, 64?",
+   "options": {
+    "A": "54",
+    "B": "58",
+    "C": "64",
+    "D": "65"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 64. The pattern alternates ×2 and +3. Source: PMS GK PDF p.287."
+  },
+  {
+   "id": 5278,
+   "text": "7: 8:: 196:?",
+   "options": {
+    "A": "224",
+    "B": "170",
+    "C": "270",
+    "D": "200"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 224. 196 = 7 × 28, so 8 × 28 = 224. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5279,
+   "text": "201 × 199 =?",
+   "options": {
+    "A": "48,000",
+    "B": "39,999",
+    "C": "44,000",
+    "D": "50,000"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 39,999. = 40,000 − 1. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5280,
+   "text": "Remainder of (x⁵¹ + 51) ÷ (x + 1)?",
+   "options": {
+    "A": "58",
+    "B": "48",
+    "C": "50",
+    "D": "49"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 50. Substitute x = −1: −1 + 51. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5281,
+   "text": "Roots of 2x² + 5x − 12 = 0?",
+   "options": {
+    "A": "8/7 and 1",
+    "B": "3/2 and −4",
+    "C": "2/3 and −8",
+    "D": "1/2 and −7"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 3/2 and −4. = 0. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5282,
+   "text": "16x² + 24x + 9 =?",
+   "options": {
+    "A": "(14x + 13)²",
+    "B": "(4x + 3)²",
+    "C": "(1x + 2)²",
+    "D": "(7x + 6)²"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: (4x + 3)². It is a perfect square trinomial. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5283,
+   "text": "2³ × 3² − 5² =?",
+   "options": {
+    "A": "46",
+    "B": "47",
+    "C": "37",
+    "D": "41"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: 47. 72 − 25. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5284,
+   "text": "'One hand ___ the other.'",
+   "options": {
+    "A": "pushes",
+    "B": "cleans",
+    "C": "washes",
+    "D": "wipes"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: washes. It means mutual help. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5285,
+   "text": "Antonym of 'Éclat'?",
+   "options": {
+    "A": "Dullness",
+    "B": "Indus",
+    "C": "Halite",
+    "D": "Multan"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Dullness. Éclat means brilliant success. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5286,
+   "text": "Synonym of 'Lissome'?",
+   "options": {
+    "A": "Supple / agile",
+    "B": "Edwin Hubble",
+    "C": "Faiz Ahmed Faiz",
+    "D": "Something good that seemed bad at first"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "i",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Supple / agile. A dancer's body is often called lissome. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5287,
+   "text": "'A drowning man catches at a ___.'",
+   "options": {
+    "A": "branch",
+    "B": "stick",
+    "C": "rope",
+    "D": "straw"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: straw. Compare the Urdu ''ڈوبتے کو تنکے کا سہارا. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5288,
+   "text": "'Annoyed ___ her remarks.'",
+   "options": {
+    "A": "at",
+    "B": "Urban heat island effect",
+    "C": "Blood-forming tissues",
+    "D": "Edward Jenner"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: at. You are annoyed 'with' a person but 'at' a thing. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5289,
+   "text": "First wife the Prophet ﷺ married after Hazrat Khadija (RA)?",
+   "options": {
+    "A": "C-1 to C-5",
+    "B": "Build-up of soluble salts in the soil",
+    "C": "Hazrat Sawda",
+    "D": "Medulla oblongata"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "k",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: Hazrat Sawda. Hazrat Aisha (RA) came next. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5290,
+   "text": "Incident of Ifk (slander) concerned?",
+   "options": {
+    "A": "Hazrat Aisha",
+    "B": "Maulana Shabbir Ahmad Usmani",
+    "C": "Laffer curve",
+    "D": "Objectives Resolution"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Hazrat Aisha. It happened after Banu Mustaliq, and Surah An-Nur declared her innocent. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5291,
+   "text": "Complete: 'رات گئی ___ گئی'",
+   "options": {
+    "A": "نیند",
+    "B": "ہوا",
+    "C": "بارش",
+    "D": "بات"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "j",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: بات. Let bygones be bygones. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5292,
+   "text": "Complete: 'جھوٹ کے ___ نہیں ہوتے'",
+   "options": {
+    "A": "پر",
+    "B": "ہاتھ",
+    "C": "پاؤں",
+    "D": "دانت"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "j",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: پاؤں. A lie cannot stand. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5293,
+   "text": "'پانی پانی ہونا / کرنا' means?",
+   "options": {
+    "A": "Venus by closest approach",
+    "B": "To be deeply ashamed / to shame",
+    "C": "Alessandro Volta",
+    "D": "Deputy Nazir Ahmad"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "j",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: To be deeply ashamed / to shame. Sweating with shame. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5294,
+   "text": "'دل پر ___ رکھنا' (to bear something painfully)?",
+   "options": {
+    "A": "کاغذ",
+    "B": "پتھر",
+    "C": "شیشہ",
+    "D": "پھول"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-24 · PPSC Assistant 2026 (Paper 3)",
+   "syllabusSection": "j",
+   "syllabusSubPoint": "all",
+   "explanation": "Correct answer: پتھر. Making a hard decision. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5295,
+   "text": "Shanghai Tower (632 m) is famous for its?",
+   "options": {
+    "A": "Twisting spiral design",
+    "B": "Murray River, Australia",
+    "C": "Alternative A",
+    "D": "Hazrat Safiyya"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Twisting spiral design. It is China's tallest building. The Burj Khalifa is the tallest in the world. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5296,
+   "text": "Pakistan's leader at the first OIC summit (Rabat, 1969)?",
+   "options": {
+    "A": "Syed Ahmad Shaheed Barelvi",
+    "B": "Bahadur Shah Zafar",
+    "C": "Munir Ahmad Khan",
+    "D": "General Yahya Khan"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "iii",
+   "explanation": "Correct answer: General Yahya Khan. The summit followed the al-Aqsa arson attack. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5297,
+   "text": "US President at Pakistan's independence?",
+   "options": {
+    "A": "Yawm al-'Aruba",
+    "B": "To tempt with false promises",
+    "C": "Harry S. Truman",
+    "D": "Syed Ameer Ali"
+   },
+   "answer": "C",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Harry S. Truman. Truman. Truman. Truman. Truman. Truman. Truman. Truman. Liaquat Ali Khan visited the US in 1950. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5298,
+   "text": "'Friends Not Masters' (1967) is the autobiography of?",
+   "options": {
+    "A": "Ayub Khan",
+    "B": "Defence Minister Vladimir Padrino López",
+    "C": "Habibullah Khan Marwat",
+    "D": "Mohammed Shahabuddin"
+   },
+   "answer": "A",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Ayub Khan. Bhutto wrote 'The Myth of Independence'. Source: PMS GK PDF p.288."
+  },
+  {
+   "id": 5299,
+   "text": "Average height of the Balochistan Plateau?",
+   "options": {
+    "A": "About 594–894 m",
+    "B": "About 590–890 m",
+    "C": "About 604–904 m",
+    "D": "About 600–900 m"
+   },
+   "answer": "D",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
+   "syllabusSection": "a",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: About 600–900 m. The Toba Kakar and Sulaiman ranges border it. Source: PMS GK PDF p.289."
+  },
+  {
+   "id": 5300,
+   "text": "Iron ore deposits discovered in Punjab are at?",
+   "options": {
+    "A": "Diwan-e-Hali",
+    "B": "Chiniot",
+    "C": "N-10",
+    "D": "Shanghai"
+   },
+   "answer": "B",
+   "category": "PMS/PPSC Past Papers",
+   "section": "PMS/PPSC Past Papers · J-25 · PPSC Assistant 2026 (Paper 4)",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "vi",
+   "explanation": "Correct answer: Chiniot. Copper and gold were also found there. Source: PMS GK PDF p.289."
+  }
+ ]
+}
