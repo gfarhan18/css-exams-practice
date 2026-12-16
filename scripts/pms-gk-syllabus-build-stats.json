@@ -1,5 +1,5 @@
 {
-  "moved_from_prev_classification": 3,
+  "moved_from_prev_classification": 0,
   "explanations_rewritten": 0,
   "distractor_sets_fixed": 0,
   "a_xi_count": 2060,
@@ -51,25 +51,6 @@
     "b.ii": 2,
     "a.x": 1
   },
-  "sample_reclassifications": [
-    {
-      "id": 1520,
-      "text": "Headquarters of the International Atomic Energy Agency (IAEA)?",
-      "from": "a.ix",
-      "to": "a.xi"
-    },
-    {
-      "id": 6109,
-      "text": "Atomic theory (1808) was proposed by?",
-      "from": "a.xi",
-      "to": "h.ii"
-    },
-    {
-      "id": 6332,
-      "text": "Unit of sound intensity level?",
-      "from": "a.xi",
-      "to": "h.iii"
-    }
-  ],
-  "moved_vs_production_main": 3
+  "sample_reclassifications": [],
+  "moved_vs_production_main": 0
 }
