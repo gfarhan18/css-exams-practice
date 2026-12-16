@@ -1,0 +1,905 @@
+{
+  "chunk": 8,
+  "items": [
+    {
+      "id": 2134,
+      "options": {
+        "A": "Tunisia",
+        "B": "Hryvnia",
+        "C": "Russia",
+        "D": "Lisp"
+      }
+    },
+    {
+      "id": 2136,
+      "options": {
+        "A": "Kangchenjunga",
+        "B": "Meteorite",
+        "C": "Tenge",
+        "D": "India"
+      }
+    },
+    {
+      "id": 2137,
+      "options": {
+        "A": "Bangladesh",
+        "B": "Nigeria",
+        "C": "Dram",
+        "D": "CENTCOM"
+      }
+    },
+    {
+      "id": 2138,
+      "options": {
+        "A": "KANUPP",
+        "B": "Canada",
+        "C": "Rebellion",
+        "D": "Cedi"
+      }
+    },
+    {
+      "id": 2140,
+      "options": {
+        "A": "Smell",
+        "B": "Bees",
+        "C": "Algeria",
+        "D": "Som"
+      }
+    },
+    {
+      "id": 2142,
+      "options": {
+        "A": "Vatican City",
+        "B": "Bloodiest British battle of World War I",
+        "C": "Storting / Folketing / Riksdag",
+        "D": "Article 41(2)"
+      }
+    },
+    {
+      "id": 2143,
+      "options": {
+        "A": "Collision of Indian and Eurasian plates",
+        "B": "Republic of China",
+        "C": "Toulouse, France",
+        "D": "England and France"
+      }
+    },
+    {
+      "id": 2144,
+      "options": {
+        "A": "Lionel Lukin",
+        "B": "National Archives of Pakistan, Islamabad",
+        "C": "Miami (Trump National Doral), USA",
+        "D": "Afghanistan and Pakistan"
+      }
+    },
+    {
+      "id": 2145,
+      "options": {
+        "A": "Khairpur",
+        "B": "Mehrgarh",
+        "C": "Karachi–Kotri",
+        "D": "China"
+      }
+    },
+    {
+      "id": 2146,
+      "options": {
+        "A": "Khunjerab Pass",
+        "B": "Tipu Sultan was killed at Seringapatam",
+        "C": "Endangered wild animals and plants",
+        "D": "1071"
+      }
+    },
+    {
+      "id": 2147,
+      "options": {
+        "A": "Cairo, Egypt",
+        "B": "New York City",
+        "C": "Dubai, UAE",
+        "D": "Frankfurt, Germany"
+      }
+    },
+    {
+      "id": 2149,
+      "options": {
+        "A": "Muhammad Waseem",
+        "B": "Tashkent Declaration",
+        "C": "5",
+        "D": "Begum Maulana Muhammad Ali Jauhar"
+      }
+    },
+    {
+      "id": 2150,
+      "options": {
+        "A": "Ronald Reagan",
+        "B": "Hazrat Safiyya",
+        "C": "Thatta, Sindh",
+        "D": "10"
+      }
+    },
+    {
+      "id": 2151,
+      "options": {
+        "A": "T. E. Lawrence",
+        "B": "Addis Ababa",
+        "C": "The Hague, Netherlands",
+        "D": "Washington DC"
+      }
+    },
+    {
+      "id": 2152,
+      "options": {
+        "A": "Begum Maulana Muhammad Ali Jauhar",
+        "B": "Franklin D. Roosevelt",
+        "C": "The Hague, Netherlands",
+        "D": "T. E. Lawrence"
+      }
+    },
+    {
+      "id": 2153,
+      "options": {
+        "A": "Geneva, Switzerland",
+        "B": "Cairo, Egypt",
+        "C": "Dubai, UAE",
+        "D": "Frankfurt, Germany"
+      }
+    },
+    {
+      "id": 2154,
+      "options": {
+        "A": "Paris, France",
+        "B": "Frankfurt, Germany",
+        "C": "Tianjin, China",
+        "D": "Berlin, Germany"
+      }
+    },
+    {
+      "id": 2155,
+      "options": {
+        "A": "Frankfurt, Germany",
+        "B": "Washington, D.C",
+        "C": "Yousaf Raza Gilani",
+        "D": "Canada, France, Germany, Italy, Japan, UK and USA"
+      }
+    },
+    {
+      "id": 2156,
+      "options": {
+        "A": "Dubai, UAE",
+        "B": "Frankfurt, Germany",
+        "C": "Geneva, Switzerland",
+        "D": "Yousaf Raza Gilani"
+      }
+    },
+    {
+      "id": 2157,
+      "options": {
+        "A": "Frankfurt, Germany",
+        "B": "Yousaf Raza Gilani",
+        "C": "Canada, France, Germany, Italy, Japan, UK and USA",
+        "D": "Vienna, Austria"
+      }
+    },
+    {
+      "id": 2158,
+      "options": {
+        "A": "Frankfurt, Germany",
+        "B": "Yousaf Raza Gilani",
+        "C": "Geneva, Switzerland",
+        "D": "Canada, France, Germany, Italy, Japan, UK and USA"
+      }
+    },
+    {
+      "id": 2159,
+      "options": {
+        "A": "Jeddah, Saudi Arabia",
+        "B": "Berlin, Germany",
+        "C": "Shanghai, China",
+        "D": "Sayyid Badr Albusaidi"
+      }
+    },
+    {
+      "id": 2160,
+      "options": {
+        "A": "1988 (Islamabad) and 2004",
+        "B": "1969",
+        "C": "Geneva; 7 April 1948",
+        "D": "2005 / 2017"
+      }
+    },
+    {
+      "id": 2161,
+      "options": {
+        "A": "Cairo, Egypt",
+        "B": "Dubai, UAE",
+        "C": "Canada, France, Germany, Italy, Japan, UK and USA",
+        "D": "Berlin, Germany"
+      }
+    },
+    {
+      "id": 2162,
+      "options": {
+        "A": "Shanghai, China",
+        "B": "Dubai, UAE",
+        "C": "Addis Ababa, Ethiopia",
+        "D": "Canada, France, Germany, Italy, Japan, UK and USA"
+      }
+    },
+    {
+      "id": 2163,
+      "options": {
+        "A": "Jakarta, Indonesia",
+        "B": "Cairo, Egypt",
+        "C": "Frankfurt, Germany",
+        "D": "Shanghai, China"
+      }
+    },
+    {
+      "id": 2165,
+      "options": {
+        "A": "Canada, France, Germany, Italy, Japan, UK and USA",
+        "B": "Brussels, Belgium",
+        "C": "Tianjin, China",
+        "D": "Berlin, Germany"
+      }
+    },
+    {
+      "id": 2167,
+      "options": {
+        "A": "Canada, France, Germany, Italy, Japan, UK and USA",
+        "B": "Frankfurt, Germany",
+        "C": "Berlin, Germany",
+        "D": "Tianjin, China"
+      }
+    },
+    {
+      "id": 2168,
+      "options": {
+        "A": "Manila, Philippines",
+        "B": "Berlin, Germany",
+        "C": "Yousaf Raza Gilani",
+        "D": "Strasbourg, France"
+      }
+    },
+    {
+      "id": 2169,
+      "options": {
+        "A": "Beijing, China",
+        "B": "Yousaf Raza Gilani",
+        "C": "Cairo, Egypt",
+        "D": "Sayyid Badr Albusaidi"
+      }
+    },
+    {
+      "id": 2170,
+      "options": {
+        "A": "Frankfurt, Germany",
+        "B": "Dubai, UAE",
+        "C": "Canada, France, Germany, Italy, Japan, UK and USA",
+        "D": "Shanghai, China"
+      }
+    },
+    {
+      "id": 2171,
+      "options": {
+        "A": "Vienna, Austria",
+        "B": "Shanghai, China",
+        "C": "Berlin, Germany",
+        "D": "Cairo, Egypt"
+      }
+    },
+    {
+      "id": 2172,
+      "options": {
+        "A": "Tianjin, China",
+        "B": "Shanghai, China",
+        "C": "Berlin, Germany",
+        "D": "Geneva, Switzerland"
+      }
+    },
+    {
+      "id": 2173,
+      "options": {
+        "A": "Cairo, Egypt",
+        "B": "Dubai, UAE",
+        "C": "Frankfurt, Germany",
+        "D": "New York City"
+      }
+    },
+    {
+      "id": 2174,
+      "options": {
+        "A": "Berlin, Germany",
+        "B": "Yousaf Raza Gilani",
+        "C": "Strasbourg, France",
+        "D": "Rome, Italy"
+      }
+    },
+    {
+      "id": 2175,
+      "options": {
+        "A": "Lyon, France",
+        "B": "Shanghai, China",
+        "C": "Dubai, UAE",
+        "D": "Canada, France, Germany, Italy, Japan, UK and USA"
+      }
+    },
+    {
+      "id": 2176,
+      "options": {
+        "A": "Canada, France, Germany, Italy, Japan, UK and USA",
+        "B": "Berlin, Germany",
+        "C": "Lausanne, Switzerland",
+        "D": "Tianjin, China"
+      }
+    },
+    {
+      "id": 2177,
+      "options": {
+        "A": "Frankfurt, Germany",
+        "B": "Yousaf Raza Gilani",
+        "C": "Zurich, Switzerland",
+        "D": "Canada, France, Germany, Italy, Japan, UK and USA"
+      }
+    },
+    {
+      "id": 2179,
+      "options": {
+        "A": "Sayyid Badr Albusaidi",
+        "B": "Frankfurt, Germany",
+        "C": "London, UK",
+        "D": "Shanghai, China"
+      }
+    },
+    {
+      "id": 2180,
+      "options": {
+        "A": "Tianjin, China",
+        "B": "Strasbourg, France",
+        "C": "Yousaf Raza Gilani",
+        "D": "Beijing, China"
+      }
+    },
+    {
+      "id": 2181,
+      "options": {
+        "A": "1981",
+        "B": "2017",
+        "C": "Geneva; 7 April 1948",
+        "D": "Jeddah; 1969"
+      }
+    },
+    {
+      "id": 2182,
+      "options": {
+        "A": "Sayyid Badr Albusaidi",
+        "B": "Cairo, Egypt",
+        "C": "Canada, France, Germany, Italy, Japan, UK and USA",
+        "D": "Frankfurt, Germany"
+      }
+    },
+    {
+      "id": 2184,
+      "options": {
+        "A": "Yousaf Raza Gilani",
+        "B": "Cairo, Egypt",
+        "C": "Brazil, Russia, India, China",
+        "D": "Sayyid Badr Albusaidi"
+      }
+    },
+    {
+      "id": 2185,
+      "options": {
+        "A": "Tehran",
+        "B": "Russia",
+        "C": "Ferdowsi",
+        "D": "Brussels"
+      }
+    },
+    {
+      "id": 2186,
+      "options": {
+        "A": "Brazil",
+        "B": "Kathmandu",
+        "C": "Serbia",
+        "D": "IBRD"
+      }
+    },
+    {
+      "id": 2187,
+      "options": {
+        "A": "Frankfurt, Germany",
+        "B": "Yousaf Raza Gilani",
+        "C": "Canada, France, Germany, Italy, Japan, UK and USA",
+        "D": "Minsk, Belarus"
+      }
+    },
+    {
+      "id": 2188,
+      "options": {
+        "A": "Yousaf Raza Gilani",
+        "B": "Cairo, Egypt",
+        "C": "Sayyid Badr Albusaidi",
+        "D": "London, UK"
+      }
+    },
+    {
+      "id": 2190,
+      "options": {
+        "A": "Ajay Banga",
+        "B": "Geneva, Switzerland",
+        "C": "Geneva (Cologny), Switzerland",
+        "D": "Alexei Kosygin"
+      }
+    },
+    {
+      "id": 2191,
+      "options": {
+        "A": "Franklin D. Roosevelt",
+        "B": "Muhammad Waseem",
+        "C": "Bern, Switzerland",
+        "D": "Tashkent Declaration"
+      }
+    },
+    {
+      "id": 2192,
+      "options": {
+        "A": "Cairo, Egypt",
+        "B": "Frankfurt, Germany",
+        "C": "Shanghai, China",
+        "D": "Nairobi, Kenya"
+      }
+    },
+    {
+      "id": 2193,
+      "options": {
+        "A": "Ronald Reagan",
+        "B": "Qatar and Türkiye",
+        "C": "Ajay Banga",
+        "D": "New York City"
+      }
+    },
+    {
+      "id": 2194,
+      "options": {
+        "A": "Basel, Switzerland",
+        "B": "Begum Maulana Muhammad Ali Jauhar",
+        "C": "Jamaluddin Afghani",
+        "D": "Bakht Nasr"
+      }
+    },
+    {
+      "id": 2195,
+      "options": {
+        "A": "Canada, France, Germany, Italy, Japan, UK and USA",
+        "B": "Berlin, Germany",
+        "C": "Tianjin, China",
+        "D": "London, UK"
+      }
+    },
+    {
+      "id": 2196,
+      "options": {
+        "A": "Cairo, Egypt",
+        "B": "Frankfurt, Germany",
+        "C": "Shanghai, China",
+        "D": "Berlin, Germany"
+      }
+    },
+    {
+      "id": 2197,
+      "options": {
+        "A": "Baghdad Pact",
+        "B": "The Hague, Netherlands",
+        "C": "Regional Cooperation for Development",
+        "D": "Jamaluddin Afghani"
+      }
+    },
+    {
+      "id": 2199,
+      "options": {
+        "A": "Shanghai, China",
+        "B": "Dubai, UAE",
+        "C": "Tehran, Iran",
+        "D": "Canada, France, Germany, Italy, Japan, UK and USA"
+      }
+    },
+    {
+      "id": 2200,
+      "options": {
+        "A": "Mullah Muhammad Yaqoob",
+        "B": "Regional Cooperation for Development",
+        "C": "Minsk, Belarus",
+        "D": "About $15.2 billion"
+      }
+    },
+    {
+      "id": 2201,
+      "options": {
+        "A": "Franklin D. Roosevelt",
+        "B": "Baghdad Pact",
+        "C": "Muhammad Waseem",
+        "D": "Tashkent Declaration"
+      }
+    },
+    {
+      "id": 2202,
+      "options": {
+        "A": "1954",
+        "B": "Geneva; 7 April 1948",
+        "C": "1988 (Islamabad) and 2004",
+        "D": "Jeddah; 1969"
+      }
+    },
+    {
+      "id": 2203,
+      "options": {
+        "A": "Jalaluddin Firoz Khalji",
+        "B": "Deng Xiaoping",
+        "C": "Tashkent Declaration",
+        "D": "Regional Cooperation for Development"
+      }
+    },
+    {
+      "id": 2204,
+      "options": {
+        "A": "Geneva; 7 April 1948",
+        "B": "Jeddah; 1969",
+        "C": "1972",
+        "D": "Geneva; 1 January 1995"
+      }
+    },
+    {
+      "id": 2206,
+      "options": {
+        "A": "Portugal",
+        "B": "CFCs",
+        "C": "Taiwan",
+        "D": "Nitrogen"
+      }
+    },
+    {
+      "id": 2207,
+      "options": {
+        "A": "Solids",
+        "B": "Hydrogen",
+        "C": "Mongolia",
+        "D": "Catalyst"
+      }
+    },
+    {
+      "id": 2209,
+      "options": {
+        "A": "Diamond",
+        "B": "Georgia",
+        "C": "Silica",
+        "D": "Croatia"
+      }
+    },
+    {
+      "id": 2210,
+      "options": {
+        "A": "Mercury",
+        "B": "Morocco",
+        "C": "Paraguay",
+        "D": "Isoprene"
+      }
+    },
+    {
+      "id": 2211,
+      "options": {
+        "A": "Tungsten",
+        "B": "Hungary",
+        "C": "Greece",
+        "D": "Moderator"
+      }
+    },
+    {
+      "id": 2212,
+      "options": {
+        "A": "Chlorination",
+        "B": "Hungary",
+        "C": "Greece",
+        "D": "Osmium"
+      }
+    },
+    {
+      "id": 2213,
+      "options": {
+        "A": "Atmospheric pressure",
+        "B": "Nitrous oxide",
+        "C": "Citric acid",
+        "D": "Calcium oxychloride"
+      }
+    },
+    {
+      "id": 2214,
+      "options": {
+        "A": "Calcium sulphate dihydrate",
+        "B": "Newton / Pascal / Joule / Watt",
+        "C": "Carbon dioxide",
+        "D": "Tartaric acid"
+      }
+    },
+    {
+      "id": 2216,
+      "options": {
+        "A": "Formic (methanoic) acid",
+        "B": "Noble (inert) gases",
+        "C": "7",
+        "D": "Oxalic acid"
+      }
+    },
+    {
+      "id": 2217,
+      "options": {
+        "A": "Rayleigh scattering of sunlight",
+        "B": "Acetic acid",
+        "C": "Formic (methanoic) acid",
+        "D": "Noble (inert) gases"
+      }
+    },
+    {
+      "id": 2219,
+      "options": {
+        "A": "Zinc",
+        "B": "Portugal",
+        "C": "CFCs",
+        "D": "Taiwan"
+      }
+    },
+    {
+      "id": 2220,
+      "options": {
+        "A": "About 1.5–3.5",
+        "B": "Copper and zinc",
+        "C": "Methyl isocyanate",
+        "D": "Sodium chloride"
+      }
+    },
+    {
+      "id": 2221,
+      "options": {
+        "A": "Sodium carbonate",
+        "B": "Air base",
+        "C": "Carbon dioxide",
+        "D": "About 95%"
+      }
+    },
+    {
+      "id": 2222,
+      "options": {
+        "A": "D₂O",
+        "B": "Methane",
+        "C": "Sudan",
+        "D": "Epicentre"
+      }
+    },
+    {
+      "id": 2224,
+      "options": {
+        "A": "Polytetrafluoroethylene",
+        "B": "Moderator",
+        "C": "Portugal",
+        "D": "CFCs"
+      }
+    },
+    {
+      "id": 2225,
+      "options": {
+        "A": "Oxalic acid",
+        "B": "Formic (methanoic) acid",
+        "C": "Nuclear fusion",
+        "D": "Lactic acid"
+      }
+    },
+    {
+      "id": 2226,
+      "options": {
+        "A": "Decibels",
+        "B": "Becquerel",
+        "C": "Haematite",
+        "D": "Romania"
+      }
+    },
+    {
+      "id": 2228,
+      "options": {
+        "A": "Hungary",
+        "B": "Greece",
+        "C": "Solids",
+        "D": "Peru"
+      }
+    },
+    {
+      "id": 2232,
+      "options": {
+        "A": "About 95%",
+        "B": "Synthetic fibre",
+        "C": "Lactic acid",
+        "D": "Atmospheric pressure"
+      }
+    },
+    {
+      "id": 2234,
+      "options": {
+        "A": "Chlorination",
+        "B": "Peru",
+        "C": "Greece",
+        "D": "Epicentre"
+      }
+    },
+    {
+      "id": 2235,
+      "options": {
+        "A": "Methyl isocyanate",
+        "B": "Rayleigh scattering of sunlight",
+        "C": "Sodium carbonate",
+        "D": "Solid in gas"
+      }
+    },
+    {
+      "id": 2236,
+      "options": {
+        "A": "Scattering of short-wavelength light by air molecules",
+        "B": "Refraction through a prism splitting white light",
+        "C": "Dispersion, refraction and total internal reflection in raindrops",
+        "D": "Reflection from smooth water without dispersion"
+      }
+    },
+    {
+      "id": 2238,
+      "options": {
+        "A": "Ohm",
+        "B": "Isoprene",
+        "C": "Slovakia",
+        "D": "Microplastics"
+      }
+    },
+    {
+      "id": 2239,
+      "options": {
+        "A": "Sodium hydroxide",
+        "B": "−273.15°C",
+        "C": "Acetic (ethanoic) acid",
+        "D": "Low melting point"
+      }
+    },
+    {
+      "id": 2240,
+      "options": {
+        "A": "Ultrasonic",
+        "B": "Peru",
+        "C": "Georgia",
+        "D": "Silica"
+      }
+    },
+    {
+      "id": 2241,
+      "options": {
+        "A": "Decibels",
+        "B": "Peru",
+        "C": "Greece",
+        "D": "Hungary"
+      }
+    },
+    {
+      "id": 2242,
+      "options": {
+        "A": "Paraguay",
+        "B": "Mars",
+        "C": "Slovakia",
+        "D": "Venus"
+      }
+    },
+    {
+      "id": 2244,
+      "options": {
+        "A": "Mars",
+        "B": "Uranus",
+        "C": "Croatia",
+        "D": "Malaysia"
+      }
+    },
+    {
+      "id": 2245,
+      "options": {
+        "A": "Morocco",
+        "B": "Uranus",
+        "C": "Ganymede",
+        "D": "Polaris"
+      }
+    },
+    {
+      "id": 2246,
+      "options": {
+        "A": "Venus",
+        "B": "Earth",
+        "C": "Serbia",
+        "D": "Fifth"
+      }
+    },
+    {
+      "id": 2248,
+      "options": {
+        "A": "Mars",
+        "B": "Distance",
+        "C": "Croatia",
+        "D": "Malaysia"
+      }
+    },
+    {
+      "id": 2250,
+      "options": {
+        "A": "Peru",
+        "B": "M87*",
+        "C": "Infrared",
+        "D": "Chang'e-6"
+      }
+    },
+    {
+      "id": 2252,
+      "options": {
+        "A": "Romania",
+        "B": "Earth",
+        "C": "Serbia",
+        "D": "India"
+      }
+    },
+    {
+      "id": 2253,
+      "options": {
+        "A": "Insulin",
+        "B": "Mitochondria",
+        "C": "Villi",
+        "D": "Hypermetropia"
+      }
+    },
+    {
+      "id": 2254,
+      "options": {
+        "A": "Mexico",
+        "B": "Wales",
+        "C": "Nephrologist",
+        "D": "Skin"
+      }
+    },
+    {
+      "id": 2256,
+      "options": {
+        "A": "About 120/80 mmHg",
+        "B": "James Watson and Francis Crick",
+        "C": "O negative",
+        "D": "Type 1 diabetes"
+      }
+    },
+    {
+      "id": 2258,
+      "options": {
+        "A": "Beta cells of the islets of Langerhans",
+        "B": "Type 1 diabetes",
+        "C": "2 / 3 / 4",
+        "D": "About 5 litres"
+      }
+    },
+    {
+      "id": 2259,
+      "options": {
+        "A": "A, D, E and K",
+        "B": "Gall bladder",
+        "C": "Pituitary gland",
+        "D": "Security Council"
+      }
+    },
+    {
+      "id": 2260,
+      "options": {
+        "A": "Neuron",
+        "B": "Adrenaline",
+        "C": "Histology",
+        "D": "Blood"
+      }
+    }
+  ]
+}
