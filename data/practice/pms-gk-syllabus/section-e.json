@@ -1,0 +1,29 @@
+{
+ "section": "e",
+ "title": "Food Sciences",
+ "count": 1,
+ "questions": [
+  {
+   "id": 3969,
+   "srcId": "pms-gk-3969",
+   "text": "1 calorie is the heat needed to raise 1 g of water by?",
+   "options": {
+    "A": "1°C",
+    "B": "6°C",
+    "C": "2°C",
+    "D": "9°C"
+   },
+   "answer": "A",
+   "explanation": "1 calorie is about 4.184 joules. Food 'Calories' are really kilocalories.\nSource: PMS GK PDF p.220.",
+   "section": "General (Inventions, Units) · I-2 · Units & Measures",
+   "sources": [
+    "PMS GK PDF p.220"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "General (Inventions, Units)",
+   "syllabusSection": "e",
+   "syllabusSubPoint": "i"
+  }
+ ]
+}
