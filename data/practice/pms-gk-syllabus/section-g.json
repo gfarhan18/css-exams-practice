@@ -1,7 +1,7 @@
 {
  "section": "g",
  "title": "Basic Mathematics",
- "count": 82,
+ "count": 83,
  "questions": [
   {
    "id": 73,
@@ -1212,6 +1212,28 @@
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "g",
    "syllabusSubPoint": "i"
+  },
+  {
+   "id": 5441,
+   "srcId": "pms-gk-5441",
+   "text": "If 5 men take 6 days, 6 men take?",
+   "options": {
+    "A": "3 days",
+    "B": "4 days",
+    "C": "5 days",
+    "D": "11 days"
+   },
+   "answer": "C",
+   "explanation": "Correct answer: 5 days. 30 man-days. Source: PMS GK PDF p.295.",
+   "section": "PMS/PPSC Past Papers · J-28 · PPSC PMS Phase-I 2026 (GK MCQs)",
+   "sources": [
+    "PMS GK PDF p.295"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "PMS/PPSC Past Papers",
+   "syllabusSection": "g",
+   "syllabusSubPoint": "ii"
   },
   {
    "id": 5442,
