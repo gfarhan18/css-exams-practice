@@ -1,8 +1,30 @@
 {
  "section": "b",
  "title": "Physical Sciences",
- "count": 533,
+ "count": 534,
  "questions": [
+  {
+   "id": 93,
+   "srcId": "pms-gk-0093",
+   "text": "Nobel Chemistry Prize 2025 was for?",
+   "options": {
+    "A": "Lithium-ion batteries",
+    "B": "Metal-organic frameworks",
+    "C": "CRISPR gene editing",
+    "D": "Molecular mirror images"
+   },
+   "answer": "B",
+   "explanation": "Correct answer: Metal-organic frameworks. It went to Susumu Kitagawa, Richard Robson and Omar Yaghi. Yaghi was born in Jordan to Palestinian refugee parents. MOFs can capture CO2 and harvest water from desert air. Source: PMS GK PDF p.10.",
+   "section": "Current Affairs · CA-12 · Nobel Prizes 2025 & 2026",
+   "sources": [
+    "PMS GK PDF p.10"
+   ],
+   "caveat": "",
+   "alreadyCorrect": false,
+   "category": "Current Affairs",
+   "syllabusSection": "b",
+   "syllabusSubPoint": "iv"
+  },
   {
    "id": 331,
    "srcId": "pms-gk-0331",
