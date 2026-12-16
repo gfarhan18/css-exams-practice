@@ -1,0 +1,905 @@
+{
+  "chunk": 1,
+  "items": [
+    {
+      "id": 22,
+      "options": {
+        "A": "Seoul",
+        "B": "Tokyo",
+        "C": "Quetta",
+        "D": "Osaka"
+      }
+    },
+    {
+      "id": 24,
+      "options": {
+        "A": "Azad Jammu and Kashmir",
+        "B": "Balochistan",
+        "C": "Islamabad Capital Territory",
+        "D": "Federally Administered Tribal Areas"
+      }
+    },
+    {
+      "id": 25,
+      "options": {
+        "A": "Tedros Adhanom Ghebreyesus",
+        "B": "Filippo Grandi",
+        "C": "Olaf Scholz",
+        "D": "Muhammad Zeeshan Ali"
+      }
+    },
+    {
+      "id": 35,
+      "options": {
+        "A": "Kristalina Georgieva",
+        "B": "Filippo Grandi",
+        "C": "EO-1",
+        "D": "Audrey Azoulay"
+      }
+    },
+    {
+      "id": 39,
+      "options": {
+        "A": "Kristalina Georgieva",
+        "B": "Gross Local Output Factor",
+        "C": "Operation Swift Response",
+        "D": "Glacial Lake Outburst Flood"
+      }
+    },
+    {
+      "id": 41,
+      "options": {
+        "A": "Kohistan",
+        "B": "Abbottabad",
+        "C": "Haripur",
+        "D": "Buner"
+      }
+    },
+    {
+      "id": 53,
+      "options": {
+        "A": "Peace for all, dignity for all",
+        "B": "Pakistan",
+        "C": "Nawabshah",
+        "D": "Sheikhupura"
+      }
+    },
+    {
+      "id": 64,
+      "options": {
+        "A": "Donald Trump",
+        "B": "Filippo Grandi",
+        "C": "Olaf Scholz",
+        "D": "Audrey Azoulay"
+      }
+    },
+    {
+      "id": 68,
+      "options": {
+        "A": "Filippo Grandi",
+        "B": "National Committee for the Administration of Gaza",
+        "C": "Audrey Azoulay",
+        "D": "Peace for all, dignity for all"
+      }
+    },
+    {
+      "id": 69,
+      "options": {
+        "A": "The line Israeli forces withdrew to under the ceasefire",
+        "B": "Filippo Grandi",
+        "C": "Audrey Azoulay",
+        "D": "Peace for all, dignity for all"
+      }
+    },
+    {
+      "id": 70,
+      "options": {
+        "A": "Geneva",
+        "B": "Bangkok",
+        "C": "Seoul",
+        "D": "Filippo Grandi"
+      }
+    },
+    {
+      "id": 72,
+      "options": {
+        "A": "Helsinki, Finland",
+        "B": "Bangkok",
+        "C": "Seoul",
+        "D": "Anchorage, Alaska"
+      }
+    },
+    {
+      "id": 74,
+      "options": {
+        "A": "Peace for all, dignity for all",
+        "B": "Filippo Grandi",
+        "C": "Audrey Azoulay",
+        "D": "Critical minerals / natural resources"
+      }
+    },
+    {
+      "id": 76,
+      "options": {
+        "A": "Pete Hegseth",
+        "B": "Kristalina Georgieva",
+        "C": "Lloyd Austin",
+        "D": "Filippo Grandi"
+      }
+    },
+    {
+      "id": 79,
+      "options": {
+        "A": "Seoul",
+        "B": "Baku, Azerbaijan",
+        "C": "Antalya, Türkiye",
+        "D": "Tokyo"
+      }
+    },
+    {
+      "id": 84,
+      "options": {
+        "A": "Seoul",
+        "B": "Belém, Brazil",
+        "C": "Tokyo",
+        "D": "Osaka"
+      }
+    },
+    {
+      "id": 85,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "Ethiopia",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 90,
+      "options": {
+        "A": "Discovery of gravitational waves",
+        "B": "Chiral catalysts in asymmetric synthesis",
+        "C": "Development of lithium-ion batteries",
+        "D": "Karl Deisseroth, Peter Hegemann, Georg Nagel"
+      }
+    },
+    {
+      "id": 91,
+      "options": {
+        "A": "Claudia Goldin",
+        "B": "Discovery of gravitational waves",
+        "C": "Robert E. Hall and Michael Woodford",
+        "D": "António Guterres"
+      }
+    },
+    {
+      "id": 94,
+      "options": {
+        "A": "Macroscopic quantum tunnelling in electric circuits",
+        "B": "Discovery of gravitational waves",
+        "C": "Development of lithium-ion batteries",
+        "D": "Work on climate economics"
+      }
+    },
+    {
+      "id": 95,
+      "options": {
+        "A": "António Guterres",
+        "B": "Peripheral immune tolerance",
+        "C": "Filippo Grandi",
+        "D": "mRNA vaccine technology"
+      }
+    },
+    {
+      "id": 99,
+      "options": {
+        "A": "Kristalina Georgieva",
+        "B": "Sanae Takaichi",
+        "C": "Yuriko Koike",
+        "D": "Filippo Grandi"
+      }
+    },
+    {
+      "id": 100,
+      "options": {
+        "A": "Kristalina Georgieva",
+        "B": "Olaf Scholz",
+        "C": "Friedrich Merz",
+        "D": "Filippo Grandi"
+      }
+    },
+    {
+      "id": 103,
+      "options": {
+        "A": "Seoul",
+        "B": "Johannesburg, South Africa",
+        "C": "Tokyo",
+        "D": "Bali, Indonesia"
+      }
+    },
+    {
+      "id": 104,
+      "options": {
+        "A": "Tianjin, China",
+        "B": "Peace for all, dignity for all",
+        "C": "Filippo Grandi",
+        "D": "Nepal"
+      }
+    },
+    {
+      "id": 105,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "Mongolia",
+        "D": "Brazil"
+      }
+    },
+    {
+      "id": 108,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "England",
+        "D": "Spain"
+      }
+    },
+    {
+      "id": 109,
+      "options": {
+        "A": "Argentina",
+        "B": "Nepal",
+        "C": "Portugal",
+        "D": "Malaysia"
+      }
+    },
+    {
+      "id": 110,
+      "options": {
+        "A": "MetLife Stadium, East Rutherford, New Jersey",
+        "B": "Filippo Grandi",
+        "C": "Dubai",
+        "D": "AT&T Stadium, Arlington, Texas"
+      }
+    },
+    {
+      "id": 114,
+      "options": {
+        "A": "Filippo Grandi",
+        "B": "Lionel Messi",
+        "C": "Donald Trump",
+        "D": "Audrey Azoulay"
+      }
+    },
+    {
+      "id": 116,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "Saudi Arabia",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 117,
+      "options": {
+        "A": "Nepal",
+        "B": "Uruguay",
+        "C": "Malaysia",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 119,
+      "options": {
+        "A": "Nepal",
+        "B": "India",
+        "C": "England",
+        "D": "Malaysia"
+      }
+    },
+    {
+      "id": 123,
+      "options": {
+        "A": "Karachi Kings",
+        "B": "Lahore Qalandars",
+        "C": "Peshawar Zalmi",
+        "D": "Olaf Scholz"
+      }
+    },
+    {
+      "id": 125,
+      "options": {
+        "A": "Karachi Kings",
+        "B": "Multan Sultans",
+        "C": "Lahore Qalandars",
+        "D": "Hyderabad Kingsmen"
+      }
+    },
+    {
+      "id": 127,
+      "options": {
+        "A": "Nepal",
+        "B": "England",
+        "C": "India",
+        "D": "Malaysia"
+      }
+    },
+    {
+      "id": 128,
+      "options": {
+        "A": "Filippo Grandi",
+        "B": "Audrey Azoulay",
+        "C": "South Africa",
+        "D": "Phumzile Mlambo-Ngcuka"
+      }
+    },
+    {
+      "id": 129,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "Mongolia",
+        "D": "India"
+      }
+    },
+    {
+      "id": 130,
+      "options": {
+        "A": "Nepal",
+        "B": "England",
+        "C": "Malaysia",
+        "D": "India"
+      }
+    },
+    {
+      "id": 131,
+      "options": {
+        "A": "Nepal",
+        "B": "England",
+        "C": "West Indies",
+        "D": "Malaysia"
+      }
+    },
+    {
+      "id": 133,
+      "options": {
+        "A": "2023",
+        "B": "2026",
+        "C": "2027",
+        "D": "2009"
+      }
+    },
+    {
+      "id": 136,
+      "options": {
+        "A": "Nepal",
+        "B": "India",
+        "C": "Malaysia",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 137,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "Mongolia",
+        "D": "Germany"
+      }
+    },
+    {
+      "id": 138,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "Mongolia",
+        "D": "Pakistan"
+      }
+    },
+    {
+      "id": 140,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "Argentina",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 143,
+      "options": {
+        "A": "India",
+        "B": "Nepal",
+        "C": "Mongolia",
+        "D": "Malaysia"
+      }
+    },
+    {
+      "id": 144,
+      "options": {
+        "A": "Nawabshah",
+        "B": "Sheikhupura",
+        "C": "Salt Lake City, USA",
+        "D": "Milan and Cortina d'Ampezzo"
+      }
+    },
+    {
+      "id": 145,
+      "options": {
+        "A": "Nepal",
+        "B": "Norway",
+        "C": "Malaysia",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 150,
+      "options": {
+        "A": "Hangzhou, China",
+        "B": "Nawabshah",
+        "C": "Sheikhupura",
+        "D": "Aichi–Nagoya, Japan"
+      }
+    },
+    {
+      "id": 155,
+      "options": {
+        "A": "TTP and ISIS-Khorasan",
+        "B": "Kristalina Georgieva",
+        "C": "Filippo Grandi",
+        "D": "Audrey Azoulay"
+      }
+    },
+    {
+      "id": 173,
+      "options": {
+        "A": "Nepal",
+        "B": "Pakistan",
+        "C": "Maldives",
+        "D": "Myanmar"
+      }
+    },
+    {
+      "id": 175,
+      "options": {
+        "A": "United States",
+        "B": "Nepal",
+        "C": "Maldives",
+        "D": "Myanmar"
+      }
+    },
+    {
+      "id": 188,
+      "options": {
+        "A": "Kamil Idris",
+        "B": "Tedros Adhanom Ghebreyesus",
+        "C": "Filippo Grandi",
+        "D": "Olaf Scholz"
+      }
+    },
+    {
+      "id": 191,
+      "options": {
+        "A": "Tommy Koh (Singapore), Runa Khan (Bangladesh), Bo Kyi",
+        "B": "Kristalina Georgieva",
+        "C": "Filippo Grandi",
+        "D": "Audrey Azoulay"
+      }
+    },
+    {
+      "id": 192,
+      "options": {
+        "A": "Philippines",
+        "B": "Nepal",
+        "C": "Mongolia",
+        "D": "Malaysia"
+      }
+    },
+    {
+      "id": 193,
+      "options": {
+        "A": "Filippo Grandi",
+        "B": "Abdul Sattar Edhi, Akhtar Hameed Khan, Asma Jahangir",
+        "C": "Audrey Azoulay",
+        "D": "Phumzile Mlambo-Ngcuka"
+      }
+    },
+    {
+      "id": 197,
+      "options": {
+        "A": "Ratko Mladić",
+        "B": "António Guterres",
+        "C": "Filippo Grandi",
+        "D": "Audrey Azoulay"
+      }
+    },
+    {
+      "id": 199,
+      "options": {
+        "A": "Sheikh Hamad bin Khalifa Al Thani",
+        "B": "Olaf Scholz",
+        "C": "António Guterres",
+        "D": "Filippo Grandi"
+      }
+    },
+    {
+      "id": 209,
+      "options": {
+        "A": "Olaf Scholz",
+        "B": "Filippo Grandi",
+        "C": "Audrey Azoulay",
+        "D": "Ahmed al-Sharaa"
+      }
+    },
+    {
+      "id": 216,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "Indonesia",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 218,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "United States",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 221,
+      "options": {
+        "A": "Manchester City",
+        "B": "Olaf Scholz",
+        "C": "Filippo Grandi",
+        "D": "Audrey Azoulay"
+      }
+    },
+    {
+      "id": 222,
+      "options": {
+        "A": "Filippo Grandi",
+        "B": "Peace for all, dignity for all",
+        "C": "Audrey Azoulay",
+        "D": "The Architects of AI"
+      }
+    },
+    {
+      "id": 223,
+      "options": {
+        "A": "England",
+        "B": "Nepal",
+        "C": "Sri Lanka",
+        "D": "Malaysia"
+      }
+    },
+    {
+      "id": 234,
+      "options": {
+        "A": "Collapse of the Novi Sad railway station canopy",
+        "B": "Filippo Grandi",
+        "C": "Audrey Azoulay",
+        "D": "Peace for all, dignity for all"
+      }
+    },
+    {
+      "id": 237,
+      "options": {
+        "A": "Nepal",
+        "B": "Maldives",
+        "C": "20",
+        "D": "21"
+      }
+    },
+    {
+      "id": 238,
+      "options": {
+        "A": "New Delhi, India",
+        "B": "Bangkok",
+        "C": "Miami (Trump National Doral), USA",
+        "D": "Seoul"
+      }
+    },
+    {
+      "id": 239,
+      "options": {
+        "A": "Nepal",
+        "B": "Maldives",
+        "C": "Myanmar",
+        "D": "United States"
+      }
+    },
+    {
+      "id": 240,
+      "options": {
+        "A": "Baku, Azerbaijan",
+        "B": "Nawabshah",
+        "C": "Antalya, Türkiye",
+        "D": "Tedros Adhanom Ghebreyesus"
+      }
+    },
+    {
+      "id": 243,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "Mongolia",
+        "D": "Ethiopia"
+      }
+    },
+    {
+      "id": 244,
+      "options": {
+        "A": "Nepal",
+        "B": "Filippo Grandi",
+        "C": "Istanbul, Türkiye",
+        "D": "Peace for all, dignity for all"
+      }
+    },
+    {
+      "id": 251,
+      "options": {
+        "A": "Filippo Grandi",
+        "B": "Audrey Azoulay",
+        "C": "Agriculture",
+        "D": "Defence"
+      }
+    },
+    {
+      "id": 256,
+      "options": {
+        "A": "Russia",
+        "B": "Nepal",
+        "C": "Malaysia",
+        "D": "South Korea"
+      }
+    },
+    {
+      "id": 262,
+      "options": {
+        "A": "France",
+        "B": "Nepal",
+        "C": "Malaysia",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 264,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "14",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 266,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "Saudi Arabia",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 267,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "Japan",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 273,
+      "options": {
+        "A": "Brazil",
+        "B": "Nepal",
+        "C": "Malaysia",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 278,
+      "options": {
+        "A": "UN Security Council",
+        "B": "Filippo Grandi",
+        "C": "Audrey Azoulay",
+        "D": "Peace for all, dignity for all"
+      }
+    },
+    {
+      "id": 280,
+      "options": {
+        "A": "Filippo Grandi",
+        "B": "Nickolay Mladenov",
+        "C": "Audrey Azoulay",
+        "D": "Peace for all, dignity for all"
+      }
+    },
+    {
+      "id": 281,
+      "options": {
+        "A": "Filippo Grandi",
+        "B": "Audrey Azoulay",
+        "C": "August 2026",
+        "D": "November 2026"
+      }
+    },
+    {
+      "id": 284,
+      "options": {
+        "A": "Filippo Grandi",
+        "B": "August 2026",
+        "C": "October 2026",
+        "D": "Audrey Azoulay"
+      }
+    },
+    {
+      "id": 289,
+      "options": {
+        "A": "Filippo Grandi",
+        "B": "Strait of Hormuz",
+        "C": "Peace for all, dignity for all",
+        "D": "Audrey Azoulay"
+      }
+    },
+    {
+      "id": 291,
+      "options": {
+        "A": "Kristalina Georgieva",
+        "B": "Peace for all, dignity for all",
+        "C": "Operation Sindoor",
+        "D": "Filippo Grandi"
+      }
+    },
+    {
+      "id": 295,
+      "options": {
+        "A": "Seoul",
+        "B": "Tokyo",
+        "C": "Sharm el-Sheikh, Egypt",
+        "D": "Abu Dhabi, UAE"
+      }
+    },
+    {
+      "id": 300,
+      "options": {
+        "A": "Yuriko Koike",
+        "B": "Kristalina Georgieva",
+        "C": "Filippo Grandi",
+        "D": "Sanae Takaichi"
+      }
+    },
+    {
+      "id": 303,
+      "options": {
+        "A": "Chiral catalysts in asymmetric synthesis",
+        "B": "Discovery of gravitational waves",
+        "C": "John Clarke, Michel Devoret, John Martinis",
+        "D": "Development of lithium-ion batteries"
+      }
+    },
+    {
+      "id": 307,
+      "options": {
+        "A": "Kristalina Georgieva",
+        "B": "Peace for all, dignity for all",
+        "C": "Filippo Grandi",
+        "D": "Paris Saint-Germain"
+      }
+    },
+    {
+      "id": 310,
+      "options": {
+        "A": "Nepal",
+        "B": "India",
+        "C": "Malaysia",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 311,
+      "options": {
+        "A": "Nepal",
+        "B": "England",
+        "C": "India",
+        "D": "Malaysia"
+      }
+    },
+    {
+      "id": 329,
+      "options": {
+        "A": "Peace for all, dignity for all",
+        "B": "Bundibugyo virus",
+        "C": "Filippo Grandi",
+        "D": "Audrey Azoulay"
+      }
+    },
+    {
+      "id": 333,
+      "options": {
+        "A": "14",
+        "B": "Nepal",
+        "C": "Malaysia",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 359,
+      "options": {
+        "A": "Nepal",
+        "B": "South Korea",
+        "C": "Malaysia",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 375,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "China",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 381,
+      "options": {
+        "A": "Nepal",
+        "B": "England",
+        "C": "Malaysia",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 383,
+      "options": {
+        "A": "Peace for all, dignity for all",
+        "B": "Kylian Mbappé",
+        "C": "Filippo Grandi",
+        "D": "Operation Swift Response"
+      }
+    },
+    {
+      "id": 389,
+      "options": {
+        "A": "England",
+        "B": "Nepal",
+        "C": "Malaysia",
+        "D": "Australia"
+      }
+    },
+    {
+      "id": 395,
+      "options": {
+        "A": "Nepal",
+        "B": "Malaysia",
+        "C": "7",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 396,
+      "options": {
+        "A": "Norway",
+        "B": "Nepal",
+        "C": "Malaysia",
+        "D": "Mongolia"
+      }
+    },
+    {
+      "id": 399,
+      "options": {
+        "A": "Filippo Grandi",
+        "B": "International Criminal Court and its officials",
+        "C": "Peace for all, dignity for all",
+        "D": "Audrey Azoulay"
+      }
+    }
+  ]
+}
