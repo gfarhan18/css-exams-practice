@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Spot-check pool hits and option quality for question ids (reads pass4 batches)."""
 import glob
+import importlib.util
 import json
 import os
 import sys
@@ -16,6 +17,12 @@ from pass5_pool_detect import (  # noqa: E402
     load_subpoint_map,
     pool_hits_for_question,
 )
+_spec = importlib.util.spec_from_file_location(
+    "verify_pms_gk_pass4", os.path.join(HERE, "scripts", "verify-pms-gk-pass4.py")
+)
+_verify = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_verify)
+type_mismatch = _verify.type_mismatch
 
 
 def load_batch_item(qid):
@@ -60,6 +67,12 @@ def main():
             bad.append((q["id"], "duplicate"))
         if len(hits) >= 2:
             bad.append((q["id"], f"pool={len(hits)}"))
+        ans = q["options"][q["answer"]]
+        for L in "ABCD":
+            if L == q["answer"]:
+                continue
+            if type_mismatch(ans, q["options"][L]):
+                bad.append((q["id"], f"type_{L}"))
         ov = definition_overlap_wrong(q)
         if ov:
             bad.append((q["id"], f"overlap={ov}"))
