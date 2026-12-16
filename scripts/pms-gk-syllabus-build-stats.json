@@ -1,0 +1,115 @@
+{
+  "moved_from_prev_classification": 3724,
+  "explanations_rewritten": 174,
+  "distractor_sets_fixed": 708,
+  "a_xi_count": 212,
+  "counts": {
+    "a.i": 782,
+    "g.i": 47,
+    "g.ii": 28,
+    "a.iv": 281,
+    "f.i": 111,
+    "a.xi": 212,
+    "a.vii": 45,
+    "a.viii": 106,
+    "a.ix": 83,
+    "a.v": 9,
+    "a.vi": 2401,
+    "d.iii": 17,
+    "h.i": 69,
+    "a.xii": 90,
+    "b.ii": 19,
+    "d.i": 254,
+    "b.vi": 11,
+    "a.x": 9,
+    "b.i": 46,
+    "f.iv": 5,
+    "c.iii": 52,
+    "e.iii": 8,
+    "g.iii": 3,
+    "c.iv": 45,
+    "j.all": 125,
+    "a.iii": 21,
+    "k.all": 234,
+    "b.v": 40,
+    "b.iii": 21,
+    "h.ii": 101,
+    "d.ii": 25,
+    "c.v": 37,
+    "c.vi": 4,
+    "b.iv": 657,
+    "h.iii": 27,
+    "c.ii": 44,
+    "c.viii": 20,
+    "e.ii": 3,
+    "e.i": 4,
+    "d.iv": 1,
+    "f.ii": 33,
+    "f.vi": 7,
+    "f.v": 57,
+    "i.all": 152
+  },
+  "sample_reclassifications": [
+    {
+      "id": 9,
+      "text": "Size and length of Pakistan's current IMF Extended Fund Facility (EFF)?",
+      "from": "a.iv",
+      "to": "a.i"
+    },
+    {
+      "id": 10,
+      "text": "Which IMF review of the EFF did the Executive Board complete on 8 May 2026?",
+      "from": "a.iv",
+      "to": "a.i"
+    },
+    {
+      "id": 11,
+      "text": "Who led the IMF mission to Pakistan for the third EFF review?",
+      "from": "a.iv",
+      "to": "a.i"
+    },
+    {
+      "id": 12,
+      "text": "IMF Managing Director (2026)?",
+      "from": "a.iv",
+      "to": "a.i"
+    },
+    {
+      "id": 18,
+      "text": "Which group claimed the coordinated attacks across Balochistan on 31 Jan 2026?",
+      "from": "a.xi",
+      "to": "a.i"
+    },
+    {
+      "id": 19,
+      "text": "The BLF briefly seized which town in Khuzdar district in March 2026?",
+      "from": "a.xi",
+      "to": "a.i"
+    },
+    {
+      "id": 20,
+      "text": "What official term does Pakistan use for Baloch separatist groups?",
+      "from": "a.xi",
+      "to": "a.i"
+    },
+    {
+      "id": 21,
+      "text": "Which train was hijacked by the BLA in March 2025?",
+      "from": "a.xi",
+      "to": "g.ii"
+    },
+    {
+      "id": 22,
+      "text": "The deadliest attack in Pakistan in the first half of 2026, a train bombing, hap",
+      "from": "a.xi",
+      "to": "g.ii"
+    },
+    {
+      "id": 23,
+      "text": "In 2025 the US designated the BLA (and its Majeed Brigade) as a?",
+      "from": "a.xi",
+      "to": "a.i"
+    }
+  ],
+  "moved_vs_production_main": 3724
+}

@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-16 — PMS GK syllabus pass 2 (classification, explanations, distractors)
+
+### Changed
+- **Syllabus mapping (pass 2):** Drained **a.xi** from ~2,800 items to **212** genuine history/polity; science, food, IT, maths, Islamiat, English/Urdu, and world country-facts moved to their syllabus sections (notably **a.vi** for capitals/currencies/nicknames).
+- **Explanations:** All items now lead with **`Correct answer: …`** plus concise context; verifier checks answer text or that prefix.
+- **Distractors:** Type-mismatch and garbage wrong options (e.g. budget Q2, currency/ethanol sets) fixed without changing PDF keys.
+- **UI labels:** Updated sub-point wording for **a.vi** and **a.xi** in `pms_gk_syllabus_def.py`.
+
 ## 2026-12-16 — PMS GK by PPSC syllabus (6,346 MCQs)
 
 ### Added

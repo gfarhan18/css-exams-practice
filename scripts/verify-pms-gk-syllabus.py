@@ -44,9 +44,14 @@ def main():
             fail(f"{t}: options not unique")
         if q.get("answer") not in o:
             fail(f"{t}: answer not in options")
-        if not (q.get("explanation") or "").strip():
+        exp = (q.get("explanation") or "").strip()
+        if not exp:
             empty_exp += 1
             fail(f"{t}: empty explanation")
+        else:
+            ans_txt = str(o[q["answer"]]).strip()
+            if not exp.startswith("Correct answer:") and ans_txt.lower() not in exp.lower():
+                fail(f"{t}: explanation missing 'Correct answer:' and answer text")
         if not isinstance(q.get("sources"), list) or not q["sources"]:
             fail(f"{t}: sources must be non-empty array")
         if not q.get("syllabusSection") or not q.get("syllabusSubPoint"):
