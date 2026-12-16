@@ -8984,9 +8984,9 @@
    "srcId": "pms-gk-3132",
    "text": "Where is Pakistan's first nuclear power plant (KANUPP) located?",
    "options": {
-    "A": "Karachi (Paradise Point), 1970 (variant 10)",
-    "B": "Karachi (Paradise Point), 1975 (variant 10)",
-    "C": "Karachi (Paradise Point), 1967 (variant 10)",
+    "A": "Karachi (Paradise Point), 1970",
+    "B": "Karachi (Paradise Point), 1975",
+    "C": "Karachi (Paradise Point), 1967",
     "D": "Karachi (Paradise Point), 1972"
    },
    "answer": "D",
@@ -9886,7 +9886,7 @@
    "srcId": "pms-gk-3185",
    "text": "What is the International Space Station's orbital altitude (about)?",
    "options": {
-    "A": "Low Earth orbit near 550 km; one revolution each 92 min",
+    "A": "About 200 km above Earth",
     "B": "About 400 km above Earth",
     "C": "About 800 km above Earth",
     "D": "About 36,000 km above Earth"
@@ -12454,50 +12454,6 @@
    "category": "PMS/PPSC Past Papers",
    "syllabusSection": "b",
    "syllabusSubPoint": "v"
-  },
-  {
-   "id": 5590,
-   "srcId": "pms-gk-5590",
-   "text": "Volume of a cylinder with r = 4 cm, h = 10 cm?",
-   "options": {
-    "A": "About 553.0 cm³",
-    "B": "About 502.7 cm³",
-    "C": "About 628.4 cm³",
-    "D": "About 754.0 cm³"
-   },
-   "answer": "B",
-   "explanation": "Correct answer: About 502.7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. 7 cm³. . V = πr²h. Source: PMS GK PDF p.303.",
-   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
-   "sources": [
-    "PMS GK PDF p.303"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "b",
-   "syllabusSubPoint": "iv"
-  },
-  {
-   "id": 5592,
-   "srcId": "pms-gk-5592",
-   "text": "Volume of a sphere with r = 3 cm?",
-   "options": {
-    "A": "36π cm³",
-    "B": "26π cm³",
-    "C": "41π cm³",
-    "D": "38π cm³"
-   },
-   "answer": "A",
-   "explanation": "Correct answer: 36π cm³. π × 27. Source: PMS GK PDF p.303.",
-   "section": "PMS/PPSC Past Papers · J-32 · PPSC Assistant Director (General Cadre) 2025 –",
-   "sources": [
-    "PMS GK PDF p.303"
-   ],
-   "caveat": "",
-   "alreadyCorrect": false,
-   "category": "PMS/PPSC Past Papers",
-   "syllabusSection": "b",
-   "syllabusSubPoint": "iv"
   },
   {
    "id": 5626,

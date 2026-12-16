@@ -5486,9 +5486,9 @@
    "srcId": "pms-gk-4014",
    "text": "Diesel engine?",
    "options": {
-    "A": "Filippo Grandi",
+    "A": "James Watt",
     "B": "Rudolf Diesel",
-    "C": "Audrey Azoulay",
+    "C": "Karl Benz",
     "D": "Nikolaus Otto"
    },
    "answer": "B",
@@ -6234,9 +6234,9 @@
    "srcId": "pms-gk-5341",
    "text": "Gamma rays were discovered by?",
    "options": {
-    "A": "Peter Higgs",
-    "B": "James Clerk Maxwell",
-    "C": "John Bardeen",
+    "A": "James Chadwick",
+    "B": "Wilhelm Röntgen",
+    "C": "Marie and Pierre Curie",
     "D": "Paul Villard"
    },
    "answer": "D",
@@ -6301,9 +6301,9 @@
    "text": "2025 Nobel Prize in Physiology/Medicine was for?",
    "options": {
     "A": "Peripheral immune tolerance",
-    "B": "Graphene discovery",
-    "C": "CRISPR gene editing",
-    "D": "Heat shock proteins"
+    "B": "mRNA vaccine technology",
+    "C": "Metal-organic frameworks",
+    "D": "Macroscopic quantum tunnelling"
    },
    "answer": "A",
    "explanation": "Correct answer: Peripheral immune tolerance. The work concerns regulatory T-cells. Source: PMS GK PDF p.294.",
@@ -6696,6 +6696,7 @@
    "srcId": "pms-gk-6016",
    "text": "Father of Scientific Management?",
    "options": {
+    "A": "Henry Ford",
     "B": "F. W. Taylor",
     "C": "Henri Fayol",
     "D": "Elton Mayo"
